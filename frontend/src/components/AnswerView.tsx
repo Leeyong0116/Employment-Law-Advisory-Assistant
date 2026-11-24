@@ -92,7 +92,15 @@ export function AnswerView({ answer, selected, onSelect }: AnswerViewProps) {
                   <span className="min-w-0 flex-1">
                     {/* Label and heading straight from citation fields (core contribution 1). */}
                     <span className="font-medium">{citation.citation}</span>
-                    {citation.section_title && <span className="text-muted-foreground"> {citation.section_title}</span>}
+                    {citation.doc_type === 'award' ? (
+                      // An award's own headings ("THE COURT'S FINDINGS ...") say little; the case name says which case.
+                      citation.case_name && <span className="text-muted-foreground"> {citation.case_name}</span>
+                    ) : (
+                      citation.section_title && <span className="text-muted-foreground"> {citation.section_title}</span>
+                    )}
+                    {citation.doc_type === 'award' && (
+                      <Badge variant="secondary" className="ml-2 align-middle">Industrial Court award</Badge>
+                    )}
                     {STATUS_LABELS[citation.status] && (
                       <Badge variant="outline" className="ml-2 align-middle">{STATUS_LABELS[citation.status]}</Badge>
                     )}

@@ -105,7 +105,12 @@ def ragas_id_scores(retrieved: list[str], expected: list[str]) -> tuple[float, f
 
 
 def run(retriever, gold: list[dict], modes) -> list[dict]:
-    """One record per (mode, item), gate off."""
+    """One record per (mode, item), gate off.
+
+    `ranked` and `final` hold statute chunks only, so these statute metrics stay
+    comparable with every earlier run whatever the award lane does (A3). Award
+    paragraphs, when the lane is on, are kept apart in `awards` (id and score).
+    """
     records = []
     for mode in modes:
         for item in gold:
@@ -115,7 +120,9 @@ def run(retriever, gold: list[dict], modes) -> list[dict]:
                 "gate_score": result.gate_score, "abstain_reason": result.abstain_reason,
                 "multiple_jurisdictions": result.multiple_jurisdictions,
                 "ranked": [c.chunk_id for c in result.chunks if c.added_because == "retrieved"],
-                "final": [c.chunk_id for c in result.chunks],
+                "final": [c.chunk_id for c in result.chunks if c.added_because != "award"],
+                "awards": [{"chunk_id": c.chunk_id, "score": c.score} for c in result.chunks
+                           if c.added_because == "award"],
             })
     return records
 
@@ -176,11 +183,12 @@ def main() -> None:
     parser.add_argument("--gold", type=Path, default=Path("data/eval/gold_set.jsonl"))
     parser.add_argument("--budget", type=float, default=0.10, help="max share of in-scope questions declined")
     parser.add_argument("--out-dir", type=Path, default=Path("data/eval/runs"))
+    parser.add_argument("--config", default="config/config.yaml", help="e.g. a copy with the award lane on")
     args = parser.parse_args()
 
     gold_items = [json.loads(line) for line in args.gold.open(encoding="utf-8") if line.strip()]
     gold = {g["id"]: g for g in gold_items}
-    retriever = Retriever.from_config()
+    retriever = Retriever.from_config(args.config)
     records = run(retriever, gold_items, MODES)
 
     report = {"gold": str(args.gold), "items": len(gold_items), "index_version": retriever.index_version,

@@ -18,8 +18,11 @@ services:
       POSTGRES_DB: getright
       POSTGRES_USER: getright
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    # Host port 5433 (2026-11-24): 5432 on this machine is taken by another project's
+    # PostgreSQL. Only host tools use this port; the ml container talks to db:5432
+    # on the compose network. Override with GETRIGHT_DB_PORT in .env.
     ports:
-      - "127.0.0.1:5432:5432"
+      - "127.0.0.1:${GETRIGHT_DB_PORT:-5433}:5432"
     volumes:
       - getright-pgdata:/var/lib/postgresql/data
     healthcheck:

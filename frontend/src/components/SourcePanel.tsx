@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ChevronLeft, ChevronRight, ExternalLink, TriangleAlert, X } from 'lucide-react'
+import { ChevronLeft, ChevronRight, ExternalLink, Scale, TriangleAlert, X } from 'lucide-react'
 import { getProvision } from '@/api/client'
 import type { Citation, Provision } from '@/api/types'
 import { Button } from '@/components/ui/button'
@@ -122,6 +122,7 @@ function ProvisionView({ chunkId, fallbackLabel, onOpen, layout }: ProvisionView
   // The heading comes from API fields only (core contribution 1).
   const title = provision?.citation ?? fallbackLabel
   const description = provision ? describe(provision) : 'Source provision'
+  const isAward = provision?.doc_type === 'award'
 
   return (
     <div className="flex-1 space-y-5 overflow-y-auto p-4">
@@ -151,10 +152,17 @@ function ProvisionView({ chunkId, fallbackLabel, onOpen, layout }: ProvisionView
 
       {provision && (
         <>
-          <StatusBanner provision={provision} onOpen={onOpen} />
+          {isAward ? <AwardDetails provision={provision} /> : <StatusBanner provision={provision} onOpen={onOpen} />}
 
           {/* pre-wrap keeps the line breaks, so provisos and (a), (b) items stay readable */}
           <p className="whitespace-pre-wrap text-[15px] leading-7">{provision.content}</p>
+
+          {isAward && (
+            <p className="flex gap-2 rounded-lg border border-sky-500/40 bg-sky-500/10 p-3 text-sm">
+              <Scale className="mt-0.5 size-4 shrink-0 text-sky-600 dark:text-sky-400" aria-hidden />
+              <span>An award is a decision on one case, not a rule that binds every employer.</span>
+            </p>
+          )}
 
           {provision.in_force_notes.length > 0 && (
             <div className="space-y-1">
@@ -187,15 +195,42 @@ function ProvisionView({ chunkId, fallbackLabel, onOpen, layout }: ProvisionView
 
       {/* Traceability, not verification (core contribution 2). */}
       <p className="rounded-lg bg-muted p-3 text-xs leading-5 text-muted-foreground">
-        This is the provision the statement was taken from. GetRight does not check that it legally supports the statement.
+        This is the {isAward ? 'paragraph' : 'provision'} the statement was taken from. GetRight does not check that it legally supports the statement.
       </p>
     </div>
   )
 }
 
 function describe(provision: Provision): string {
+  // An award: the case name as published (design A-D3), no jurisdiction ("Malaysia" reads as "Malaysia-wide").
+  if (provision.doc_type === 'award') return provision.case_name ?? 'Industrial Court award'
   const title = provision.section_title ? `${provision.section_title}. ` : ''
   return `${title}${provision.jurisdiction}`
+}
+
+// The award's own details, from the API fields (design 2026-11-13, Section 8).
+function AwardDetails({ provision }: { provision: Provision }) {
+  const items = [
+    provision.statute, // "Industrial Court Award No. 1900 of 2025"
+    provision.case_number && `Case No. ${provision.case_number}`,
+    provision.award_date && `Handed down ${longDate(provision.award_date)}`,
+    provision.chairman && `Chairman: ${provision.chairman}`,
+    provision.venue && `Sitting at: ${provision.venue}`,
+    provision.paragraph != null && `Paragraph ${provision.paragraph}`,
+    provision.statutes_applied?.length && `Applied: ${provision.statutes_applied.join(', ')}`,
+  ].filter((item): item is string => typeof item === 'string' && item !== '')
+  return (
+    <ul aria-label="Award details" className="space-y-0.5 text-sm text-muted-foreground">
+      {items.map((item) => <li key={item}>{item}</li>)}
+    </ul>
+  )
+}
+
+/** "2025-12-16" -> "16 December 2025"; anything else is shown as given. */
+function longDate(iso: string): string {
+  const date = new Date(`${iso}T00:00:00Z`)
+  if (Number.isNaN(date.getTime())) return iso
+  return date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 }
 
 function pages(provision: Provision): string {

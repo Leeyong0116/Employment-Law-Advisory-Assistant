@@ -18,9 +18,10 @@ from pydantic import BaseModel
 
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
-PROMPT_VERSION = "m4-v3"  # v3: direct answer, ## sections, LIMITS line, only relevant sources (2026-11-12)
+PROMPT_VERSION = "m4-v4"  # v4: award blocks and rule 9 (A4, 2026-11-24); v3: direct answer, ## sections, LIMITS line
 INSUFFICIENT = "INSUFFICIENT_CONTEXT"
 LIMITS = "LIMITS:"
+AWARD_LABEL = "AWARD (Industrial Court decision on one case)"
 
 REGION_NAMES = {"peninsular": "Peninsular Malaysia or Labuan", "sabah": "Sabah", "sarawak": "Sarawak"}
 STATUS_LABELS = {"in_force": "in force", "deleted": "DELETED", "omitted": "OMITTED",
@@ -30,6 +31,8 @@ STATUS_LABELS = {"in_force": "in force", "deleted": "DELETED", "omitted": "OMITT
 # no Act or section names, superseded and non-current text, no advice, territories).
 # v3 adds rule 2 (use only the sources that bear on the question, which narrows what is
 # used and never widens it) and the answer format, including the LIMITS line.
+# v4 adds rule 9 (an award is one case, not a general rule; design 2026-11-13, Section 7);
+# rules 1 to 8 and the statute blocks are unchanged.
 SYSTEM_RULES = f"""You explain Malaysian employment law using only the numbered sources given to you.
 
 Rules:
@@ -41,6 +44,7 @@ Rules:
 6. A source marked DELETED, OMITTED or NOT YET IN FORCE is not current law. Do not state it as the current rule; if you mention it, say that it is deleted or not yet in force.
 7. Explain in plain language what the law says. Do not tell the user what they should do, and do not give legal advice.
 8. If the sources come from more than one territory, say which rule applies in which territory.
+9. A source marked AWARD shows how the Industrial Court decided one case on its facts. Do not state it as a general rule of law; say that in one case the court held or found ..., and cite it. Do not name the parties.
 
 Format:
 - Start with a direct answer to the question in one or two sentences.
@@ -73,7 +77,19 @@ def _status_label(chunk: RetrievedChunk, position: dict[str, int]) -> str:
     return f"SUPERSEDED, amended by {', '.join(chunk.amended_by)} ({where})"
 
 
+def _award_block(number: int, chunk: RetrievedChunk) -> str:
+    """An award paragraph (A4). No jurisdiction: awards carry "Malaysia", which the model read as
+    "Malaysia-wide rules". No status, no section title (award headings such as "Company's Reply
+    Submissions" mislead) and no party names (the source panel shows them)."""
+    header = [f"[{number}] {chunk.citation}", AWARD_LABEL]
+    if chunk.statutes_applied:
+        header.append("applied: " + ", ".join(chunk.statutes_applied))
+    return "\n".join([" | ".join(header), chunk.content])
+
+
 def _block(number: int, chunk: RetrievedChunk, position: dict[str, int]) -> str:
+    if chunk.doc_type == "award":
+        return _award_block(number, chunk)
     header = [f"[{number}] {chunk.citation}"]
     if chunk.section_title:
         header.append(chunk.section_title)

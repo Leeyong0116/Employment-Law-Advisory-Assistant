@@ -19,7 +19,7 @@ from langchain_core.language_models import BaseChatModel
 
 import re
 
-from src.generation.citations import MARKER, resolve
+from src.generation.citations import MARKER, award_rule_sentences, resolve
 from src.generation.llm import GeneratorError, build_chat_model, invoke_with_retry
 from src.generation.prompt import INSUFFICIENT, LIMITS, PROMPT, PROMPT_VERSION, build_prompt
 from src.generation.schema import Abstention, AnswerChecks, GeneratedAnswer, GeneratorInfo
@@ -111,7 +111,8 @@ class Answerer:
         caveats = list(dict.fromkeys(self.caveats[b.statute] for b in cited_blocks if b.statute in self.caveats))
         checks = AnswerChecks(invalid_markers=resolved.invalid_markers, uncited_sentences=resolved.uncited_sentences,
                               provision_mentions=resolved.provision_mentions, truncated=truncated,
-                              non_current_citations=_non_current(cited_blocks, cited))
+                              non_current_citations=_non_current(cited_blocks, cited),
+                              award_rule_sentences=award_rule_sentences(resolved.answer, resolved.citations))
         return GeneratedAnswer(**base, status="answered", answer=resolved.answer, citations=resolved.citations,
                                abstention=None, notes=prompt.notes + caveats, external_dependencies=dependencies,
                                checks=checks, generator=generator, context_chunk_ids=context_ids, limits=limits)

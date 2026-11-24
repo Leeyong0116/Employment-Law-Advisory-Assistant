@@ -109,7 +109,27 @@ docker compose run --rm ml python -m src.indexing.smoke     # sanity checks
 The ML code (bge-m3, BM25) runs in the `ml` container. This started on
 Windows, where Smart App Control blocked native DLLs in a venv; on Linux the
 container is kept so local and HPC runs (Apptainer) share one environment.
-`build` skips work when `chunks.jsonl` has not changed; `--force` rebuilds.
+`build` skips work when `chunks.jsonl` and `award_chunks.jsonl` have not
+changed; `--force` rebuilds; `--reembed` also embeds every chunk again.
+
+Industrial Court awards (milestone A2, 2026-11-24) share the PostgreSQL table
+with the statutes (column `doc_type`: `statute` / `award`; every search is
+statute-only unless it asks for awards) and get their own BM25 index in
+`data/processed/index/bm25_awards`. A shared BM25 would change word statistics
+and move statute retrieval. A stored vector is reused when a chunk's content
+and the embedding model are unchanged, so adding awards embedded only the
+1,143 award chunks and left the 1,897 statute vectors as they were. Smoke:
+9 checks (7 statute, 2 award).
+
+The award retrieval lane (A3) is in `src/retrieval/pipeline.py` and is **off**
+(`retrieval.award_lane.enabled: false`) until prompt m4-v4 (A4) and the gold
+v2 evaluation (A6). Regression check for any change near retrieval:
+`python -m src.evaluation.retrieval_eval`, then
+`python -m scripts.compare_retrieval_runs <before_records> <after_records>`
+(every gold item, all three modes). Award scores on the gold questions:
+`python -m scripts.award_lane_probe`.
+Award answers end to end (lane on, configured generator; `--fixtures` refreshes the A5 frontend fixtures):
+`python -m scripts.award_lane_demo`.
 
 ## Frontend
 
@@ -159,8 +179,10 @@ Only the Docker volumes hold state: `<project>_getright-pgdata` (the index)
 and `<project>_getright-hf-cache` (model weights), where `<project>` is
 `COMPOSE_PROJECT_NAME` in `.env`. If the index is lost:
 
-1. `data/processed/chunks.jsonl` is tracked in git. Check it still hashes to
-   the index version you expect (`sha256`, first 12 hex digits).
+1. `data/processed/chunks.jsonl` and `award_chunks.jsonl` are tracked in git.
+   The index version is the first 12 hex digits of a sha256 over
+   `chunks.jsonl`, then `\0award_chunks.jsonl\0`, then `award_chunks.jsonl`
+   (`src/indexing/build.py`, `index_version`).
 2. `docker compose run --rm ml python -m src.indexing.build --force`
 3. `docker compose run --rm ml python -m src.indexing.smoke`
 

@@ -48,6 +48,7 @@ _LIST_FIELDS = (
     "amended_by",
     "amends",
     "section_chunk_ids",
+    "statutes_applied",
 )
 
 
@@ -82,6 +83,16 @@ class Provision(BaseModel):
     # Every chunk of the same section, in order, so the panel can show the
     # whole section around the cited subsection.
     section_chunk_ids: list[str] = []
+    # Industrial Court awards (A4): the source panel header. A statute provision keeps the defaults.
+    doc_type: Literal["statute", "award"] = "statute"
+    case_name: str | None = None
+    case_number: str | None = None
+    award_number: str | None = None
+    award_date: str | None = None
+    chairman: str | None = None
+    venue: str | None = None
+    paragraph: int | None = None
+    statutes_applied: list[str] = []
 
     @field_validator(*_LIST_FIELDS, mode="before")
     @classmethod

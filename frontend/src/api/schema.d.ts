@@ -135,6 +135,11 @@ export interface components {
              * @default false
              */
             truncated: boolean;
+            /**
+             * Award Rule Sentences
+             * @default 0
+             */
+            award_rule_sentences: number;
         };
         /** ApiError */
         ApiError: {
@@ -178,6 +183,20 @@ export interface components {
             source_url?: string | null;
             /** Source Version */
             source_version?: string | null;
+            /**
+             * Doc Type
+             * @default statute
+             * @enum {string}
+             */
+            doc_type: "statute" | "award";
+            /** Case Name */
+            case_name?: string | null;
+            /** Award Number */
+            award_number?: string | null;
+            /** Award Date */
+            award_date?: string | null;
+            /** Paragraph */
+            paragraph?: number | null;
         };
         /** GeneratedAnswer */
         GeneratedAnswer: {
@@ -331,6 +350,31 @@ export interface components {
              * @default []
              */
             section_chunk_ids: string[];
+            /**
+             * Doc Type
+             * @default statute
+             * @enum {string}
+             */
+            doc_type: "statute" | "award";
+            /** Case Name */
+            case_name?: string | null;
+            /** Case Number */
+            case_number?: string | null;
+            /** Award Number */
+            award_number?: string | null;
+            /** Award Date */
+            award_date?: string | null;
+            /** Chairman */
+            chairman?: string | null;
+            /** Venue */
+            venue?: string | null;
+            /** Paragraph */
+            paragraph?: number | null;
+            /**
+             * Statutes Applied
+             * @default []
+             */
+            statutes_applied: string[];
         };
         /** ValidationError */
         ValidationError: {

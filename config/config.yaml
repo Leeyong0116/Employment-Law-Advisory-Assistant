@@ -276,6 +276,10 @@ indexing:
   # a jurisdiction filter is applied, and is not guaranteed to be stable.
   # Retrieval must be deterministic (CLAUDE.md), so exact search it is.
   bm25_dir: data/processed/index/bm25
+  # Industrial Court awards (A2): same tokenizer and settings, separate index. One shared BM25
+  # changed the statute top 20 for 76 of 77 gold v1 questions (word statistics move), so the
+  # statute index above stays statutes only (plan docs/plans/2026-11-13-a2-a3-award-index-and-lane.md).
+  award_bm25_dir: data/processed/index/bm25_awards
   manifest_path: data/processed/index/manifest.json
 
 retrieval:
@@ -322,6 +326,25 @@ retrieval:
   # the top reranker score. null = off. Tested on gold set v1: every ratio from 0.1 to 0.5 drops
   # correct chunks (hit@5 0.926 -> 0.852 at 0.1). Turn on only with Dr Azam's agreement.
   context_min_ratio: null
+  # Industrial Court award lane (A3, plan docs/plans/2026-11-13-a2-a3-award-index-and-lane.md):
+  # after the statute gate passes, award paragraphs are ranked on their own (dense + award BM25
+  # -> RRF -> reranker) and at most max_awards at or above `threshold` are added after the
+  # statutes, outside max_chunks. Statutes are ranked and gated exactly as without it.
+  # OFF until prompt m4-v4 (A4) can present an award as a decision on one case, and until the
+  # threshold is evaluated (A6). Only in hybrid_rerank mode.
+  award_lane:
+    # ON since 2026-11-24 (author's decision, to see results before A4). The prompt is still
+    # m4-v3, which does not tell the model that an award paragraph is a court decision, not law.
+    enabled: true
+    top_k_dense: 20
+    top_k_sparse: 20
+    rerank_pool: 10               # award paragraphs are long (reranker windows), so a smaller pool
+    max_awards: 2
+    # PROVISIONAL, never report: chosen by reading the award paragraphs the lane would add for gold v1
+    # questions (scripts/award_lane_probe.py, 2026-11-24): at >= 0.2 they bear on the question
+    # (burden of proof, s.20 IRA remedies, EA s.41A, poor performance); between 0.1 and 0.2 they are
+    # mostly facts or evidence from one case. Calibrated on gold set v2 in A6.
+    threshold: 0.2
   follow_amendment_links: true
   # Answers must lead with the in-force wording and cite the principal
   # section it amends, never present superseded wording as current.

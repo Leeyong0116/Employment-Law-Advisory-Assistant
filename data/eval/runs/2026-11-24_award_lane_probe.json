@@ -1,0 +1,2191 @@
+{
+  "date": "2026-11-24",
+  "index_version": "cdc071fb7d34",
+  "lane": {
+    "enabled": true,
+    "max_awards": 3,
+    "rerank_pool": 10,
+    "threshold": null,
+    "top_k_dense": 20,
+    "top_k_sparse": 20
+  },
+  "questions": 77,
+  "answered": 56,
+  "region_leaks": [],
+  "questions_with_an_award_at_threshold": {
+    "0.01": {
+      "external / hours": "1/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "5/5",
+      "in_scope / hours": "1/3",
+      "in_scope / leave": "5/14",
+      "in_scope / other": "3/11",
+      "in_scope / termination": "6/6",
+      "in_scope / wages": "5/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "2/4"
+    },
+    "0.02": {
+      "external / hours": "1/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "5/5",
+      "in_scope / hours": "1/3",
+      "in_scope / leave": "2/14",
+      "in_scope / other": "3/11",
+      "in_scope / termination": "5/6",
+      "in_scope / wages": "3/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "2/4"
+    },
+    "0.05": {
+      "external / hours": "1/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "4/5",
+      "in_scope / hours": "0/3",
+      "in_scope / leave": "1/14",
+      "in_scope / other": "3/11",
+      "in_scope / termination": "5/6",
+      "in_scope / wages": "3/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "0/4"
+    },
+    "0.1": {
+      "external / hours": "0/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "3/5",
+      "in_scope / hours": "0/3",
+      "in_scope / leave": "1/14",
+      "in_scope / other": "1/11",
+      "in_scope / termination": "5/6",
+      "in_scope / wages": "3/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "0/4"
+    },
+    "0.2": {
+      "external / hours": "0/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "3/5",
+      "in_scope / hours": "0/3",
+      "in_scope / leave": "0/14",
+      "in_scope / other": "0/11",
+      "in_scope / termination": "2/6",
+      "in_scope / wages": "1/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "0/4"
+    },
+    "0.3": {
+      "external / hours": "0/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "3/5",
+      "in_scope / hours": "0/3",
+      "in_scope / leave": "0/14",
+      "in_scope / other": "0/11",
+      "in_scope / termination": "2/6",
+      "in_scope / wages": "0/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "0/4"
+    },
+    "0.5": {
+      "external / hours": "0/1",
+      "in_scope / coverage": "0/1",
+      "in_scope / dismissal": "2/5",
+      "in_scope / hours": "0/3",
+      "in_scope / leave": "0/14",
+      "in_scope / other": "0/11",
+      "in_scope / termination": "2/6",
+      "in_scope / wages": "0/8",
+      "out_of_scope / other": "0/2",
+      "out_of_scope / termination": "0/1",
+      "out_of_scope / wages": "0/4"
+    }
+  },
+  "extra_ms_median": 234,
+  "extra_ms_max": 523,
+  "rows": [
+    {
+      "id": "JPPM-002",
+      "topic": "dismissal",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 512,
+      "lane_ms": 739,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1874_p41",
+          "citation": "Award No. 1874 of 2025, para 41",
+          "score": 0.8942,
+          "section_title": "DUTY OF THE INDUSTRIAL COURT",
+          "text": "Referring to the case of Niall Atholl Murray V. Baker Hughes (Malaysia) Sdn. Bhd. & Anor [2018] MELRU 1194, the court reaffirmed the principle that the burden of proof in an unfair dismissal case lies with the employer: “In an unfair dismissal case, the burden of proof is on the employer to discharg"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p40",
+          "citation": "Award No. 1874 of 2025, para 40",
+          "score": 0.6455,
+          "section_title": "DUTY OF THE INDUSTRIAL COURT",
+          "text": "In cases of unfair dismissal, the burden of proof lies with the Company to prove that the dismissal process adhered to proper procedures and that the Claimant was dismissed for just cause or excuse."
+        },
+        {
+          "chunk_id": "ICA2025_1910_p47",
+          "citation": "Award No. 1910 of 2025, para 47",
+          "score": 0.439,
+          "section_title": "Legal Issues",
+          "text": "The sole issue is whether the termination of the Claimant was with just cause or excuse. In an unfair dismissal reference under s.20 (3) of the Industrial Relations Act 1967, the Court’s duty is to determine “whether the termination or dismissal is with or without just cause or excuse”. If the emplo"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-003",
+      "topic": "dismissal",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 407,
+      "lane_ms": 584,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1874_p57",
+          "citation": "Award No. 1874 of 2025, para 57",
+          "score": 0.9352,
+          "section_title": "ISSUES WHICH WERE RAISED THROUGHOUT THE PROCEEDINGS",
+          "text": "The reference raises the primary issue of whether the Claimant’s dismissal was with “just cause or excuse” under Section 20 IRA 1967. Concretely, the Court must determine if the Company established each of the alleged misconduct charges and, if so, whether the misconduct justified summary dismissal."
+        },
+        {
+          "chunk_id": "ICA2025_1874_p148",
+          "citation": "Award No. 1874 of 2025, para 148",
+          "score": 0.8916,
+          "section_title": "DECISION",
+          "text": "Section 20 of the IRA 1967 is remedial in nature and seeks to restore the workman to the employment from which he was unjustly removed. The Industrial Court has repeatedly held that reinstatement aims to “place the workman in the position he would have been but for the dismissal”, consonant with the"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p73",
+          "citation": "Award No. 1911 of 2025, para 73",
+          "score": 0.5463,
+          "section_title": "FINDING OF THIS HONOURABLE COURT",
+          "text": "The Court finds the Company has failed to discharge its onus of proof that the Claimant’s dismissal was with just cause or excuse under Section 20(1) Industrial Relation Act 1967 [ACT 177]."
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-005",
+      "topic": "dismissal",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 511,
+      "lane_ms": 663,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1895_p88",
+          "citation": "Award No. 1895 of 2025, para 88",
+          "score": 0.0342,
+          "section_title": "REMEDIES a) Reinstatement",
+          "text": "Having ruled against the Claimant’s dismissal the Court shall now consider whether the Claimant is entitled for a reinstatement to his former position without any loss of seniority, wages or benefits, from the date of dismissal to the date of reinstatement. This Court agrees that it would be inappro"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p156",
+          "citation": "Award No. 1874 of 2025, para 156",
+          "score": 0.0269,
+          "section_title": "Reinstatement as the Most Just Remedy",
+          "text": "As such, reinstatement, without loss of wages, seniority, benefits, and continuity of service, is the most appropriate, equitable and legally correct remedy in this case. Compensation in lieu of reinstatement is inappropriate, as the Company has failed to discharge the burden of proving that reinsta"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p147",
+          "citation": "Award No. 1874 of 2025, para 147",
+          "score": 0.0192,
+          "section_title": "DECISION",
+          "text": "It is trite and well-established that reinstatement is the primary and preferred remedy in cases brought pursuant to Section 20 of the Industrial Relations Act 1967(“IRA 1967”). The Federal Court in Wong Chee Hong V. Cathay Organization (M) Sdn Bhd [1988] 1 CLJ (Rep) 298 affirmed that reinstatement "
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-008",
+      "topic": "other",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 341,
+      "lane_ms": 496,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1821_p46",
+          "citation": "Award No. 1821 of 2025, para 46",
+          "score": 0.0006,
+          "section_title": "Other Issues raised by the Claimant",
+          "text": "The Claimant also alleges that he was targeted and falsely accused of sexual harassment because of his role as a Union EXCO Member, claiming that the Company particularly Encik Nor Azmin viewed him as a threat due to tensions during collective bargaining. He suggests that the charges were fabricated"
+        },
+        {
+          "chunk_id": "ICA2025_1889_p84",
+          "citation": "Award No. 1889 of 2025, para 84",
+          "score": 0.0003,
+          "section_title": "Security of Tenure and the Right to Livelihood",
+          "text": "In Hong Leong Equipment Sdn Bhd v Liew Fook Chuan & Other Appeals [1997] 1 CLJ 665, in speaking for the Court of Appeal, Gopal Sri Ram JCA had this to say: “The legislature has willed that the relationship of employer and workman as resting on a mere consensual basis that is capable of termination b"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p60",
+          "citation": "Award No. 1900 of 2025, para 60",
+          "score": 0.0002,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "The Code is aim to lay down principles and guidelines to employers and employees on the practice of industrial relations for achieving greater industrial harmony. Though the Code has no legal force and its acceptance is voluntary, it is still relevant for the purpose of considering the overall reaso"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-009",
+      "topic": "other",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 189,
+      "lane_ms": 404,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1891_p29",
+          "citation": "Award No. 1891 of 2025, para 29",
+          "score": 0.0002,
+          "section_title": "Non-calling of maker of document",
+          "text": "Learned counsel for the claimant has also distinguished the decision of Mohd Azreen Bin Abd Manap v Petroleum Nasional Berhad [2025] lLRU 0872, where the Learned Chairman had allowed the admissibility of the interview transcript since the counsel had failed to object to the document prior to the mar"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p30",
+          "citation": "Award No. 1880 of 2025, para 30",
+          "score": 0.0001,
+          "section_title": "(Emphasis added)",
+          "text": "The Claimant admitted that she did not complete the Conflict of Interest Declaration Form as required under the Conflict of Interest Policy, wherein Clause 6.1 (at p. 82 of COB-1) provides:- “Any conflict of interest must be declared by filling up the Conflict of Interest Declaration Form. The confl"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p31",
+          "citation": "Award No. 1880 of 2025, para 31",
+          "score": 0.0001,
+          "section_title": "(Emphasis added)",
+          "text": "It is pertinent to note that Clause 6.1 of the Conflict of Interest Policy makes it mandatory for any conflict of interest to be declared by filling up the Conflict of Interest Declaration Form. Thus, it is insufficient for the Claimant to plead that she had informed her superiors, i.e. CLW-2 and Pr"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-011",
+      "topic": "other",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 285,
+      "lane_ms": 460,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p63",
+          "citation": "Award No. 1900 of 2025, para 63",
+          "score": 0.0043,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This means the court can take into account established guidelines and practices within industries, particularly in dismissal cases, when determining whether an employer's actions were fair. In fact, section 30(5A) of the Industrial Relations Act 1967 empowers the Industrial Court in making an award "
+        },
+        {
+          "chunk_id": "ICA2025_1895_p89",
+          "citation": "Award No. 1895 of 2025, para 89",
+          "score": 0.0009,
+          "section_title": "REMEDIES a) Reinstatement",
+          "text": "In Dr James Alfred (Sabah) v Koperasi Serbaguna Sanya Bhd (Sabah) & Anor [2001] 3 CLJ 541, the Federal Court held that: \"In our view, it is in line with equity and good conscience that the Industrial Court, in assessing quantum of backwages, should take into account the fact, if established by evide"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p53",
+          "citation": "Award No. 1900 of 2025, para 53",
+          "score": 0.0009,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "In passing a just and appropriate order, the Industrial Court is obliged to do a balancing exercise. It was held by the Court of Appeal in Tan Poh Thiam v Industrial Court of Malaysia and Daily Fresh Foods Sdn Bhd ( Civil Appeal J-01-414-12/2013) that :\n“[4] Industrial law jurisprudence does not per"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-05",
+      "topic": "coverage",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 569,
+      "lane_ms": 742,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p118",
+          "citation": "Award No. 1942 of 2025, para 118",
+          "score": 0.0044,
+          "section_title": "This Honourable Court's Determination",
+          "text": "The Court must apply the canons of statutory interpretation. Section 41A of Employment Act 1955 [Act 265] is a piece of social legislation designed to align Malaysia with international labour standards (such as ILO Convention No. 183). Its purpose is to provide security of tenure to women during the"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p49",
+          "citation": "Award No. 1900 of 2025, para 49",
+          "score": 0.0024,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "In passing a just and appropriate order, the Industrial Court is obliged to do a balancing exercise. It was held by the Court of Appeal in Tan Poh Thiam v Industrial Court of Malaysia and Daily Fresh Foods Sdn Bhd ( Civil Appeal J-01-414-12/2013) that :\n“[4] Industrial law jurisprudence does not per"
+        },
+        {
+          "chunk_id": "ICA2025_1864_p38",
+          "citation": "Award No. 1864 of 2025, para 38",
+          "score": 0.0012,
+          "section_title": "Evaluation and Decision",
+          "text": "For an objection on grounds of jurisdictional threshold to be taken up at a full hearing would make Section 29(fa) to be quite redundant thereby defeating the purpose of its introduction and amendment of Section 29 of the Act. The Court of Appeal in Institut Integrity (supra) held that s 29(fa) of t"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-07",
+      "topic": "coverage",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": false,
+      "statute_ms": 463,
+      "lane_ms": 468,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-10",
+      "topic": "leave",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 466,
+      "lane_ms": 664,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p114",
+          "citation": "Award No. 1942 of 2025, para 114",
+          "score": 0.0053,
+          "section_title": "THIRD ISSUE THE HEIGHTENED STATUTORY BURDEN (PREGNANCY DISCRIMINATION)",
+          "text": "This pivotal issue distinguishes this case from standard retrenchment disputes. The Claimant was pregnant. The Employment effective 01 January 2023, introduced Section 41A, of Employment Act 1955 [ACT 265] providing explicit protection against the termination of pregnant employees.\nStatutory Interpr"
+        },
+        {
+          "chunk_id": "ICA2025_1942_p95",
+          "citation": "Award No. 1942 of 2025, para 95",
+          "score": 0.0049,
+          "section_title": "The Heightened Statutory Burden (Section 41A)",
+          "text": "This case is distinguished from a standard retrenchment dispute by the application of Section 41A of the Employment Act 1955. This section, effective from 1 January 2023, imposes a statutory prohibition on terminating pregnant employees.\nSection 41A (1) states:\n\"Where a female employee is pregnant.."
+        },
+        {
+          "chunk_id": "ICA2025_1942_p92",
+          "citation": "Award No. 1942 of 2025, para 92",
+          "score": 0.0038,
+          "section_title": "The Pregnancy Factor",
+          "text": "At the heart of this dispute lies the undisputed fact that the Claimant was pregnant at the time of her dismissal. She was approximately seven months into her pregnancy when her employment was terminated. The Company through COW-1, admitted knowledge of this condition. This fact triggers the applica"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-11",
+      "topic": "leave",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 531,
+      "lane_ms": 809,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p114",
+          "citation": "Award No. 1942 of 2025, para 114",
+          "score": 0.0218,
+          "section_title": "THIRD ISSUE THE HEIGHTENED STATUTORY BURDEN (PREGNANCY DISCRIMINATION)",
+          "text": "This pivotal issue distinguishes this case from standard retrenchment disputes. The Claimant was pregnant. The Employment effective 01 January 2023, introduced Section 41A, of Employment Act 1955 [ACT 265] providing explicit protection against the termination of pregnant employees.\nStatutory Interpr"
+        },
+        {
+          "chunk_id": "ICA2025_1942_p95",
+          "citation": "Award No. 1942 of 2025, para 95",
+          "score": 0.019,
+          "section_title": "The Heightened Statutory Burden (Section 41A)",
+          "text": "This case is distinguished from a standard retrenchment dispute by the application of Section 41A of the Employment Act 1955. This section, effective from 1 January 2023, imposes a statutory prohibition on terminating pregnant employees.\nSection 41A (1) states:\n\"Where a female employee is pregnant.."
+        },
+        {
+          "chunk_id": "ICA2025_1942_p121",
+          "citation": "Award No. 1942 of 2025, para 121",
+          "score": 0.0129,
+          "section_title": "Failure to Discharge the Burden of Proof",
+          "text": "The circumstances raise a strong presumption of discrimination:\na) Timing: The Claimant informed the Company of her pregnancy in August 2023. The \"closure\" memo was issued in October 2023.\nb) Selection: The Claimant was the only manager retrenched.\nc) Financial Motivation: By terminating the Claiman"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-13",
+      "topic": "termination",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 517,
+      "lane_ms": 865,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p115",
+          "citation": "Award No. 1942 of 2025, para 115",
+          "score": 0.9922,
+          "section_title": "THIRD ISSUE THE HEIGHTENED STATUTORY BURDEN (PREGNANCY DISCRIMINATION)",
+          "text": "The section prohibits termination of a pregnant employee except on three grounds:\na) Wilful breach of contract. b) Misconduct. c) Closure of the employer’s business."
+        },
+        {
+          "chunk_id": "ICA2025_1942_p95",
+          "citation": "Award No. 1942 of 2025, para 95",
+          "score": 0.9857,
+          "section_title": "The Heightened Statutory Burden (Section 41A)",
+          "text": "This case is distinguished from a standard retrenchment dispute by the application of Section 41A of the Employment Act 1955. This section, effective from 1 January 2023, imposes a statutory prohibition on terminating pregnant employees.\nSection 41A (1) states:\n\"Where a female employee is pregnant.."
+        },
+        {
+          "chunk_id": "ICA2025_1942_p83",
+          "citation": "Award No. 1942 of 2025, para 83",
+          "score": 0.9727,
+          "section_title": "E. Statutory Breach (Section 41A Employment Act 1955)",
+          "text": "The Claimant places heavy reliance on Section 41A, which prohibits the termination of a pregnant employee except for limited grounds. She argues the \"closure of business\" exception in Section 41A must be interpreted strictly to mean the cessation of the entire trade of the employer, not just a depar"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-15",
+      "topic": "leave",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 522,
+      "lane_ms": 923,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p92",
+          "citation": "Award No. 1942 of 2025, para 92",
+          "score": 0.0002,
+          "section_title": "The Pregnancy Factor",
+          "text": "At the heart of this dispute lies the undisputed fact that the Claimant was pregnant at the time of her dismissal. She was approximately seven months into her pregnancy when her employment was terminated. The Company through COW-1, admitted knowledge of this condition. This fact triggers the applica"
+        },
+        {
+          "chunk_id": "ICA2025_1809_p29",
+          "citation": "Award No. 1809 of 2025, para 29",
+          "score": 0.0002,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "In the case of Pauline Peck v. Saratim Insurance Agency Services Sdn Bhd [2010] 3 ILR 630 the learned Industrial Court Chairman, P Iruthayaraj D Pappusamy, considered the principles and/or factors in determining frustration of an employment contract due to an employee’s illness:- “1. One of the ways"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p44",
+          "citation": "Award No. 1880 of 2025, para 44",
+          "score": 0.0001,
+          "section_title": "(Emphasis added)",
+          "text": "In Aezrine Shah Abdullah v. Fat Boys Records Sdn Bhd [2017] 2 ILR 409 it was held by the Industrial Court:- “Coming to work late or lateness is a form of absence without leave for the period between the time the employee is required to arrive and the time he actually does arrive and as a species of "
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-16",
+      "topic": "leave",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 532,
+      "lane_ms": 838,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p121",
+          "citation": "Award No. 1942 of 2025, para 121",
+          "score": 0.0043,
+          "section_title": "Failure to Discharge the Burden of Proof",
+          "text": "The circumstances raise a strong presumption of discrimination:\na) Timing: The Claimant informed the Company of her pregnancy in August 2023. The \"closure\" memo was issued in October 2023.\nb) Selection: The Claimant was the only manager retrenched.\nc) Financial Motivation: By terminating the Claiman"
+        },
+        {
+          "chunk_id": "ICA2025_1942_p95",
+          "citation": "Award No. 1942 of 2025, para 95",
+          "score": 0.0036,
+          "section_title": "The Heightened Statutory Burden (Section 41A)",
+          "text": "This case is distinguished from a standard retrenchment dispute by the application of Section 41A of the Employment Act 1955. This section, effective from 1 January 2023, imposes a statutory prohibition on terminating pregnant employees.\nSection 41A (1) states:\n\"Where a female employee is pregnant.."
+        },
+        {
+          "chunk_id": "ICA2025_1942_p92",
+          "citation": "Award No. 1942 of 2025, para 92",
+          "score": 0.0011,
+          "section_title": "The Pregnancy Factor",
+          "text": "At the heart of this dispute lies the undisputed fact that the Claimant was pregnant at the time of her dismissal. She was approximately seven months into her pregnancy when her employment was terminated. The Company through COW-1, admitted knowledge of this condition. This fact triggers the applica"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-19",
+      "topic": "leave",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 473,
+      "lane_ms": 857,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1817_p58",
+          "citation": "Award No. 1817 of 2025, para 58",
+          "score": 0.0006,
+          "section_title": "(ii) Warnings Regarding Poor Performance",
+          "text": "In particular, the 4 May 2018 email meticulously detailed out the Claimant’s deficiencies for discussion on 7 May 2018, including:\n(a) regular emergency leave and medical leave taken without proper notification to her immediate supervisor; (b) repeated requests for time off; (c) failure to complete "
+        },
+        {
+          "chunk_id": "ICA2025_1942_p114",
+          "citation": "Award No. 1942 of 2025, para 114",
+          "score": 0.0004,
+          "section_title": "THIRD ISSUE THE HEIGHTENED STATUTORY BURDEN (PREGNANCY DISCRIMINATION)",
+          "text": "This pivotal issue distinguishes this case from standard retrenchment disputes. The Claimant was pregnant. The Employment effective 01 January 2023, introduced Section 41A, of Employment Act 1955 [ACT 265] providing explicit protection against the termination of pregnant employees.\nStatutory Interpr"
+        },
+        {
+          "chunk_id": "ICA2025_1942_p92",
+          "citation": "Award No. 1942 of 2025, para 92",
+          "score": 0.0003,
+          "section_title": "The Pregnancy Factor",
+          "text": "At the heart of this dispute lies the undisputed fact that the Claimant was pregnant at the time of her dismissal. She was approximately seven months into her pregnancy when her employment was terminated. The Company through COW-1, admitted knowledge of this condition. This fact triggers the applica"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-26",
+      "topic": "leave",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": false,
+      "statute_ms": 472,
+      "lane_ms": 470,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-34",
+      "topic": "hours",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 412,
+      "lane_ms": 684,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1880_p48",
+          "citation": "Award No. 1880 of 2025, para 48",
+          "score": 0.0364,
+          "section_title": "(Emphasis added)",
+          "text": "The Employee Handbook provides as follows on the working hours of the employees (at p. 34 of COB-1):-\n“BAHAGIAN 2: WAKTU KERJA DAN KERJA LEBIH MASA\n2.1 WAKTU KERJA HARIAN 2.1.1 Waktu bekerja yang telah ditetapkan oleh Syarikat adalah selama lapan (8) jam sehari seperti mana berikut:-\nHari\nWaktu\nIsni"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p47",
+          "citation": "Award No. 1880 of 2025, para 47",
+          "score": 0.0284,
+          "section_title": "(Emphasis added)",
+          "text": "As stated earlier, the Claimant’s work days are from Mondays to Fridays between 8.00am to 5.00pm."
+        },
+        {
+          "chunk_id": "ICA2025_1880_p57",
+          "citation": "Award No. 1880 of 2025, para 57",
+          "score": 0.0136,
+          "section_title": "(Emphasis added)",
+          "text": "The Claimant in fact answered in the affirmative when questioned during cross examination that being the Vice President, Group Human Capital, she must lead by example and be a role model in ensuring compliance with the working hours in the Company. Further, she also admitted that the system that man"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-35",
+      "topic": "hours",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 392,
+      "lane_ms": 619,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1880_p48",
+          "citation": "Award No. 1880 of 2025, para 48",
+          "score": 0.0028,
+          "section_title": "(Emphasis added)",
+          "text": "The Employee Handbook provides as follows on the working hours of the employees (at p. 34 of COB-1):-\n“BAHAGIAN 2: WAKTU KERJA DAN KERJA LEBIH MASA\n2.1 WAKTU KERJA HARIAN 2.1.1 Waktu bekerja yang telah ditetapkan oleh Syarikat adalah selama lapan (8) jam sehari seperti mana berikut:-\nHari\nWaktu\nIsni"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p57",
+          "citation": "Award No. 1880 of 2025, para 57",
+          "score": 0.0015,
+          "section_title": "(Emphasis added)",
+          "text": "The Claimant in fact answered in the affirmative when questioned during cross examination that being the Vice President, Group Human Capital, she must lead by example and be a role model in ensuring compliance with the working hours in the Company. Further, she also admitted that the system that man"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p37",
+          "citation": "Award No. 1880 of 2025, para 37",
+          "score": 0.0008,
+          "section_title": "(Emphasis added)",
+          "text": "Allegation No. 2 contained in the Show Cause letter dated 20 December 2022 (at pp. 8 – 9 of COB-1) reads as follows:- “2. ALLEGATION 2: Repeatedly coming late to the office We refer to the Clause 10 of your Letter of Employment which stated that:-\n10.0 HOURS OF WORK Employees are required to work su"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-37",
+      "topic": "wages",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 431,
+      "lane_ms": 602,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p85",
+          "citation": "Award No. 1900 of 2025, para 85",
+          "score": 0.0085,
+          "section_title": "J. MONETARY AWARD",
+          "text": "After having considered the evidence adduced before this Court as well as the submission by both parties, the remedies are as follows:\ni. Compensation in lieu of reinstatement , based on the formula of one month salary for every completed year of service . There is no dispute on the fact that the Cl"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p89",
+          "citation": "Award No. 1911 of 2025, para 89",
+          "score": 0.0048,
+          "section_title": "MONETARY AWARD",
+          "text": "After having considered the evidence adduced before this Court as well as the submission by both parties, the remedies are as follows:\n(i) Back wages for twenty-four (24) months based on the Claimant’s last drawn salary: RM20, 000.00 X 24 months = RM 480,000.00\nLess 5% (Post Dismissal of = RM 24,000"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p157",
+          "citation": "Award No. 1910 of 2025, para 157",
+          "score": 0.0044,
+          "section_title": "MONETARY AWARD",
+          "text": "After having considered the evidence adduced before this Court as well as the submission by both parties, the remedies are as follows:\ni. Back wages for twenty-four (24) months based on the Claimant’s last drawn salary:\nRM9,000.00 X 24 months = RM216, 000.00\nTotal = RM216, 000.00 Add\nii. Compensatio"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-40",
+      "topic": "wages",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 495,
+      "lane_ms": 912,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1874_p80",
+          "citation": "Award No. 1874 of 2025, para 80",
+          "score": 0.0018,
+          "section_title": "Findings of this Honourable Court to this issue",
+          "text": "Procedurally, the arrangement did violate MIMA’s Treasury rules (which require crossed cheques and Board approval for payments). The Claimant admitted he never informed the full Board in writing about this arrangement, though he did raise the issue with the Acting Chairman (who was briefed orally). "
+        },
+        {
+          "chunk_id": "ICA2025_1874_p63",
+          "citation": "Award No. 1874 of 2025, para 63",
+          "score": 0.0012,
+          "section_title": "d) Payment Arrangement (“Personal Accounts Scheme”)",
+          "text": "Although MIMA’s financial rules ordinarily require payments by crossed cheques and advance Board approval (as at COB-I pp. 163, 173), the Claimant explained that the arrangement was a stopgap due to lack of signatories and aborted Board meetings. The record shows the Claimant did not inform the Boar"
+        },
+        {
+          "chunk_id": "ICA2025_1942_p122",
+          "citation": "Award No. 1942 of 2025, para 122",
+          "score": 0.0002,
+          "section_title": "Failure to Discharge the Burden of Proof",
+          "text": "The Company offered no evidence to rebut this presumption other than the \"losses\" of the division, which (as noted in First Issue) were unproven by documents. The Company relied on Boral Plasterboard (M) Sdn Bhd V. Noor Zalila Talib [2004] 1MELR 877 where the Court upheld the retrenchment of a pregn"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-44",
+      "topic": "other",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 522,
+      "lane_ms": 1028,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1874_p134",
+          "citation": "Award No. 1874 of 2025, para 134",
+          "score": 0.0062,
+          "section_title": "Whether The Claimant’s Dismissal by the Company Was Proportionate",
+          "text": "The Claimant refers to the case of Benjamin Lim Siaw Ming V. Syarikat Sesco Berhad [2023] 2 ILR 591, in holding that the employee’s dismissal was not proportionate when other means were less severe sanctions were available, the court held as follows:- ‘’Proportionality of Punishment [87] The claiman"
+        },
+        {
+          "chunk_id": "ICA2025_1812_p46",
+          "citation": "Award No. 1812 of 2025, para 46",
+          "score": 0.0008,
+          "section_title": "Evaluation and Findings",
+          "text": "B.R. Ghaiye in Misconduct in Employment Chapter XIX at page 650 states:\n\"The relation between an employer and an employee is of a fiduciary character. The word \"fiduciary\" means belonging to trust or trusteeship. It means that whenever an employer engages a worker, he puts trust that the worker will"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p44",
+          "citation": "Award No. 1900 of 2025, para 44",
+          "score": 0.0007,
+          "section_title": "WHETHER THERE WAS A MISCONDUCT",
+          "text": "Based on the evidence adduced before this Court and after having perused and duly considered the relevant documents , the relevant decided cases as well as the submissions by both parties , the conclusion are as follows:\n1 In the present case, whether the Claimant had committed the alleged misconduc"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-45",
+      "topic": "hours",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": false,
+      "statute_ms": 472,
+      "lane_ms": 471,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-64",
+      "topic": "hours",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 321,
+      "lane_ms": 625,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1821_p56",
+          "citation": "Award No. 1821 of 2025, para 56",
+          "score": 0.0037,
+          "section_title": "Other Issues raised by the Claimant",
+          "text": "With regard go the issue of failure to lodge a police report, this Court finds that lodging a police report is not a mandatory requirement in cases of workplace sexual harassment as affirmed in Sitt Tatt Bhd v. Flora Gnanapragasam & Anor [2006] 1 MLJ 497 and relied upon in Magendran Gunasekharan [su"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p30",
+          "citation": "Award No. 1911 of 2025, para 30",
+          "score": 0.0029,
+          "section_title": "BURDEN OF PROOF ON EMPLOYER TO PROVE GENUINE REDUNDANCY",
+          "text": "The primary responsibility lies with the employer to establish that the redundancy is genuine. It is insufficient to merely assert financial constraints or lack of work. The Industrial Court, in William Jacks & Co. (M) Sdn Bhd V. S. Balasingham [1997] 3CLJ 235, affirmed that the employer must provid"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p66",
+          "citation": "Award No. 1910 of 2025, para 66",
+          "score": 0.0027,
+          "section_title": "Burden Of Proof on Employer to Prove Genuine Redundancy",
+          "text": "The primary responsibility lies with the employer to establish that the redundancy is genuine. It is insufficient to merely assert financial constraints or lack of work. The Industrial Court, in William Jacks & Co. (M) Sdn Bhd V. S. Balasingham [1997] 3 CLJ 235, affirmed that the employer must provi"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-68",
+      "topic": "other",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 423,
+      "lane_ms": 946,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1817_p56",
+          "citation": "Award No. 1817 of 2025, para 56",
+          "score": 0.0914,
+          "section_title": "ISSUE FOR DETERMINATION",
+          "text": "Under cross-examination, the Claimant conceded that she had applied for the post, attended an interview, and was fully apprised of the job description before accepting the position. This admission is highly material. It establishes that the Claimant was fully aware of the standards expected of her a"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p134",
+          "citation": "Award No. 1874 of 2025, para 134",
+          "score": 0.0109,
+          "section_title": "Whether The Claimant’s Dismissal by the Company Was Proportionate",
+          "text": "The Claimant refers to the case of Benjamin Lim Siaw Ming V. Syarikat Sesco Berhad [2023] 2 ILR 591, in holding that the employee’s dismissal was not proportionate when other means were less severe sanctions were available, the court held as follows:- ‘’Proportionality of Punishment [87] The claiman"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p66",
+          "citation": "Award No. 1880 of 2025, para 66",
+          "score": 0.0049,
+          "section_title": "“Ni lah CEO yang korang percaya…”",
+          "text": "The Claimant’s conduct in uttering inappropriate language towards her superior and undermining him in front of the other employees certainly speaks volume of her character and personality, and the Company was justified in coming to a decision that she was not suited to the Company’s working culture "
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-71",
+      "topic": "other",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 464,
+      "lane_ms": 644,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1942_p92",
+          "citation": "Award No. 1942 of 2025, para 92",
+          "score": 0.0006,
+          "section_title": "The Pregnancy Factor",
+          "text": "At the heart of this dispute lies the undisputed fact that the Claimant was pregnant at the time of her dismissal. She was approximately seven months into her pregnancy when her employment was terminated. The Company through COW-1, admitted knowledge of this condition. This fact triggers the applica"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p92",
+          "citation": "Award No. 1910 of 2025, para 92",
+          "score": 0.0002,
+          "section_title": "A. The Definition and Right to Retrench",
+          "text": "The term \"retrenchment\" was authoritatively defined by the Court of Appeal in William Jacks & Co (M) Sdn Bhd V. S. Balasingam 3 CLJ 235 as: \"The discharge of surplus labour or staff by an employer for any reason whatsoever otherwise than as a punishment inflicted by way of disciplinary action.”"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p52",
+          "citation": "Award No. 1910 of 2025, para 52",
+          "score": 0.0002,
+          "section_title": "The Definition and Right to Retrench",
+          "text": "The term \"retrenchment\" was authoritatively defined by the Court of Appeal in William Jacks & Co (M) Sdn Bhd V. S. Balasingam 3 CLJ 235 [supra] as: \"The discharge of surplus labour or staff by an employer for any reason whatsoever otherwise than as a punishment inflicted by way of disciplinary actio"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-74",
+      "topic": "other",
+      "region": "peninsular",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 463,
+      "lane_ms": 875,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1878_p40",
+          "citation": "Award No. 1878 of 2025, para 40",
+          "score": 0.0528,
+          "section_title": "ii) Whether the dismissal was with just cause and excuse Evaluation of Evidence & Findings",
+          "text": "This Court is of the considered views that the Claimant had sufficiently proved on the balance of the probabilities that her termination was without just cause or excuse. The Company has failed to comply with due process in taking the action of terminating the Claimant. In the absence of evidence th"
+        },
+        {
+          "chunk_id": "ICA2025_1889_p44",
+          "citation": "Award No. 1889 of 2025, para 44",
+          "score": 0.0344,
+          "section_title": "Evaluation of the Evidence and Findings of this Court",
+          "text": "The trite principle of law laid down by the Federal Court in Ahmad Zahri Mirza (supra) spells out that the ingredients to prove that a fixed term contract is actually a permanent contract disguised as fixed term contract among others is the fact, that there must not be a requirement where the employ"
+        },
+        {
+          "chunk_id": "ICA2025_1809_p29",
+          "citation": "Award No. 1809 of 2025, para 29",
+          "score": 0.0266,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "In the case of Pauline Peck v. Saratim Insurance Agency Services Sdn Bhd [2010] 3 ILR 630 the learned Industrial Court Chairman, P Iruthayaraj D Pappusamy, considered the principles and/or factors in determining frustration of an employment contract due to an employee’s illness:- “1. One of the ways"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "RDT-005",
+      "topic": "dismissal",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 327,
+      "lane_ms": 599,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1895_p70",
+          "citation": "Award No. 1895 of 2025, para 70",
+          "score": 0.0877,
+          "section_title": "PRESSURE FROM THE SUPERIOR TO RESIGN",
+          "text": "COW1 when asked about the issue of pressuring the Claimant’s to resign stated as follow: Q: Tab J CLB1. This is the 2nd. explanation letter dated 16.6.2024. At paragraph 4 of the letter the Claimant stated that \"Mr. Hoa recently pressuring me to resign. This is what he said. A: Yes Q: The Company ac"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.0709,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This Court agrees that the decision to terminate the Claimant with immediate effect vide a letter dated 24.02.2022 was executed not in accordance with Clause 12 of the Letter of Appointment, which stipulates that, after confirmation of employment, either party may only terminate the contract with th"
+        },
+        {
+          "chunk_id": "ICA2025_1806_p31",
+          "citation": "Award No. 1806 of 2025, para 31",
+          "score": 0.0374,
+          "section_title": "The Claimant’s Basic Salary",
+          "text": "In the Acknowledgement page (page 24 of CLB) of the letter of termination dated 26/07/2018, the Claimant duly acknowledged and signed on 06/08/2018 that she received a total of termination nett payment of RM20,667.91, whereof inter alia, it clearly stated that the last basic salary of the Claimant f"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "RDT-006",
+      "topic": "wages",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 344,
+      "lane_ms": 516,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1923_p35",
+          "citation": "Award No. 1923 of 2025, para 35",
+          "score": 0.2963,
+          "section_title": "The Purported Reinstatement",
+          "text": "In view of the oppression that the claimant had endured in particular having to sustain working without and/or on an excessively prolonged delay of payment of salaries, this court hereby Order punitive compensation of one (1) month salary for the claimant pursuant to section 30(6) of the Industrial "
+        },
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.2241,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This Court agrees that the decision to terminate the Claimant with immediate effect vide a letter dated 24.02.2022 was executed not in accordance with Clause 12 of the Letter of Appointment, which stipulates that, after confirmation of employment, either party may only terminate the contract with th"
+        },
+        {
+          "chunk_id": "ICA2025_1878_p47",
+          "citation": "Award No. 1878 of 2025, para 47",
+          "score": 0.1279,
+          "section_title": "Remedies a) Compensation In Lieu of Reinstatement",
+          "text": "In such a case, monetary compensation in lieu of reinstatement would be appropriate and is hereby granted. Following Practice Note No: 3 of 2019, compensation in lieu of reinstatement must be computed based on one month's salary for each year of completed service."
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "RDT-007",
+      "topic": "dismissal",
+      "region": null,
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 321,
+      "lane_ms": 555,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1817_p50",
+          "citation": "Award No. 1817 of 2025, para 50",
+          "score": 0.3705,
+          "section_title": "ISSUE FOR DETERMINATION",
+          "text": "It was not disputed that the termination of the Claimant is based on poor performance. The law concerning dismissal on the grounds of poor performance is well settled. Poor performance, unlike misconduct, does not in itself constitute a disciplinary offence. However, it is widely recognised that con"
+        },
+        {
+          "chunk_id": "ICA2025_1923_p33",
+          "citation": "Award No. 1923 of 2025, para 33",
+          "score": 0.1761,
+          "section_title": "The Purported Reinstatement",
+          "text": "Screenshot/s of WhatsApp messages to the Executive Chairman/CEO that are before the court had proved prima facie that the Executive Chairman/CEO has ignored and/or failed to answer 64 phone calls in total made by the Claimant, only to request for the Reinstatement Letter and the unpaid salaries whic"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p27",
+          "citation": "Award No. 1880 of 2025, para 27",
+          "score": 0.0374,
+          "section_title": "(Emphasis added)",
+          "text": "It is evident from the Claimant’s said WhatsApp messages (at pp. 40 – 41 of COB-2) that she had clearly instructed COW-2 to forward the said notes to En. Solehin for him to add to the Interview Summary, which COW-2 duly complied with. En. Solehin had then incorporated the Claimant’s handwritten note"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "RDT-008",
+      "topic": "termination",
+      "region": null,
+      "scope": "in_scope",
+      "answered": false,
+      "statute_ms": 338,
+      "lane_ms": 343,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "RDT-010",
+      "topic": "hours",
+      "region": null,
+      "scope": "in_scope",
+      "answered": false,
+      "statute_ms": 377,
+      "lane_ms": 369,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-022",
+      "topic": "wages",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 460,
+      "lane_ms": 595,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.0195,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This Court agrees that the decision to terminate the Claimant with immediate effect vide a letter dated 24.02.2022 was executed not in accordance with Clause 12 of the Letter of Appointment, which stipulates that, after confirmation of employment, either party may only terminate the contract with th"
+        },
+        {
+          "chunk_id": "ICA2025_1923_p42",
+          "citation": "Award No. 1923 of 2025, para 42",
+          "score": 0.0144,
+          "section_title": "DECISION",
+          "text": "Since the claimant’s employment was for a duration of a fixed term of 24 months from 15.02.2023 to 15.02.2025, the claimant was entitled for backwages being the payment of salaries for the months of September 2023 until December 2023, January 2024 until December 2024, and January 2025 until 15 Febru"
+        },
+        {
+          "chunk_id": "ICA2025_1923_p24",
+          "citation": "Award No. 1923 of 2025, para 24",
+          "score": 0.0104,
+          "section_title": "ISSUES",
+          "text": "The issues before this court are:\ni. whether there is termination, ii. if the answer is yes, whether the termination is with just cause or excuse; and iii. Whether the purported offer of reinstatement genuine.\nCOURT’S EVALUATION AND FINDINGS Issues on Delay in Payment of Salary AUGUST 2023 SALARY PA"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-026",
+      "topic": "wages",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 327,
+      "lane_ms": 514,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1889_p96",
+          "citation": "Award No. 1889 of 2025, para 96",
+          "score": 0.1431,
+          "section_title": "Remedy",
+          "text": "The Claimant in cross-examination informed the Court that after he was dismissed from employment with the Company on 1.3.2024, he tried looking for a job and only managed to secure employment as a Manager in March 2025 with a salary of RM 6,500.00 per month. Meaning, the Claimant was unemployed for "
+        },
+        {
+          "chunk_id": "ICA2025_1807_p34",
+          "citation": "Award No. 1807 of 2025, para 34",
+          "score": 0.0169,
+          "section_title": "REMEDY",
+          "text": "The Claimant’s last drawn salary was RM8,740.99 and for the purpose of calculation, this Court disregard variable figures such as reimbursement, allowances and commissions. The Court is also mindful of the provisions of Section 30(5), Section 30(6A) and The Second Schedule of the Industrial Relation"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p158",
+          "citation": "Award No. 1874 of 2025, para 158",
+          "score": 0.015,
+          "section_title": "BACK WAGES",
+          "text": "Back wages are calculated based on the Claimant’s last drawn salary but limited to 24 months. From the back wages, the court is required to make a deduction for any contributory conduct; post dismissal earnings and delay in the hearing of the case but such a deduction need not involve a mathematical"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-027",
+      "topic": "wages",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 427,
+      "lane_ms": 595,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1874_p158",
+          "citation": "Award No. 1874 of 2025, para 158",
+          "score": 0.0003,
+          "section_title": "BACK WAGES",
+          "text": "Back wages are calculated based on the Claimant’s last drawn salary but limited to 24 months. From the back wages, the court is required to make a deduction for any contributory conduct; post dismissal earnings and delay in the hearing of the case but such a deduction need not involve a mathematical"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p84",
+          "citation": "Award No. 1911 of 2025, para 84",
+          "score": 0.0003,
+          "section_title": "BACK WAGES",
+          "text": "Back wages are calculated based on the Claimant’s last drawn salary but limited to 24 months. From the back wages, the court is required to make a deduction for any contributory conduct; post dismissal earnings and delay in the hearing of the case but such a deduction need not involve a mathematical"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p152",
+          "citation": "Award No. 1910 of 2025, para 152",
+          "score": 0.0002,
+          "section_title": "BACK WAGES",
+          "text": "Back wages are calculated based on the Claimant’s last drawn salary but limited to 24 months. From the back wages, the court is required to make a deduction for any contributory conduct; post dismissal earnings and delay in the hearing of the case but such a deduction need not involve a mathematical"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-038",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 341,
+      "lane_ms": 567,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1874_p133",
+          "citation": "Award No. 1874 of 2025, para 133",
+          "score": 0.0033,
+          "section_title": "Whether The Claimant’s Dismissal by the Company Was Proportionate",
+          "text": "Refer to the above mentioned case of Gartner Research & Advisory (Malaysia) Sdn Bhd wherein in holding that the Company needs to strike a balance between severity of an employee's conduct and the sanction imposed, the court held as follows:- [32] Further, in the Court of Appeal case of Ngiam Geok Mo"
+        },
+        {
+          "chunk_id": "ICA2025_1807_p19",
+          "citation": "Award No. 1807 of 2025, para 19",
+          "score": 0.0024,
+          "section_title": "COURT’S FINDINGS",
+          "text": "Misconduct was defined by O.P MALHOTRA in his book THE LAW OF INDUSTRIAL DISPUTE as “any conduct on part of an employee inconsistent with the faithful discharge of his duties towards his employer would be misconduct. Any breach of the express or implied duties of an employee towards his employer, th"
+        },
+        {
+          "chunk_id": "ICA2025_1889_p30",
+          "citation": "Award No. 1889 of 2025, para 30",
+          "score": 0.0017,
+          "section_title": "Whether the Contract was a Genuine Fixed Term Contract?",
+          "text": "It was also pointed out by the Federal Court in Ahmad Zahri Mirza that the total duration or the length of service with the employer is also a factor to be considered and also whether there was a requirement under the contract for the employee to apply for its renewal."
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-040",
+      "topic": "termination",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 221,
+      "lane_ms": 434,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1910_p127",
+          "citation": "Award No. 1910 of 2025, para 127",
+          "score": 0.1018,
+          "section_title": "a) Notice and Consultation",
+          "text": "The Claimant was notified on 30 October 2020 of his termination effective 1 November 2020. This is a notice period of two days."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.0486,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This Court agrees that the decision to terminate the Claimant with immediate effect vide a letter dated 24.02.2022 was executed not in accordance with Clause 12 of the Letter of Appointment, which stipulates that, after confirmation of employment, either party may only terminate the contract with th"
+        },
+        {
+          "chunk_id": "ICA2025_1889_p41",
+          "citation": "Award No. 1889 of 2025, para 41",
+          "score": 0.0442,
+          "section_title": "Evaluation of the Evidence and Findings of this Court",
+          "text": "Upon perusing the Claimant’s contracts of employment for the periods from 1.3.2021 to 1.3.2023 (the 1st Contract of Service) and from 1.3.2023 to 1.3.2024 (the 2nd Contract of Service), it is clearly provided that for the purpose of renewal of the said contracts, the Claimant is required to provide "
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-041",
+      "topic": "termination",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 368,
+      "lane_ms": 749,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1809_p29",
+          "citation": "Award No. 1809 of 2025, para 29",
+          "score": 0.7585,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "In the case of Pauline Peck v. Saratim Insurance Agency Services Sdn Bhd [2010] 3 ILR 630 the learned Industrial Court Chairman, P Iruthayaraj D Pappusamy, considered the principles and/or factors in determining frustration of an employment contract due to an employee’s illness:- “1. One of the ways"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.5525,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This Court agrees that the decision to terminate the Claimant with immediate effect vide a letter dated 24.02.2022 was executed not in accordance with Clause 12 of the Letter of Appointment, which stipulates that, after confirmation of employment, either party may only terminate the contract with th"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p17",
+          "citation": "Award No. 1880 of 2025, para 17",
+          "score": 0.3126,
+          "section_title": "IV. Issues To Be Decided",
+          "text": "It is trite law that a probationer cannot be dismissed from his employment whilst being under probation unless he/she has been found guilty of an act of misconduct. In all other instances, the Claimant will have to be assessed on his work performance before the decision to confirm him/her in his/her"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-043",
+      "topic": "leave",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 388,
+      "lane_ms": 724,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p67",
+          "citation": "Award No. 1900 of 2025, para 67",
+          "score": 0.0104,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "The Claimants prays that she be paid her salary for February 2022 and payment of 10 days unused annual leave ."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p68",
+          "citation": "Award No. 1900 of 2025, para 68",
+          "score": 0.0052,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "It was never disputed by the Company that the Claimant was never paid of her salary for February 2022 and payment of 10 days unused annual leave."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p72",
+          "citation": "Award No. 1900 of 2025, para 72",
+          "score": 0.0022,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "Applying the abovementioned principles in Nadarajah (supra) and Tamil Nesan (supra), this Court is satisfied that it is just and appropriate that the Claimant be paid of the salary for February 2022 as well as for the 10 days unused annual leave. It caused no prejudiced to the Company as it is in li"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-046",
+      "topic": "leave",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 370,
+      "lane_ms": 706,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1809_p21",
+          "citation": "Award No. 1809 of 2025, para 21",
+          "score": 0.0008,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "The Claimant’s medical leave was further extended for the period from 30 July 2023 until 6 April 2024, i.e. a total of 251 days (the medical certificates for the period between 30 July 2023 until 6 April 2024 are collectively exhibited at pp. 11 – 17 of COB-1). Again, this is not disputed by the Cla"
+        },
+        {
+          "chunk_id": "ICA2025_1817_p58",
+          "citation": "Award No. 1817 of 2025, para 58",
+          "score": 0.0005,
+          "section_title": "(ii) Warnings Regarding Poor Performance",
+          "text": "In particular, the 4 May 2018 email meticulously detailed out the Claimant’s deficiencies for discussion on 7 May 2018, including:\n(a) regular emergency leave and medical leave taken without proper notification to her immediate supervisor; (b) repeated requests for time off; (c) failure to complete "
+        },
+        {
+          "chunk_id": "ICA2025_1900_p67",
+          "citation": "Award No. 1900 of 2025, para 67",
+          "score": 0.0003,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "The Claimants prays that she be paid her salary for February 2022 and payment of 10 days unused annual leave ."
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-051",
+      "topic": "leave",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 501,
+      "lane_ms": 809,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1911_p54",
+          "citation": "Award No. 1911 of 2025, para 54",
+          "score": 0.0001,
+          "section_title": "Alleged Disciplinary/Performance Issues",
+          "text": "“High rate of MCs”: The only evidence was a terse remark in Company records listing the Claimant for retrenchment due to “high rate of MCs.” However, no medical certificate logs or statistics were produced. No witness (for example the pilot’s direct supervisor or the leave approver) was called to ex"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p85",
+          "citation": "Award No. 1900 of 2025, para 85",
+          "score": 0.0001,
+          "section_title": "J. MONETARY AWARD",
+          "text": "After having considered the evidence adduced before this Court as well as the submission by both parties, the remedies are as follows:\ni. Compensation in lieu of reinstatement , based on the formula of one month salary for every completed year of service . There is no dispute on the fact that the Cl"
+        },
+        {
+          "chunk_id": "ICA2025_1806_p25",
+          "citation": "Award No. 1806 of 2025, para 25",
+          "score": 0.0001,
+          "section_title": "The Claimant’s Basic Salary",
+          "text": "The CEO of the Company (COW-1) T.C. Ang also issued letter of Expanded Role dated 01/08/2015 (page 21 of CLB) to the Claimant in recognition of her expanded roles as Human Resources Manager and covering farm operations duties, the management of the Company had decided to update her designation to Op"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-078",
+      "topic": "wages",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 387,
+      "lane_ms": 656,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1880_p41",
+          "citation": "Award No. 1880 of 2025, para 41",
+          "score": 0.1041,
+          "section_title": "(Emphasis added)",
+          "text": "Under Clause 7 of the UMP Holdings & Subsidiary Staff Policy (“the Employee Handbook”) (at pp. 25-64 of COB-1) it is expressly stated that habitual tardiness without reasonable excuse is an act of misconduct to which disciplinary could be taken against the employee concerned (at p. 53 of COB-1):-\n“B"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p46",
+          "citation": "Award No. 1911 of 2025, para 46",
+          "score": 0.0049,
+          "section_title": "Financial Hardship and Good Faith",
+          "text": "However, “good faith” under s.30 IRA also requires fair treatment of employees. Here the Company admitted it did not pay the Claimant his contractual salary for March to Oct 2020. In cross-examination, the Claimant denied ever applying for any unpaid leave or separation plan. The Company never produ"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p84",
+          "citation": "Award No. 1910 of 2025, para 84",
+          "score": 0.0048,
+          "section_title": "Financial Hardship and Good Faith",
+          "text": "However, “good faith” under s.30 IRA also requires fair treatment of employees. Here the Company admitted it did not pay the Claimant his contractual salary for March to Oct 2020. In cross-examination, the Claimant denied ever applying for any unpaid leave or separation plan. The Company never produ"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-094",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 514,
+      "lane_ms": 809,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1889_p44",
+          "citation": "Award No. 1889 of 2025, para 44",
+          "score": 0.1427,
+          "section_title": "Evaluation of the Evidence and Findings of this Court",
+          "text": "The trite principle of law laid down by the Federal Court in Ahmad Zahri Mirza (supra) spells out that the ingredients to prove that a fixed term contract is actually a permanent contract disguised as fixed term contract among others is the fact, that there must not be a requirement where the employ"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p61",
+          "citation": "Award No. 1900 of 2025, para 61",
+          "score": 0.0004,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "Clause 41 and 42 of the Code is a provision on Procedure for Disciplinary Action as follows :\n“ 41. An employer should ensure that a fair, effective and expeditious procedure exists for dealing with disciplinary matters. Such procedure may be established in consultation with the employees representa"
+        },
+        {
+          "chunk_id": "ICA2025_1889_p84",
+          "citation": "Award No. 1889 of 2025, para 84",
+          "score": 0.0002,
+          "section_title": "Security of Tenure and the Right to Livelihood",
+          "text": "In Hong Leong Equipment Sdn Bhd v Liew Fook Chuan & Other Appeals [1997] 1 CLJ 665, in speaking for the Court of Appeal, Gopal Sri Ram JCA had this to say: “The legislature has willed that the relationship of employer and workman as resting on a mere consensual basis that is capable of termination b"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-008",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 465,
+      "lane_ms": 629,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1806_p31",
+          "citation": "Award No. 1806 of 2025, para 31",
+          "score": 0.0152,
+          "section_title": "The Claimant’s Basic Salary",
+          "text": "In the Acknowledgement page (page 24 of CLB) of the letter of termination dated 26/07/2018, the Claimant duly acknowledged and signed on 06/08/2018 that she received a total of termination nett payment of RM20,667.91, whereof inter alia, it clearly stated that the last basic salary of the Claimant f"
+        },
+        {
+          "chunk_id": "ICA2025_1923_p42",
+          "citation": "Award No. 1923 of 2025, para 42",
+          "score": 0.0112,
+          "section_title": "DECISION",
+          "text": "Since the claimant’s employment was for a duration of a fixed term of 24 months from 15.02.2023 to 15.02.2025, the claimant was entitled for backwages being the payment of salaries for the months of September 2023 until December 2023, January 2024 until December 2024, and January 2025 until 15 Febru"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p156",
+          "citation": "Award No. 1910 of 2025, para 156",
+          "score": 0.0106,
+          "section_title": "Contributory Factor",
+          "text": "At the time of dismissal, the Claimant last drawn basic salary was RM 9,000.00. On the facts of this case, there is no evidence of post- dismissal income after the Claimant was dismissed by the Company. Hence, there shall be no deduction under this item. The Claimant has served the Company for four "
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-023",
+      "topic": "termination",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 285,
+      "lane_ms": 514,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1910_p127",
+          "citation": "Award No. 1910 of 2025, para 127",
+          "score": 0.1235,
+          "section_title": "a) Notice and Consultation",
+          "text": "The Claimant was notified on 30 October 2020 of his termination effective 1 November 2020. This is a notice period of two days."
+        },
+        {
+          "chunk_id": "ICA2025_1889_p41",
+          "citation": "Award No. 1889 of 2025, para 41",
+          "score": 0.0903,
+          "section_title": "Evaluation of the Evidence and Findings of this Court",
+          "text": "Upon perusing the Claimant’s contracts of employment for the periods from 1.3.2021 to 1.3.2023 (the 1st Contract of Service) and from 1.3.2023 to 1.3.2024 (the 2nd Contract of Service), it is clearly provided that for the purpose of renewal of the said contracts, the Claimant is required to provide "
+        },
+        {
+          "chunk_id": "ICA2025_1889_p45",
+          "citation": "Award No. 1889 of 2025, para 45",
+          "score": 0.0306,
+          "section_title": "Evaluation of the Evidence and Findings of this Court",
+          "text": "Hence, based on the evidence of the Claimant himself that he is required to provide at least 6 months’ notice of renewal to the Foundation under the contract, I am of the view that this would mean that the Claimant has to reapply for an extension of the contract by giving at least six months’ notice"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-028",
+      "topic": "leave",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 393,
+      "lane_ms": 658,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p67",
+          "citation": "Award No. 1900 of 2025, para 67",
+          "score": 0.0108,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "The Claimants prays that she be paid her salary for February 2022 and payment of 10 days unused annual leave ."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p68",
+          "citation": "Award No. 1900 of 2025, para 68",
+          "score": 0.0042,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "It was never disputed by the Company that the Claimant was never paid of her salary for February 2022 and payment of 10 days unused annual leave."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p72",
+          "citation": "Award No. 1900 of 2025, para 72",
+          "score": 0.0017,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "Applying the abovementioned principles in Nadarajah (supra) and Tamil Nesan (supra), this Court is satisfied that it is just and appropriate that the Claimant be paid of the salary for February 2022 as well as for the 10 days unused annual leave. It caused no prejudiced to the Company as it is in li"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-040",
+      "topic": "leave",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 363,
+      "lane_ms": 690,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p68",
+          "citation": "Award No. 1900 of 2025, para 68",
+          "score": 0.1445,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "It was never disputed by the Company that the Claimant was never paid of her salary for February 2022 and payment of 10 days unused annual leave."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p67",
+          "citation": "Award No. 1900 of 2025, para 67",
+          "score": 0.1246,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "The Claimants prays that she be paid her salary for February 2022 and payment of 10 days unused annual leave ."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p85",
+          "citation": "Award No. 1900 of 2025, para 85",
+          "score": 0.1188,
+          "section_title": "J. MONETARY AWARD",
+          "text": "After having considered the evidence adduced before this Court as well as the submission by both parties, the remedies are as follows:\ni. Compensation in lieu of reinstatement , based on the formula of one month salary for every completed year of service . There is no dispute on the fact that the Cl"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-044",
+      "topic": "leave",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 360,
+      "lane_ms": 755,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1809_p27",
+          "citation": "Award No. 1809 of 2025, para 27",
+          "score": 0.0078,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "The Claimant also contends that there can be no frustration of contract as the Company had allowed him to carry out light duties. It is pertinent to note however that out of the 373 days that the Claimant had been on medical leave, he had only performed the light duties between 15 January 2024 to 26"
+        },
+        {
+          "chunk_id": "ICA2025_1809_p33",
+          "citation": "Award No. 1809 of 2025, para 33",
+          "score": 0.0069,
+          "section_title": "(Emphasis added)",
+          "text": "Similarly here, the Company had waited patiently for more than a year, in fact 373 days to be exact, for the Claimant to be fit to resume work again. But alas, there was nothing forthcoming that indicated that the Claimant was on a road to recovery. Instead, whilst being on medical leave, the Claima"
+        },
+        {
+          "chunk_id": "ICA2025_1809_p32",
+          "citation": "Award No. 1809 of 2025, para 32",
+          "score": 0.0063,
+          "section_title": "(Emphasis added)",
+          "text": "In the case of Sathiya Kala Nagapan v. Malayan Banking Bhd [2016] 3 ILR 26 it was held by the learned Industrial Court Chairman, Mary Shakila G Azariah:- “It is the bank's pleaded case that the claimant was dismissed for 2 reasons - firstly that she had taken excessive medical leave from June 2009 t"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-106",
+      "topic": "termination",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 468,
+      "lane_ms": 638,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.0117,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "This Court agrees that the decision to terminate the Claimant with immediate effect vide a letter dated 24.02.2022 was executed not in accordance with Clause 12 of the Letter of Appointment, which stipulates that, after confirmation of employment, either party may only terminate the contract with th"
+        },
+        {
+          "chunk_id": "ICA2025_1878_p37",
+          "citation": "Award No. 1878 of 2025, para 37",
+          "score": 0.0075,
+          "section_title": "ii) Whether the dismissal was with just cause and excuse Evaluation of Evidence & Findings",
+          "text": "The Claimant asserts that the termination of her service was a termination simpliciter as no reasons was advanced by the Company and no notice of termination was issued to her. The decision of the Company vide letter dated 16/09/2024 by converting the Claimant’s status of employment from permanent s"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p91",
+          "citation": "Award No. 1874 of 2025, para 91",
+          "score": 0.0023,
+          "section_title": "Evaluation of this Honourable Court",
+          "text": "There is no suggestion he benefited personally (indeed, he later pursued Captain Sebastian’s appeal privately). On balance of probabilities, this charge is not proved as misconduct warranting dismissal. At most, it shows a breakdown in communication, it does not betray disloyalty or malice by the Cl"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-124",
+      "topic": "other",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 515,
+      "lane_ms": 696,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1895_p59",
+          "citation": "Award No. 1895 of 2025, para 59",
+          "score": 0.0001,
+          "section_title": "DOMESTIC INQUIRY",
+          "text": "The Claimant submits that the Domestic Inquiry conducted by the Company was flawed and that the findings of the Domestic Inquiry were erroneous based on the following grounds: a. The issues deliberated during the domestic inquiry were not part of the Show Cause Notice dated 10.6.2022; The b. The fin"
+        },
+        {
+          "chunk_id": "ICA2025_1889_p83",
+          "citation": "Award No. 1889 of 2025, para 83",
+          "score": 0.0001,
+          "section_title": "Security of Tenure and the Right to Livelihood",
+          "text": "Looking at the factual matrix of this case from the point of view of the Federal Constitution which to my mind is the holy book of the nation and a sacrosanct document, it cannot be gainsaid that that a workman like the Claimant who was lawfully appointed by the Foundation via a contract of employme"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p32",
+          "citation": "Award No. 1900 of 2025, para 32",
+          "score": 0.0001,
+          "section_title": "H. THE COURT’S FINDINGS DOMESTIC INQUIRY AND SHOW CAUSE LETTER",
+          "text": "In relation to Domestic Inquiry , the general principle of good industrial practice and natural justice require that the employer ought to hold a domestic inquiry prior to dismissing a workman for misconduct. In the present case, a Domestic Inquiry was never conducted prior to the dismissal of the C"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-134",
+      "topic": "termination",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 381,
+      "lane_ms": 702,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p65",
+          "citation": "Award No. 1900 of 2025, para 65",
+          "score": 0.1134,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "In the instant case , the decision to terminate the Claimant with immediate effect was indeed, a hasty decision by the Company. This Court is of the view that the alleged misconduct does not warrants immediate dismissal. The Company could have opted for other lesser forms of disciplinary action whic"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p17",
+          "citation": "Award No. 1880 of 2025, para 17",
+          "score": 0.0163,
+          "section_title": "IV. Issues To Be Decided",
+          "text": "It is trite law that a probationer cannot be dismissed from his employment whilst being under probation unless he/she has been found guilty of an act of misconduct. In all other instances, the Claimant will have to be assessed on his work performance before the decision to confirm him/her in his/her"
+        },
+        {
+          "chunk_id": "ICA2025_1809_p29",
+          "citation": "Award No. 1809 of 2025, para 29",
+          "score": 0.0137,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "In the case of Pauline Peck v. Saratim Insurance Agency Services Sdn Bhd [2010] 3 ILR 630 the learned Industrial Court Chairman, P Iruthayaraj D Pappusamy, considered the principles and/or factors in determining frustration of an employment contract due to an employee’s illness:- “1. One of the ways"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-145",
+      "topic": "hours",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": false,
+      "statute_ms": 339,
+      "lane_ms": 334,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-152",
+      "topic": "leave",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 500,
+      "lane_ms": 840,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1809_p19",
+          "citation": "Award No. 1809 of 2025, para 19",
+          "score": 0.0177,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "The letter entitled ‘Termination of your Contract of Employment due to frustration by reason of prolonged illness’ dated 17 May 2024 (“the Termination Letter”) (at pp. 25-26 of COB-1) issued by the Company to the Claimant states, inter alia, as follows:- “It is with regret that you have been on prol"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p54",
+          "citation": "Award No. 1911 of 2025, para 54",
+          "score": 0.0081,
+          "section_title": "Alleged Disciplinary/Performance Issues",
+          "text": "“High rate of MCs”: The only evidence was a terse remark in Company records listing the Claimant for retrenchment due to “high rate of MCs.” However, no medical certificate logs or statistics were produced. No witness (for example the pilot’s direct supervisor or the leave approver) was called to ex"
+        },
+        {
+          "chunk_id": "ICA2025_1817_p58",
+          "citation": "Award No. 1817 of 2025, para 58",
+          "score": 0.0042,
+          "section_title": "(ii) Warnings Regarding Poor Performance",
+          "text": "In particular, the 4 May 2018 email meticulously detailed out the Claimant’s deficiencies for discussion on 7 May 2018, including:\n(a) regular emergency leave and medical leave taken without proper notification to her immediate supervisor; (b) repeated requests for time off; (c) failure to complete "
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-155",
+      "topic": "leave",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 381,
+      "lane_ms": 662,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1880_p46",
+          "citation": "Award No. 1880 of 2025, para 46",
+          "score": 0.0001,
+          "section_title": "(Emphasis added)",
+          "text": "Allegation No. 3 contained in the Show Cause letter dated 20 December 2022 (at p. 9 of COB-1) reads as follows:-\n“3. ALLEGATION 3: Absenteeism You are alleged to be absent from work without leave, prior approval by your immediate superior or medical leave during the working hours on the following da"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p44",
+          "citation": "Award No. 1880 of 2025, para 44",
+          "score": 0.0001,
+          "section_title": "(Emphasis added)",
+          "text": "In Aezrine Shah Abdullah v. Fat Boys Records Sdn Bhd [2017] 2 ILR 409 it was held by the Industrial Court:- “Coming to work late or lateness is a form of absence without leave for the period between the time the employee is required to arrive and the time he actually does arrive and as a species of "
+        },
+        {
+          "chunk_id": "ICA2025_1809_p19",
+          "citation": "Award No. 1809 of 2025, para 19",
+          "score": 0.0001,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "The letter entitled ‘Termination of your Contract of Employment due to frustration by reason of prolonged illness’ dated 17 May 2024 (“the Termination Letter”) (at pp. 25-26 of COB-1) issued by the Company to the Claimant states, inter alia, as follows:- “It is with regret that you have been on prol"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-165",
+      "topic": "leave",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 471,
+      "lane_ms": 670,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p67",
+          "citation": "Award No. 1900 of 2025, para 67",
+          "score": 0.0009,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "The Claimants prays that she be paid her salary for February 2022 and payment of 10 days unused annual leave ."
+        },
+        {
+          "chunk_id": "ICA2025_1900_p72",
+          "citation": "Award No. 1900 of 2025, para 72",
+          "score": 0.0009,
+          "section_title": "SALARY FOR FEBRUARY 2022 AND PAYMENT OF 10 DAYS ANNUAL LEAVE",
+          "text": "Applying the abovementioned principles in Nadarajah (supra) and Tamil Nesan (supra), this Court is satisfied that it is just and appropriate that the Claimant be paid of the salary for February 2022 as well as for the 10 days unused annual leave. It caused no prejudiced to the Company as it is in li"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p47",
+          "citation": "Award No. 1880 of 2025, para 47",
+          "score": 0.0006,
+          "section_title": "(Emphasis added)",
+          "text": "As stated earlier, the Claimant’s work days are from Mondays to Fridays between 8.00am to 5.00pm."
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-184",
+      "topic": "other",
+      "region": "sarawak",
+      "scope": "in_scope",
+      "answered": true,
+      "statute_ms": 670,
+      "lane_ms": 815,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1889_p83",
+          "citation": "Award No. 1889 of 2025, para 83",
+          "score": 0.0001,
+          "section_title": "Security of Tenure and the Right to Livelihood",
+          "text": "Looking at the factual matrix of this case from the point of view of the Federal Constitution which to my mind is the holy book of the nation and a sacrosanct document, it cannot be gainsaid that that a workman like the Claimant who was lawfully appointed by the Foundation via a contract of employme"
+        },
+        {
+          "chunk_id": "ICA2025_1864_p52",
+          "citation": "Award No. 1864 of 2025, para 52",
+          "score": 0.0001,
+          "section_title": "Evaluation and Decision",
+          "text": "For completeness, the other reasons raised by Pernas to prove that it comes within s 52 is the involvement of non-profitable activities carried out solely on humanitarian grounds for example the Palestine Humanitarian fund collection. The National Sports Day and MECD Family Day 2024 Programme were c"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p84",
+          "citation": "Award No. 1910 of 2025, para 84",
+          "score": 0.0001,
+          "section_title": "Financial Hardship and Good Faith",
+          "text": "However, “good faith” under s.30 IRA also requires fair treatment of employees. Here the Company admitted it did not pay the Claimant his contractual salary for March to Oct 2020. In cross-examination, the Claimant denied ever applying for any unpaid leave or separation plan. The Company never produ"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JTKSM-49",
+      "topic": "other",
+      "region": "peninsular",
+      "scope": "external",
+      "answered": false,
+      "statute_ms": 591,
+      "lane_ms": 595,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-073",
+      "topic": "dismissal",
+      "region": "sabah",
+      "scope": "external",
+      "answered": false,
+      "statute_ms": 247,
+      "lane_ms": 244,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-033",
+      "topic": "hours",
+      "region": "sarawak",
+      "scope": "external",
+      "answered": true,
+      "statute_ms": 521,
+      "lane_ms": 729,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1880_p37",
+          "citation": "Award No. 1880 of 2025, para 37",
+          "score": 0.0651,
+          "section_title": "(Emphasis added)",
+          "text": "Allegation No. 2 contained in the Show Cause letter dated 20 December 2022 (at pp. 8 – 9 of COB-1) reads as follows:- “2. ALLEGATION 2: Repeatedly coming late to the office We refer to the Clause 10 of your Letter of Employment which stated that:-\n10.0 HOURS OF WORK Employees are required to work su"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p48",
+          "citation": "Award No. 1880 of 2025, para 48",
+          "score": 0.0078,
+          "section_title": "(Emphasis added)",
+          "text": "The Employee Handbook provides as follows on the working hours of the employees (at p. 34 of COB-1):-\n“BAHAGIAN 2: WAKTU KERJA DAN KERJA LEBIH MASA\n2.1 WAKTU KERJA HARIAN 2.1.1 Waktu bekerja yang telah ditetapkan oleh Syarikat adalah selama lapan (8) jam sehari seperti mana berikut:-\nHari\nWaktu\nIsni"
+        },
+        {
+          "chunk_id": "ICA2025_1910_p72",
+          "citation": "Award No. 1910 of 2025, para 72",
+          "score": 0.0012,
+          "section_title": "(Emphasis added)",
+          "text": "In Woo Chee Khoon V. Citibank Berhad [2011] 2 LNS 495 it was held:-\n“Before there can be retrenchment or termination of the surplus, there must be redundancy or surplus of labour. It is for the management to decide on the strength of the staff, which it considers necessary for efficiency in its unde"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-012",
+      "topic": "other",
+      "region": null,
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 337,
+      "lane_ms": 339,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "JPPM-013",
+      "topic": "other",
+      "region": null,
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 219,
+      "lane_ms": 491,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1864_p37",
+          "citation": "Award No. 1864 of 2025, para 37",
+          "score": 0.0029,
+          "section_title": "Evaluation and Decision",
+          "text": "Clearly, in this case, the Minister’s reference is not quashed for purposes of challenging the Industrial Court’s threshold jurisdiction and no prohibition order was obtained by Pernas to prevent the Industrial Court from adjudicating this matter. Parties therefore are fully entitled to have their i"
+        },
+        {
+          "chunk_id": "ICA2025_1821_p43",
+          "citation": "Award No. 1821 of 2025, para 43",
+          "score": 0.0003,
+          "section_title": "Other Issues raised by the Claimant",
+          "text": "In relation to the grievance report, it was suggested during cross-examination that the grievance reports relied upon by the Company were inappropriate as the witnesses who made the report were not aggrieved persons and that the contents were not recorded verbatim but written by COW-7, the Human Res"
+        },
+        {
+          "chunk_id": "ICA2025_1891_p66",
+          "citation": "Award No. 1891 of 2025, para 66",
+          "score": 0.0003,
+          "section_title": "Breach of the company’s COBE and ABC Manual",
+          "text": "Meanwhile, section 2B(ii) of ABC Manual provides:\n“2B(ii): Receiving Entertainment\nPETRONAS recognises that occasional acceptance of a reasonable and modest level of entertainment provided by third parties in the normal course of business is a legitimate way to network and build good business relati"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "RDT-009",
+      "topic": "wages",
+      "region": null,
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 364,
+      "lane_ms": 696,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1809_p25",
+          "citation": "Award No. 1809 of 2025, para 25",
+          "score": 0.0219,
+          "section_title": "V. The Court’s Findings And Reasons",
+          "text": "The Claimant meanwhile contends, amongst other things, that the Company had been unfair to his predicament when they failed to wait for one more month before he was fit to return to work on 26 June 2024. However, the Company was still in the dark as at 17 May 2024 whether the Claimant would ever be "
+        },
+        {
+          "chunk_id": "ICA2025_1910_p84",
+          "citation": "Award No. 1910 of 2025, para 84",
+          "score": 0.0107,
+          "section_title": "Financial Hardship and Good Faith",
+          "text": "However, “good faith” under s.30 IRA also requires fair treatment of employees. Here the Company admitted it did not pay the Claimant his contractual salary for March to Oct 2020. In cross-examination, the Claimant denied ever applying for any unpaid leave or separation plan. The Company never produ"
+        },
+        {
+          "chunk_id": "ICA2025_1923_p42",
+          "citation": "Award No. 1923 of 2025, para 42",
+          "score": 0.0089,
+          "section_title": "DECISION",
+          "text": "Since the claimant’s employment was for a duration of a fixed term of 24 months from 15.02.2023 to 15.02.2025, the claimant was entitled for backwages being the payment of salaries for the months of September 2023 until December 2023, January 2024 until December 2024, and January 2025 until 15 Febru"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-007",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 472,
+      "lane_ms": 470,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-008",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 477,
+      "lane_ms": 476,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-010",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 462,
+      "lane_ms": 470,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-011",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 499,
+      "lane_ms": 503,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-014",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 426,
+      "lane_ms": 429,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-019",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 512,
+      "lane_ms": 513,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-020",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 525,
+      "lane_ms": 537,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-033",
+      "topic": "termination",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 519,
+      "lane_ms": 639,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1923_p42",
+          "citation": "Award No. 1923 of 2025, para 42",
+          "score": 0.0017,
+          "section_title": "DECISION",
+          "text": "Since the claimant’s employment was for a duration of a fixed term of 24 months from 15.02.2023 to 15.02.2025, the claimant was entitled for backwages being the payment of salaries for the months of September 2023 until December 2023, January 2024 until December 2024, and January 2025 until 15 Febru"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p72",
+          "citation": "Award No. 1911 of 2025, para 72",
+          "score": 0.0008,
+          "section_title": "Decision",
+          "text": "This Honourable Court give the order that therefore award relief under Section 20 IRA. Reinstatement is impracticable after many years’ separation (and indeed the Claimant did not seek reinstatement). The appropriate remedy is compensation and back wages. In addition, the Claimant is entitled to the"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p165",
+          "citation": "Award No. 1874 of 2025, para 165",
+          "score": 0.0004,
+          "section_title": "GAINFUL EMPLOYMENT",
+          "text": "Regarding the issue of gainful employment, the Court is guided by the principle that back wages are compensatory in nature. However, in this present case, the Claimant has adduced evidence that he has remained unemployed and has not secured any alternative employment from the date of his termination"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SBH-103",
+      "topic": "other",
+      "region": "sabah",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 290,
+      "lane_ms": 294,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-064",
+      "topic": "other",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 508,
+      "lane_ms": 513,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-069",
+      "topic": "other",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 508,
+      "lane_ms": 645,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1817_p66",
+          "citation": "Award No. 1817 of 2025, para 66",
+          "score": 0.0006,
+          "section_title": "(iii) Opportunity to Improve and whether her performance remains unsatisfactory",
+          "text": "Similarly, on 21 September 2018, COW-1 forwarded to the Claimant a complaint from Puan Hashimah Hashim regarding the Claimant’s rude and inappropriate response to a work-related inquiry. This further illustrates that concerns about her conduct and that the Company promptly raised each issue with her"
+        },
+        {
+          "chunk_id": "ICA2025_1817_p63",
+          "citation": "Award No. 1817 of 2025, para 63",
+          "score": 0.0003,
+          "section_title": "(iii) Opportunity to Improve and whether her performance remains unsatisfactory",
+          "text": "From the evidence, the Company’s intervention in addressing the Claimant’s performance deficiencies starts at an early stage and continues doing so over an extended period. The first intervention occurred 4 May 2018, when COW-1 issued an email requiring the Claimant to attend a Performance Issue Dis"
+        },
+        {
+          "chunk_id": "ICA2025_1880_p30",
+          "citation": "Award No. 1880 of 2025, para 30",
+          "score": 0.0002,
+          "section_title": "(Emphasis added)",
+          "text": "The Claimant admitted that she did not complete the Conflict of Interest Declaration Form as required under the Conflict of Interest Policy, wherein Clause 6.1 (at p. 82 of COB-1) provides:- “Any conflict of interest must be declared by filling up the Conflict of Interest Declaration Form. The confl"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-086",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 522,
+      "lane_ms": 691,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1900_p87",
+          "citation": "Award No. 1900 of 2025, para 87",
+          "score": 0.002,
+          "section_title": "J. MONETARY AWARD",
+          "text": "Last but not least , it is pertinent to note the following passage taken from Kuching Plywood Bhd v Ngu Tiong Hie @ Ngu Tiong Hea (Award No 172 / 1994) which make reference to the Supreme Court of India judgment in the case of Delhi Transport Corporation. v D.T.C. Mazdoor Congress & Ors (1991)AIR 10"
+        },
+        {
+          "chunk_id": "ICA2025_1806_p33",
+          "citation": "Award No. 1806 of 2025, para 33",
+          "score": 0.0012,
+          "section_title": "The Claimant’s Basic Salary",
+          "text": "Nonetheless, by reference to the Claimant’s salary slip for 2nd. Half Payroll – August 2015 dated 31/08/2015 (page 22 of CLB) the Claimant received basic rate salary of RM8,000.00. Similarly, in reference to the pay slip for 2nd. Half Payroll – June 2018 dated 30/06/2018 (page 25 of CLB) and pay sli"
+        },
+        {
+          "chunk_id": "ICA2025_1806_p19",
+          "citation": "Award No. 1806 of 2025, para 19",
+          "score": 0.0009,
+          "section_title": "Company’s Reply Submissions dated 17/10/2025 Evaluation of Evidence & Findings",
+          "text": "Section 4(1) Minimum Retirement Age Act 2012 stipulates that the minimum retirement age is 60 years. As the Claimant is 64 years old this year (2025) and has passed the statutory retirement age, reinstatement may not be the most appropriate remedy. The Claimant has long surpassed the statutory thres"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-088",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 609,
+      "lane_ms": 602,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-089",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 525,
+      "lane_ms": 524,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-091",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": false,
+      "statute_ms": 601,
+      "lane_ms": 608,
+      "awards": [],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-092",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 512,
+      "lane_ms": 701,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1910_p84",
+          "citation": "Award No. 1910 of 2025, para 84",
+          "score": 0.0081,
+          "section_title": "Financial Hardship and Good Faith",
+          "text": "However, “good faith” under s.30 IRA also requires fair treatment of employees. Here the Company admitted it did not pay the Claimant his contractual salary for March to Oct 2020. In cross-examination, the Claimant denied ever applying for any unpaid leave or separation plan. The Company never produ"
+        },
+        {
+          "chunk_id": "ICA2025_1911_p46",
+          "citation": "Award No. 1911 of 2025, para 46",
+          "score": 0.008,
+          "section_title": "Financial Hardship and Good Faith",
+          "text": "However, “good faith” under s.30 IRA also requires fair treatment of employees. Here the Company admitted it did not pay the Claimant his contractual salary for March to Oct 2020. In cross-examination, the Claimant denied ever applying for any unpaid leave or separation plan. The Company never produ"
+        },
+        {
+          "chunk_id": "ICA2025_1806_p33",
+          "citation": "Award No. 1806 of 2025, para 33",
+          "score": 0.0021,
+          "section_title": "The Claimant’s Basic Salary",
+          "text": "Nonetheless, by reference to the Claimant’s salary slip for 2nd. Half Payroll – August 2015 dated 31/08/2015 (page 22 of CLB) the Claimant received basic rate salary of RM8,000.00. Similarly, in reference to the pay slip for 2nd. Half Payroll – June 2018 dated 30/06/2018 (page 25 of CLB) and pay sli"
+        }
+      ],
+      "region_leak": []
+    },
+    {
+      "id": "SWK-093",
+      "topic": "wages",
+      "region": "sarawak",
+      "scope": "out_of_scope",
+      "answered": true,
+      "statute_ms": 395,
+      "lane_ms": 640,
+      "awards": [
+        {
+          "chunk_id": "ICA2025_1880_p49",
+          "citation": "Award No. 1880 of 2025, para 49",
+          "score": 0.0314,
+          "section_title": "(Emphasis added)",
+          "text": "Under Clause 7 of the Employee Handbook (at pp. 25-64 of COB-1) it is expressly stated that being absent from work without leave, prior approval by your immediate superior or medical leave during the working hours is an act of misconduct to which disciplinary could be taken against the employee conc"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p52",
+          "citation": "Award No. 1900 of 2025, para 52",
+          "score": 0.0065,
+          "section_title": "WHETHER THE DISMISSAL IS PROPORTIONATE TO THE ALLEGED MISCONDUCT",
+          "text": "It is the opinion of this Court that even if the Claimant had committed the alleged misconducts, it does not warrants immediate dismissal. Instead, the Company was obliged to impose a punishment in order of its magnitude starting from the less punitive , inter alia : stern warning, suspension withou"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p128",
+          "citation": "Award No. 1874 of 2025, para 128",
+          "score": 0.0058,
+          "section_title": "(Emphasis added)",
+          "text": "Clause 41 and 42 of the Code is a provision on Procedure for Disciplinary Action as follows : “41. An employer should ensure that a fair, effective and expeditious procedure exists for dealing with disciplinary matters. Such procedure may be established in consultation with the employees’ representa"
+        }
+      ],
+      "region_leak": []
+    }
+  ]
+}

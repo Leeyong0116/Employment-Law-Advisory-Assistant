@@ -7,6 +7,10 @@ return in its top 5. This proves the index works end to end (model,
 database, BM25, jurisdiction filter); it does not measure retrieval
 quality. That is RAGAS on the gold set, from M3.
 
+Since A2 the table also holds Industrial Court award chunks: every statute
+check fails if an award appears in its top 5, and two award checks search
+the award rows and the award BM25 index.
+
 Results go to data/processed/index/smoke_report.json. Exit status 1 if any
 check fails.
 """
@@ -31,6 +35,7 @@ class Check:
     region: str | None
     expect_prefixes: tuple[str, ...]  # pass if any top-k chunk_id starts with one of these
     why: str
+    doc_type: str = "statute"  # "award": search the award rows / award BM25 only
 
 
 CHECKS = [
@@ -49,6 +54,10 @@ CHECKS = [
     Check("fired without notice", "my boss fired me without telling me, is that allowed?", "dense", "peninsular",
           ("EA1955_s12", "EA1955_s13", "EA1955_s14", "EA1955_s11"),
           "BM25 finds nothing here (no word in common with the statute); dense must"),
+    Check("award dense", "Was my dismissal without just cause or excuse?", "dense", None,
+          ("ICA2025",), "award rows are searchable apart from the statutes", doc_type="award"),
+    Check("award bm25", "constructive dismissal", "bm25", None,
+          ("ICA2025",), "the award BM25 index is built and loads", doc_type="award"),
 ]
 
 
@@ -75,6 +84,8 @@ def run(config_path: str | Path = "config/config.yaml") -> dict:
     manifest = json.loads(Path(settings["manifest_path"]).read_text(encoding="utf-8"))
     chunks_path = Path(config["corpus"]["processed_dir"]) / "chunks.jsonl"
     chunks = {c["chunk_id"]: c for c in map(json.loads, chunks_path.open(encoding="utf-8"))}
+    award_path = Path(config["corpus"]["processed_dir"]) / "award_chunks.jsonl"
+    chunks.update({c["chunk_id"]: c for c in map(json.loads, award_path.open(encoding="utf-8"))})
 
     embedder = BgeM3Embedder(settings["embedding_model"], settings["embed_batch_size"])
     dense_queries = [c.query for c in CHECKS if c.mode == "dense"]
@@ -82,7 +93,7 @@ def run(config_path: str | Path = "config/config.yaml") -> dict:
         vectors = dict(zip(dense_queries, embedder.encode(dense_queries)[0]))
     finally:
         embedder.close()
-    bm25 = Bm25Index.load(settings["bm25_dir"])
+    bm25 = {"statute": Bm25Index.load(settings["bm25_dir"]), "award": Bm25Index.load(settings["award_bm25_dir"])}
 
     results = []
     with connect(config) as conn:
@@ -90,17 +101,20 @@ def run(config_path: str | Path = "config/config.yaml") -> dict:
         for check in CHECKS:
             allowed = _filters(config, check.region)
             if check.mode == "dense":
-                hits = store.dense_search(vectors[check.query], TOP_K, allowed, manifest["index_version"])
+                hits = store.dense_search(vectors[check.query], TOP_K, allowed, manifest["index_version"],
+                                          doc_type=check.doc_type)
             else:
-                hits = bm25.search(check.query, TOP_K, allowed)
+                hits = bm25[check.doc_type].search(check.query, TOP_K, allowed)
             top = [chunk_id for chunk_id, _ in hits]
             found = [c for c in top if matches(c, check.expect_prefixes)]
             leaked = [c for c in top if allowed is not None and chunks[c]["jurisdiction"] not in allowed]
+            wrong_type = [c for c in top if (chunks[c].get("doc_type") == "award") != (check.doc_type == "award")]
             results.append({
                 "name": check.name, "query": check.query, "mode": check.mode, "region": check.region,
-                "why": check.why, "passed": bool(found) and not leaked,
+                "why": check.why, "passed": bool(found) and not leaked and not wrong_type,
                 "rank_of_expected": top.index(found[0]) + 1 if found else None,
                 "wrong_jurisdiction": leaked,
+                "wrong_doc_type": wrong_type,
                 "top": [{"chunk_id": c, "citation": chunks[c]["citation"], "score": round(s, 3)} for c, s in hits],
             })
 

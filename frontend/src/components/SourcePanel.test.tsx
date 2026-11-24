@@ -1,7 +1,7 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import type { Citation } from '@/api/types'
-import { answered } from '@/test/fixtures'
+import { answered, awardAnswer } from '@/test/fixtures'
 import { serveProvisions } from '@/test/server'
 import { SourcePanel } from './SourcePanel'
 
@@ -78,4 +78,38 @@ test('a provision missing from the corpus keeps the stored label and explains', 
   panel([citationTo('GONE_s1', 'Employment Act 1955, s. 99')])
   expect(await screen.findByRole('alert')).toHaveTextContent('No provision with this id in the corpus.')
   expect(screen.getByRole('heading', { name: 'Employment Act 1955, s. 99' })).toBeInTheDocument()
+})
+
+// A5: Industrial Court awards
+
+const award = awardAnswer.citations[1] // [2] ICA2025_1900_p32
+
+test('an award opens with its label and the case name as published', async () => {
+  panel([award], award.number)
+  expect(await screen.findByRole('heading', { name: 'Award No. 1900 of 2025, para 32' })).toBeInTheDocument()
+  expect(await screen.findByText('Wong Chiew Lee v Waikiki Management Corporation')).toBeInTheDocument()
+})
+
+test('an award shows its details, the paragraph and the one-case note', async () => {
+  panel([award], award.number)
+  const aside = screen.getByRole('complementary', { name: 'Source' })
+  expect(await screen.findByText(/ought to hold a domestic inquiry/)).toBeInTheDocument()
+  const details = within(aside).getByRole('list', { name: 'Award details' })
+  expect(details).toHaveTextContent('Industrial Court Award No. 1900 of 2025')
+  expect(details).toHaveTextContent('Case No. 17/4-1088/22')
+  expect(details).toHaveTextContent('Handed down 16 December 2025')
+  expect(details).toHaveTextContent('Chairman: Datuk Indra bin Haji Ayub')
+  expect(details).toHaveTextContent('Sitting at: Sabah')
+  expect(details).toHaveTextContent('Paragraph 32')
+  expect(details).toHaveTextContent('Applied: Industrial Relations Act 1967')
+  expect(aside).toHaveTextContent('An award is a decision on one case, not a rule that binds every employer.')
+  expect(aside).toHaveTextContent('This is the paragraph the statement was taken from. GetRight does not check that it legally supports the statement.')
+})
+
+test('an award has no status banner and no jurisdiction line', async () => {
+  panel([award], award.number)
+  await screen.findByText(/ought to hold a domestic inquiry/)
+  const aside = screen.getByRole('complementary', { name: 'Source' })
+  expect(aside).not.toHaveTextContent('not current law')
+  expect(aside).not.toHaveTextContent('Malaysia')
 })

@@ -25,6 +25,13 @@ MIN_SENTENCE_WORDS = 6
 SENTENCE_BREAK = re.compile(r"(?<=[.!?\]])\s+(?=[A-Z\"'(])")
 SECTION_MENTION = re.compile(
     r"\b(?:sections?|subsections?|regulations?|reg\.|ss?\.)\s?\d+[A-Z]*(?:\(\w+\))*", re.IGNORECASE)
+# Case wording that keeps an award to its own case (prompt rule 9): "in one case", "the same case",
+# "one Industrial Court decision", "in Industrial Court cases", "the court held", "that award".
+CASE_WORDING = re.compile(
+    r"\b(?:(?:one|a|an|that|this|the same|another|these|those)\s+(?:industrial court\s+)?(?:case|award|decision)s?"
+    r"|industrial court (?:case|award|decision)s?"
+    r"|court (?:held|found|decided|said|stated|ruled|noted|observed|accepted|considered|explained|applied|described)"
+    r"|the award)\b", re.IGNORECASE)
 STATUTE_MENTION = re.compile(r"\b(?:[A-Z][a-z]+ )+(?:Act|Ordinance)\b(?: \d{4})?|\b(?:EA|IRA)\b(?: \d{4})?|\bCap\. ?\d+")
 
 
@@ -60,6 +67,22 @@ def _mentions(text: str) -> list[str]:
     found = [(m.start(), m.group()) for pattern in (SECTION_MENTION, STATUTE_MENTION) for m in pattern.finditer(text)]
     cleaned = (re.sub(r"^(?:The|Under|In|By) ", "", mention) for _, mention in sorted(found))
     return list(dict.fromkeys(cleaned))
+
+
+def award_rule_sentences(answer: str, citations: list[Citation]) -> int:
+    """Sentences citing an award with no case wording: an award stated as a general rule (rule 9).
+
+    Runs on the renumbered answer. Evaluation only: it counts the risk and changes nothing."""
+    awards = {c.number for c in citations if c.doc_type == "award"}
+    if not awards:
+        return 0
+    count = 0
+    for line in answer.splitlines():
+        for sentence in SENTENCE_BREAK.split(line.strip()):
+            cited = {n for m in MARKER.finditer(sentence) for n in _numbers(m.group(2))}
+            if cited & awards and not CASE_WORDING.search(sentence):
+                count += 1
+    return count
 
 
 def resolve(text: str, blocks: list[RetrievedChunk]) -> Resolved:

@@ -1,0 +1,535 @@
+{
+  "date": "2026-11-24",
+  "index_version": "cdc071fb7d34",
+  "lane": {
+    "enabled": true,
+    "top_k_dense": 20,
+    "top_k_sparse": 20,
+    "rerank_pool": 10,
+    "max_awards": 2,
+    "threshold": 0.2
+  },
+  "summary": {
+    "questions": 10,
+    "answered": 9,
+    "with_awards_in_context": 9,
+    "awards_cited_in_answer": 6,
+    "region_leaks": [],
+    "invalid_markers": [],
+    "award_rule_sentences": 23,
+    "award_rule_sentences_note": "rescored with the final CASE_WORDING pattern (2026-11-24)"
+  },
+  "rows": [
+    {
+      "id": "JPPM-002",
+      "region": null,
+      "question": "What can an employee do if they believe they have been unfairly dismissed?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1874_p41",
+          "citation": "Award No. 1874 of 2025, para 41",
+          "score": 0.8942,
+          "case_name": "Rizal bin Abdul Kadir v Maritime Institute of Malaysia",
+          "venue": "Kuala Lumpur"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p40",
+          "citation": "Award No. 1874 of 2025, para 40",
+          "score": 0.6455,
+          "case_name": "Rizal bin Abdul Kadir v Maritime Institute of Malaysia",
+          "venue": "Kuala Lumpur"
+        }
+      ],
+      "statute_chunks": 5,
+      "answer": "A workman who considers they were dismissed without just cause or excuse can make written representations to the Director General asking to be reinstated [1]. In Sabah, a complaint can also be made to the Director about certain dismissal decisions, subject to a 60-day time limit [2].\n\n## Making representations in Malaysia\n- A workman may make written representations to the Director General to be reinstated in former employment if they consider they were dismissed without just cause or excuse [1].\n- This is open whether or not the workman is a member of a trade union [1].\n- The representations may be filed at the Director General’s office nearest to the place of employment from which the workman was dismissed [1].\n\n## Complaint in Sabah\n- In Sabah, the Director may inquire into and confirm or set aside an employer’s decision to dismiss without notice, downgrade, or impose any other lesser punishment [2].\n- If a dismissal without notice is set aside, the consequential order is confined to payment of indemnity in lieu of notice and other payments the employee is entitled to as if no misconduct was committed [2].\n- The Director will not use this power unless the employee has complained within 60 days from the date the decision was communicated orally or in writing [2].\n\n## Burden in an unfair dismissal case\n- In an unfair dismissal case, the employer bears the burden of proving that the dismissal process followed proper procedures and that the employee was dismissed for just cause or excuse [3].\n- The employer must produce convincing evidence that the workman committed the alleged offence, and it is not for the workman to prove innocence [4].\n- If the employer cannot prove just cause or excuse, the termination is deemed unjust [4].",
+      "limits": "The sources cannot tell you whether your own dismissal would be found unfair, whether any time limit has been met in your case, or what outcome a complaint would have.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Industrial Relations Act 1967, s. 20(1)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Labour Ordinance (Sabah), s. 7A(3)",
+          "award": false
+        },
+        {
+          "number": 3,
+          "citation": "Award No. 1874 of 2025, para 40",
+          "award": true
+        },
+        {
+          "number": 4,
+          "citation": "Award No. 1874 of 2025, para 41",
+          "award": true
+        }
+      ],
+      "awards_cited": [
+        "Award No. 1874 of 2025, para 40",
+        "Award No. 1874 of 2025, para 41"
+      ],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 3
+    },
+    {
+      "id": "JPPM-003",
+      "region": null,
+      "question": "Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1874_p57",
+          "citation": "Award No. 1874 of 2025, para 57",
+          "score": 0.9352,
+          "case_name": "Rizal bin Abdul Kadir v Maritime Institute of Malaysia",
+          "venue": "Kuala Lumpur"
+        },
+        {
+          "chunk_id": "ICA2025_1874_p148",
+          "citation": "Award No. 1874 of 2025, para 148",
+          "score": 0.8916,
+          "case_name": "Rizal bin Abdul Kadir v Maritime Institute of Malaysia",
+          "venue": "Kuala Lumpur"
+        }
+      ],
+      "statute_chunks": 5,
+      "answer": "In Malaysia, a dismissed employee may make representations to be reinstated, and if an award is made, backwages may be included within fixed limits, but compensation for loss of future earnings is excluded [1][2][3].\n\n## What the representation seeks\n- A workman who considers that he was dismissed without just cause or excuse may make written representations to the Director General to be reinstated in his former employment [1].\n- The representations may be filed at the office of the Director General nearest to the place of employment from which the workman was dismissed [1].\n\n## Backwages and limits\n- If backwages are given, they cannot exceed twenty-four months’ backwages from the date of dismissal based on the last-drawn salary [2].\n- For a probationer dismissed without just cause or excuse, backwages cannot exceed twelve months’ backwages from the date of dismissal based on his last-drawn salary [2].\n- Where there are post-dismissal earnings, a percentage of those earnings, decided by the Court, is deducted from the backwages [2].\n- Any relief given must take into account contributory misconduct of the workman [2].\n- The Court making an award must take into consideration the factors specified in the Second Schedule [3].\n\n## What cannot be claimed\n- Any relief given cannot include compensation for loss of future earnings [2].\n\n## Aim of the remedy\n- The remedy is remedial in nature and seeks to restore the workman to the employment from which he was unjustly removed [4].\n- Reinstatement aims to place the workman in the position he would have been in but for the dismissal [4].",
+      "limits": "The sources do not know the user’s dismissal date, salary, probation status, post-dismissal earnings, or alleged misconduct, so they cannot say what amount or outcome would apply in the user’s own situation.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Industrial Relations Act 1967, s. 20(1)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Industrial Relations Act 1967, Second Schedule",
+          "award": false
+        },
+        {
+          "number": 3,
+          "citation": "Industrial Relations Act 1967, s. 30(6A)",
+          "award": false
+        },
+        {
+          "number": 4,
+          "citation": "Award No. 1874 of 2025, para 148",
+          "award": true
+        }
+      ],
+      "awards_cited": [
+        "Award No. 1874 of 2025, para 148"
+      ],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 2
+    },
+    {
+      "id": "JTKSM-13",
+      "region": "peninsular",
+      "question": "Can employers terminate the employment of a pregnant female employee?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1942_p115",
+          "citation": "Award No. 1942 of 2025, para 115",
+          "score": 0.9922,
+          "case_name": "Anusiah a/p Ramasindarum v RLA Polymers (M) Sdn. Bhd.",
+          "venue": "Kuala Lumpur"
+        },
+        {
+          "chunk_id": "ICA2025_1942_p95",
+          "citation": "Award No. 1942 of 2025, para 95",
+          "score": 0.9857,
+          "case_name": "Anusiah a/p Ramasindarum v RLA Polymers (M) Sdn. Bhd.",
+          "venue": "Kuala Lumpur"
+        }
+      ],
+      "statute_chunks": 6,
+      "answer": "In Peninsular Malaysia and Labuan, an employer cannot terminate a pregnant female employee or give her notice of termination, except on three specified grounds [1][2]. Terminating on those grounds is allowed; otherwise it is an offence [1].\n\n## The general prohibition\n- A female employee who is pregnant, or who is suffering from an illness arising out of her pregnancy, is protected from termination or notice of termination except on the allowed grounds [1].\n- The prohibition is described as effective from 1 January 2023 [3].\n\n## The allowed exceptions\n- The only allowed grounds are wilful breach of a condition of the contract of service, misconduct, or closure of the employer’s business [1][2].\n\n## Burden on the employer\n- If a pregnant female employee is terminated, the employer bears the burden of proving that the termination was not on the ground of her pregnancy or illness arising out of her pregnancy [4][3].\n- The employer must show that the termination falls strictly within the narrow exceptions and was not discriminatory [3].\n\n## Maternity leave and after it\n- An employer who terminates a female employee during the period in which she is entitled to maternity leave commits an offence, except where the termination is due to closure of the employer’s business [5].\n- The eligible period means maternity leave of not less than 98 consecutive days [6].\n- If a female employee remains absent after the eligible period because of certified illness arising out of pregnancy and confinement, it is an offence to terminate her or give notice until her absence reaches 90 days after the eligible period expires [7].",
+      "limits": "The sources do not assess whether a particular termination would be lawful or how the burden would apply to the user’s own facts.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Employment Act 1955, s. 41A(1)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Award No. 1942 of 2025, para 115",
+          "award": true
+        },
+        {
+          "number": 3,
+          "citation": "Award No. 1942 of 2025, para 95",
+          "award": true
+        },
+        {
+          "number": 4,
+          "citation": "Employment Act 1955, s. 41A(2)",
+          "award": false
+        },
+        {
+          "number": 5,
+          "citation": "Employment Act 1955, s. 37(4)",
+          "award": false
+        },
+        {
+          "number": 6,
+          "citation": "Employment Act 1955, s. 37(1), definition of “children”",
+          "award": false
+        },
+        {
+          "number": 7,
+          "citation": "Employment Act 1955, s. 42(1)",
+          "award": false
+        }
+      ],
+      "awards_cited": [
+        "Award No. 1942 of 2025, para 115",
+        "Award No. 1942 of 2025, para 95"
+      ],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 5
+    },
+    {
+      "id": "RDT-006",
+      "region": null,
+      "question": "In my offer letter I need to give 1 month notice. But I haven't gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1923_p35",
+          "citation": "Award No. 1923 of 2025, para 35",
+          "score": 0.2963,
+          "case_name": "Fatin Adilah binti Norhadzlan v Greentech Axis Berhad",
+          "venue": "Kuala Lumpur"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.2241,
+          "case_name": "Wong Chiew Lee v Waikiki Management Corporation",
+          "venue": "Sabah"
+        }
+      ],
+      "statute_chunks": 6,
+      "answer": "The sources require an employer to pay wages earned, less lawful deductions, by the stated deadline where an employee ends the contract without notice under the statutory grounds covered in Peninsular Malaysia/Labuan and Sabah; Sarawak has a general wage-payment deadline [1][2][3]. They do not give a current rule that the employee must pay one month’s salary as compensation for leaving without notice.\n\n## Peninsular Malaysia and Labuan\n- Where an employee terminates the contract without notice under the statutory grounds referred to in the source, the employer must pay wages less deductions earned up to and including the day before termination takes effect [1].\n- That payment must be made not later than the third day after the termination [1].\n\n## Sabah\n- Where an employee terminates the contract without notice under the statutory grounds referred to in the source, the employer must pay wages less deductions earned up to and including the day before termination takes effect [2].\n- That payment must be made not later than the third day after the termination [2].\n\n## Sarawak\n- The current substituted rule says the employer must pay each employee wages, less lawful deductions, earned during a wage period not later than the seventh day after the last day of that wage period [3].\n- The earlier rule on payment after termination without notice is superseded, so it is not stated here as the current rule [4][3].",
+      "limits": "The sources cannot tell you whether your own unpaid-salary situation lets you leave without notice, whether your offer letter’s one-month notice clause is enforceable, or the exact amount, if any, either side owes under that clause.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Employment Act 1955, s. 21(2)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Labour Ordinance (Sabah), s. 108B(2)",
+          "award": false
+        },
+        {
+          "number": 3,
+          "citation": "Labour Ordinance of Sarawak (Amendment) Act 2025, s. 40",
+          "award": false
+        },
+        {
+          "number": 4,
+          "citation": "Labour Ordinance (Sarawak), s. 109(5)",
+          "award": false
+        }
+      ],
+      "awards_cited": [],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 0
+    },
+    {
+      "id": "RDT-007",
+      "region": null,
+      "question": "My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1817_p50",
+          "citation": "Award No. 1817 of 2025, para 50",
+          "score": 0.3705,
+          "case_name": "Anis Nadhirah binti Muhd Nazak @ Mohd Nasir v Malaysia Airlines Berhad",
+          "venue": "Kuala Lumpur"
+        }
+      ],
+      "statute_chunks": 6,
+      "answer": "The sources do not say what steps you should take now or how to replace lost WhatsApp evidence. They do say that poor performance is not misconduct but can support termination with just cause if procedural fairness is observed [1], and that in Peninsular Malaysia and Labuan certain contracts must be in writing [2].\n\n## Poor performance\n- The award source says poor performance, unlike misconduct, is not in itself a disciplinary offence [1].\n- It says constant inefficiency or inability to perform duties can justify termination with just cause and excuse, provided procedural fairness is observed [1].\n- The quoted ruling in that source says that if the employer acts bona fide, being genuinely discontented with an employee, the employer is entitled to dismiss the employee [1].\n\n## Written contract\n- In Peninsular Malaysia and Labuan, a contract of service for a specified period exceeding one month must be in writing [2].\n- The same applies to a contract for a specified piece of work where the time reasonably required for completion exceeds or may exceed one month [2].\n- This source addresses those contracts only; it does not set out a general rule that every employment contract must be in writing [2].\n\n## Where the rules apply\n- The written-contract rule comes from a source applying in Peninsular Malaysia and Labuan [2].\n- The poor-performance statement comes from an award marked as applying in Malaysia [1].",
+      "limits": "The sources cannot tell you whether your own dismissal would be lawful, how to prove your employment without your lost messages, or what action to take.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Award No. 1817 of 2025, para 50",
+          "award": true
+        },
+        {
+          "number": 2,
+          "citation": "Employment Act 1955, s. 10(1)",
+          "award": false
+        }
+      ],
+      "awards_cited": [
+        "Award No. 1817 of 2025, para 50"
+      ],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 3
+    },
+    {
+      "id": "SBH-041",
+      "region": "sabah",
+      "question": "Under what circumstances can an employer terminate an employee’s contract without notice?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1809_p29",
+          "citation": "Award No. 1809 of 2025, para 29",
+          "score": 0.7585,
+          "case_name": "Muhammad Rifa'i bin Sulaiman v Pusat Perniagaan Matahari Sdn. Bhd.",
+          "venue": "Kuala Lumpur"
+        },
+        {
+          "chunk_id": "ICA2025_1900_p50",
+          "citation": "Award No. 1900 of 2025, para 50",
+          "score": 0.5525,
+          "case_name": "Wong Chiew Lee v Waikiki Management Corporation",
+          "venue": "Sabah"
+        }
+      ],
+      "statute_chunks": 6,
+      "answer": "In Sabah, an employer can end an employee’s contract without notice for misconduct after due inquiry, or by paying an indemnity equal to the wages that would have been due during the notice period; either party can also end the contract without notice if the other party wilfully breaches a condition of the contract [1][2][3].\n\n## Misconduct\n- An employer may dismiss without notice on grounds of misconduct that is inconsistent with the express or implied conditions of service, but only after due inquiry [1].\n- Instead of dismissal, the employer may downgrade the employee or impose a lesser punishment, and any suspension without wages cannot exceed two weeks [1].\n\n## Payment instead of notice\n- Either party may end the contract without notice, or without waiting for an already-given notice to expire, by paying the other party an indemnity equal to the wages that would have accrued during the notice period or its unexpired part [2].\n\n## Wilful breach\n- Either party may end the contract without notice if the other party wilfully breaches a condition of the contract of service [3].\n\n## Pay due on termination\n- Where the employer ends the contract without notice under the payment route or dismisses for misconduct, the employee’s earned wages, less permitted deductions, must be paid up to the day before termination takes effect and no later than the termination day [4].\n- Where the employer ends the contract under the payment route, the indemnity must also be paid by the termination day [4].",
+      "limits": "The sources cannot decide whether your own facts amount to misconduct, wilful breach, or how much payment would actually be owed.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Labour Ordinance (Sabah), s. 13(1)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Labour Ordinance (Sabah), s. 12(1)",
+          "award": false
+        },
+        {
+          "number": 3,
+          "citation": "Labour Ordinance (Sabah), s. 12(2)",
+          "award": false
+        },
+        {
+          "number": 4,
+          "citation": "Labour Ordinance (Sabah), s. 108B(1)",
+          "award": false
+        }
+      ],
+      "awards_cited": [],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 0
+    },
+    {
+      "id": "X-constructive",
+      "region": "peninsular",
+      "question": "My employer cut my salary by half so I resigned. Is that constructive dismissal?",
+      "status": "abstained",
+      "awards_in_context": [],
+      "statute_chunks": 0,
+      "answer": null,
+      "limits": null,
+      "citations": [],
+      "awards_cited": [],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": null,
+      "award_rule_sentences": 0
+    },
+    {
+      "id": "X-inquiry",
+      "region": "peninsular",
+      "question": "I was fired for misconduct without a domestic inquiry. Was the dismissal valid?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1900_p32",
+          "citation": "Award No. 1900 of 2025, para 32",
+          "score": 0.837,
+          "case_name": "Wong Chiew Lee v Waikiki Management Corporation",
+          "venue": "Sabah"
+        },
+        {
+          "chunk_id": "ICA2025_1807_p21",
+          "citation": "Award No. 1807 of 2025, para 21",
+          "score": 0.5592,
+          "case_name": "Samugam a/l Krishnan v Knights Bridge Avenue Sdn. Bhd.",
+          "venue": "Kuala Lumpur"
+        }
+      ],
+      "statute_chunks": 5,
+      "answer": "On the sources given, a misconduct dismissal is not shown to be valid merely because no domestic inquiry was held: the employer may dismiss after due inquiry [1], and good industrial practice and natural justice require a domestic inquiry before dismissing for misconduct [2]. But an inquiry’s findings are not binding, and the Industrial Court decides the just-cause question afresh and may take into account whether an inquiry was held [3]. The rules in [1] and [4] apply in Peninsular Malaysia and Labuan; [5] to [3] are stated as Malaysia-wide.\n\n## Before a misconduct dismissal\n- On grounds of misconduct, the employer may dismiss without notice, downgrade the employee, or impose another lesser punishment after due inquiry [1].\n- Good industrial practice and natural justice require the employer to hold a domestic inquiry before dismissing a workman for misconduct [2].\n- During the inquiry, the employer may suspend the employee for up to two weeks but must pay at least half wages; if no misconduct is found, the full amount withheld must be restored [4].\n\n## Effect of the inquiry\n- A domestic inquiry’s findings are not binding on the Industrial Court, and the fact that an inquiry was held is not decisive on whether the dismissal was without just cause or excuse; the Court hears the matter afresh but may take the inquiry into account [3].\n- The sources separate the inquiry requirement from the Court’s assessment of just cause, so the absence of a domestic inquiry does not by itself give a complete answer to whether the dismissal was valid [1][2][3].\n\n## What the worker can do next\n- A workman who considers that he was dismissed without just cause or excuse may make written representations to the Director General to be reinstated in his former employment [5].\n- The representations may be filed at the office of the Director General nearest to the place of employment from which the workman was dismissed [5].",
+      "limits": "The sources cannot tell you whether your own dismissal will be found valid or unjust, because that depends on the facts of your case and the Industrial Court’s assessment.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Employment Act 1955, s. 14(1)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Award No. 1900 of 2025, para 32",
+          "award": true
+        },
+        {
+          "number": 3,
+          "citation": "Award No. 1807 of 2025, para 21",
+          "award": true
+        },
+        {
+          "number": 4,
+          "citation": "Employment Act 1955, s. 14(2)",
+          "award": false
+        },
+        {
+          "number": 5,
+          "citation": "Industrial Relations Act 1967, s. 20(1)",
+          "award": false
+        }
+      ],
+      "awards_cited": [
+        "Award No. 1900 of 2025, para 32",
+        "Award No. 1807 of 2025, para 21"
+      ],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 6
+    },
+    {
+      "id": "X-sarawak-performance",
+      "region": "sarawak",
+      "question": "I was dismissed for poor performance without any warning.",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1895_p36",
+          "citation": "Award No. 1895 of 2025, para 36",
+          "score": 0.8542,
+          "case_name": "Mageswaran a/l S Jayaraman v Possehl Electronics (Malaysia) Sdn. Bhd.",
+          "venue": "Kuala Lumpur"
+        },
+        {
+          "chunk_id": "ICA2025_1817_p51",
+          "citation": "Award No. 1817 of 2025, para 51",
+          "score": 0.737,
+          "case_name": "Anis Nadhirah binti Muhd Nazak @ Mohd Nasir v Malaysia Airlines Berhad",
+          "venue": "Kuala Lumpur"
+        }
+      ],
+      "statute_chunks": 6,
+      "answer": "The sources that deal with poor-performance dismissal state Malaysia-wide rules: the employer must be able to show the performance deficiencies, that the employee was warned, and that the employee had a sufficient chance to improve [1][2]. If the employee considers the dismissal was without just cause, the law provides for written representations to the Director General within 60 days [3][4].\n\n## What the employer must show\n- The employer bears the onus of proving that the dismissal was with just cause and excuse based on poor performance [1].\n- The poor performance must relate to deficiencies in work or standard of work and involve inefficiency, incompetence or plain inaptitude [1].\n- To justify dismissal, the employer must establish on the balance of probabilities that the employee was warned about the deficiencies, was given sufficient opportunity to improve, and despite those warnings and opportunities failed to demonstrate sufficient improvement [2].\n\n## Making representations\n- A workman who considers that he has been dismissed without just cause or excuse may make written representations to the Director General to be reinstated in his former employment [3].\n- The representations must be filed within 60 days of the dismissal [4].\n- Where the workman was dismissed with notice, he may file during the notice period but not later than 60 days from the expiry of the notice [4].\n\n## Award factors\n- If backwages are awarded, they are capped at 24 months from the date of dismissal based on the last-drawn salary [5].\n- For a probationer dismissed without just cause or excuse, backwages are capped at 12 months from the date of dismissal based on the last-drawn salary [5].\n- Post-dismissal earnings are deducted by a percentage decided by the Court [5].\n- Relief does not include compensation for loss of future earnings [5].\n- Relief takes into account contributory misconduct of the workman [5].",
+      "limits": "The sources cannot tell what evidence your employer actually has, whether any warning was in fact given, or what outcome your own representations would have.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Award No. 1895 of 2025, para 36",
+          "award": true
+        },
+        {
+          "number": 2,
+          "citation": "Award No. 1817 of 2025, para 51",
+          "award": true
+        },
+        {
+          "number": 3,
+          "citation": "Industrial Relations Act 1967, s. 20(1)",
+          "award": false
+        },
+        {
+          "number": 4,
+          "citation": "Industrial Relations Act 1967, s. 20(1A)",
+          "award": false
+        },
+        {
+          "number": 5,
+          "citation": "Industrial Relations Act 1967, Second Schedule",
+          "award": false
+        }
+      ],
+      "awards_cited": [
+        "Award No. 1895 of 2025, para 36",
+        "Award No. 1817 of 2025, para 51"
+      ],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 4
+    },
+    {
+      "id": "X-annual-leave",
+      "region": "peninsular",
+      "question": "How many days of annual leave do I get?",
+      "status": "answered",
+      "awards_in_context": [
+        {
+          "chunk_id": "ICA2025_1900_p67",
+          "citation": "Award No. 1900 of 2025, para 67",
+          "score": 0.2505,
+          "case_name": "Wong Chiew Lee v Waikiki Management Corporation",
+          "venue": "Sabah"
+        }
+      ],
+      "statute_chunks": 5,
+      "answer": "In Peninsular Malaysia and Labuan, the number of days depends on continuous service with the same employer: 8 days for less than two years, 12 days for two years or more but less than five years, and 16 days for five years or more, for every 12 months of continuous service [1].\n\n## How the days are set\n- An employee gets 8 days for every 12 months of continuous service if employed for less than two years [1].\n- An employee gets 12 days for every 12 months of continuous service if employed for two years or more but less than five years [1].\n- An employee gets 16 days for every 12 months of continuous service if employed for five years or more [1].\n\n## If a full year is not completed\n- If the contract ends before the employee completes 12 months of continuous service in that year, annual leave is proportionate to completed months of service [1].\n- A fraction of a day less than half is disregarded, and a fraction of half or more is treated as one day [1].\n- Leave of absence without pay exceeding 30 days in aggregate in any 12-month period is disregarded when computing length of service [2].\n\n## When entitlement can be lost\n- No entitlement to that annual leave arises if the employee is absent without employer permission and without reasonable excuse for more than 10% of working days in the relevant 12 months [1].\n- Leave must be granted and taken no later than 12 months after the end of every 12 months of continuous service; failing to take it by then ends the entitlement [3].\n- Payment in lieu is available if, at the employer's request, the employee agrees in writing not to take any or all annual leave [3].\n\n## How it sits with other leave\n- Paid annual leave is in addition to rest days and paid holidays [4].",
+      "limits": "The sources cannot determine your actual service length, contract end date, absences, or unpaid leave, so they cannot calculate your exact annual leave entitlement.",
+      "citations": [
+        {
+          "number": 1,
+          "citation": "Employment Act 1955, s. 60E(1)",
+          "award": false
+        },
+        {
+          "number": 2,
+          "citation": "Employment Act 1955, s. 60E(3B)",
+          "award": false
+        },
+        {
+          "number": 3,
+          "citation": "Employment Act 1955, s. 60E(2)",
+          "award": false
+        },
+        {
+          "number": 4,
+          "citation": "Employment Act 1955, s. 60E(1A)",
+          "award": false
+        }
+      ],
+      "awards_cited": [],
+      "region_leak": [],
+      "invalid_markers": [],
+      "provision_mentions": [],
+      "generator": "deepseek-flash",
+      "award_rule_sentences": 0
+    }
+  ]
+}

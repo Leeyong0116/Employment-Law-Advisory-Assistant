@@ -1,7 +1,7 @@
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import type { GeneratedAnswer } from '@/api/types'
-import { abstained, answered, dismissal, insufficient, sarawakMaternity } from '@/test/fixtures'
+import { abstained, answered, awardAnswer, dismissal, insufficient, sarawakMaternity } from '@/test/fixtures'
 import { AnswerView } from './AnswerView'
 
 const structured: GeneratedAnswer = {
@@ -100,4 +100,28 @@ test('a real m4-v3 answer renders as headings, lists and a limits callout', () =
   expect(answer).not.toHaveTextContent('LIMITS')
   expect(answer.textContent).not.toMatch(/\s\./) // no gap before a full stop
   expect(screen.getByRole('note', { name: 'What the sources cannot tell you' })).toHaveTextContent('due inquiry was held')
+})
+
+// A5: Industrial Court awards (real m4-v4 answer, 2026-11-24)
+
+test('an award source card has the award label, an award badge and the case name', () => {
+  view(awardAnswer)
+  const sources = screen.getByRole('list', { name: 'Sources' })
+  const card = within(sources).getByRole('button', { name: /Award No\. 1900 of 2025, para 32/ })
+  expect(card).toHaveTextContent('Industrial Court award')
+  expect(card).toHaveTextContent('Wong Chiew Lee v Waikiki Management Corporation')
+  expect(card).not.toHaveTextContent('THE COURT')  // the award's own heading is not shown
+})
+
+test('statute source cards get no award badge', () => {
+  view(awardAnswer)
+  const card = within(screen.getByRole('list', { name: 'Sources' })).getByRole('button', { name: /s\. 14\(1\)/ })
+  expect(card).not.toHaveTextContent('Industrial Court award')
+  expect(card).toHaveTextContent('Termination of contract for special reasons')
+})
+
+test('an award chip says it is an Industrial Court award', () => {
+  view(awardAnswer)
+  const chip = screen.getAllByRole('button', { name: 'Source 2: Award No. 1900 of 2025, para 32, Industrial Court award' })[0]
+  expect(chip).toHaveAttribute('title', 'Award No. 1900 of 2025, para 32, Industrial Court award')
 })

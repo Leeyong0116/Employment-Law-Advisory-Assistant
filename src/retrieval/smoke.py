@@ -88,7 +88,8 @@ def run() -> dict:
         result = retriever.retrieve(check.query, check.region)
         allowed = regions[check.region] if check.region else None
         leaked = [c.chunk_id for c in result.chunks if allowed is not None and c.jurisdiction not in allowed]
-        passed = check.expect(result) and not leaked and len(result.chunks) <= cap
+        statutes = [c for c in result.chunks if c.added_because != "award"]  # awards sit outside the cap (A3)
+        passed = check.expect(result) and not leaked and len(statutes) <= cap
         results.append({
             "name": check.name, "query": check.query, "region": check.region, "why": check.why,
             "passed": passed, "wrong_jurisdiction": leaked, "abstained": result.abstained,

@@ -16,7 +16,7 @@ from typing import Literal
 
 from pydantic import BaseModel, model_validator
 
-from src.retrieval.schema import AbstainReason, RetrievedChunk
+from src.retrieval.schema import AbstainReason, DocType, RetrievedChunk
 
 # answered              the model answered from the context
 # abstained             the retrieval gate abstained; no generator call made
@@ -41,6 +41,12 @@ class Citation(BaseModel):
     source_page: int | None = None
     source_url: str | None = None
     source_version: str | None = None
+    # Industrial Court awards (A4); a statute citation keeps the defaults.
+    doc_type: DocType = "statute"
+    case_name: str | None = None
+    award_number: str | None = None
+    award_date: str | None = None
+    paragraph: int | None = None
 
     @classmethod
     def from_chunk(cls, number: int, chunk: RetrievedChunk) -> "Citation":
@@ -63,6 +69,9 @@ class AnswerChecks(BaseModel):
     # or superseded and cited without the amending chunk.
     non_current_citations: list[str] = []
     truncated: bool = False              # the model stopped at max_tokens
+    # Sentences that cite an award with no case wording ("in one case", "the court held"): an award
+    # stated as a general rule (prompt rule 9). A count of the risk, not proof a sentence is wrong.
+    award_rule_sentences: int = 0
 
 
 class GeneratorInfo(BaseModel):

@@ -1,4 +1,8 @@
 """Tests for src/indexing/bm25.py."""
+import json
+
+import pytest
+
 from src.indexing import bm25
 
 
@@ -71,3 +75,43 @@ class TestSearch:
         index.save(tmp_path)
         loaded = bm25.Bm25Index.load(tmp_path)
         assert loaded.search("section 60E", k=3) == index.search("section 60E", k=3)
+
+
+class TestDocumentFilter:
+    """Award lane (A3): awards are filtered by document, since all share the jurisdiction "Malaysia"."""
+    CHUNKS = [
+        dict(_chunk("ICA_1_p1", "Award No. 1 of 2025, para 1", "the dismissal was without just cause",
+                    jurisdiction="Malaysia"), doc_id="ICA_1"),
+        dict(_chunk("ICA_2_p1", "Award No. 2 of 2025, para 1", "the dismissal was with just cause",
+                    jurisdiction="Malaysia"), doc_id="ICA_2"),
+    ]
+
+    def test_doc_ids_limit_the_hits(self):
+        index = bm25.Bm25Index.build(self.CHUNKS)
+        assert [c for c, _ in index.search("dismissal just cause", k=5, doc_ids=["ICA_2"])] == ["ICA_2_p1"]
+
+    def test_no_doc_filter_returns_all(self):
+        index = bm25.Bm25Index.build(self.CHUNKS)
+        assert {c for c, _ in index.search("dismissal just cause", k=5)} == {"ICA_1_p1", "ICA_2_p1"}
+
+    def test_doc_ids_survive_save_and_load(self, tmp_path):
+        bm25.Bm25Index.build(self.CHUNKS).save(tmp_path)
+        loaded = bm25.Bm25Index.load(tmp_path)
+        assert [c for c, _ in loaded.search("dismissal", k=5, doc_ids=["ICA_1"])] == ["ICA_1_p1"]
+
+    def test_an_index_saved_before_doc_ids_still_loads(self, tmp_path):
+        bm25.Bm25Index.build(TestSearch.CHUNKS).save(tmp_path)
+        meta = json.loads((tmp_path / "chunks.json").read_text(encoding="utf-8"))
+        meta.pop("doc_ids")
+        (tmp_path / "chunks.json").write_text(json.dumps(meta), encoding="utf-8")
+        loaded = bm25.Bm25Index.load(tmp_path)
+        assert loaded.search("section 60E", k=1)[0][0] == "EA_60E"
+        with pytest.raises(ValueError):
+            loaded.search("section 60E", k=1, doc_ids=["x"])
+
+    def test_statute_scores_do_not_depend_on_doc_ids(self):
+        """The statute BM25 rebuilt by A2 must score exactly as the one built before doc ids existed."""
+        plain = bm25.Bm25Index.build(TestSearch.CHUNKS)
+        with_ids = bm25.Bm25Index.build([dict(c, doc_id="d") for c in TestSearch.CHUNKS])
+        for query in ("annual leave", "section 60E", "dismiss a workman"):
+            assert plain.search(query, k=5) == with_ids.search(query, k=5)

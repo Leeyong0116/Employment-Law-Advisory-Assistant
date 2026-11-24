@@ -235,6 +235,11 @@
             "type": "boolean",
             "title": "Truncated",
             "default": false
+          },
+          "award_rule_sentences": {
+            "type": "integer",
+            "title": "Award Rule Sentences",
+            "default": 0
           }
         },
         "type": "object",
@@ -392,6 +397,59 @@
               }
             ],
             "title": "Source Version"
+          },
+          "doc_type": {
+            "type": "string",
+            "enum": [
+              "statute",
+              "award"
+            ],
+            "title": "Doc Type",
+            "default": "statute"
+          },
+          "case_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Name"
+          },
+          "award_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Award Number"
+          },
+          "award_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Award Date"
+          },
+          "paragraph": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paragraph"
           }
         },
         "type": "object",
@@ -901,6 +959,100 @@
             },
             "type": "array",
             "title": "Section Chunk Ids",
+            "default": []
+          },
+          "doc_type": {
+            "type": "string",
+            "enum": [
+              "statute",
+              "award"
+            ],
+            "title": "Doc Type",
+            "default": "statute"
+          },
+          "case_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Name"
+          },
+          "case_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Number"
+          },
+          "award_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Award Number"
+          },
+          "award_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Award Date"
+          },
+          "chairman": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Chairman"
+          },
+          "venue": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Venue"
+          },
+          "paragraph": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paragraph"
+          },
+          "statutes_applied": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Statutes Applied",
             "default": []
           }
         },

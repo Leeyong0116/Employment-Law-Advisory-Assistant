@@ -57,3 +57,31 @@ def test_unknown_mode_is_rejected():
             abstain_reason="no_candidates", detected_language=None, gate_score=None, threshold=None,
             statutes_held=[], chunks=[], expansions_dropped=0, index_version="v",
         )
+
+
+# A3: Industrial Court award chunks (no section, doc_type "award").
+AWARD = {
+    "chunk_id": "ICA2025_1806_p17", "doc_id": "ICA2025_1806", "doc_type": "award", "chunk_type": "award_paragraph",
+    "statute": "Industrial Court Award No. 1806 of 2025", "citation": "Award No. 1806 of 2025, para 17",
+    "case_name": "Siti Azmah binti Mat Taib v Trapia Malaysia Sdn. Bhd.", "case_number": "10/4-1123/24",
+    "award_number": "1806 of 2025", "award_date": "2025-11-25", "chairman": "Zulhelmy bin Hasan",
+    "venue": "Ipoh, Perak", "paragraph": 17, "section": None, "section_title": "Evaluation of Evidence & Findings",
+    "content": "On the issue of whether the Claimant's dismissal was with just cause or excuse ...",
+    "statutes_applied": ["Industrial Relations Act 1967"], "cross_references_internal": [],
+    "cross_references_external": [], "jurisdiction": "Malaysia", "status": "in_force",
+    "source_version": "handed down 25 November 2025", "source_page": 7, "source_page_end": 7, "source_url": None,
+    "source_file": "Award_1806-2025_Siti Azmah Binti Mat Taib.pdf",
+}
+
+
+def test_an_award_chunk_keeps_its_award_fields():
+    item = RetrievedChunk.from_chunk(AWARD, score=0.6, added_because="award")
+    assert item.doc_type == "award" and item.section is None and item.rank is None
+    assert item.case_name == "Siti Azmah binti Mat Taib v Trapia Malaysia Sdn. Bhd."
+    assert (item.award_number, item.paragraph, item.award_date) == ("1806 of 2025", 17, "2025-11-25")
+    assert item.statutes_applied == ["Industrial Relations Act 1967"] and item.venue == "Ipoh, Perak"
+
+
+def test_a_statute_chunk_is_doc_type_statute_with_no_award_fields():
+    item = RetrievedChunk.from_chunk(CHUNK, added_because="retrieved")
+    assert item.doc_type == "statute" and item.case_name is None and item.statutes_applied == []

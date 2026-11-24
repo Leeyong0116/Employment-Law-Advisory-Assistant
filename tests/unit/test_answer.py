@@ -185,3 +185,13 @@ def test_no_limits_line_gives_none():
 def test_insufficient_context_has_no_limits():
     answer = Answerer(_fake("INSUFFICIENT_CONTEXT\nLIMITS: none"), CONFIG).answer(_result([_chunk("X_1")]))
     assert answer.status == "insufficient_context" and answer.limits is None
+
+
+def test_award_rule_sentences_check_is_filled():
+    """A4: a sentence citing an award as a general rule is counted (evaluation only)."""
+    from tests.unit.test_retrieval_schema import AWARD
+    award = RetrievedChunk(**{**AWARD, "added_because": "award", "rank": None})
+    model = _fake("A workman may make representations [1]. The employer bears the burden of proof [2].")
+    answer = Answerer(model, CONFIG).answer(_result([_chunk("IRA1967_s20_1"), award]))
+    assert answer.checks.award_rule_sentences == 1
+    assert answer.citations[1].doc_type == "award" and answer.generator.prompt_version == "m4-v4"

@@ -1,7 +1,7 @@
 """Tests for src/generation/citations.py."""
 import pytest
 
-from src.generation.citations import resolve
+from src.generation.citations import award_rule_sentences, resolve
 from src.retrieval.schema import RetrievedChunk
 
 
@@ -87,3 +87,45 @@ def test_no_mentions_in_clean_answer():
 def test_unused_blocks_are_not_cited():
     r = resolve("Leave is eight days [2].", _blocks(5))
     assert [c.chunk_id for c in r.citations] == ["C2"]
+
+
+# A4: award citations and the award-as-rule check
+
+
+def _award_block():
+    from tests.unit.test_retrieval_schema import AWARD
+    return RetrievedChunk(**{**AWARD, "added_because": "award", "rank": None})
+
+
+def test_award_citation_copies_award_fields():
+    r = resolve("In one case the court held the employer must prove misconduct [2].", [*_blocks(1), _award_block()])
+    c = r.citations[0]
+    assert (c.doc_type, c.citation, c.case_name, c.award_number, c.award_date, c.paragraph) == (
+        "award", "Award No. 1806 of 2025, para 17", "Siti Azmah binti Mat Taib v Trapia Malaysia Sdn. Bhd.",
+        "1806 of 2025", "2025-11-25", 17)
+
+
+def test_statute_citation_has_no_award_fields():
+    c = resolve("Leave is eight days [1].", _blocks(1)).citations[0]
+    assert c.doc_type == "statute" and c.case_name is None and c.paragraph is None
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("The employer bears the burden of proving misconduct [2].", 1),
+    ("In one case, the court held that the employer bears the burden [2].", 0),
+    ("The Industrial Court found that the dismissal was without just cause [2].", 0),
+    ("In that award the court said poor performance is not misconduct [2].", 0),
+    ("Leave is eight days for every twelve months [1].", 0),          # statute only
+    ("- The employer must warn the employee first [1][2].", 1),        # bullet citing both
+    ("The employer must warn the employee first [2]. In one case the court found the warning was enough [2].", 1),
+    # case wording seen in the m4-v4 demo run (2026-11-24)
+    ("One Industrial Court decision stated that the burden is on the employer [2].", 0),
+    ("- The same case stated that the employer must produce convincing evidence [2].", 0),
+    ("That was a decision on the facts of one case, not a general rule [2].", 0),
+    ("The sources also record a case on serious prolonged illness [2].", 0),
+    ("They do show that in Industrial Court cases the employer had to prove poor performance [2].", 0),
+    ("The Industrial Court decides the question afresh and may consider the inquiry [2].", 1),
+])
+def test_award_rule_sentences(text, expected):
+    r = resolve(text, [*_blocks(1), _award_block()])
+    assert award_rule_sentences(r.answer, r.citations) == expected

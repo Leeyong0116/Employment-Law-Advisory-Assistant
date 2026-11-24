@@ -87,6 +87,30 @@ def test_provision_lists_section_siblings():
     assert provision.amended_by == []
 
 
+def test_provision_of_an_award_chunk_has_no_section_siblings():
+    """A3: award chunks have section None; the panel gets the paragraph alone."""
+    from src.api.engine import Engine
+    from tests.unit.api_fakes import CHUNKS, FakeRetriever
+    from tests.unit.test_retrieval_schema import AWARD
+
+    engine = Engine(FakeRetriever(chunks={**CHUNKS, AWARD["chunk_id"]: AWARD}), FakeAnswerer, CONFIG)
+    provision = engine.provision(AWARD["chunk_id"])
+    assert provision.section is None and provision.section_chunk_ids == [AWARD["chunk_id"]]
+    assert provision.citation == "Award No. 1806 of 2025, para 17" and provision.jurisdiction == "Malaysia"
+    # A4: the panel header fields for an award
+    assert (provision.doc_type, provision.case_name, provision.case_number, provision.award_number) == (
+        "award", "Siti Azmah binti Mat Taib v Trapia Malaysia Sdn. Bhd.", "10/4-1123/24", "1806 of 2025")
+    assert (provision.award_date, provision.chairman, provision.venue, provision.paragraph) == (
+        "2025-11-25", "Zulhelmy bin Hasan", "Ipoh, Perak", 17)
+    assert provision.statutes_applied == ["Industrial Relations Act 1967"]
+
+
+def test_provision_of_a_statute_chunk_has_no_award_fields():
+    engine, _, _ = engine_with()
+    provision = engine.provision("EA1955_s59_2")
+    assert provision.doc_type == "statute" and provision.case_name is None and provision.statutes_applied == []
+
+
 def test_provision_unknown_is_none():
     engine, _, _ = engine_with()
     assert engine.provision("nope") is None

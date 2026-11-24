@@ -7,8 +7,10 @@ export function sectionRef(citation: Citation): string {
   return citation.citation.startsWith(prefix) ? citation.citation.slice(prefix.length) : citation.citation
 }
 
-/** "s. 14(1), Employment Act 1955": what a chip says on hover and to screen readers. */
+/** "s. 14(1), Employment Act 1955": what a chip says on hover and to screen readers.
+ * An award says what it is: "Award No. 1900 of 2025, para 32, Industrial Court award". */
 export function chipLabel(citation: Citation): string {
+  if (citation.doc_type === 'award') return `${citation.citation}, Industrial Court award`
   const ref = sectionRef(citation)
   return ref === citation.citation ? ref : `${ref}, ${citation.statute}`
 }

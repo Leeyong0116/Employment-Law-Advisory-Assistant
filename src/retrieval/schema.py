@@ -19,9 +19,13 @@ AbstainReason = Literal["language", "low_score", "no_candidates"]
 #   amendment_of    an A1754 chunk that amends linked_from (Sarawak)
 #   amended_by      principal text amended by linked_from, an A1754 chunk
 #   definition_for  a definition in the same section as linked_from
-AddedBecause = Literal["retrieved", "amendment_of", "amended_by", "definition_for"]
+#   award           an Industrial Court award paragraph from the award lane (A3):
+#                   ranked separately after the statute gate passed; `score` is its
+#                   reranker score, `rank` stays null (rank belongs to the statutes)
+AddedBecause = Literal["retrieved", "amendment_of", "amended_by", "definition_for", "award"]
+DocType = Literal["statute", "award"]
 
-_LIST_FIELDS = ("amended_by", "amends", "in_force_notes", "cross_references_external")
+_LIST_FIELDS = ("amended_by", "amends", "in_force_notes", "cross_references_external", "statutes_applied")
 
 
 class RetrievedChunk(BaseModel):
@@ -43,6 +47,15 @@ class RetrievedChunk(BaseModel):
     amends: list[str] = []
     in_force_notes: list[str] = []
     cross_references_external: list[str] = []
+    # Industrial Court awards (A3). Statute chunks carry no doc_type and none of these fields.
+    doc_type: DocType = "statute"
+    case_name: str | None = None
+    award_number: str | None = None
+    award_date: str | None = None
+    paragraph: int | None = None
+    venue: str | None = None
+    chairman: str | None = None
+    statutes_applied: list[str] = []
     # The mode's own score (cosine, RRF or reranker) and rank; null for
     # chunks added by expansion, which were not ranked.
     score: float | None = None
@@ -54,6 +67,12 @@ class RetrievedChunk(BaseModel):
     @classmethod
     def _none_is_empty(cls, value):
         return [] if value is None else value
+
+    @field_validator("doc_type", mode="before")
+    @classmethod
+    def _statute_unless_award(cls, value):
+        # The statute registry's principal / subsidiary is not a lane: anything but an award is a statute.
+        return "award" if value == "award" else "statute"
 
     @classmethod
     def from_chunk(cls, chunk: dict, **retrieval_fields) -> "RetrievedChunk":

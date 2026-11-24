@@ -1,6 +1,7 @@
 """Tests for src/evaluation/retrieval_eval.py: retrieval metrics and cross-validated abstention."""
 import pytest
 
+from src.evaluation import retrieval_eval
 from src.evaluation.retrieval_eval import hit_at_k, kfold_abstention, recall, reciprocal_rank
 
 
@@ -47,3 +48,27 @@ class TestKfold:
         items = [("low", 0.2, True)] + [(f"in{i}", 0.9, True) for i in range(4)] + [("o", 0.0, False)]
         result = kfold_abstention(items, budget=0.0, k=5)
         assert result["in_scope_declined"] == pytest.approx(1 / 5)
+
+
+def test_run_keeps_award_paragraphs_out_of_the_statute_metrics():
+    """A3: awards are recorded apart, so ranked / final (and every statute metric) cannot move."""
+    from src.retrieval.schema import RetrievalResult, RetrievedChunk
+
+    def chunk(chunk_id, because, rank=None):
+        return RetrievedChunk(chunk_id=chunk_id, citation=chunk_id, statute="s", chunk_type="provision",
+                              jurisdiction="Malaysia", status="in_force", content="text", added_because=because,
+                              rank=rank, score=0.5)
+
+    class Retriever:
+        def retrieve(self, question, region, mode, gate):
+            return RetrievalResult(
+                query=question, region=region, mode=mode, gate_enabled=gate, jurisdictions_searched=None,
+                jurisdictions_found=["Malaysia"], multiple_jurisdictions=False, abstained=False,
+                abstain_reason=None, detected_language="english", gate_score=0.9, threshold=None,
+                statutes_held=[], expansions_dropped=0, index_version="v",
+                chunks=[chunk("IRA_s20_1", "retrieved", 1), chunk("IRA_s2_def", "definition_for"),
+                        chunk("ICA2025_1806_p17", "award")])
+
+    [record] = retrieval_eval.run(Retriever(), [{"id": "X", "question": "q", "region": None}], ["hybrid_rerank"])
+    assert record["ranked"] == ["IRA_s20_1"] and record["final"] == ["IRA_s20_1", "IRA_s2_def"]
+    assert record["awards"] == [{"chunk_id": "ICA2025_1806_p17", "score": 0.5}]

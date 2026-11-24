@@ -2,7 +2,13 @@
 
 Design: `docs/superpowers/specs/2026-11-13-industrial-court-awards-design.md`, Sections 5 and 6 (decision A-D2: separate lane, statutes ranked and gated exactly as now, at most 2 award paragraphs, awards never push out a statute and never open the gate). Input: `data/processed/award_chunks.jsonl` from A1 (19 awards, 1,143 chunks, author's audit 38/38).
 
-Status: **draft, waiting for the author's approval.**
+Status: **approved by the author 2026-11-24** (P1 separate award BM25, P2 reuse statute vectors and embed only awards, lane off until A4 is done and validated; no calibrated threshold changed). **A2 and A3 built 2026-11-24**: devlog `docs/devlog/2026-11-24_a2-a3-award-index-and-lane.md`.
+
+Changes from the plan made while building:
+- `retrieval_eval` got `--config` (for a run with the lane on from a copy of the config), not `--label`; run files were copied to labelled names instead.
+- `RetrievalResult` did not get `award_threshold`: each award chunk carries its score and the threshold is in config. This keeps the result schema unchanged.
+- The award lane encodes the query again rather than sharing the statute lane's vector, so `_rank` is untouched (a few ms).
+- Award chunks are loaded only when the lane is enabled. With the lane off the Retriever, the API and `/api/provisions` behave exactly as before.
 
 ## Goal
 

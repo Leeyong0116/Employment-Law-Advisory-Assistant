@@ -9,6 +9,11 @@ vectors scan in milliseconds, and an approximate index can drop rows once a
 jurisdiction filter applies. Equal distances are broken by chunk_id, so
 results are deterministic. The jurisdiction filter runs inside the SQL
 query, as CLAUDE.md requires.
+
+Statute and Industrial Court award chunks share the table (milestone A2).
+`doc_type` keeps them apart: an award has the IRA's jurisdiction
+("Malaysia"), so the jurisdiction filter alone would let awards into the
+statute lane. A search returns statutes unless it asks for awards.
 """
 
 from __future__ import annotations
@@ -22,6 +27,16 @@ from pgvector.psycopg import register_vector
 from psycopg.types.json import Jsonb
 
 _FILTER_COLUMNS = ("doc_id", "jurisdiction", "statute", "section", "chunk_type", "status", "citation")
+DOC_TYPES = ("statute", "award")
+
+
+def doc_type(chunk: dict) -> str:
+    """"award" for an Industrial Court award chunk, "statute" for every statute chunk.
+
+    Statute chunks have no doc_type field; the registry's principal / subsidiary
+    distinction stays in config and does not matter for the lanes.
+    """
+    return "award" if chunk.get("doc_type") == "award" else "statute"
 
 
 def connect(config: dict) -> psycopg.Connection:
@@ -47,6 +62,7 @@ def chunk_row(chunk: dict, embedding: Sequence[float], sparse: dict, index_versi
     """The table row for one chunk."""
     row = {column: chunk.get(column) for column in _FILTER_COLUMNS}
     row.update(
+        doc_type=doc_type(chunk),
         chunk_id=chunk["chunk_id"],
         content=chunk["content"],
         metadata=chunk,
@@ -78,15 +94,19 @@ class ChunkStore:
                 metadata      jsonb NOT NULL,
                 embedding     vector({self.dim}) NOT NULL,
                 sparse        jsonb,
-                index_version text NOT NULL
+                index_version text NOT NULL,
+                doc_type      text NOT NULL DEFAULT 'statute'
             )"""
         )
-        for column in ("jurisdiction", "doc_id", "status", "index_version"):
+        # A table built before awards (M2 to M6) gets the column; its rows are all statutes.
+        self.conn.execute(f"ALTER TABLE {t} ADD COLUMN IF NOT EXISTS doc_type text NOT NULL DEFAULT 'statute'")
+        for column in ("jurisdiction", "doc_id", "status", "index_version", "doc_type"):
             self.conn.execute(f"CREATE INDEX IF NOT EXISTS {t}_{column} ON {t} ({column})")
         self.conn.commit()
 
     def upsert(self, rows: list[dict]) -> None:
-        columns = (*_FILTER_COLUMNS, "chunk_id", "content", "metadata", "embedding", "sparse", "index_version")
+        columns = (*_FILTER_COLUMNS, "doc_type", "chunk_id", "content", "metadata", "embedding", "sparse",
+                   "index_version")
         updates = ", ".join(f"{c} = EXCLUDED.{c}" for c in columns if c != "chunk_id")
         sql = (
             f"INSERT INTO {self.table} ({', '.join(columns)}) "
@@ -111,6 +131,21 @@ class ChunkStore:
             f"SELECT count(*) FROM {self.table} WHERE index_version = %s", (index_version,)
         ).fetchone()[0]
 
+    def stored_vectors(self, chunk_ids: list[str]) -> dict[str, tuple[str, list[float], dict]]:
+        """chunk_id -> (content, dense vector, sparse weights) of the rows that exist.
+
+        The build reuses a stored vector when the chunk's content is unchanged, so
+        adding awards does not re-embed the statutes (plan A2, P2).
+        """
+        if not chunk_ids:
+            return {}
+        rows = self.conn.execute(
+            f"SELECT chunk_id, content, embedding, sparse FROM {self.table} WHERE chunk_id = ANY(%s)",
+            (list(chunk_ids),),
+        ).fetchall()
+        return {chunk_id: (content, [float(x) for x in embedding.to_list()], sparse or {})
+                for chunk_id, content, embedding, sparse in rows}
+
     def dense_search(
         self,
         vector: Sequence[float],
@@ -118,8 +153,14 @@ class ChunkStore:
         jurisdictions: list[str] | None = None,
         index_version: str | None = None,
         exclude_parse_rules: list[str] | None = None,
+        doc_type: str = "statute",
+        doc_ids: list[str] | None = None,
     ) -> list[tuple[str, float]]:
         """Top k (chunk_id, cosine similarity), filtered in SQL.
+
+        `doc_type` is "statute" unless the caller asks for awards, so every
+        statute search (pipeline, smoke, scripts) stays statute-only. `doc_ids`
+        limits the search to those documents (the award lane's region rule).
 
         `exclude_parse_rules` leaves out chunks made by those parser rules.
         Used for the "(Omitted)." / "(Deleted by ...)" placeholders: their
@@ -128,8 +169,10 @@ class ChunkStore:
         """
         import numpy as np
 
+        if doc_type not in DOC_TYPES:
+            raise ValueError(f"unknown doc_type {doc_type!r}; expected one of {DOC_TYPES}")
         query_vector = np.asarray(vector, dtype=np.float32)
-        conditions, params = [], []
+        conditions, params = ["doc_type = %s"], [doc_type]
         if jurisdictions is not None:
             conditions.append("jurisdiction = ANY(%s)")
             params.append(list(jurisdictions))
@@ -139,7 +182,10 @@ class ChunkStore:
         if exclude_parse_rules:
             conditions.append("NOT (coalesce(metadata->>'parse_rule', '') = ANY(%s))")
             params.append(list(exclude_parse_rules))
-        where = f"WHERE {' AND '.join(conditions)}" if conditions else ""
+        if doc_ids is not None:
+            conditions.append("doc_id = ANY(%s)")
+            params.append(list(doc_ids))
+        where = f"WHERE {' AND '.join(conditions)}"
         rows = self.conn.execute(
             f"SELECT chunk_id, 1 - (embedding <=> %s) AS score FROM {self.table} {where} "
             "ORDER BY embedding <=> %s, chunk_id LIMIT %s",

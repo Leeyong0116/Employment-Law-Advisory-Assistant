@@ -35,7 +35,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v3"
+    assert PROMPT_VERSION == "m4-v4"
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -141,3 +141,43 @@ def test_rules_use_only_sources_that_bear_on_the_question():
     system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
     assert "Use only the sources that bear on the question asked" in system
     assert "Answer only from the numbered sources." in system
+
+
+# A4 (prompt m4-v4): award blocks
+
+
+def _award(chunk_id="ICA2025_1806_p17", **fields):
+    from tests.unit.test_retrieval_schema import AWARD
+    return RetrievedChunk(**{**AWARD, "chunk_id": chunk_id, "added_because": "award", "rank": None, **fields})
+
+
+def test_award_header_says_one_case_and_the_statute_applied():
+    _, user = _render(build_prompt(_result([_chunk("IRA1967_s20_1", MY), _award()]), NOTES))
+    assert ("[2] Award No. 1806 of 2025, para 17 | AWARD (Industrial Court decision on one case) | "
+            "applied: Industrial Relations Act 1967\n"
+            "On the issue of whether the Claimant's dismissal was with just cause or excuse ...") in user
+
+
+def test_award_header_has_no_jurisdiction_status_title_or_parties():
+    _, user = _render(build_prompt(_result([_award()]), NOTES))
+    header = user.split("Sources:\n\n", 1)[1].splitlines()[0]
+    for absent in ("Malaysia |", "in force", "Evaluation of Evidence", "Siti Azmah", "Trapia"):
+        assert absent not in header
+
+
+def test_award_header_without_statutes_applied():
+    _, user = _render(build_prompt(_result([_award(statutes_applied=[])]), NOTES))
+    assert "[1] Award No. 1806 of 2025, para 17 | AWARD (Industrial Court decision on one case)\n" in user
+
+
+def test_statute_header_unchanged_beside_an_award():
+    chunk = _chunk("EA1955_s60E_1", citation="Employment Act 1955, s. 60E(1)", section_title="Annual leave")
+    _, user = _render(build_prompt(_result([chunk, _award()]), NOTES))
+    assert "[1] Employment Act 1955, s. 60E(1) | Annual leave | Peninsular Malaysia and Labuan | in force\n" in user
+
+
+def test_rules_say_an_award_is_one_case_not_a_general_rule():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert ("A source marked AWARD shows how the Industrial Court decided one case on its facts. "
+            "Do not state it as a general rule of law; say that in one case the court held or found ..., and cite it. "
+            "Do not name the parties.") in system
