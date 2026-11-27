@@ -1,13 +1,8 @@
-# Malaysian Labour Law RAG — dependencies
+# GetRight: Python dependencies
 #
 # Python 3.12 (3.13/3.14 not yet supported by the indexing stack).
-#   py -3.12 -m venv .venv
-#   .venv\Scripts\python.exe -m pip install -r requirements.txt
-#
-# Only the milestone currently in progress is installed. Later blocks are
-# commented out and get pinned when that milestone starts — installing the
-# indexing stack early pulls several GB of torch/CUDA wheels for code that
-# does not exist yet.
+# Installed into the ml Docker image (docker/ml.Dockerfile), which also installs
+# torch from the CUDA index; all Python runs in that container. Every block is active.
 
 # --- Phase 1: ingestion (active) -------------------------------------------
 pymupdf==1.28.2         # page-preserving text + coordinates

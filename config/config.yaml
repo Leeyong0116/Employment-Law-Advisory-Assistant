@@ -324,17 +324,16 @@ retrieval:
   # superseded. Without the link the system answers from repealed text.
   # Relevance cut-off after reranking (2026-11-12): keep chunks scoring at least this share of
   # the top reranker score. null = off. Tested on gold set v1: every ratio from 0.1 to 0.5 drops
-  # correct chunks (hit@5 0.926 -> 0.852 at 0.1). Turn on only with Dr Azam's agreement.
+  # correct chunks (hit@5 0.926 -> 0.852 at 0.1). Off by the author's decision.
   context_min_ratio: null
   # Industrial Court award lane (A3, plan docs/plans/2026-11-13-a2-a3-award-index-and-lane.md):
   # after the statute gate passes, award paragraphs are ranked on their own (dense + award BM25
   # -> RRF -> reranker) and at most max_awards at or above `threshold` are added after the
   # statutes, outside max_chunks. Statutes are ranked and gated exactly as without it.
-  # OFF until prompt m4-v4 (A4) can present an award as a decision on one case, and until the
-  # threshold is evaluated (A6). Only in hybrid_rerank mode.
+  # Only in hybrid_rerank mode.
   award_lane:
-    # ON since 2026-11-24 (author's decision, to see results before A4). The prompt is still
-    # m4-v3, which does not tell the model that an award paragraph is a court decision, not law.
+    # ON since 2026-11-24 (author's decision). Prompt m4-v4 (A4) presents an award paragraph as
+    # a decision on one case, not as general law (rule 9).
     enabled: true
     top_k_dense: 20
     top_k_sparse: 20

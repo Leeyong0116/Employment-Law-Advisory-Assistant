@@ -7,5 +7,5 @@ Run the server (database up first: docker compose up -d):
 0.0.0.0 is inside the container; the port mapping keeps it on localhost.
 One worker: bge-m3 and the reranker are loaded once and share one GPU.
 
-Smoke check (needs a fresh OOD cookie in .env): python -m src.api.smoke
+Smoke check (needs the generator settings in .env): python -m src.api.smoke
 """

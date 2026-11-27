@@ -5,12 +5,13 @@ from config (mode hybrid_rerank, gate on); a client cannot change mode, gate
 or threshold, so what users see is what the evaluation measured.
 
     retrieve   under a lock: bge-m3 and the reranker share one GPU
-    answer     outside the lock: vLLM queues requests itself
+    answer     outside the lock: the generator server queues requests itself
     provision  the full chunk for the source panel, from the same chunks the
                index was built from
 
-An expired OOD session drops the answerer, so the next request re-reads .env
-and a fresh cookie works without a restart (as in scripts/ask.py).
+An expired OOD session (HPC generator only) drops the answerer, so the next
+request re-reads .env and a fresh cookie works without a restart (as in
+scripts/ask.py). The hosted DeepSeek API has no session.
 
 Logs carry region, status and timings only, never query, answer or chunk
 text (CLAUDE.md, Privacy and ethics).

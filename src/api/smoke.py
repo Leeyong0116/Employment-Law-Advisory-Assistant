@@ -2,8 +2,9 @@
 
     docker compose run --rm ml python -m src.api.smoke
 
-Needs the database (docker compose up -d) and the generator server
-(GENERATOR_BASE_URL and a fresh OOD_COOKIE_SECRET in .env). Goes through
+Needs the database (docker compose up -d) and the generator configured in
+config.yaml `generation` (DeepSeek: DEEPSEEK_BASE_URL and DEEPSEEK_API_KEY in
+.env; the HPC: GENERATOR_BASE_URL and a fresh OOD_COOKIE_SECRET). Goes through
 FastAPI's TestClient, so it exercises routing, validation and serialisation
 without opening a port. Sanity, not evaluation: that is RAGAS on the gold set.
 

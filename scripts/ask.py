@@ -5,16 +5,16 @@
 
 Two tabs:
     Ask        a question and a region -> the full pipeline: retrieval (M3,
-               hybrid + rerank, gate on) then generation (M4, the vLLM server
-               on the HPC). Shows the answer, its sources with full text,
+               hybrid + rerank, gate on) then generation (M4, the generator
+               set in config.yaml). Shows the answer, its sources with full text,
                notes, the traceability checks and what the model was shown.
     Gold run   the saved answers in data/eval/runs/*_answers*.jsonl next to
                the gold reference answer and expected citations.
 
-A development tool for this phase, not the GetRight frontend (M5). Needs the
-database (docker compose up -d) and, for Ask, GENERATOR_BASE_URL and a fresh
-OOD_COOKIE_SECRET in .env. When the OOD session expires, paste a fresh cookie
-into .env and ask again: .env is re-read after an expired session.
+A development tool, not the GetRight frontend (M6). Needs the database
+(docker compose up -d) and, for Ask, the generator settings in .env. With the
+HPC generator, when the OOD session expires, paste a fresh cookie into .env and
+ask again: .env is re-read after an expired session.
 
 Standard library HTTP server, single-threaded, bound to localhost by the
 port mapping above.
@@ -271,7 +271,7 @@ function answerView(a, texts, expected) {
 async function ask(ev) {
   if (ev) ev.preventDefault();
   const q = $("q").value.trim(); if (!q) return;
-  $("out").replaceChildren(el("div", "card muted", "Retrieving, then asking the model on the HPC..."));
+  $("out").replaceChildren(el("div", "card muted", "Retrieving, then asking the generator..."));
   const res = await fetch("/api/ask?" + new URLSearchParams({q, region: $("region").value}));
   const d = await res.json();
   if (d.error) { $("out").replaceChildren(el("div", "card err", d.error)); return; }

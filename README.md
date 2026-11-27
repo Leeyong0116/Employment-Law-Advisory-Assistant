@@ -1,70 +1,65 @@
-# Malaysian Labour Law RAG — CP2 Implementation
+# GetRight: Malaysian employment law answers with citations
 
-Starter scaffold matching the architecture and work plan from the CP1
-proposal. See `CLAUDE.md` for the project context Claude Code / Superpowers
-will read automatically.
+Final Year Project: "AI-Powered Employment Rights Advisory Chatbot Using
+Retrieval-Augmented Generation (RAG)". GetRight answers English questions about
+Malaysian employment law from the statutory text it holds, and cites the exact
+provision (Act, section, subsection) for every statement. Citations are copied
+from chunk metadata, never written by the model. A citation shows where a
+statement came from (traceability); it does not prove the provision legally
+supports it. `CLAUDE.md` holds the full project context and decisions.
+
+## How a question is answered
+
+```
+question + region
+  -> language gate (English only)
+  -> dense search (bge-m3, PostgreSQL + pgvector) + BM25 keyword search,
+     both filtered to the region's jurisdictions
+  -> reciprocal rank fusion -> reranker (bge-reranker-large)
+  -> abstention gate: below the calibrated reranker threshold, no answer
+  -> expansion: amendment links, same-section definitions
+  -> award lane: at most 2 Industrial Court award paragraphs, after the statutes
+  -> prompt (numbered sources + fixed rules) -> generator (DeepSeek API)
+  -> markers [n] resolved to citations from chunk metadata
+```
+
+The sequence is fixed (no agent decides what to do next), so the same
+question always retrieves the same chunks.
 
 ## Layout
 
 ```
-config/             # config.yaml — model names, index paths, thresholds
+config/config.yaml   document registry, model names, index paths, thresholds
 data/
-  raw/               # source PDFs (the 4 Acts) — read-only
-  processed/         # parsed sections / chunks (output of src/ingestion)
-  eval/              # the 60-80 item gold Q&A set
-src/
-  ingestion/         # PDF parsing, section parser, validation script
-  indexing/          # bge-m3 embeddings, sparse index, metadata store
-  retrieval/         # dense + sparse retrieval, reranker, hybrid combine
-  generation/         # LLM call, citation assembly, abstention logic
-  evaluation/        # RAGAS harness (faithfulness, relevancy, precision, recall)
-  api/               # backend service exposing the pipeline (used by frontend,
-                      # evaluation, and tests alike)
-frontend/            # the interface, built against the API's response schema
-tests/
-  unit/
-  integration/
-notebooks/           # exploration / prototyping, not production code
-scripts/             # one-off utilities (e.g. corpus validation)
-docs/                # reference copies of the proposal, rubric, etc.
+  raw/               source PDFs (statutes, regulations, Industrial Court awards), read-only
+  processed/         chunks.jsonl and award_chunks.jsonl (output of src/ingestion)
+  eval/              gold set, audit samples, evaluation runs (runs/)
+src/                 the system
+  ingestion/         PDF text, section parser, schedules, amendment links, awards, validation
+  indexing/          bge-m3 embeddings, PostgreSQL store, BM25 indexes, index build
+  retrieval/         the pipeline above, up to the abstention gate and expansion
+  generation/        prompt, generator call, citations from markers
+  evaluation/        retrieval evaluation and threshold calibration (plus two
+                     experiment-only modules, marked in their docstrings)
+  api/               FastAPI over the retriever and the answerer
+frontend/            React + TypeScript app over the API
+tests/unit/          backend tests
+scripts/             hand tools, frozen experiments, audit samplers
+docs/                plans, devlogs, specs, investigations
 ```
-
-This mirrors the CP2 Gantt order: ingestion → indexing → (retrieval +
-gold-set construction in parallel) → generation → abstention calibration →
-evaluation → frontend.
-
-## Getting started with Superpowers
-
-Superpowers works inside a Claude Code session (terminal or IDE), not in
-this chat. From this folder:
-
-```bash
-cd malaysian-labour-rag
-git init
-claude
-```
-
-Then, instead of asking it to write code straight away, describe the first
-slice of work and let the `brainstorming` skill drive it, e.g.:
-
-> "I want to build the section parser described in CLAUDE.md — it needs to
-> handle provisos, omitted sections, and the First Schedule table. Let's
-> brainstorm the approach before writing anything."
-
-Superpowers will walk brainstorm → spec → plan → (worktree) → TDD for that
-one component, rather than for the whole project at once. Do this one
-CP2 milestone at a time (ingestion first, since indexing and retrieval
-depend on its output).
 
 ## Corpus
 
-Five PDFs in `data/raw/` cover the four statutes — Sarawak needs two, because
-the principal Ordinance and its 2025 amending Act are held as separate
-documents rather than merged into a consolidated text. `config/config.yaml`
-declares the registry (jurisdiction, currency date, in-force status, amendment
-links); the filenames themselves are inconsistent and are never parsed for
-meaning. The PDFs are committed, so a fresh clone has the full corpus and
-the `corpus` tests run without extra setup.
+Seven statute PDFs and 19 English Industrial Court awards are indexed. The statutes:
+Employment Act 1955 with two of its regulations (Peninsular Malaysia and
+Labuan), the Industrial Relations Act 1967 (whole of Malaysia), the Labour
+Ordinance of Sabah, and the Labour Ordinance of Sarawak with its 2025 amending
+Act. The Sarawak Ordinance and its amending Act are held as separate documents
+rather than merged into a consolidated text. `config/config.yaml` declares the
+registry (jurisdiction, currency date, in-force status, amendment links); the
+filenames themselves are inconsistent and are never parsed for meaning. The
+PDFs are committed, so a fresh clone has the full corpus and the `corpus`
+tests run without extra setup.
 
 ## Setup
 
@@ -121,9 +116,10 @@ and the embedding model are unchanged, so adding awards embedded only the
 1,143 award chunks and left the 1,897 statute vectors as they were. Smoke:
 9 checks (7 statute, 2 award).
 
-The award retrieval lane (A3) is in `src/retrieval/pipeline.py` and is **off**
-(`retrieval.award_lane.enabled: false`) until prompt m4-v4 (A4) and the gold
-v2 evaluation (A6). Regression check for any change near retrieval:
+The award retrieval lane (A3) is in `src/retrieval/pipeline.py` and is **on**
+(`retrieval.award_lane.enabled: true`, author's decision 2026-11-24); prompt
+m4-v4 (A4) presents an award as a decision on one case. Its threshold (0.2) is
+provisional until the gold v2 evaluation (A6). Regression check for any change near retrieval:
 `python -m src.evaluation.retrieval_eval`, then
 `python -m scripts.compare_retrieval_runs <before_records> <after_records>`
 (every gold item, all three modes). Award scores on the gold questions:
@@ -156,7 +152,7 @@ What the app does:
 - History sidebar (this browser only, at most 50 questions), question box at the bottom,
   required "Where do you work?" region, light / dark button, disclaimer under the box.
 - One question per history entry: the API answers each question on its own.
-- Answer: direct answer, sections and bullets (prompt `m4-v3`), numbered chips after
+- Answer: direct answer, sections and bullets (prompt `m4-v4`), numbered chips after
   each statement, a "What the sources cannot tell you" callout, notes, and Sources.
   Abstention and "no answer from the statutes held" are shown as information.
 - Source panel: beside the answer on screens at least 1024 px wide, a full-width
@@ -189,6 +185,6 @@ and `<project>_getright-hf-cache` (model weights), where `<project>` is
 Re-running ingestion is only needed when the PDFs or the parser change; it
 produces a new index version, and gold chunk ids must then be rechecked.
 
-`requirements.txt` installs only the milestone in progress; the indexing,
-generation, and evaluation blocks are commented out and get pinned when that
-work starts. Copy `.env.example` to `.env` for API keys — `.env` is gitignored.
+`requirements.txt` pins every Python dependency (torch comes from the
+Dockerfile). Copy `.env.example` to `.env` for the database password and the
+generator settings; `.env` is gitignored.

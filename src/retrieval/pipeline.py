@@ -34,8 +34,9 @@ a statute and never decides whether the question is answered. Region rule:
 an award is left out when a statute it applies belongs to a territory
 outside the user's region (a Kuala Lumpur award applying the EA is not shown
 to a Sabah user); awards applying only the IRA are allowed everywhere.
-The lane is off in config until prompt m4-v4 (A4) can present awards as
-decisions on one case.
+The lane is on in config (author's decision 2026-11-24); prompt m4-v4 (A4)
+presents an award as a decision on one case. Its threshold is provisional
+until the gold v2 evaluation (A6).
 """
 
 from __future__ import annotations
