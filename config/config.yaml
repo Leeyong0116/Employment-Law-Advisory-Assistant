@@ -351,9 +351,10 @@ retrieval:
   prefer_in_force_wording: true
 
 generation:
-  # Any OpenAI-compatible server (src/generation/llm.py). Now (2026-11-06,
-  # frontend development): DeepSeek hosted API, Bearer key, no cookie.
-  # The M4 results were produced on the HPC; to switch back:
+  # Any OpenAI-compatible server (src/generation/llm.py). DeepSeek hosted API,
+  # Bearer key, no cookie: the generator for all remaining work and the final
+  # presentation (author's decision 2026-11-26; first used 2026-11-06 for the
+  # frontend). The earlier M4 results (m4-v2) were produced on the HPC; to switch back:
   #   base_url_env: GENERATOR_BASE_URL, cookie_env: OOD_COOKIE_SECRET,
   #   api_key_env: null, model: Qwen/Qwen3-14B-AWQ
   base_url_env: DEEPSEEK_BASE_URL      # the URL ending in /v1
