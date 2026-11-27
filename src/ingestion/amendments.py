@@ -128,6 +128,54 @@ def _title_run_start(lines: list[BodyLine], start: int, floor: int) -> int:
     return k
 
 
+# Targets named inside an unsplit amending chunk (2026-11-27). A1754 sections under
+# _MAX_WORDS are one chunk, so "Section 84 ... is amended— (a) by substituting for
+# subsection (1) ...; (c) in subsection (7) ..." used to link all of s.84. Quoted text
+# is the new wording, never a target, so it is removed first.
+_QUOTED = re.compile(r"“[^”]*”")
+_MARGINAL_NOTE = re.compile(r"in the marginal note,?\s+by [^;]*")
+_SUB_LIST = r"((?:\(\d+[A-Za-z]?\)(?:,\s*|\s+and\s+|\s+or\s+)?)+)"
+_NAMED = [
+    (re.compile(r"\bby deleting subsections? " + _SUB_LIST), "delete"),
+    (re.compile(r"\b(?:in|for) subsections? " + _SUB_LIST), "change"),
+    # "for paragraph 8a(2)(b)", "in paragraph (2)(b)": a paragraph inside subsection (2)
+    (re.compile(r"\b(?:in|for|deleting) paragraphs? (?:\d+[A-Za-z]*)?(\(\d+[A-Za-z]?\))\([a-z]+\)"), "change"),
+]
+
+
+def _plain(text: str) -> str:
+    return " ".join(_QUOTED.sub(" ", text).split())
+
+
+def named_targets(text: str) -> dict[str, str]:
+    """Subsections an amending chunk names, as {"(1)": "change" | "delete"}, in order of mention.
+
+    "by inserting after subsection (2)" names no target: the new subsection
+    changes nothing that exists. A delete wins over a change of the same one."""
+    plain = _plain(text)
+    found: list[tuple[int, str, str]] = []
+    for pattern, kind in _NAMED:
+        for match in pattern.finditer(plain):
+            for number in re.findall(r"\((\d+[A-Za-z]?)\)", match.group(1)):
+                found.append((match.start(), f"({number.upper()})", kind))
+    named: dict[str, str] = {}
+    for _, sub, kind in sorted(found):
+        named[sub] = "delete" if "delete" in (kind, named.get(sub)) else "change"
+    return named
+
+
+_NEW_PROVISION = re.compile(r"\bby inserting after (?:the )?(?:subsection|paragraph|subparagraph|section|definition)s?\b")
+
+
+def only_inserts(text: str) -> bool:
+    """Whether a chunk only adds new provisions or changes a marginal note: nothing existing changes.
+
+    "by inserting after subsection (2) the following subsection" adds a provision;
+    "by inserting after the words “under section 8a” the words ..." changes existing wording."""
+    plain = _NEW_PROVISION.sub(" ", _MARGINAL_NOTE.sub(" ", _plain(text)))
+    return not re.search(r"\bby (?:substituting|deleting|inserting)\b|\bin (?:subsection|paragraph)\b", plain)
+
+
 _LETTERS = [chr(c) for c in range(ord("a"), ord("z") + 1)]
 _ROMAN = "i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx xxi xxii xxiii xxiv xxv".split()
 _MARKER = re.compile(r"^\s*\(([a-z]{1,5})\)\s+(?:by|in)\b")
@@ -335,6 +383,7 @@ def link(principal: list[dict], amending: list[dict]) -> dict:
         by_section.setdefault(chunk["section"], []).append(chunk)
 
     unresolved: list[str] = []
+    fallback: list[str] = []
     for source in amending:
         action, targets = source["amendment_action"], source["target_sections"]
         section_narrow, subsection, term = source.pop("_narrow")
@@ -353,14 +402,27 @@ def link(principal: list[dict], amending: list[dict]) -> dict:
             unresolved.append(f"{source['chunk_id']} -> {targets}")
             continue
         narrowed = pool
+        deleted_subs: set[str] = set()
         if term:
             narrowed = [c for c in pool if c.get("defined_term") == term] or pool
         elif subsection:
             narrowed = [c for c in pool if c["subsection"] == subsection] or pool
+        elif action == "amend":
+            # An unsplit chunk: link only the subsections its instructions name (2026-11-27).
+            named = named_targets(source["content"])
+            if not named and only_inserts(source["content"]):
+                continue
+            if named:
+                subs = {(c["subsection"] or "").upper(): c["subsection"] for c in pool}
+                if all(sub in subs for sub in named):
+                    narrowed = [c for c in pool if (c["subsection"] or "").upper() in named]
+                    deleted_subs = {sub for sub, kind in named.items() if kind == "delete"}
+                else:
+                    fallback.append(source["chunk_id"])
         for target in narrowed:
             source["amends"].append(target["chunk_id"])
             target["amended_by"].append(source["chunk_id"])
-            if deletes or action == "delete_chapter":
+            if deletes or action == "delete_chapter" or (target["subsection"] or "").upper() in deleted_subs:
                 target["status"], target["deleted_by"] = "deleted", "Act A1754"
             elif target["status"] != "deleted":
                 target["status"] = "superseded"
@@ -370,6 +432,7 @@ def link(principal: list[dict], amending: list[dict]) -> dict:
             chunk.pop(key, None)
     return {
         "unresolved": unresolved,
+        "fallback_whole_section": fallback,  # named a subsection the section does not have: whole section kept
         "superseded": sum(c["status"] == "superseded" for c in principal),
         "deleted_by_a1754": sum(c.get("deleted_by") == "Act A1754" for c in principal),
     }

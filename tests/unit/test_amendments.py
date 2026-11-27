@@ -56,6 +56,116 @@ class TestNarrowing:
         assert amendments.narrow_target(text) == (None, None, None)
 
 
+class TestNamedTargets:
+    """A short A1754 section is one chunk; its instructions name the subsections it changes (2026-11-27)."""
+
+    def test_s24_names_four_subsections_and_ignores_quoted_new_wording(self):
+        # A1754 s.24 (Cap. 76 s.84), abridged: (c)(i) puts "subsection (1)" inside quotes as new wording.
+        text = ("Section 84 of the Ordinance is amended— (a) by substituting for subsection (1) the following "
+                "subsection: “(1) Every female employee shall be entitled to maternity leave for a period of "
+                "not less than ninety-eight consecutive days.”; (b) by substituting for subsection (2) the "
+                "following subsection: “(2) ...”; (c) in subsection (7)— (i) by substituting for the words "
+                "“this section” the words “subsection (1)”; and (d) by substituting for subsection (11) the "
+                "following subsection: “(11) ...”.")
+        assert amendments.named_targets(text) == {"(1)": "change", "(2)": "change", "(7)": "change", "(11)": "change"}
+
+    def test_marginal_note_and_insertions_name_nothing(self):
+        # A1754 s.34 (Cap. 76 s.105)
+        text = ("Section 105 of the Ordinance is amended— (a) in the marginal note, by inserting after the word "
+                "“work” the words “and working at night”; (b) in subsection (1), by substituting for the words "
+                "“forty-eight” wherever appearing the words “forty-five”; and (c) in subsection (10), by "
+                "inserting after the word “rates” the words “and prescribing matters relating to working at night”.")
+        assert amendments.named_targets(text) == {"(1)": "change", "(10)": "change"}
+
+    def test_deleting_a_subsection(self):
+        # A1754 s.6 (Cap. 76 s.7) and s.5 (Cap. 76 s.3)
+        assert amendments.named_targets("Section 7 of the Ordinance is amended by deleting subsection (2).") == {
+            "(2)": "delete"}
+        text = "Section 3 of the Ordinance is amended— (a) in subsection (2)— (i) by substituting ...; and (b) by deleting subsection (3)."
+        assert amendments.named_targets(text) == {"(2)": "change", "(3)": "delete"}
+
+    def test_a_paragraph_reference_names_its_subsection(self):
+        # A1754 s.7 (Cap. 76 s.8A) and s.57 (b)
+        assert amendments.named_targets("The Ordinance is amended by substituting for paragraph 8a(2)(b) the "
+                                        "following paragraph: “(b) a contractor ...”.") == {"(2)": "change"}
+        assert amendments.named_targets("(b) in paragraph (2)(b), by substituting for the word “post”") == {"(2)": "change"}
+
+    def test_a_lead_in_naming_one_subsection(self):
+        # A1754 s.33 (Cap. 76 s.104): the lettered paragraphs are inside subsection (1)
+        text = "Section 104 of the Ordinance is amended in subsection (1)— (a) in paragraph (a)— (i) by substituting"
+        assert amendments.named_targets(text) == {"(1)": "change"}
+
+    def test_inserting_after_a_subsection_changes_nothing(self):
+        # A1754 s.71(c) (Cap. 76 s.130O); A1754 s.19 (b)
+        assert amendments.named_targets("(c) by inserting after subsection (2) the following subsection: “(2a) ...”") == {}
+        assert amendments.only_inserts("(c) by inserting after subsection (2) the following subsection: “(2a) ...”")
+        assert not amendments.only_inserts("(a) in the marginal note, by substituting for the word “worker”; (b) in subsection (1)")
+
+    def test_inserting_words_into_the_text_is_a_change(self):
+        # A1754 s.56 (Cap. 76 s.127): new words inside the existing wording
+        assert not amendments.only_inserts("Section 127 of the Ordinance is amended by inserting after the words "
+                                           "“under section 8a” the words “, 9d or 19a”.")
+
+    def test_marginal_note_only_is_not_a_change_to_the_text(self):
+        assert amendments.only_inserts("Section 9 is amended in the marginal note, by substituting for the word "
+                                       "“worker” the word “employee”.")
+
+
+def _chunk(chunk_id, section, subsection):
+    return {"chunk_id": chunk_id, "section": section, "subsection": subsection, "status": "in_force",
+            "chapter": None, "defined_term": None}
+
+
+def _source(chunk_id, content, action="amend", targets=("84",), narrow=(None, None, None)):
+    return {"chunk_id": chunk_id, "content": content, "amendment_action": action, "target_sections": list(targets),
+            "amends": [], "_narrow": narrow, "_inserts_definition": False, "_deletes_whole": False}
+
+
+class TestLinkNarrowsToNamedSubsections:
+    def _section(self):
+        return [_chunk(f"S84_{n}", "84", f"({n})") for n in range(1, 6)]
+
+    def test_only_named_subsections_are_superseded(self):
+        principal = self._section()
+        amending = [_source("A_s24", "Section 84 is amended— (a) by substituting for subsection (1) the following "
+                                     "subsection: “(1) ...”; (b) in subsection (4), by deleting the word “male”.")]
+        amendments.link(principal, amending)
+        status = {c["chunk_id"]: (c["status"], c["amended_by"]) for c in principal}
+        assert status["S84_1"] == ("superseded", ["A_s24"]) and status["S84_4"] == ("superseded", ["A_s24"])
+        assert status["S84_2"] == ("in_force", []) and status["S84_5"] == ("in_force", [])
+        assert amending[0]["amends"] == ["S84_1", "S84_4"]
+
+    def test_a_deleted_subsection_is_deleted(self):
+        principal = self._section()
+        amendments.link(principal, [_source("A_s6", "Section 84 is amended by deleting subsection (2).")])
+        s2 = next(c for c in principal if c["chunk_id"] == "S84_2")
+        assert (s2["status"], s2["deleted_by"]) == ("deleted", "Act A1754")
+        assert {c["status"] for c in principal if c["chunk_id"] != "S84_2"} == {"in_force"}
+
+    def test_a_pure_insertion_links_nothing(self):
+        principal = self._section()
+        amending = [_source("A_s71_c", "(c) by inserting after subsection (2) the following subsection: “(2a) ...”")]
+        amendments.link(principal, amending)
+        assert {c["status"] for c in principal} == {"in_force"} and amending[0]["amends"] == []
+
+    def test_a_named_subsection_missing_from_the_section_falls_back_to_the_whole_section(self):
+        principal = self._section()
+        report = amendments.link(principal, [_source("A_x", "Section 84 is amended in subsection (9), by deleting")])
+        assert {c["status"] for c in principal} == {"superseded"}
+        assert report["fallback_whole_section"] == ["A_x"]
+
+    def test_no_named_subsection_keeps_the_whole_section(self):
+        principal = self._section()
+        amendments.link(principal, [_source("A_y", "Section 84 is amended by substituting for the words “sixty” the words “ninety-eight”.")])
+        assert {c["status"] for c in principal} == {"superseded"}
+
+    def test_a_substituted_section_is_still_wholly_superseded(self):
+        principal = self._section()
+        amendments.link(principal, [_source("A_s40", "Section 84 is substituted— “84. (1) ... (2) in subsection (1) ...”",
+                                            action="substitute")])
+        assert {c["status"] for c in principal} == {"superseded"}
+
+
 CONFIG = yaml.safe_load(pathlib.Path("config/config.yaml").read_text(encoding="utf-8"))
 
 
@@ -146,6 +256,35 @@ class TestAgainstTheRealCorpus:
         _, amending, _, _ = linked
         others = [c for c in amending.values() if c["section"] != "52"]
         assert {c["status"] for c in others} == {"in_force"}
+
+    def test_s84_only_the_amended_subsections_are_superseded(self, linked):
+        # A1754 s.24 changes s.84(1), (2), (7) and (11) only (investigation note 2026-11-24).
+        principal, _, _, _ = linked
+        s84 = {c["subsection"]: c["status"] for c in principal.values() if c["section"] == "84"}
+        assert {sub for sub, status in s84.items() if status == "superseded"} == {"(1)", "(2)", "(7)", "(11)"}
+        assert principal["SWK76_s84_5"]["amended_by"] == []
+
+    def test_s105_only_subsections_1_and_10(self, linked):
+        principal, _, _, _ = linked
+        s105 = {c["subsection"] for c in principal.values() if c["section"] == "105" and c["status"] == "superseded"}
+        assert s105 == {"(1)", "(10)"}
+
+    def test_deleted_subsections_are_deleted_not_superseded(self, linked):
+        principal, _, _, _ = linked
+        s7 = {c["subsection"]: c["status"] for c in principal.values() if c["section"] == "7"}
+        assert s7["(2)"] == "deleted" and s7["(1)"] == "in_force"
+        s3 = {c["subsection"]: c["status"] for c in principal.values() if c["section"] == "3"}
+        assert s3["(3)"] == "deleted" and s3["(2)"] == "superseded" and s3["(1)"] == "in_force"
+
+    def test_words_inserted_into_s127_supersede_it(self, linked):
+        principal, _, _, _ = linked
+        assert {c["status"] for c in principal.values() if c["section"] == "127"} == {"superseded"}
+
+    def test_new_subsections_and_marginal_notes_leave_the_text_in_force(self, linked):
+        # A1754 s.20 / s.48 insert subsections into s.74C / s.119A; s.30 changes only s.101's marginal note.
+        principal, _, _, _ = linked
+        for section in ("74C", "119A", "101"):
+            assert {c["status"] for c in principal.values() if c["section"] == section} == {"in_force"}, section
 
     def test_unchanged_sections_are_untouched(self, linked):
         principal, _, _, _ = linked

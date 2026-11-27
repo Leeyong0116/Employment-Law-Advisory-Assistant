@@ -84,8 +84,9 @@
       "chunks": 147,
       "links": {
         "unresolved": [],
-        "superseded": 138,
-        "deleted_by_a1754": 29
+        "fallback_whole_section": [],
+        "superseded": 74,
+        "deleted_by_a1754": 32
       }
     }
   },

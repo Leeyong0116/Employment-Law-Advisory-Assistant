@@ -2,6 +2,9 @@
 
     docker compose run --rm ml python -m scripts.answer_run_summary <answers.jsonl> [<answers.jsonl> ...]
 
+With two or more files it also lists the items whose status differs from the first file
+(a repeat run on the same retrieval measures how repeatable the generator is).
+
 For each run (output of src.generation.run on the gold set) it prints:
   1. scope outcomes: in-scope answered, out-of-scope not answered;
   2. traceability checks: answers with invalid markers, non-current law, section names in
@@ -84,6 +87,13 @@ def summarise(rows: list[dict], gold: dict[str, dict], ea_awards: set[str]) -> d
     }
 
 
+def status_changes(first: list[dict], other: list[dict]) -> dict[str, tuple[str, str]]:
+    """Items whose answer status differs between two runs: {id: (status in first, status in other)}."""
+    before = {row["id"]: row["answer"]["status"] for row in first}
+    return {row["id"]: (before[row["id"]], row["answer"]["status"]) for row in other
+            if row["id"] in before and before[row["id"]] != row["answer"]["status"]}
+
+
 def _load(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.open(encoding="utf-8") if line.strip()]
 
@@ -109,6 +119,12 @@ def main(paths: list[str]) -> None:
         for group, ids in s["read_first"].items():
             print(f"    {group:28} {len(ids):3}  {' '.join(ids)}")
         print(f"  -> {out}")
+    first = _load(Path(paths[0]))
+    for name in paths[1:]:
+        changes = status_changes(first, _load(Path(name)))
+        print(f"\n=== status changes {Path(paths[0]).name} -> {Path(name).name}: {len(changes)}")
+        for item, (before, after) in changes.items():
+            print(f"    {item:12} {before} -> {after}")
 
 
 if __name__ == "__main__":

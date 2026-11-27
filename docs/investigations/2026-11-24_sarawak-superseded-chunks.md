@@ -1,6 +1,6 @@
 # Investigation: Sarawak Cap. 76 chunks marked "superseded" too widely (opened 2026-11-24)
 
-Status: **open, not fixed.** Flagged separately at the author's request during A2 + A3. Nothing in A2 or A3 touches it: `chunks.jsonl`, the parser and the statute index are unchanged.
+Status: **fixed 2026-11-27** (author: "fix it"; devlog `docs/devlog/2026-11-27_sarawak-superseded-fix-and-repeat-run.md`). Superseded Cap. 76 chunks 138 -> 74; 61 back to in force; 3 now deleted (s.3(3), s.7(2), s.60(2)); no text changed. Cause confirmed: A1754 sections under 450 words are one chunk and were linked to the whole section. Fix: `named_targets` / `only_inserts` in `src/ingestion/amendments.py`. The rest of this note is the original investigation.
 
 ## The problem
 

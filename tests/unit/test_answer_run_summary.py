@@ -1,5 +1,5 @@
 """Tests for scripts/answer_run_summary.py (gold run summary, automatic levels 1 to 3)."""
-from scripts.answer_run_summary import summarise
+from scripts.answer_run_summary import status_changes, summarise
 
 EA, SBH, MY = "Peninsular Malaysia and Labuan", "Sabah", "Malaysia"
 
@@ -55,3 +55,9 @@ def test_checks_are_counted_per_answer():
     s = summarise(rows, gold, ea_awards=set())
     assert s["checks"]["invalid_markers"] == ["A"] and s["checks"]["award_rule_sentences"] == ["A"]
     assert s["checks"]["provision_mentions"] == ["B"] and s["read_first"]["answered_without_citation"] == ["B"]
+
+
+def test_status_changes_between_two_runs():
+    first = [_answer("A"), _answer("B", "insufficient_context"), _answer("C", "abstained")]
+    second = [_answer("A", "insufficient_context"), _answer("B", "insufficient_context"), _answer("C", "abstained")]
+    assert status_changes(first, second) == {"A": ("answered", "insufficient_context")}
