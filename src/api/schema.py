@@ -11,6 +11,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, field_validator
 
+from src.retrieval.schema import DocType
+
 Region = Literal["peninsular", "sabah", "sarawak"]
 
 MAX_QUERY_CHARS = 2000
@@ -84,7 +86,7 @@ class Provision(BaseModel):
     # whole section around the cited subsection.
     section_chunk_ids: list[str] = []
     # Industrial Court awards (A4): the source panel header. A statute provision keeps the defaults.
-    doc_type: Literal["statute", "award"] = "statute"
+    doc_type: DocType = "statute"
     case_name: str | None = None
     case_number: str | None = None
     award_number: str | None = None

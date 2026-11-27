@@ -6,10 +6,10 @@ where both share most words. It is slower, so it only rescores a short
 candidate list.
 
 What it reads: citation + section title + content, the same text BM25
-indexes. Without the citation it cannot match "section 60E" (measured
-2026-10-10, plan `docs/plans/2026-10-10-m3-retrieval.md`, Section 3). This
-is not an embedding, so the CP1 rule that only `content` is embedded is
-unchanged.
+indexes (both use src/chunk_text.py). Without the citation it cannot match
+"section 60E" (measured 2026-10-10, plan `docs/plans/2026-10-10-m3-retrieval.md`,
+Section 3). This is not an embedding, so the CP1 rule that only `content` is
+embedded is unchanged.
 
 The model reads at most 512 tokens for query and passage together, so a
 long chunk is cut and its end is never scored. A long chunk is therefore
@@ -23,17 +23,13 @@ the abstention threshold is calibrated on labelled questions.
 
 from __future__ import annotations
 
+from src.chunk_text import labelled_text as passage  # the reranker's name for it; shared with BM25
+
 MAX_LENGTH = 512
 SPECIAL_TOKENS = 4  # <s> query </s></s> passage </s>
 # Tokenizing header and content separately can differ by a token or two from
 # tokenizing them joined; the margin keeps every window inside the limit.
 SAFETY_MARGIN = 8
-
-
-def passage(chunk: dict, text: str | None = None) -> str:
-    """Citation, section title, then text (the chunk's content by default)."""
-    body = chunk["content"] if text is None else text
-    return " ".join(part for part in (chunk["citation"], chunk.get("section_title"), body) if part)
 
 
 class Reranker:

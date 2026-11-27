@@ -89,6 +89,7 @@ def build_index(
         stored = store.stored_vectors([c["chunk_id"] for c in statutes + awards])
     vectors: dict[str, tuple] = {c["chunk_id"]: stored[c["chunk_id"]][1:] for c in statutes + awards
                                  if c["chunk_id"] in stored and stored[c["chunk_id"]][0] == c["content"]}
+    reused = len(vectors)  # before embedding: so far `vectors` holds only the reused ones
     started = time.perf_counter()
     try:
         for group in (statutes, awards):  # separate calls: the statute batches stay as they were
@@ -99,7 +100,6 @@ def build_index(
     finally:
         embedder.close()
     embed_seconds = round(time.perf_counter() - started, 1)
-    reused = sum(1 for c in statutes + awards if c["chunk_id"] in stored and stored[c["chunk_id"]][0] == c["content"])
 
     store.upsert([chunk_row(c, *vectors[c["chunk_id"]], version) for c in statutes + awards])
     removed = store.delete_other_versions(version)

@@ -5,7 +5,8 @@ what the dense side is weak at: rare legal terms ("overtime", "Industrial
 Court") and section numbers ("section 60E"). It cannot match a synonym
 ("fired" for "terminate"); that is the dense side's job.
 
-What is indexed: citation + section title + content. The citation makes
+What is indexed: citation + section title + content (src/chunk_text.py, the
+same text the reranker reads). The citation makes
 section-number lookups work; the dense side still embeds content only, as
 the CP1 schema fixes.
 
@@ -29,6 +30,8 @@ from pathlib import Path
 import bm25s
 import numpy as np
 
+from src.chunk_text import labelled_text as index_text  # BM25's name for it; shared with the reranker
+
 # "60e", "2(1)", "60i(1a)" stay whole, so a section-number query does not
 # match every chunk that merely contains the digits.
 _TOKEN = re.compile(r"\d+[a-z]*(?:\(\d+[a-z]?\))*|[a-z]+")
@@ -48,10 +51,6 @@ def tokenize(text: str) -> list[str]:
         if "(" in token:
             tokens.append(token.split("(")[0])
     return tokens
-
-
-def index_text(chunk: dict) -> str:
-    return " ".join(part for part in (chunk["citation"], chunk.get("section_title"), chunk["content"]) if part)
 
 
 class Bm25Index:

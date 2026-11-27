@@ -109,3 +109,11 @@ class TestSlidingWindow:
         words = [f"w{i}" for i in range(39)] + ["needle"]
         first_window = r.windows("needle", self._long(words))[0]
         assert "needle" not in first_window.split()
+
+
+def test_bm25_and_the_reranker_read_the_same_text():
+    # One shared function (src/chunk_text.py), so the two ranking stages cannot drift apart.
+    from src.chunk_text import labelled_text
+    from src.indexing import bm25
+
+    assert rerank.passage is labelled_text and bm25.index_text is labelled_text
