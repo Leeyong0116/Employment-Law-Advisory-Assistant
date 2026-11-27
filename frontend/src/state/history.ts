@@ -4,6 +4,7 @@
 // Storage can be missing, full or blocked (private window); then the app still works
 // and history is simply not kept.
 import type { GeneratedAnswer, Region } from '@/api/types'
+import { REGIONS } from '@/lib/regions'
 
 export const HISTORY_KEY = 'getright.history.v1' // a new format gets a new key, so old data is never misread
 export const REGION_KEY = 'getright.region.v1'
@@ -18,13 +19,14 @@ export type HistoryEntry = {
   error?: string
 }
 
-const REGIONS: readonly string[] = ['peninsular', 'sabah', 'sarawak']
+// The region values the API accepts, taken from the one list in lib/regions.ts.
+const REGION_VALUES: readonly string[] = REGIONS.map((r) => r.value)
 
 function isEntry(value: unknown): value is HistoryEntry {
   if (typeof value !== 'object' || value === null) return false
   const e = value as Record<string, unknown>
   return typeof e.id === 'string' && typeof e.query === 'string' && typeof e.createdAt === 'string'
-    && typeof e.region === 'string' && REGIONS.includes(e.region)
+    && typeof e.region === 'string' && REGION_VALUES.includes(e.region)
 }
 
 /** Entries newest first. Malformed entries are dropped. */
@@ -53,7 +55,7 @@ export function saveHistory(entries: HistoryEntry[]): void {
 export function loadRegion(): Region | null {
   try {
     const value = localStorage.getItem(REGION_KEY)
-    return value !== null && REGIONS.includes(value) ? (value as Region) : null
+    return value !== null && REGION_VALUES.includes(value) ? (value as Region) : null
   } catch {
     return null
   }
