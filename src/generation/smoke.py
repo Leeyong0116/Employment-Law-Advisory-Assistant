@@ -2,8 +2,8 @@
 
     docker compose run --rm ml python -m src.generation.smoke
 
-Needs the database (docker compose up -d) and the generator server
-(GENERATOR_BASE_URL and a fresh OOD_COOKIE_SECRET in .env). Fixed questions
+Needs the database (docker compose up -d) and the generator configured in
+config.yaml `generation` (settings in .env). Fixed questions
 with a behaviour a working system must show: the amended Sarawak rule, the
 EA regulations, territory separation, abstention without a model call.
 Every answered check also requires that no citation falls outside the

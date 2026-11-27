@@ -231,7 +231,6 @@ jurisdiction_notes:
         published Ordinance.
 
 ingestion:
-  sections_path: data/processed/sections.jsonl
   # Expected-section list from each ARRANGEMENT OF SECTIONS (src/ingestion/toc.py).
   # The validator diffs the parser's chunks against it.
   toc_inventory_path: data/processed/toc_inventory.jsonl
@@ -242,8 +241,8 @@ ingestion:
   # PyMuPDF returns "Sarawak Lawnet" as a clean line, and the generic
   # running-furniture rule removes it without needing a pattern.
   #
-  # Section ids are upper-cased: A1754 writes "section 8a", Cap. 76 writes "8A".
-  normalise_section_case: true
+  # Section ids are always upper-cased by the parser (no setting): A1754 writes
+  # "section 8a", Cap. 76 writes "8A".
   schedules:
     # The coverage schedules ("Employee" / "Provision ... not applicable")
     # have no ruling lines, so extract_tables() cannot find them; columns are
@@ -262,7 +261,7 @@ ingestion:
 # Local PostgreSQL + pgvector (docker-compose.yml). Password from .env.
 database:
   host: 127.0.0.1
-  port: 5432
+  port: 5433      # host port in docker-compose.yml; the ml container overrides it (DB_PORT=5432)
   name: getright
   user: getright
   password_env: POSTGRES_PASSWORD
@@ -297,6 +296,12 @@ retrieval:
   # windows (src/retrieval/rerank.py; plan 2026-10-10, Section 3).
   reranker_model: BAAI/bge-reranker-large
   top_k_final: 5
+  # Expansion (src/retrieval/expand.py) always runs, with no on/off setting. When a chunk with
+  # amended_by is retrieved, its amending chunk is pulled into context too. This is
+  # load-bearing for Sarawak: A1754 has been in force since 2025-05-01, so for amended
+  # sections the A1754 wording is operative and the Cap. 76 wording is superseded. Without
+  # the link the system answers from repealed text. Prompt rule 5 then asks the model to
+  # state the amended rule, never superseded wording as current.
   max_chunks: 12                  # top_k_final + at most 7 expansion chunks
   reverse_amendment_cap: 3        # principal chunks added per retrieved A1754 chunk
   # "(Omitted)." / "(Deleted by ...)" placeholders attract nonsense dense
@@ -317,11 +322,6 @@ retrieval:
   language_gate:
     min_words: 3
     min_english_share: 0.3
-  # When a chunk with amended_by is retrieved, pull its amending chunk into
-  # context too, the same way internal cross-references are followed. This is
-  # load-bearing for Sarawak: A1754 has been in force since 2025-05-01, so for
-  # amended sections the A1754 wording is operative and the Cap. 76 wording is
-  # superseded. Without the link the system answers from repealed text.
   # Relevance cut-off after reranking (2026-11-12): keep chunks scoring at least this share of
   # the top reranker score. null = off. Tested on gold set v1: every ratio from 0.1 to 0.5 drops
   # correct chunks (hit@5 0.926 -> 0.852 at 0.1). Off by the author's decision.
@@ -344,10 +344,6 @@ retrieval:
     # (burden of proof, s.20 IRA remedies, EA s.41A, poor performance); between 0.1 and 0.2 they are
     # mostly facts or evidence from one case. Calibrated on gold set v2 in A6.
     threshold: 0.2
-  follow_amendment_links: true
-  # Answers must lead with the in-force wording and cite the principal
-  # section it amends, never present superseded wording as current.
-  prefer_in_force_wording: true
 
 generation:
   # Any OpenAI-compatible server (src/generation/llm.py). DeepSeek hosted API,
@@ -377,7 +373,6 @@ api:
 
 evaluation:
   gold_set_path: data/eval/gold_set.jsonl
-  metrics: [faithfulness, answer_relevancy, context_precision, context_recall]
 
 awards:
   # Industrial Court awards (milestone A1, 2026-11-13). Design:
