@@ -164,7 +164,7 @@ Deferred to future work: Bahasa Malaysia, case law beyond Industrial Court award
 - Check by hand once: the 8 inferred section titles in `ingestion_report.json` (all verified 2026-10-08), and a sample of A1754 links.
 - Open items: ask Dr Azam about k-fold threshold calibration and the 10% in-scope budget, the RAGAS judge model, the termination-benefit and overtime regulations now indexed (and whether to find the Sabah / Sarawak equivalents), find P.U. (A) 92/11 to confirm the termination text's currency, the Labuan basis, and keeping gold item JTKSM-68 (inference); check IRA s.33B chunking against the PDF; confirm Act A1754 commencement against the P.U. gazette; settle Sarawak handling with Dr Azam; Sarawak has no Part III anywhere in the 2006 text (source fact, worth mentioning).
 - Deferred (in `docs/chunk_schema.md`): LIST OF AMENDMENTS provenance tables; EA Second Schedule is a three-column table chunked as plain text.
-- Other context docs: `docs/chunk_schema.md`, `docs/plans/`, `docs/devlog/` (one English log per working session, written as source material for the CP2 report: decisions, problems and fixes, evidence, numbers).
+- Other context docs: **`docs/system-guide.md`** (2026-11-27: every stage, setting, threshold and metric, how to run and change it; update it when a number or stage changes), `docs/chunk_schema.md`, `docs/plans/`, `docs/devlog/` (one English log per working session, written as source material for the CP2 report: decisions, problems and fixes, evidence, numbers).
 ## How to work with me
  
 - Plan first, then TDD (Superpowers workflow).
