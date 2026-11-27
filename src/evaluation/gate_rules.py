@@ -1,4 +1,8 @@
-"""Gate rules for the offline query-rewrite experiment (plan 2026-10-21).
+"""EXPERIMENT ONLY. Not part of the GetRight system: nothing in src/ outside this
+module, the API or the frontend imports it. Used by scripts/exp_query_rewrite.py
+(not adopted; see scripts/README.md and docs/devlog/2026-10-21_query-rewrite-experiment.md).
+
+Gate rules for the offline query-rewrite experiment (plan 2026-10-21).
 
 Each question has two reranker gate scores: on the user's original wording
 (orig) and on the LLM rewrite (rew). A rule decides from these whether the

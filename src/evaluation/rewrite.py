@@ -1,4 +1,8 @@
-"""LLM query rewrite for the offline experiment (plan 2026-10-21-query-rewrite-experiment).
+"""EXPERIMENT ONLY. Not part of the GetRight system: nothing in src/ outside this
+module, the API or the frontend imports it. Used by scripts/exp_query_rewrite.py
+(not adopted; see scripts/README.md and docs/devlog/2026-10-21_query-rewrite-experiment.md).
+
+LLM query rewrite for the offline experiment (plan 2026-10-21-query-rewrite-experiment).
 
 The user's question is rewritten into the wording statutes use, so that
 retrieval and the reranker gate see a fair question ("boss havent send me

@@ -44,7 +44,7 @@ src/                 the system
   api/               FastAPI over the retriever and the answerer
 frontend/            React + TypeScript app over the API
 tests/unit/          backend tests
-scripts/             hand tools, frozen experiments, audit samplers
+scripts/             hand tools, frozen experiments, audit samplers (see scripts/README.md)
 docs/                plans, devlogs, specs, investigations
 ```
 

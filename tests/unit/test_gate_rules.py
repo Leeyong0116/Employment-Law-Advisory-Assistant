@@ -1,4 +1,4 @@
-"""Tests for src/evaluation/gate_rules.py."""
+"""Tests for src/evaluation/gate_rules.py (experiment-only code, see its docstring)."""
 import pytest
 
 from src.evaluation.gate_rules import STOPPED, Scored, fold_votes, kfold, passes, select_oos_threshold, tune

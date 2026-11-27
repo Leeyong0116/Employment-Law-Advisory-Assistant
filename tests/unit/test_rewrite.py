@@ -1,4 +1,4 @@
-"""Tests for src/evaluation/rewrite.py."""
+"""Tests for src/evaluation/rewrite.py (experiment-only code, see its docstring)."""
 import pytest
 from langchain_core.language_models import GenericFakeChatModel
 from langchain_core.messages import AIMessage
