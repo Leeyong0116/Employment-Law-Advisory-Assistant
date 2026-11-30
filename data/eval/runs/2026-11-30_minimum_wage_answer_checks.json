@@ -1,0 +1,436 @@
+[
+  {
+    "id": "amount",
+    "question": "What is the minimum wage in Malaysia?",
+    "region": "peninsular",
+    "status": "answered",
+    "context": [
+      [
+        "MWO2024_p5",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p4",
+        "superseded",
+        "retrieved"
+      ],
+      [
+        "EA1955_sch1_1A",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s43",
+        "in_force",
+        "retrieved"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "MWO2024_p5",
+        "in_force"
+      ],
+      [
+        2,
+        "MWO2024_p3",
+        "in_force"
+      ],
+      [
+        3,
+        "NWCC2011_s43",
+        "in_force"
+      ]
+    ],
+    "answer": "The minimum wage is RM1,700 a month, or the stated daily or hourly equivalent, and for the remaining category of employers this rate applies from 1 August 2025 [1][2]. For employers with five or more employees, and professional-activity employers regardless of employee count, the same RM1,700 rate is stated from 1 February 2025 [2].\n\n## The rates\n- The monthly minimum wage is RM1,700 [1][2].\n- The daily rate is RM65.38 for six working days a week, RM78.46 for five working days a week, and RM98.08 for four working days a week [1][2].\n- The hourly rate is RM8.72 [1][2].\n- For an employee paid only by piece rate, tonnage, task, trip or commission, monthly wages must be at least RM1,700 [1][2].\n\n## Which employers and workers\n- From 1 August 2025, the RM1,700 rate applies to employees of an employer with fewer than five employees, other than an employer carrying out a professional activity [1].\n- From 1 February 2025, the RM1,700 rate applies to employees of an employer with five or more employees, and to employees of an employer carrying out a professional activity regardless of the number of employees [2].\n\n## If the minimum is not paid\n- An employer who fails to pay basic wages as specified in the minimum wages order commits an offence and can be fined up to RM10,000 for each employee [3].",
+    "limits": "The sources cannot tell you your employer’s size or classification or whether your own pay and working pattern meet the minimum wage, so your individual situation would need separate checking.",
+    "notes": [
+      "Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024, last verified on 30 November 2026. Minimum wage rates are changed by new orders; check that no later order has been gazetted."
+    ],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "small_employer",
+    "question": "My employer only has 3 workers. What is the minimum wage he must pay me?",
+    "region": "sabah",
+    "status": "answered",
+    "context": [
+      [
+        "NWCC2011_s43",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p5",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p4",
+        "superseded",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s44_1",
+        "in_force",
+        "retrieved"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "MWO2024_p5",
+        "in_force"
+      ],
+      [
+        2,
+        "MWO2024_p3",
+        "in_force"
+      ]
+    ],
+    "answer": "For an employer with only 3 employees, the minimum wage from 1 August 2025 is RM1,700 a month, or the daily/hourly equivalents below, if the employer is not within the professional-activity exception [1][2].\n\n## Rates from 1 August 2025\n- Monthly: RM1,700 [1].\n- Daily: RM65.38 for 6 working days a week; RM78.46 for 5 days; RM98.08 for 4 days [1].\n- Hourly: RM8.72 [1].\n\n## If pay is only piece rate, tonnage, task, trip or commission\n- The monthly wage must not be less than RM1,700 [1].\n\n## Professional-activity employer\n- An employer carrying out a professional activity classified under MASCO is covered regardless of the number of employees, and the minimum rates from 1 February 2025 are RM1,700 monthly, the same daily rates and RM8.72 hourly [2].",
+    "limits": "The sources do not say whether your employer is within the professional-activity exception or what your working days and pay arrangement are, so they cannot confirm your exact entitlement.",
+    "notes": [
+      "Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024, last verified on 30 November 2026. Minimum wage rates are changed by new orders; check that no later order has been gazetted."
+    ],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "hourly",
+    "question": "What is the minimum hourly wage?",
+    "region": "sarawak",
+    "status": "answered",
+    "context": [
+      [
+        "MWO2024_p5",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p4",
+        "superseded",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s2_def_minimum_wages",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "SWK76_sch_1",
+        "superseded",
+        "retrieved"
+      ],
+      [
+        "A1754_s73",
+        "in_force",
+        "amendment_of"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "MWO2024_p5",
+        "in_force"
+      ],
+      [
+        2,
+        "MWO2024_p3",
+        "in_force"
+      ]
+    ],
+    "answer": "The minimum hourly wage is RM8.72 [1][2].\n\n## Rate from 1 February 2025\n- The minimum hourly rate from that date is RM8.72 [2].\n- That rate applies to employees of employers with five or more employees, and to employers carrying out a professional activity regardless of the number of employees [2].\n\n## Rate from 1 August 2025\n- The minimum hourly rate from that date is also RM8.72 [1].\n- That rate applies to employees of employers with fewer than five employees, other than an employer covered by the professional-activity rule [1].",
+    "limits": "The sources do not show whether your particular employment is covered by these rates or whether your own contract provides a higher hourly rate.",
+    "notes": [
+      "Act A1754 section 2 substituted \"worker\" with \"employee\", \"domestic servant\" with \"domestic employee\", and \"domestic servants\" with \"domestic employees\" throughout Cap. 76, with effect from 1 May 2025. The Cap. 76 text retrieved here predates that substitution, so where it reads \"worker\" or \"domestic servant\" the operative term is now \"employee\" or \"domestic employee\". The wording is not rewritten in the source text, so that the user can still verify it against the published Ordinance.",
+      "Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024, last verified on 30 November 2026. Minimum wage rates are changed by new orders; check that no later order has been gazetted."
+    ],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "daily",
+    "question": "I work 5 days a week. What is the minimum daily wage?",
+    "region": "peninsular",
+    "status": "answered",
+    "context": [
+      [
+        "MWO2024_p5",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p4",
+        "superseded",
+        "retrieved"
+      ],
+      [
+        "EA1955_s60I_1C",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "EA1955_s60_3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "EA1955_s60I_1_def_ordinary_rate_of_pay",
+        "in_force",
+        "definition_for"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "MWO2024_p5",
+        "in_force"
+      ],
+      [
+        2,
+        "MWO2024_p3",
+        "in_force"
+      ]
+    ],
+    "answer": "For a 5-day working week, the minimum daily wage is RM78.46 [1][2]. The monthly minimum is RM1,700 and the hourly minimum is RM8.72 [1][2].\n\n## Daily rate\n- The minimum daily rate for a 5-day week is RM78.46 [1][2].\n\n## Which current rule applies\n- For an employer who employs five or more employees, or a professional-activity employer regardless of employee count, this rate applies from 1 February 2025 [2].\n- For an employer who employs fewer than five employees, other than such a professional-activity employer, the amended rate applies from 1 August 2025 [1].",
+    "limits": "The sources cannot confirm your employer’s category, your actual contract terms, or whether allowances or deductions affect your pay.",
+    "notes": [
+      "Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024, last verified on 30 November 2026. Minimum wage rates are changed by new orders; check that no later order has been gazetted."
+    ],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "apprentice",
+    "question": "Are apprentices entitled to the minimum wage?",
+    "region": "peninsular",
+    "status": "answered",
+    "context": [
+      [
+        "EA1955_sch1_2",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "EA1955_s2_1_def_apprenticeship_contract",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s43",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "EA1955_s2_1_def_apprentice",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p3",
+        "in_force",
+        "retrieved"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "EA1955_s2_1_def_apprenticeship_contract",
+        "in_force"
+      ],
+      [
+        2,
+        "EA1955_s2_1_def_apprentice",
+        "in_force"
+      ],
+      [
+        3,
+        "MWO2024_p3",
+        "in_force"
+      ],
+      [
+        4,
+        "EA1955_sch1_2",
+        "in_force"
+      ]
+    ],
+    "answer": "Apprentices are not expressly excluded from the minimum wage in the sources; the minimum wage rates are stated as payable to an employee of a covered employer, and an apprentice is a person who has entered an apprenticeship contract under which they are bound to work in the employer’s service [1][2][3]. The apprentice definitions and the coverage rule apply in Peninsular Malaysia and Labuan, while the minimum wage rates apply across Malaysia [4][1][2][3].\n\n## Who the minimum wage rates cover\n- From 1 February 2025 the monthly minimum is RM1,700, with daily rates of RM65.38 for six working days, RM78.46 for five days, RM98.08 for four days, and hourly RM8.72 [3].\n- For an employee not paid basic wages but paid only by piece rate, tonnage, task, trip or commission, monthly wages must be at least RM1,700 [3].\n- The rates apply to an employee of an employer with five or more employees, and regardless of employee count, an employer carrying out a professional activity classified under MASCO [3].\n\n## How an apprentice is defined\n- An apprentice is a person who has entered an apprenticeship contract [2].\n- An apprenticeship contract is a written contract with an employer who undertakes to employ and train the person systematically for a trade for at least six months and at most twenty four months, during which the apprentice is bound to work in the employer’s service [1].\n\n## Coverage as an apprentice\n- A person with a contract of service who is engaged in manual labour, including as an artisan or apprentice, is within the coverage rule irrespective of monthly wages [4].\n- If employed partly in manual labour and partly in another capacity, the person is treated as doing manual labour only if manual labour exceeds one-half of total required working time in a wage period [4].",
+    "limits": "The sources cannot tell you whether your own apprenticeship is an employment relationship, whether your employer is covered by the minimum wage rates, or what your actual wages should be.",
+    "notes": [
+      "Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024, last verified on 30 November 2026. Minimum wage rates are changed by new orders; check that no later order has been gazetted."
+    ],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "rm1500",
+    "question": "Is the minimum wage RM1,500 for small businesses with fewer than five workers?",
+    "region": "peninsular",
+    "status": "answered",
+    "context": [
+      [
+        "MWO2024_p4",
+        "superseded",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p5",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "MWO2024_p3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s43",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s25_2",
+        "in_force",
+        "retrieved"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "MWO2024_p4",
+        "superseded"
+      ],
+      [
+        2,
+        "MWO2024_p5",
+        "in_force"
+      ],
+      [
+        3,
+        "NWCC2011_s43",
+        "in_force"
+      ]
+    ],
+    "answer": "No. The RM1,500 figure is from a superseded provision [1]; for employers with fewer than five employees, the amended minimum wage rate with effect from 1 August 2025 is RM1,700 monthly [2].\n\n## Current rate\n- With effect from 1 August 2025, the minimum wage rates are RM1,700 monthly, RM65.38 daily for a six-day week, RM78.46 daily for a five-day week, RM98.08 daily for a four-day week, and RM8.72 hourly [2].\n- For an employee who is not paid basic wages but is paid only by piece rate, tonnage, task, trip or commission, monthly wages must be at least RM1,700 [2].\n- This rate applies to an employee of an employer with fewer than five employees, subject to an exception in the order for a type of employer [2].\n\n## Failure to pay\n- An employer who fails to pay the basic wages specified in the minimum wages order commits an offence and, on conviction, may be fined up to RM10,000 for each employee [3].",
+    "limits": "The sources do not tell you whether your particular employer falls within the fewer-than-five-employee rule or its exception, nor what your actual pay or contract provides.",
+    "notes": [
+      "Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024, last verified on 30 November 2026. Minimum wage rates are changed by new orders; check that no later order has been gazetted."
+    ],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "domestic",
+    "question": "Does the minimum wage apply to my maid?",
+    "region": "sarawak",
+    "status": "abstained",
+    "context": [],
+    "citations": [],
+    "answer": null,
+    "limits": null,
+    "notes": [],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": null
+  },
+  {
+    "id": "agree_lower",
+    "question": "Can my employer pay me less than the minimum wage if I agree to it?",
+    "region": "sabah",
+    "status": "answered",
+    "context": [
+      [
+        "NWCC2011_s24_4",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s24_2",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s24_3",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s44_1",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s43",
+        "in_force",
+        "retrieved"
+      ],
+      [
+        "NWCC2011_s24_1_def_contract_of_service",
+        "in_force",
+        "definition_for"
+      ]
+    ],
+    "citations": [
+      [
+        1,
+        "NWCC2011_s24_2",
+        "in_force"
+      ],
+      [
+        2,
+        "NWCC2011_s24_4",
+        "in_force"
+      ],
+      [
+        3,
+        "NWCC2011_s24_3",
+        "in_force"
+      ],
+      [
+        4,
+        "NWCC2011_s43",
+        "in_force"
+      ],
+      [
+        5,
+        "NWCC2011_s44_1",
+        "in_force"
+      ]
+    ],
+    "answer": "No. If the basic wage agreed in the contract is lower than the minimum wage rate, the agreed rate is replaced by a rate that is not lower than the minimum wage rate [1].\n\n## If you agree to a lower wage\n- An agreement to pay basic wages below the minimum wage rate does not stand as the agreed lower rate; the rate is substituted with one not lower than the minimum wage rate [1].\n\n## If you agree to a higher wage\n- The law does not prevent an employer and employee from agreeing to basic wage rates that are higher than the minimum wage rates [2].\n- Where the agreed basic wage is higher than the minimum wage rate, it cannot be reduced below the agreed higher rate [3].\n\n## If the employer pays below the minimum\n- An employer who fails to pay the basic wages specified in the minimum wage order commits an offence and may be fined on conviction [4].\n- If the employer is convicted, the court may order the employer to pay the difference between the minimum wage rate and the basic wages paid, including outstanding differences, and other payments calculated on the basis of the minimum wage rates [5].",
+    "limits": "The sources do not show your actual wage terms, your job category or whether a particular minimum wage order applies to your employment, so they cannot assess your own pay situation.",
+    "notes": [],
+    "external_dependencies": [],
+    "non_current_citations": [],
+    "model": "deepseek-flash"
+  }
+]

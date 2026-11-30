@@ -75,6 +75,13 @@ CHECKS = [
           lambda r: not r.abstained, "EA must not appear (checked for every query)"),
     Check("Sarawak has no EA", "how many days of annual leave am I entitled to", "sarawak",
           lambda r: not r.abstained, "EA must not appear (checked for every query)"),
+    # Minimum wages corpus (2026-11-30): nationwide like the IRA, so every region finds it.
+    *[Check(f"minimum wage rate, {region}", "what is the minimum wage", region,
+            lambda r: _has(r, "MWO2024_p3", top=5) or _has(r, "MWO2024_p5", top=5),
+            "a current rate paragraph of the Minimum Wages Order 2024 in the top 5")
+      for region in ("peninsular", "sabah", "sarawak")],
+    Check("pay below the minimum by agreement", "can my employer pay me less than the minimum wage if I agree",
+          "sarawak", lambda r: _has(r, "NWCC2011_s24_2", top=5), "Act 732 s.24(2) in the top 5"),
 ]
 
 

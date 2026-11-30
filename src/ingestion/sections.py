@@ -53,7 +53,8 @@ _RANGE_START = re.compile(
 _RULE_LINE = re.compile(r"^\s*(?:_{5,}|[\[\]])\s*$")
 _HEADING = re.compile(r"^\s*(?:PART|CHAPTER)\s+(?:[IVXLC]+[A-Z]?|\d+)\b")
 _SCHEDULE_HEADING = re.compile(r"^\s*\*?(?:(?:FIRST|SECOND|THIRD|FOURTH|FIFTH) )?SCHEDULE\s*$")
-_END_MATTER = re.compile(r"^\s*LIST\s+OF\s+(?:AMENDMENTS|SECTIONS\s+AMENDED)\s*$")
+# Also the attestation that closes subsidiary legislation ("Made 2 December 2024", P.U. (A) 376).
+_END_MATTER = re.compile(r"^\s*(?:LIST\s+OF\s+(?:AMENDMENTS|SECTIONS\s+AMENDED)|Made\s+\d{1,2}\s+[A-Z][a-z]+\s+\d{4})\s*$")
 _SUBSECTION = re.compile(r"^\s*\((\d+)([A-Z]{0,2})\)\s*")
 _PARAGRAPH = re.compile(r"^\s*(?:\((?:[a-z]{1,3}|[ivxl]+|[A-Z])\)|Provided\b)")
 _DEFINITION = re.compile(r'^\s*[“"]([^”"]{1,80})[”"]')
@@ -75,9 +76,10 @@ _REF_NUMBERS = r"\s+((?:\d+[A-Z]*(?:\(\d+[A-Z]?\))?)(?:\s*(?:,|and|or|to)\s*\d+[
 _INTERNAL_REF = {
     "s.": re.compile(r"\b(?:sub)?sections?" + _REF_NUMBERS),
     "reg.": re.compile(r"\b(?:sub)?regulations?" + _REF_NUMBERS),
+    "para.": re.compile(r"\b(?:sub)*paragraphs?" + _REF_NUMBERS),
 }
 # Chunk id letter for each citation label: EA1955_s59_1, TLB1980_r6_1.
-_ID_MARKER = {"s.": "s", "reg.": "r"}
+_ID_MARKER = {"s.": "s", "reg.": "r", "para.": "p"}
 _OTHER_STATUTE_AFTER = re.compile(r"^[^.;]{0,40}?\bof the [A-Z][\w’' ]*(?:Act|Ordinance|Enactment)\b")
 _EXTERNAL_REF = re.compile(
     r"\b((?:[A-Z][\w’'()]*\s+)+(?:Act|Ordinance|Enactment|Order|Regulations)\s+\d{4}(?:\s*\[(?:Act|Cap\.)\s*[\w.]+\])?)"
@@ -459,9 +461,11 @@ def _end_of_sections(lines: list[BodyLine], last_start: int) -> int:
     for number in range(last_start + 1, len(lines)):
         text = lines[number].text
         if _SCHEDULE_HEADING.match(text) or _END_MATTER.match(text):
-            # "LAWS OF MALAYSIA" heads the amendment list in the EA and IRA.
-            if number > 0 and lines[number - 1].text.strip() == "LAWS OF MALAYSIA":
-                return number - 1
+            # "LAWS OF MALAYSIA" heads the amendment list in the EA and IRA, directly or above
+            # the Act's number and title (Act 732 reprint).
+            for back in range(1, 4):
+                if number - back >= 0 and lines[number - back].text.strip() == "LAWS OF MALAYSIA":
+                    return number - back
             return number
     return len(lines)
 
@@ -619,7 +623,10 @@ def _emit_section(builder: _Builder, loc: _Located, lines: list[BodyLine]) -> No
             )
         return
 
-    for subsection, sub_lines in split_subsections(lines):
+    # Registry `split_subsections: false` (Minimum Wages Order): a paragraph's "(3) This paragraph
+    # shall apply to ..." governs its rates, so the paragraph stays one chunk, like a proviso.
+    parts = split_subsections(lines) if builder.doc.get("split_subsections", True) else [(None, lines)]
+    for subsection, sub_lines in parts:
         sub_lines = [ln for ln in sub_lines if ln.text.strip()]
         if not sub_lines:
             continue

@@ -77,6 +77,28 @@
       "chunks": 43,
       "schedule_start_line": 231
     },
+    "national_wages_consultative_council_act_2011": {
+      "doc_id": "national_wages_consultative_council_act_2011",
+      "expected": 61,
+      "located": 61,
+      "missing": [],
+      "titles_unmatched": [],
+      "titles_inferred": {},
+      "unassigned_notes": 0,
+      "chunks": 150,
+      "schedule_start_line": 977
+    },
+    "minimum_wages_order_2024": {
+      "doc_id": "minimum_wages_order_2024",
+      "expected": 6,
+      "located": 6,
+      "missing": [],
+      "titles_unmatched": [],
+      "titles_inferred": {},
+      "unassigned_notes": 0,
+      "chunks": 6,
+      "schedule_start_line": 104
+    },
     "sarawak_amendment_act_2025": {
       "doc_id": "sarawak_amendment_act_2025",
       "sections": 75,
@@ -88,8 +110,20 @@
         "superseded": 74,
         "deleted_by_a1754": 32
       }
+    },
+    "nwcc_amendment_act_2025": {
+      "doc_id": "nwcc_amendment_act_2025",
+      "sections": 2,
+      "missing": [],
+      "chunks": 2,
+      "links": {
+        "unresolved": [],
+        "fallback_whole_section": [],
+        "superseded": 1,
+        "deleted_by_a1754": 0
+      }
     }
   },
-  "chunks": 1897,
+  "chunks": 2055,
   "problems": []
 }

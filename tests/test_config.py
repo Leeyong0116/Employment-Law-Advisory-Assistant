@@ -108,24 +108,27 @@ def test_only_sarawak_needs_amendment_linking(documents):
     # Sabah Cap. 67 (June 2026) is consolidated, so amends/amended_by linking is
     # a Sarawak-only concern. If a future corpus refresh adds an unconsolidated
     # principal text, this fails and the parser assumption gets revisited.
+    # Act 732 (2026-11-30): its 2015 reprint predates Act A1748, which is linked like A1754.
     unconsolidated = [
         d["id"] for d in documents
         if d["doc_type"] == "principal" and not d.get("consolidated")
     ]
-    assert unconsolidated == ["labour_ordinance_sarawak"], unconsolidated
+    assert unconsolidated == ["labour_ordinance_sarawak", "national_wages_consultative_council_act_2011"], unconsolidated
 
 
 def test_subsidiary_legislation_points_at_its_parent_act(documents):
-    # Regulations made under the EA apply where the EA applies. A different
-    # territory here would cite them to Sabah or Sarawak users.
+    # Regulations made under the EA apply where the EA applies; the Minimum Wages Order
+    # (made under Act 732 s.23) applies nationwide like its Act. A different territory
+    # here would cite them where they do not apply.
     by_id = {d["id"]: d for d in documents}
     subsidiary = [d for d in documents if d["doc_type"] == "subsidiary"]
-    assert {d["id"] for d in subsidiary} == {"ea_overtime_regulations_1980", "ea_termination_benefits_regulations_1980"}
+    assert {d["id"] for d in subsidiary} == {"ea_overtime_regulations_1980", "ea_termination_benefits_regulations_1980",
+                                             "minimum_wages_order_2024"}
     for d in subsidiary:
         parent = by_id[d["parent"]]
         assert parent["doc_type"] == "principal", d["id"]
         assert d["jurisdiction_label"] == parent["jurisdiction_label"], d["id"]
-        assert d["provision_label"] == "reg.", d["id"]
+        assert d["provision_label"] == ("para." if d["id"] == "minimum_wages_order_2024" else "reg."), d["id"]
 
 
 def test_pdf_page_numbering_is_declared_not_assumed(documents):

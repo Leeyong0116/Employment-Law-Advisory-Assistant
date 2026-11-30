@@ -1,0 +1,96 @@
+{
+  "before (2026-11-26, old corpus)": {
+    "generator": [
+      "deepseek-flash / m4-v4"
+    ],
+    "items": 77,
+    "in_scope_answered": "43/60",
+    "out_of_scope_not_answered": "12/14",
+    "cites_an_expected_provision": "42/43",
+    "checks": {
+      "invalid_markers": [],
+      "non_current_citations": [
+        "JTKSM-10",
+        "SBH-027",
+        "SWK-184",
+        "JPPM-013"
+      ],
+      "provision_mentions": [
+        "SWK-069"
+      ],
+      "award_rule_sentences": []
+    },
+    "read_first": {
+      "out_of_scope_answered": [
+        "JPPM-013",
+        "SWK-069"
+      ],
+      "in_scope_declined": [
+        "JTKSM-05",
+        "JTKSM-07",
+        "JTKSM-16",
+        "JTKSM-26",
+        "JTKSM-45",
+        "JTKSM-68",
+        "RDT-006",
+        "RDT-008",
+        "RDT-010",
+        "SBH-043",
+        "SWK-145",
+        "SWK-086",
+        "SWK-088",
+        "SWK-089",
+        "SWK-091",
+        "SWK-092",
+        "SWK-093"
+      ],
+      "no_expected_provision": [
+        "JPPM-008"
+      ],
+      "region_leaks": [],
+      "answered_without_citation": []
+    }
+  },
+  "after  (2026-11-30, new corpus)": {
+    "generator": [
+      "deepseek-flash / m4-v4"
+    ],
+    "items": 77,
+    "in_scope_answered": "49/60",
+    "out_of_scope_not_answered": "13/14",
+    "cites_an_expected_provision": "48/49",
+    "checks": {
+      "invalid_markers": [],
+      "non_current_citations": [
+        "JTKSM-10",
+        "SBH-027",
+        "SWK-184"
+      ],
+      "provision_mentions": [],
+      "award_rule_sentences": []
+    },
+    "read_first": {
+      "out_of_scope_answered": [
+        "SWK-069"
+      ],
+      "in_scope_declined": [
+        "JTKSM-07",
+        "JTKSM-16",
+        "JTKSM-26",
+        "JTKSM-45",
+        "JTKSM-68",
+        "RDT-008",
+        "RDT-010",
+        "SBH-043",
+        "SBH-078",
+        "SWK-145",
+        "SWK-089"
+      ],
+      "no_expected_provision": [
+        "RDT-006"
+      ],
+      "region_leaks": [],
+      "answered_without_citation": []
+    }
+  }
+}

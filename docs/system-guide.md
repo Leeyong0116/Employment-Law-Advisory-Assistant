@@ -1,6 +1,6 @@
 # GetRight system guide: every stage, every number, how to run and change it
 
-Written 2026-11-27 for the author: to understand the whole system, defend each decision in the viva, and change it safely later. It describes the code on branch `cleanup-r1-r5` (index `f31a260399bd`, prompt `m4-v4`, generator DeepSeek `deepseek-flash`).
+Written 2026-11-27 for the author: to understand the whole system, defend each decision in the viva, and change it safely later. It describes the code on branch `cleanup-r1-r5` (index `043b2e106d76` since the minimum wages corpus of 2026-11-30, prompt `m4-v4`, generator DeepSeek `deepseek-flash`).
 
 Where a number comes from a measurement, the devlog or plan that holds the evidence is named. If a number in this guide and in a devlog disagree, the devlog of the later date wins; update this guide.
 
@@ -23,7 +23,7 @@ Contents
 ```
 OFFLINE (run once, or when a source or the parser changes)
 
-  official PDFs ──► src/ingestion/pipeline.py ──► data/processed/chunks.jsonl        (1,897 statute chunks)
+  official PDFs ──► src/ingestion/pipeline.py ──► data/processed/chunks.jsonl        (2,055 statute chunks)
   award PDFs    ──► src/ingestion/awards.py   ──► data/processed/award_chunks.jsonl  (1,143 award paragraphs)
                          │
                          ▼
@@ -123,7 +123,14 @@ Hardware rule: bge-m3 and the reranker share the 8 GB GPU (about 2.5 GB). The ge
 - A manual audit of 60 random chunks against the PDFs: 60/60 on content, boundaries and pages (devlog 2026-10-08, Section 14).
 - Validation clean: all 721 listed sections and every schedule have chunks.
 
-**Current corpus.** 1,897 statute chunks: EA 370, IRA 273, Sabah 627, Sarawak 435, A1754 147, plus the two EA regulations (2 + 43).
+**Current corpus.** 2,055 statute chunks: EA 370, IRA 273, Sabah 627, Sarawak 435, A1754 147, the two EA regulations (2 + 43), and since 2026-11-30 Act 732 (150), Act A1748 (2) and the Minimum Wages Order 2024 (6).
+
+**Minimum wages documents (2026-11-30).** Three per-document registry options, off for every other document:
+- `wage_tables`: rate tables read with `find_tables()`, cut to their 5 rows, written as one line with the printed values, placed by page position. The plain text layer puts tables at the end of the page, which would attach para 3(1)'s table to para 4.
+- `split_subsections: false`: one chunk per Order paragraph, because "(3) This paragraph shall apply to ..." governs the rates, like a proviso.
+- `status_overrides`: para 4 (RM1,500, effect 1 Feb to 31 Jul 2025) is `superseded` by para 5, with the Order's para 1(3) as its in-force note. The existing superseded mechanism then labels it, brings para 5 and flags it if cited alone.
+
+Running headers are learnt only from pages from `body_start_page` on, so the Order's Malay pages cannot teach a false header. Devlog `2026-11-30_minimum-wages-corpus.md`.
 
 **How to change it.**
 - Parser rules: add a test in `tests/unit/test_sections.py` (or the module's test file) with the real line from the PDF first.
@@ -265,8 +272,8 @@ The RRF score itself is nearly the same at the top for every question, so it car
 
 | Mode | Gate score | Threshold (config) |
 |---|---|---|
-| `dense` | top cosine similarity | 0.5555 |
-| `hybrid` | best cosine among the top 5 (RRF scores carry no relevance signal) | 0.5555 |
+| `dense` | top cosine similarity | 0.5598 |
+| `hybrid` | best cosine among the top 5 (RRF scores carry no relevance signal) | 0.5598 |
 | `hybrid_rerank` (the running system) | top reranker score | **0.0325** |
 
 The question is declined if the score is **below** the threshold; a score equal to it is answered.
@@ -442,7 +449,7 @@ React + TypeScript + Tailwind + shadcn/ui on Vite. Types are generated from the 
 | `retrieval.reverse_amendment_cap` | 3 | design | One amending chunk can touch many subsections |
 | `retrieval.exclude_placeholders_from_dense` | true | measured | Nonsense queries landed on near-empty placeholders (M2/M3) |
 | `retrieval.abstention_threshold.hybrid_rerank` | 0.0325 | **calibrated** | Gold v1, 10% budget (Section 6.5) |
-| `retrieval.abstention_threshold.dense` / `hybrid` | 0.5555 | **calibrated** | Same rule, same gold set |
+| `retrieval.abstention_threshold.dense` / `hybrid` | 0.5598 | **calibrated** | Same rule; gold v2 (was 0.5555 on gold v1) |
 | `retrieval.language_gate.min_words` | 3 | design | Detection on 1 or 2 words is unreliable |
 | `retrieval.language_gate.min_english_share` | 0.3 | measured | 27 questions: English / mixed >= 0.4, Malay <= 0.17 |
 | word confidence (code) | 0.5 | design | lingua's English confidence per word |
@@ -520,7 +527,7 @@ Then the modes are compared on how many out-of-scope questions each declines at 
 
 Only in-scope scores are candidates: between two of them the in-scope rate does not change, so the highest allowed threshold is always one of them.
 
-The same rule on dense / hybrid cosines gave 0.5555.
+The same rule on dense / hybrid cosines gave 0.5555. **Recalibrated on gold v2 (2026-11-30):** hybrid + rerank 0.0325 again (60 in-scope items, 6 may be declined; the 7th lowest is still 0.0325); dense / hybrid 0.5598.
 
 ### 6.6 Why 5-fold cross-validation, and the numbers to report
 
@@ -531,13 +538,24 @@ Choosing a threshold and measuring on the same 74 items is optimistic: the thres
 
 Each item is tested once by a threshold chosen without it. Five folds leave 4 out-of-scope items per fold; more folds would leave too few. The running system uses the in-sample threshold; the **report uses the 5-fold rates**.
 
-**Current results** (gold v1, index `f31a260399bd`, 2026-11-27):
+**Results before the minimum wages corpus** (gold v1, index `f31a260399bd`, 2026-11-27):
 
 | Mode | hit@1 | hit@5 | MRR | recall top 5 | recall final | AUC | 5-fold out declined | 5-fold in wrongly declined |
 |---|---|---|---|---|---|---|---|---|
 | dense | 0.611 | 0.815 | 0.682 | 0.719 | 0.747 | 0.893 | 55% | 13% |
 | hybrid | 0.537 | 0.870 | 0.670 | 0.751 | 0.769 | 0.905 | 60% | 13% |
 | **hybrid + rerank** | **0.704** | **0.926** | **0.793** | **0.808** | **0.836** | **0.918** | **60%** | **11%** |
+
+**Current results** (index `043b2e106d76`, 2026-11-30, hybrid + rerank):
+
+| Gold set | hit@5 | MRR | recall final | AUC | 5-fold out declined | 5-fold in wrongly declined |
+|---|---|---|---|---|---|---|
+| **v2** (6 minimum-wage items in scope) | 0.900 | 0.766 | 0.794 | 0.949 | **71%** | **10%** |
+| v1 labels (those 6 still out of scope) | 0.907 | 0.789 | 0.817 | 0.802 | 55% | 11% |
+
+- Report the v2 figures.
+- On v1 labels, correct minimum-wage retrievals count against the system.
+- The one real regression is SBH-078: Act 732 s.43 outranks Sabah s.130J.
 
 - hybrid + rerank fold thresholds: 0.0325, 0.0286, 0.0325, 0.0325, 0.0419 (stable).
 - Misses at 5 (hybrid + rerank): JTKSM-07, JTKSM-45, RDT-006, SBH-043.

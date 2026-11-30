@@ -207,6 +207,80 @@ corpus:
         2011, and the text does not say whether it is incorporated. Not yet
         checked against the 2011 instrument.
 
+    # Minimum wages corpus expansion (author's decision 2026-11-28, built 2026-11-30;
+    # plan docs/plans/2026-11-28-act-732-and-a1748.md). Nationwide, like the IRA.
+    - id: national_wages_consultative_council_act_2011
+      chunk_prefix: NWCC2011        # e.g. NWCC2011_s24_2
+      jurisdiction_label: Malaysia
+      # Reprint text is word for word the 2011 Act; its LIST OF AMENDMENTS is "NIL"
+      # (compared 2026-11-30). Act A1748 (2025) is indexed separately below.
+      source_version: as at 1 August 2015 (reprint; no amendments listed)
+      source_url: https://jtksm.mohr.gov.my/sites/default/files/2023-03/3.%20National%20Wages%20Consultative%20Council%20Act%202011.pdf
+      short_name: National Wages Consultative Council Act 2011
+      act_number: Act 732
+      file: Act 732 National Wages Consultative Council Act 2011 (reprint 2015).pdf
+      jurisdiction: malaysia
+      doc_type: principal
+      status: in_force
+      as_at: 2015-08-01
+      pages: 41
+      toc_pages: [2, 5]           # 0-based PDF page index, inclusive
+
+    - id: minimum_wages_order_2024
+      chunk_prefix: MWO2024         # e.g. MWO2024_p3 (one chunk per paragraph)
+      jurisdiction_label: Malaysia
+      # Made under s.23 of Act 732 (the Order's preamble).
+      source_version: as gazetted 4 December 2024 (P.U. (A) 376), made under section 23 of the National Wages Consultative Council Act 2011
+      source_url: https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/2541500/PUA%20376.pdf
+      short_name: Minimum Wages Order 2024
+      act_number: P.U. (A) 376/2024
+      file: PUA 376 Minimum Wages Order 2024.pdf   # AGC copy: cover, Malay text (PDF 2-5), English (PDF 6-9)
+      jurisdiction: malaysia
+      doc_type: subsidiary
+      parent: national_wages_consultative_council_act_2011
+      status: in_force
+      as_at: 2024-12-04
+      pages: 9
+      provision_label: para.
+      body_start_page: 5            # 0-based: the English text, printed pages 6 to 9
+      split_subsections: false      # "(3) This paragraph shall apply to ..." governs the rates
+      wage_tables: true             # rate tables placed by position (see extract.py)
+      declared_sections:
+        - {section: "1", title: "Citation and commencement"}
+        - {section: "2", title: "Non-application"}
+        - {section: "3", title: "Minimum wages rates and rate of wages paid to employee based only on piece rate, tonnage, etc. with effect from 1 February 2025"}
+        - {section: "4", title: "Minimum wages rates and rate of wages paid to employee based only on piece rate, tonnage, etc. for the period from 1 February 2025 to 31 July 2025"}
+        - {section: "5", title: "Minimum wages rates and rate of wages paid to employee based only on piece rate, tonnage, etc. with effect from 1 August 2025"}
+        - {section: "6", title: "Revocation"}
+      # Para 4 (RM1,500) had effect only to 31 July 2025; para 5 applies to the same employers since.
+      status_overrides:
+        - section: "4"
+          status: superseded
+          amended_by: [MWO2024_p5]
+          note: Paragraph 4 has effect for the period from 1 February 2025 to 31 July 2025.
+      currency_caveat: >
+        Minimum Wages Order 2024 [P.U. (A) 376] as gazetted on 4 December 2024,
+        last verified on 30 November 2026. Minimum wage rates are changed by new
+        orders; check that no later order has been gazetted.
+
+    - id: nwcc_amendment_act_2025
+      chunk_prefix: A1748
+      jurisdiction_label: Malaysia
+      source_version: as passed, Act A1748 of 2025
+      source_url: https://lom.agc.gov.my/
+      short_name: National Wages Consultative Council (Amendment) Act 2025
+      act_number: Act A1748
+      file: A1748-BI- NATIONAL WAGES CONSULTATIVE COUNCIL (AMENDMENT) ACT 2025.pdf
+      jurisdiction: malaysia
+      doc_type: amending
+      amends: national_wages_consultative_council_act_2011
+      status: in_force
+      royal_assent: 2025-02-05
+      # Appointed by the Minister (Human Resources Ministry statement, 1 Aug 2025);
+      # the P.U. (B) notification itself was not located (checked 2026-11-30).
+      commencement: 2025-08-01
+      pages: 3
+
 # Amendments that apply across a whole statute rather than to one section.
 # Attached to the prompt whenever a chunk from that jurisdiction is retrieved;
 # the principal text itself is never rewritten.
@@ -313,9 +387,12 @@ retrieval:
   # in-scope items (src/evaluation/retrieval_eval.py, 2026-10-10). These are
   # in-sample values for running the system; report the 5-fold
   # cross-validated rates from data/eval/runs/, not rates at these values.
+  # Recalibrated 2026-11-30 on gold v2 (data/eval/gold_set_v2.jsonl, same rule and budget):
+  # hybrid_rerank unchanged at 0.0325 (5-fold 71% out of scope declined / 10% in scope
+  # wrongly declined); dense and hybrid 0.5555 -> 0.5598.
   abstention_threshold:
-    dense: 0.5555
-    hybrid: 0.5555
+    dense: 0.5598
+    hybrid: 0.5598
     hybrid_rerank: 0.0325
   # Share of English words needed to pass; measured on 27 questions, see
   # src/retrieval/language.py.

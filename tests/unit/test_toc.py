@@ -303,6 +303,7 @@ class TestAgainstTheRealCorpus:
             "labour_ordinance_sabah",
             "labour_ordinance_sarawak",
             "ea_termination_benefits_regulations_1980",
+            "national_wages_consultative_council_act_2011",
         }
 
     def test_termination_regulations(self):

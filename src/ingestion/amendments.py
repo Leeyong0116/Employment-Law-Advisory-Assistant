@@ -305,6 +305,8 @@ def parse_amending_act(doc: dict, config: dict) -> tuple[list[dict], dict]:
     chunks: list[dict] = []
     for n, (number, start, title) in enumerate(located):
         stop = located[n + 1][1] - 1 if n + 1 < len(located) else len(lines)
+        # A1748 repeats its title block ("LAWS OF MALAYSIA / Act A1748 / ...") after its last section.
+        stop = next((k for k in range(start, stop) if lines[k].text.strip() == "LAWS OF MALAYSIA"), stop)
         section_lines = lines[start:stop]
         first = BodyLine(section_lines[0].page_index, section_lines[0].printed_page,
                          _SECTION_START.sub("", section_lines[0].text, count=1))
@@ -387,6 +389,10 @@ def link(principal: list[dict], amending: list[dict]) -> dict:
     for source in amending:
         action, targets = source["amendment_action"], source["target_sections"]
         section_narrow, subsection, term = source.pop("_narrow")
+        if not (subsection or term) and action == "amend":
+            # The term can wrap past the two head lines ("... is amended in section 2 by
+            # substituting for the definition of" / "“contract of service”", Act A1748 s.2).
+            term = narrow_target(" ".join(source["content"].split())[:300])[2]
         if source.pop("_inserts_definition"):
             continue
         deletes = action == "delete" or (source.pop("_deletes_whole") and (term or subsection))

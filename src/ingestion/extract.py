@@ -364,20 +364,63 @@ def _repair(line: str, repairs: dict[str, str]) -> str:
 
 def extract_document(doc: dict, raw_dir: str | Path) -> list[Page]:
     """Extract one registry document, numbered as its registry entry says."""
-    pages = extract_pages(Path(raw_dir) / doc["file"])
+    pages = extract_pages(Path(raw_dir) / doc["file"], wage_tables=doc.get("wage_tables", False),
+                          furniture_from=doc.get("body_start_page", 0))
     return number_by_pdf_page(pages) if doc.get("page_numbers") == "pdf_index" else pages
 
 
+def wage_table_text(rows: list[list[str | None]]) -> str:
+    """One line for a Minimum Wages Order rate table, values exactly as printed.
+
+    Rows as find_tables() reads them: title, Monthly / Daily / Hourly, the monthly
+    rate and hourly rate, the days per week, the daily rates. Anything after the
+    fifth row is not the table (on P.U. (A) 376 p.8 the finder runs on into para 5(2)).
+    """
+    if len(rows) < 5 or rows[0][0] != "Minimum Wages Rate" or rows[1][:2] != ["Monthly", "Daily"]:
+        raise ValueError(f"not a minimum wages rate table: {rows[:2]}")
+    monthly, hourly = rows[2][0], rows[2][-1]
+    daily = "; ".join(f"{days} days {rate}" for days, rate in zip(rows[3][1:4], rows[4][1:4]))
+    return (f"Minimum Wages Rate: Monthly {monthly}. Daily, by number of working days in a week: "
+            f"{daily}. Hourly {hourly}.")
+
+
+def _lines_with_wage_tables(page: pymupdf.Page) -> list[str]:
+    """Page lines in top-to-bottom order, each wage table replaced by one line where it sits.
+
+    The plain text layer puts a table after all of the page's paragraphs, which would
+    attach the para 3(1) table to para 4 (registry `wage_tables`, Minimum Wages Order only).
+    """
+    tables = []
+    for table in page.find_tables().tables:
+        rows = table.extract()
+        if not rows or rows[0][0] != "Minimum Wages Rate":
+            continue
+        bottom = table.rows[4].bbox[3]  # the five table rows; later "rows" are text the finder took in
+        tables.append((table.bbox[1], bottom, wage_table_text(rows)))
+    items = [(y, [text]) for y, _, text in tables]
+    for x0, y0, x1, y1, text, *_ in page.get_text("blocks", sort=True):
+        middle = (y0 + y1) / 2
+        if not any(top <= middle <= bottom for top, bottom, _ in tables):
+            items.append((y0, text.splitlines()))
+    return [line for _, lines in sorted(items, key=lambda item: item[0]) for line in lines]
+
+
 def extract_pages(
-    path: str | Path, *, watermark_patterns: tuple[str, ...] = ()
+    path: str | Path, *, watermark_patterns: tuple[str, ...] = (), wage_tables: bool = False,
+    furniture_from: int = 0,
 ) -> list[Page]:
-    """Extract every page of a source PDF as cleaned, page-numbered text."""
+    """Extract every page of a source PDF as cleaned, page-numbered text.
+
+    Running headers are learnt from pages `furniture_from` onward: pages before the body
+    (the Malay text of P.U. (A) 376) must not teach a pattern ("(3)" at the top of a page).
+    """
     path = Path(path)
     raw_pages: list[list[str]] = []
     repairs: list[dict[str, str]] = []
     with pymupdf.open(path) as document:
         for page in document:
-            lines = [normalise_glyphs(ln).rstrip() for ln in page.get_text().splitlines()]
+            text_lines = _lines_with_wage_tables(page) if wage_tables else page.get_text().splitlines()
+            lines = [normalise_glyphs(ln).rstrip() for ln in text_lines]
             lines = [
                 ln
                 for ln in lines
@@ -387,8 +430,8 @@ def extract_pages(
             raw_pages.append(lines)
             repairs.append(_repaired_lines(page))
 
-    signatures = find_furniture_signatures(raw_pages)
-    deep_signatures = find_furniture_signatures(raw_pages, _DEEP_EDGE_LINES)
+    signatures = find_furniture_signatures(raw_pages[furniture_from:])
+    deep_signatures = find_furniture_signatures(raw_pages[furniture_from:], _DEEP_EDGE_LINES)
 
     pages: list[Page] = []
     for index, lines in enumerate(raw_pages):
