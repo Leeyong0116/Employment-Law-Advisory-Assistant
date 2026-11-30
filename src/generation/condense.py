@@ -13,7 +13,9 @@ One model call decides:
                           nothing is searched, the user is asked for the full question
 
 Rules on the model's reply, never trusted blindly:
-- a reply in any other form keeps the original question;
+- KEEP uses the user's exact text (decided here, not by comparing the model's echo);
+- a reply in any other form is UNCLEAR: a follow-up whose meaning was not established is never
+  searched (final review 2026-11-30; it was KEEP before, which could search "Is it paid?" bare);
 - a REWRITE that adds a number, or an Act or section, that appears nowhere in what
   the user wrote or in the history sent becomes UNCLEAR (the 2026-10-21 rewrite
   experiment invented both: "Minimum Wages Act 1961").
@@ -116,9 +118,11 @@ def parse_resolution(text: str, question: str, turns: Sequence[Turn]) -> Resolut
     first = next((line.strip() for line in text.splitlines() if line.strip()), "")
     if re.fullmatch(r"UNCLEAR\W*", first, re.IGNORECASE):
         return Resolution("unclear", question)
+    if re.fullmatch(r"KEEP\W*", first, re.IGNORECASE):
+        return Resolution("keep", question)
     match = re.match(r"REWRITE\s*:\s*(.*)", first, re.IGNORECASE)
     if match is None:
-        return Resolution("keep", question)  # KEEP, or a reply in any other form
+        return Resolution("unclear", question)  # an unreadable reply: never guess what a follow-up means
     try:
         rewrite = clean_rewrite(match.group(1))
     except ValueError:

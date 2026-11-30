@@ -79,10 +79,18 @@ describe('historyFor: what a follow-up sends', () => {
   const rewritten: GeneratedAnswer = { ...answered, interpreted_as: 'How many days of annual leave after 6 years?' }
   const long: GeneratedAnswer = { ...answered, answer: 'x'.repeat(1500) }
 
-  test('the last two answered turns before the new one, oldest first, never the new one', () => {
-    const c = conversation(1, [turn(1, answered), turn(2), turn(3, answered), turn(4, rewritten), turn(5)])
+  test('the last two turns before the new one, oldest first, never the new one', () => {
+    const c = conversation(1, [turn(1, answered), turn(2, answered), turn(3, answered), turn(4, rewritten), turn(5)])
     const sent = historyFor(c, 't-5')
     expect(sent.map((h) => h.question)).toEqual(['question 3', 'How many days of annual leave after 6 years?'])
+  })
+
+  test('a turn that got no answer still gives its question, so the follow-up keeps its context', () => {
+    const sent = historyFor(conversation(1, [turn(1, answered), turn(2), turn(3)]), 't-3')
+    expect(sent).toEqual([
+      { question: 'question 1', answer: answered.answer!.slice(0, 1000), citations: answered.citations.map((c) => `[${c.number}] ${c.citation}`) },
+      { question: 'question 2', answer: null, citations: [] },
+    ])
   })
 
   test('answers are cut to 1,000 characters and only citation labels go along', () => {

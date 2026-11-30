@@ -50,10 +50,10 @@ def test_a_rewrite_that_is_too_long_or_empty_is_unclear():
     assert parse_resolution("REWRITE:", "What if?", [LEAVE]).decision == "unclear"
 
 
-def test_an_unreadable_reply_keeps_the_original_question():
-    for reply in ("", "Sure! Here is the question.", "I think the user means leave."):
-        assert parse_resolution(reply, "How long is maternity leave?", [LEAVE]) == Resolution(
-            "keep", "How long is maternity leave?")
+def test_an_unreadable_reply_is_unclear_never_a_guess():
+    # Final review 2026-11-30: a follow-up whose meaning was not established is not searched.
+    for reply in ("", "Sure! Here is the question.", "I think the user means leave.", "KEEP it as it is"):
+        assert parse_resolution(reply, "Is it paid?", [LEAVE]) == Resolution("unclear", "Is it paid?")
 
 
 def test_history_shows_questions_answers_and_source_labels_marked_as_not_sources():

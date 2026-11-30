@@ -86,20 +86,19 @@ export function saveConversations(conversations: Conversation[]): void {
   }
 }
 
-/** The earlier turns sent with a follow-up: the last 2 answered or declined turns before `turnId`,
- * oldest first. The question sent is the one that was searched (its interpretation, if it had one).
+/** The earlier turns sent with a follow-up: the last 2 turns before `turnId`, oldest first, including a
+ * turn that got no answer (an error), as its question alone: a follow-up after it still carries its
+ * context instead of being searched as a first question. The question sent is the one that was
+ * searched (its interpretation, if it had one).
  * Answers are cut and only the citation labels go along: the server uses them to understand what a
  * follow-up refers to, never as a legal source. */
 export function historyFor(conversation: Conversation, turnId: string): HistoryTurn[] {
   const before = conversation.turns.slice(0, conversation.turns.findIndex((t) => t.id === turnId))
-  return before
-    .filter((t) => t.answer)
-    .slice(-HISTORY_TURNS_SENT)
-    .map((t) => ({
-      question: t.answer!.interpreted_as ?? t.query,
-      answer: t.answer!.answer ? t.answer!.answer.slice(0, ANSWER_CHARS_SENT) : null,
-      citations: t.answer!.citations.slice(0, CITATIONS_SENT).map((c) => `[${c.number}] ${c.citation}`),
-    }))
+  return before.slice(-HISTORY_TURNS_SENT).map((t) => ({
+    question: t.answer?.interpreted_as ?? t.query,
+    answer: t.answer?.answer ? t.answer.answer.slice(0, ANSWER_CHARS_SENT) : null,
+    citations: (t.answer?.citations ?? []).slice(0, CITATIONS_SENT).map((c) => `[${c.number}] ${c.citation}`),
+  }))
 }
 
 export function loadRegion(): Region | null {

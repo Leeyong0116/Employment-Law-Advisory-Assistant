@@ -123,7 +123,7 @@ Type-checking clean, lint has no new warnings, the build is fine. `new Date()` i
 
 | Outcome | Conversations |
 |---|---|
-| Resolved and answered as intended (6) | "What if I have worked there for 6 years?": 16 days, EA s.60E(1). "And on a public holiday?": overtime rate s.60D(3). "What if I am hospitalised?" (Sabah): s.104E(1). "What does that mean for me?" (pregnant employee): EA s.41A. "Is it paid?" (Sarawak maternity): A1754 s.24, Cap. 76 s.86. |
+| Resolved and answered as intended (5) | "What if I have worked there for 6 years?": 16 days, EA s.60E(1). "And on a public holiday?": overtime rate s.60D(3). "What if I am hospitalised?" (Sabah): s.104E(1). "What does that mean for me?" (pregnant employee): EA s.41A. "Is it paid?" (Sarawak maternity): A1754 s.24, Cap. 76 s.86. |
 | Behaved as designed (3) | A new topic ("Can my employer deduct money for uniforms?") stayed KEEP, identical to single-turn (declined by the gate, as alone). The Malay follow-up was stopped by the language gate with no resolver call. "Explain the third one" was UNCLEAR: not guessed. |
 | Correctly interpreted, then declined by the gate (3) | "Does it apply to my maid?" became "Does the minimum wage apply to my maid?". "What if the company has 10 workers instead?" became "... if the company has 10 workers instead of 3?" (the latest fact won). "Can you explain the second one?" became "... the second point in your previous answer about when wages must be paid?". All three are the known reranker-gate limit on informal or long wording, not the resolver. In the first run the third one resolved to EA s.21(2) and was answered; the tighter rules resolve it more cautiously. |
 | Out of scope (1) | "And my EPF?" became "What about EPF contributions in relation to the minimum wage?", declined. |
@@ -147,3 +147,45 @@ Between `resolve` (the probe) and the actual `ask`, DeepSeek can decide differen
   - rewriting standalone questions;
   - several regions in one conversation;
   - multi-turn evaluation metrics (RAGAS stays single-turn on the frozen pipeline).
+
+
+## 6. Final review before merging (author's request)
+
+**Accounting of the 12 live conversations** (final run, `2026-11-30_follow_up_conversations.json`). Section 4 first said "6 answered", which made the four groups add up to 13: an error, corrected above.
+
+| Group | n | Conversations |
+|---|---|---|
+| Resolved and answered as intended | 5 | 6 years (EA s.60E(1)); public holiday overtime (s.60D(3)); hospitalised, Sabah (s.104E(1)); "What does that mean for me?" (EA s.41A); "Is it paid?", Sarawak maternity |
+| Behaved as designed, no answer expected | 3 | the uniforms question KEEP (identical to single-turn, gate-declined as alone); the Malay follow-up (language gate); "Explain the third one" (UNCLEAR) |
+| Correctly interpreted, declined by the gate | 3 | "my maid"; "10 workers instead of 3"; "explain the second one" |
+| Out of scope, correctly declined | 1 | "And my EPF?" became "What about EPF contributions in relation to the minimum wage?", declined `low_score` (EPF is outside the corpus) |
+| Total | 12 | |
+
+**The 2 independence cases that were not KEEP** (final run, 75/77 KEEP):
+- **JTKSM-05** after JTKSM-13: "Does this amendment apply throughout Malaysia?" became **UNCLEAR**. Nothing was searched; the user would be asked for the full question. Single-turn it would be searched.
+- **JTKSM-07** after SWK-091: "Does this mean that high-salaried employees are also eligible for overtime pay?" became **REWRITE** "Does the Minimum Wages Order 2024 mean that high-salaried employees are also eligible for overtime pay?". The Order named in the unrelated earlier turn was attached: contamination through a borderline "this". Recorded as a limitation; no further prompt tuning.
+
+**No guessed meaning on failure** (checked in code; two gaps fixed):
+
+| Failure | Behaviour |
+|---|---|
+| Resolver reply in an unexpected format | **Fixed:** was KEEP (would search "Is it paid?" bare), now UNCLEAR. A follow-up whose meaning was not established is never searched. Unit test `test_an_unreadable_reply_is_unclear_never_a_guess`. |
+| REWRITE adds a number, Act or section, or is too long or empty | UNCLEAR (unchanged) |
+| Generator error, expired session or missing setting during resolution | The exception reaches the API error handler: 502 / 503 JSON (or the stream's error event). Retrieval is never called. |
+| Request validation failure (history over the bounds) | 422; nothing runs. The browser sends within the bounds (2 turns, 1,000 characters, 10 labels). |
+| Non-English follow-up | Language abstention before the resolver; nothing searched. |
+| An earlier turn without an answer (network or API error) | **Fixed (frontend):** `historyFor` dropped such turns, so a follow-up after a failed turn went out without history and was searched as a first question. Now the turn is sent as its question alone. Test in `history.test.ts`. |
+
+Remaining paths where a dependent question is sent without history, documented as limitations:
+- the 11th question of a conversation starts a new one (`MAX_TURNS` 10);
+- a question after changing the region starts a new conversation by design (the region is fixed per conversation);
+- a context-dependent **first** question ("Is it paid?" with no conversation) is the pre-existing single-turn behaviour.
+
+**Backend persistence and logging** (checked):
+- Log lines carry region, status, timings, `decision=` and the number of turns only. No question, answer, history entry or rewrite: `test_logs_never_contain_history_or_the_rewrite`, `test_logs_never_contain_text`.
+- Errors log type names only.
+- uvicorn's access log records method, path and status, not bodies.
+- The API writes no file and keeps no state between requests; the history lives in the browser's localStorage.
+- The history goes to the DeepSeek API inside the resolver prompt (the same external service that already receives the question and context; stated in CLAUDE.md, Privacy).
+
+Tests after the fixes: backend 682, frontend 72.
