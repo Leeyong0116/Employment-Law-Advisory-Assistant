@@ -1,53 +1,70 @@
+import type { GeneratedAnswer } from '@/api/types'
 import { answered } from '@/test/fixtures'
-import { HISTORY_KEY, MAX_ENTRIES, loadHistory, loadRegion, saveHistory, saveRegion, type HistoryEntry } from './history'
+import {
+  HISTORY_KEY, MAX_CONVERSATIONS, OLD_HISTORY_KEY, historyFor, loadConversations, loadRegion, saveConversations,
+  saveRegion, type Conversation, type Turn,
+} from './history'
 
-function entry(n: number): HistoryEntry {
-  return { id: `id-${n}`, query: `question ${n}`, region: 'sabah', createdAt: '2026-11-11T10:00:00.000Z' }
+function turn(n: number, answer?: GeneratedAnswer): Turn {
+  return { id: `t-${n}`, query: `question ${n}`, createdAt: '2026-11-30T10:00:00.000Z', ...(answer ? { answer } : {}) }
+}
+
+function conversation(n: number, turns: Turn[] = [turn(n)]): Conversation {
+  return { id: `c-${n}`, region: 'sabah', createdAt: '2026-11-30T10:00:00.000Z', turns }
 }
 
 afterEach(() => vi.restoreAllMocks())
 
-test('saves and loads entries, answer kept exactly as received', () => {
-  saveHistory([{ ...entry(1), answer: answered }])
-  expect(loadHistory()).toEqual([{ ...entry(1), answer: answered }])
+test('saves and loads conversations, answers kept exactly as received', () => {
+  saveConversations([conversation(1, [turn(1, answered), turn(2)])])
+  expect(loadConversations()).toEqual([conversation(1, [turn(1, answered), turn(2)])])
 })
 
-test('keeps at most 50 entries, dropping the oldest (the end of the list)', () => {
-  saveHistory(Array.from({ length: 60 }, (_, n) => entry(n)))
-  const loaded = loadHistory()
-  expect(loaded).toHaveLength(MAX_ENTRIES)
-  expect(loaded[0].id).toBe('id-0')
-  expect(loaded.at(-1)?.id).toBe('id-49')
+test('keeps at most 50 conversations, dropping the oldest (the end of the list)', () => {
+  saveConversations(Array.from({ length: 60 }, (_, n) => conversation(n)))
+  const loaded = loadConversations()
+  expect(loaded).toHaveLength(MAX_CONVERSATIONS)
+  expect(loaded[0].id).toBe('c-0')
+  expect(loaded.at(-1)?.id).toBe('c-49')
 })
 
-test('drops malformed or older-format entries instead of crashing', () => {
-  localStorage.setItem(HISTORY_KEY, JSON.stringify([entry(1), { id: 2, text: 'old format' }, null, { ...entry(3), region: 'mars' }]))
-  expect(loadHistory().map((e) => e.id)).toEqual(['id-1'])
+test('one-question entries saved before follow-ups become one-turn conversations', () => {
+  const old = { id: 'id-1', query: 'Annual leave?', region: 'sarawak', createdAt: '2026-11-11T10:00:00.000Z', answer: answered }
+  localStorage.setItem(OLD_HISTORY_KEY, JSON.stringify([old, { id: 2, text: 'older format' }]))
+  expect(loadConversations()).toEqual([{ id: 'id-1', region: 'sarawak', createdAt: old.createdAt,
+    turns: [{ id: 'id-1', query: 'Annual leave?', createdAt: old.createdAt, answer: answered }] }])
+})
+
+test('the new format wins once it exists, and malformed conversations are dropped', () => {
+  localStorage.setItem(OLD_HISTORY_KEY, JSON.stringify([{ id: 'old', query: 'q', region: 'sabah', createdAt: 'x' }]))
+  localStorage.setItem(HISTORY_KEY, JSON.stringify([conversation(1), { ...conversation(2), region: 'mars' },
+    { ...conversation(3), turns: [] }, null]))
+  expect(loadConversations().map((c) => c.id)).toEqual(['c-1'])
 
   localStorage.setItem(HISTORY_KEY, '{not json')
-  expect(loadHistory()).toEqual([])
+  expect(loadConversations()).toEqual([])
 })
 
 test('works when storage throws (private window or blocked site data)', () => {
   vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => { throw new Error('blocked') })
   vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => { throw new Error('blocked') })
-  expect(() => saveHistory([entry(1)])).not.toThrow()
-  expect(loadHistory()).toEqual([])
+  expect(() => saveConversations([conversation(1)])).not.toThrow()
+  expect(loadConversations()).toEqual([])
   expect(() => saveRegion('sarawak')).not.toThrow()
   expect(loadRegion()).toBeNull()
 })
 
-test('when storage is full, keeps the newest entries that fit', () => {
+test('when storage is full, keeps the newest conversations that fit', () => {
   const realSetItem = Storage.prototype.setItem
   vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (this: Storage, key: string, value: string) {
-    if (value.length > 400) throw new DOMException('full', 'QuotaExceededError')
+    if (value.length > 600) throw new DOMException('full', 'QuotaExceededError')
     realSetItem.call(this, key, value)
   })
-  saveHistory(Array.from({ length: 10 }, (_, n) => entry(n)))
-  const loaded = loadHistory()
+  saveConversations(Array.from({ length: 10 }, (_, n) => conversation(n)))
+  const loaded = loadConversations()
   expect(loaded.length).toBeGreaterThan(0)
   expect(loaded.length).toBeLessThan(10)
-  expect(loaded[0].id).toBe('id-0')
+  expect(loaded[0].id).toBe('c-0')
 })
 
 test('remembers the region, and ignores an unknown value', () => {
@@ -56,4 +73,26 @@ test('remembers the region, and ignores an unknown value', () => {
   expect(loadRegion()).toBe('sarawak')
   localStorage.setItem('getright.region.v1', 'mars')
   expect(loadRegion()).toBeNull()
+})
+
+describe('historyFor: what a follow-up sends', () => {
+  const rewritten: GeneratedAnswer = { ...answered, interpreted_as: 'How many days of annual leave after 6 years?' }
+  const long: GeneratedAnswer = { ...answered, answer: 'x'.repeat(1500) }
+
+  test('the last two answered turns before the new one, oldest first, never the new one', () => {
+    const c = conversation(1, [turn(1, answered), turn(2), turn(3, answered), turn(4, rewritten), turn(5)])
+    const sent = historyFor(c, 't-5')
+    expect(sent.map((h) => h.question)).toEqual(['question 3', 'How many days of annual leave after 6 years?'])
+  })
+
+  test('answers are cut to 1,000 characters and only citation labels go along', () => {
+    const [sent] = historyFor(conversation(1, [turn(1, long), turn(2)]), 't-2')
+    expect(sent.answer).toHaveLength(1000)
+    expect(sent.citations[0]).toBe(`[1] ${answered.citations[0].citation}`)
+    expect(sent.citations.length).toBeLessThanOrEqual(10)
+  })
+
+  test('a first question sends nothing', () => {
+    expect(historyFor(conversation(1, [turn(1)]), 't-1')).toEqual([])
+  })
 })

@@ -100,6 +100,9 @@ class GeneratedAnswer(BaseModel):
     # What the sources cannot tell the user about their own case, written by the model on its
     # LIMITS line (prompt m4-v3), returned apart from the answer text; null when not given.
     limits: str | None = None
+    # Follow-up questions (2026-11-30): the standalone question actually searched and answered,
+    # when a follow-up was rewritten from the conversation; null for every other question.
+    interpreted_as: str | None = None
     disclaimer: str = DISCLAIMER
 
     @model_validator(mode="after")

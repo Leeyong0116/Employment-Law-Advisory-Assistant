@@ -24,12 +24,13 @@ import threading
 import time
 from collections import defaultdict
 from pathlib import Path
-from typing import Callable
+from typing import Callable, Sequence
 
 import yaml
 
 from src.api.schema import Meta, Provision
-from src.generation.answer import abstained_answer
+from src.generation.answer import abstained_answer, unclear_answer
+from src.generation.condense import Resolution
 from src.generation.llm import SessionExpired
 from src.generation.prompt import PROMPT_VERSION
 from src.generation.schema import DISCLAIMER, GeneratedAnswer
@@ -106,8 +107,41 @@ class Engine:
         log.info("answer region=%s status=%s ms=%d", result.region, answer.status, _ms(start))
         return answer
 
-    def ask(self, query: str, region: str | None) -> GeneratedAnswer:
-        return self.answer(self.retrieve(query, region))
+    def resolve(self, query: str, history: Sequence = ()) -> Resolution:
+        """What to search for (plan 2026-11-30, follow-up questions).
+
+        No history: the user's exact question, with no model call (the single-turn path).
+        A follow-up: the language gate on the raw text first (a Malay follow-up must not be
+        translated past it; retrieve() then abstains on it), then one KEEP / REWRITE / UNCLEAR call.
+        """
+        if not history or not self.retriever.language_gate.check(query).passed:
+            return Resolution("keep", query)
+        answerer = self._get_answerer()
+        try:
+            resolution = answerer.resolve(query, list(history))
+        except SessionExpired:
+            with self._answerer_lock:
+                if self._answerer is answerer:
+                    self._answerer = None
+            raise
+        log.info("follow-up decision=%s turns=%d", resolution.decision, len(history))
+        return resolution
+
+    def unclear(self, query: str, region: str | None) -> GeneratedAnswer:
+        return unclear_answer(query, region, self.retriever.index_version, self.retriever.statutes_held)
+
+    @staticmethod
+    def interpreted(answer: GeneratedAnswer, query: str, resolution: Resolution) -> GeneratedAnswer:
+        """The answer under the user's own question, with the rewritten one shown beside it."""
+        if resolution.decision != "rewrite":
+            return answer
+        return answer.model_copy(update={"query": query, "interpreted_as": resolution.query})
+
+    def ask(self, query: str, region: str | None, history: Sequence = ()) -> GeneratedAnswer:
+        resolution = self.resolve(query, history)
+        if resolution.decision == "unclear":
+            return self.unclear(query, region)
+        return self.interpreted(self.answer(self.retrieve(resolution.query, region)), query, resolution)
 
     def provision(self, chunk_id: str) -> Provision | None:
         chunk = self.retriever.chunks.get(chunk_id)

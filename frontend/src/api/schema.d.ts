@@ -99,7 +99,7 @@ export interface components {
              * Reason
              * @enum {string}
              */
-            reason: "language" | "low_score" | "no_candidates";
+            reason: "language" | "low_score" | "no_candidates" | "unclear_follow_up";
             /** Statutes Held */
             statutes_held: string[];
             /** Message */
@@ -154,6 +154,8 @@ export interface components {
             query: string;
             /** Region */
             region?: ("peninsular" | "sabah" | "sarawak") | null;
+            /** History */
+            history?: components["schemas"]["HistoryTurn"][];
         };
         /** Citation */
         Citation: {
@@ -226,6 +228,8 @@ export interface components {
             index_version: string;
             /** Limits */
             limits?: string | null;
+            /** Interpreted As */
+            interpreted_as?: string | null;
             /**
              * Disclaimer
              * @default GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation.
@@ -253,6 +257,19 @@ export interface components {
         HTTPValidationError: {
             /** Detail */
             detail?: components["schemas"]["ValidationError"][];
+        };
+        /**
+         * HistoryTurn
+         * @description One earlier turn of a conversation, kept in the browser and sent back with a follow-up.
+         *     Used only to resolve what the follow-up refers to (src/generation/condense.py); never a source.
+         */
+        HistoryTurn: {
+            /** Question */
+            question: string;
+            /** Answer */
+            answer?: string | null;
+            /** Citations */
+            citations?: string[];
         };
         /**
          * Meta

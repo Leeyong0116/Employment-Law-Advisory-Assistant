@@ -13,7 +13,8 @@ from typing import Literal
 from pydantic import BaseModel, field_validator
 
 Mode = Literal["dense", "hybrid", "hybrid_rerank"]
-AbstainReason = Literal["language", "low_score", "no_candidates"]
+# unclear_follow_up: a follow-up whose reference could not be resolved; nothing was searched (2026-11-30).
+AbstainReason = Literal["language", "low_score", "no_candidates", "unclear_follow_up"]
 # How a chunk got into the result, read as "<added_because> <linked_from>":
 #   retrieved       ranked by the retrieval method itself
 #   amendment_of    an A1754 chunk that amends linked_from (Sarawak)

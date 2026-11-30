@@ -84,3 +84,18 @@ def test_provision_keeps_chapter_and_amendment_fields():
     p = Provision.from_chunk(chunk, [])
     assert p.chapter == "Chapter VIII" and p.chapter_title == "Hours of Work"
     assert p.commencement is None and p.amendment_action == "amend"
+
+
+# Follow-up history (plan 2026-11-30, Section 8): at most 2 turns, bounded fields
+
+def test_history_defaults_to_empty_so_old_requests_stay_valid():
+    assert AskRequest(query="q").history == []
+
+
+def test_history_is_bounded():
+    turn = {"question": "q", "answer": "a", "citations": ["[1] Employment Act 1955, s. 60E(1)"]}
+    assert len(AskRequest(query="q", history=[turn, turn]).history) == 2
+    for bad in ([turn] * 3, [{**turn, "answer": "x" * 1001}], [{**turn, "citations": ["c"] * 11}],
+                [{**turn, "citations": ["c" * 301]}], [{**turn, "question": ""}]):
+        with pytest.raises(ValidationError):
+            AskRequest(query="q", history=bad)

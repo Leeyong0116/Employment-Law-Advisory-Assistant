@@ -20,16 +20,24 @@ from langchain_core.language_models import BaseChatModel
 import re
 
 from src.generation.citations import MARKER, award_rule_sentences, resolve
+from src.generation.condense import RESOLVE_PROMPT, Resolution, Turn
+from src.generation.condense import resolve as resolve_follow_up
 from src.generation.llm import GeneratorError, build_chat_model, invoke_with_retry
 from src.generation.prompt import INSUFFICIENT, LIMITS, PROMPT, PROMPT_VERSION, build_prompt
 from src.generation.schema import Abstention, AnswerChecks, GeneratedAnswer, GeneratorInfo
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
 
+UNCLEAR_MESSAGE = ("GetRight could not tell what this follow-up question refers to, so it has not searched "
+                   "the law. Please ask it again as a complete question, for example by naming the topic.")
+
+
 def abstention_message(reason: str, statutes_held: list[str]) -> str:
     message = ("This question is outside what GetRight can answer from the statutes it holds. GetRight covers:\n"
                + "".join(f"{statute}\n" for statute in statutes_held)
                + "For help with your situation, contact the Department of Labour (JTKSM, JTK Sabah or JTK Sarawak).")
+    if reason == "unclear_follow_up":
+        return UNCLEAR_MESSAGE
     return ("GetRight answers questions in English only. " + message) if reason == "language" else message
 
 
@@ -40,6 +48,15 @@ def abstained_answer(result: RetrievalResult) -> GeneratedAnswer:
     return GeneratedAnswer(query=result.query, region=result.region, index_version=result.index_version,
                            status="abstained", answer=None, citations=[], abstention=notice, notes=[],
                            external_dependencies=[], checks=AnswerChecks(), generator=None, context_chunk_ids=[])
+
+
+def unclear_answer(query: str, region: str | None, index_version: str, statutes_held: list[str]) -> GeneratedAnswer:
+    """The notice for a follow-up that could not be resolved: nothing searched, nothing guessed."""
+    notice = Abstention(reason="unclear_follow_up", statutes_held=statutes_held,
+                        message=abstention_message("unclear_follow_up", statutes_held))
+    return GeneratedAnswer(query=query, region=region, index_version=index_version, status="abstained", answer=None,
+                           citations=[], abstention=notice, notes=[], external_dependencies=[], checks=AnswerChecks(),
+                           generator=None, context_chunk_ids=[])
 
 
 LIMITS_LINE = re.compile(rf"^[ \t*_-]*{LIMITS}[ \t]*(.*)$", re.IGNORECASE | re.MULTILINE)
@@ -77,6 +94,7 @@ class Answerer:
                                 if d.get("act_number") else ""), re.IGNORECASE)
                      for d in config["corpus"]["documents"]]
         self.chain = PROMPT | model
+        self.resolve_chain = RESOLVE_PROMPT | model  # follow-up questions only (condense.py)
 
     @classmethod
     def from_config(cls, config_path: str | Path = "config/config.yaml") -> "Answerer":
@@ -85,6 +103,10 @@ class Answerer:
         load_dotenv()
         config = yaml.safe_load(Path(config_path).read_text(encoding="utf-8"))
         return cls(build_chat_model(config["generation"], os.environ), config)
+
+    def resolve(self, question: str, turns: list[Turn]) -> Resolution:
+        """KEEP / REWRITE / UNCLEAR for a follow-up, with the same chat model (condense.py)."""
+        return resolve_follow_up(self.resolve_chain, question, turns, retries=self.settings["retries"])
 
     def answer(self, result: RetrievalResult) -> GeneratedAnswer:
         base = dict(query=result.query, region=result.region, index_version=result.index_version)

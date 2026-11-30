@@ -65,11 +65,20 @@ def generated(result: RetrievalResult) -> GeneratedAnswer:
                            context_chunk_ids=[first.chunk_id])
 
 
+class FakeLanguageGate:
+    """Stops text starting with "Berapa", like the fake retriever."""
+
+    def check(self, query):
+        from src.retrieval.language import LanguageCheck
+        return LanguageCheck(not query.startswith("Berapa"), "ms" if query.startswith("Berapa") else "en")
+
+
 class FakeRetriever:
     """Answers abstained (reason "language") when the query starts with "Berapa", else answered."""
 
     def __init__(self, chunks: dict = CHUNKS, delay: float = 0, error: Exception | None = None):
         self.chunks, self.delay, self.error = chunks, delay, error
+        self.language_gate = FakeLanguageGate()
         self.statutes_held, self.index_version = STATUTES, INDEX
         self.calls, self.seen, self.active, self.max_active = 0, [], 0, 0
         self._count = threading.Lock()
@@ -91,8 +100,15 @@ class FakeRetriever:
 
 
 class FakeAnswerer:
-    def __init__(self, error: Exception | None = None):
-        self.error = error
+    """`resolution`: what resolve() returns for a follow-up (default: keep the question)."""
+
+    def __init__(self, error: Exception | None = None, resolution=None):
+        self.error, self.resolution, self.resolved = error, resolution, []
+
+    def resolve(self, question, turns):
+        from src.generation.condense import Resolution
+        self.resolved.append((question, list(turns)))
+        return self.resolution or Resolution("keep", question)
 
     def answer(self, result):
         if self.error is not None and not result.abstained:

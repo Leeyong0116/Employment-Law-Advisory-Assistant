@@ -428,6 +428,18 @@ React + TypeScript + Tailwind + shadcn/ui on Vite. Types are generated from the 
 
 ---
 
+### 4.14 Follow-up questions (2026-11-30)
+
+- **No history** (every first question): no extra step; the single-turn path above, unchanged.
+- **A follow-up** (`AskRequest.history`, at most 2 earlier turns sent by the browser):
+  1. the language gate on the raw text;
+  2. one resolver call (`src/generation/condense.py`, same chat model): KEEP (the user's exact text), REWRITE (one standalone question, accepted only if it adds no number, Act or section the conversation never mentioned, and is at most 300 characters) or UNCLEAR (no search; "please ask the full question");
+  3. the normal pipeline on the resolved question.
+- The earlier answers and their citation labels only help the resolver; the answer prompt never sees them, so they cannot be cited.
+- The response carries `interpreted_as` when the question was rewritten.
+- In the browser, a conversation keeps one region; a follow-up naming another territory gets a notice instead of a search.
+- Devlog `2026-11-30_follow-up-questions.md` (review guide, independence test 97.4% KEEP, 12 live conversations).
+
 ## 5. Every setting and threshold, and where it came from
 
 `config/config.yaml`, section by section. "Measured" means a number came from an experiment; "design" means it was a reasoned choice with no tuning; "calibrated" means set on labelled data by a fixed rule.

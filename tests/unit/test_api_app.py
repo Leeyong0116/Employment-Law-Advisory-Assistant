@@ -111,3 +111,19 @@ def test_cors_allows_dev_frontend(client):
 def test_cors_rejects_other_origin(client):
     r = client.options("/api/ask", headers={"Origin": "http://evil.example", "Access-Control-Request-Method": "POST"})
     assert "access-control-allow-origin" not in r.headers
+
+
+def test_ask_with_history_returns_the_interpretation():
+    from src.generation.condense import Resolution
+    from tests.unit.api_fakes import FakeAnswerer
+    client = _client([FakeAnswerer(resolution=Resolution("rewrite", "rest day after six years"))])
+    r = client.post("/api/ask", json={"query": "and after six years?", "region": "peninsular",
+                                      "history": [{"question": "rest day", "answer": "One a week [1].",
+                                                   "citations": ["[1] Employment Act 1955, s. 59(1)"]}]})
+    assert r.status_code == 200
+    assert r.json()["query"] == "and after six years?" and r.json()["interpreted_as"] == "rest day after six years"
+
+
+def test_ask_with_three_history_turns_422(client):
+    turn = {"question": "q"}
+    assert client.post("/api/ask", json={"query": "q", "history": [turn] * 3}).status_code == 422

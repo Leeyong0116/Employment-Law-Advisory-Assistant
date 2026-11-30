@@ -11,18 +11,19 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from '@/components/ui/sidebar'
-import type { HistoryEntry } from '@/state/history'
+import type { Conversation } from '@/state/history'
 
 type AppSidebarProps = {
-  entries: HistoryEntry[] // newest first
+  conversations: Conversation[] // newest first
   activeId: string | null
   onSelect: (id: string) => void
   onNew: () => void
 }
 
-// Left sidebar: New question and the browser-only history. One entry per question (plan D2).
+// Left sidebar: New conversation and the browser-only history, one entry per conversation
+// (named after its first question; follow-ups since 2026-11-30).
 // No delete, rename or clear buttons (author's rule 2026-11-01: interface only, no extra features).
-export function AppSidebar({ entries, activeId, onSelect, onNew }: AppSidebarProps) {
+export function AppSidebar({ conversations, activeId, onSelect, onNew }: AppSidebarProps) {
   const { isMobile, setOpenMobile } = useSidebar()
 
   function choose(action: () => void) {
@@ -41,7 +42,7 @@ export function AppSidebar({ entries, activeId, onSelect, onNew }: AppSidebarPro
           <SidebarMenuItem>
             <SidebarMenuButton onClick={() => choose(onNew)}>
               <SquarePen aria-hidden />
-              <span>New question</span>
+              <span>New conversation</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
@@ -51,19 +52,19 @@ export function AppSidebar({ entries, activeId, onSelect, onNew }: AppSidebarPro
         <SidebarGroup>
           <SidebarGroupLabel>History</SidebarGroupLabel>
           <nav aria-label="Question history">
-            {entries.length === 0 ? (
+            {conversations.length === 0 ? (
               <p className="px-2 py-1 text-xs text-sidebar-foreground/60">Your questions will appear here.</p>
             ) : (
               <SidebarMenu>
-                {entries.map((entry) => (
-                  <SidebarMenuItem key={entry.id}>
+                {conversations.map((conversation) => (
+                  <SidebarMenuItem key={conversation.id}>
                     <SidebarMenuButton
-                      isActive={entry.id === activeId}
-                      aria-current={entry.id === activeId ? 'page' : undefined}
-                      title={entry.query}
-                      onClick={() => choose(() => onSelect(entry.id))}
+                      isActive={conversation.id === activeId}
+                      aria-current={conversation.id === activeId ? 'page' : undefined}
+                      title={conversation.turns[0].query}
+                      onClick={() => choose(() => onSelect(conversation.id))}
                     >
-                      <span className="truncate">{entry.query.slice(0, 60)}</span>
+                      <span className="truncate">{conversation.turns[0].query.slice(0, 60)}</span>
                     </SidebarMenuButton>
                   </SidebarMenuItem>
                 ))}

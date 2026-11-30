@@ -10,59 +10,72 @@ import { Button } from '@/components/ui/button'
 import { ThemeToggle } from '@/components/ThemeToggle'
 import { SidebarInset, SidebarProvider, SidebarTrigger } from '@/components/ui/sidebar'
 import { useMediaQuery } from '@/hooks/use-media-query'
-import { regionLabel } from '@/lib/regions'
-import { MAX_ENTRIES, loadHistory, loadRegion, saveHistory, saveRegion, type HistoryEntry } from '@/state/history'
+import { otherRegionNamed, regionLabel } from '@/lib/regions'
+import {
+  MAX_CONVERSATIONS, MAX_TURNS, historyFor, loadConversations, loadRegion, saveConversations, saveRegion,
+  type Conversation, type Turn,
+} from '@/state/history'
 
-// Layout like a chat app: history on the left, the question and answer in the middle,
-// the question box pinned at the bottom. Each question is its own entry (plan D2):
-// sending always starts a new entry, so two questions never look like one conversation.
+// Layout like a chat app: conversations on the left, the turns in the middle, the question box
+// pinned at the bottom. A question sent inside an open conversation is a follow-up: it goes to the
+// API with the turns before it (plan 2026-11-30). A conversation keeps one region; choosing another
+// region, or "New conversation", starts a new one.
+// Called from the send handler only (an event, not render).
+const timestamp = () => new Date().toISOString()
+
 export default function App() {
-  const [entries, setEntries] = useState<HistoryEntry[]>(loadHistory)
+  const [conversations, setConversations] = useState<Conversation[]>(loadConversations)
   const [activeId, setActiveId] = useState<string | null>(null)
   const [question, setQuestion] = useState('')
   const [region, setRegion] = useState<Region | null>(loadRegion) // remembered, never defaulted (plan D3)
-  const [pendingId, setPendingId] = useState<string | null>(null)
-  const [selected, setSelected] = useState<number | null>(null) // citation open in the source panel
+  const [pendingId, setPendingId] = useState<string | null>(null) // the turn waiting for its answer
+  const [selected, setSelected] = useState<{ turnId: string; number: number } | null>(null) // source panel
+  const [notice, setNotice] = useState<string | null>(null) // why a follow-up was not sent
   const wide = useMediaQuery('(min-width: 1024px)') // room for the source panel beside the answer
   const inFlight = useRef(false) // blocks a second request before React re-renders the disabled button
   const scrollRef = useRef<HTMLDivElement>(null)
 
-  const active = entries.find((e) => e.id === activeId) ?? null
+  const active = conversations.find((c) => c.id === activeId) ?? null
+  const turnCount = active?.turns.length ?? 0
   const canSend = question.trim().length > 0 && region !== null && pendingId === null
 
-  // Keep localStorage in step with the entries (an effect: it syncs with something outside React).
+  // Keep localStorage in step with the conversations (an effect: it syncs with something outside React).
   // Effects use { } bodies: an effect may return only a cleanup function. In recent
   // Chrome and Edge, scrollTo returns a Promise, so `() => el.scrollTo(...)` crashed the page.
   useEffect(() => {
-    saveHistory(entries)
-  }, [entries])
+    saveConversations(conversations)
+  }, [conversations])
 
-  // A newly opened entry starts at the top.
+  // Show the newest turn: after opening a conversation and after each new question.
   useEffect(() => {
-    scrollRef.current?.scrollTo?.({ top: 0 })
-  }, [activeId])
+    scrollRef.current?.scrollTo?.({ top: scrollRef.current.scrollHeight })
+  }, [activeId, turnCount])
 
-  function openEntry(id: string | null) {
+  function openConversation(id: string | null) {
     setActiveId(id)
     setSelected(null)
+    setNotice(null)
   }
 
   const closeSource = useCallback(() => setSelected(null), [])
-  const sourceOpen = selected !== null && Boolean(active?.answer?.citations.length)
+  const selectedTurn = active?.turns.find((t) => t.id === selected?.turnId)
+  const sourceOpen = selected !== null && Boolean(selectedTurn?.answer?.citations.length)
 
-  function updateEntry(id: string, change: Partial<HistoryEntry>) {
-    setEntries((prev) => prev.map((e) => (e.id === id ? { ...e, ...change } : e)))
+  function updateTurn(conversationId: string, turnId: string, change: Partial<Turn>) {
+    setConversations((prev) => prev.map((c) => (c.id !== conversationId ? c
+      : { ...c, turns: c.turns.map((t) => (t.id === turnId ? { ...t, ...change } : t)) })))
   }
 
-  async function run(entry: HistoryEntry) {
+  async function run(conversation: Conversation, turn: Turn) {
     if (inFlight.current) return
     inFlight.current = true
-    setPendingId(entry.id)
-    updateEntry(entry.id, { answer: undefined, error: undefined })
+    setPendingId(turn.id)
+    updateTurn(conversation.id, turn.id, { answer: undefined, error: undefined })
     try {
-      updateEntry(entry.id, { answer: await askQuestion(entry.query, entry.region) })
+      const answer = await askQuestion(turn.query, conversation.region, historyFor(conversation, turn.id))
+      updateTurn(conversation.id, turn.id, { answer })
     } catch (err) {
-      updateEntry(entry.id, { error: err instanceof Error ? err.message : 'Something went wrong.' })
+      updateTurn(conversation.id, turn.id, { error: err instanceof Error ? err.message : 'Something went wrong.' })
     } finally {
       inFlight.current = false
       setPendingId(null)
@@ -71,26 +84,42 @@ export default function App() {
 
   function handleSend() {
     if (inFlight.current || !canSend || !region) return
-    const entry: HistoryEntry = {
-      id: crypto.randomUUID(),
-      query: question.trim(),
-      region,
-      createdAt: new Date().toISOString(),
+    const text = question.trim()
+    const followUp = active !== null && active.region === region && active.turns.length < MAX_TURNS
+    if (followUp) {
+      const other = otherRegionNamed(text, active.region)
+      if (other) {
+        setNotice(`This conversation is about ${regionLabel(active.region)}. To ask about ${regionLabel(other)}, `
+          + `start a new conversation and choose ${regionLabel(other)} as the region.`)
+        return
+      }
     }
-    setEntries((prev) => [entry, ...prev].slice(0, MAX_ENTRIES))
-    openEntry(entry.id)
+    const turn: Turn = { id: crypto.randomUUID(), query: text, createdAt: timestamp() }
+    const conversation: Conversation = followUp
+      ? { ...active, turns: [...active.turns, turn] }
+      : { id: crypto.randomUUID(), region, createdAt: turn.createdAt, turns: [turn] }
+    setConversations((prev) => [conversation, ...prev.filter((c) => c.id !== conversation.id)].slice(0, MAX_CONVERSATIONS))
+    setActiveId(conversation.id)
+    setSelected(null)
+    setNotice(null)
     setQuestion('')
-    run(entry)
+    run(conversation, turn)
   }
 
   function handleRegionChange(value: Region) {
     setRegion(value)
     saveRegion(value)
+    if (active && active.region !== value) openConversation(null) // a conversation keeps its region
+  }
+
+  function retry(turn: Turn) {
+    if (active) run(active, turn)
   }
 
   return (
     <SidebarProvider>
-      <AppSidebar entries={entries} activeId={activeId} onSelect={openEntry} onNew={() => openEntry(null)} />
+      <AppSidebar conversations={conversations} activeId={activeId} onSelect={openConversation}
+                  onNew={() => openConversation(null)} />
 
       <SidebarInset className="h-svh overflow-hidden">
         <header className="flex h-12 shrink-0 items-center gap-2 px-3">
@@ -105,15 +134,19 @@ export default function App() {
           <div className="flex min-w-0 flex-1 flex-col">
             {/* min-h-0 lets this column scroll inside the page instead of growing under the question box */}
             <div ref={scrollRef} className="min-h-0 flex-1 overflow-y-auto">
-              <div className="mx-auto w-full max-w-3xl px-4 pb-16 pt-4">
+              <div className="mx-auto w-full max-w-3xl space-y-12 px-4 pb-16 pt-4">
                 {active ? (
-                  <Turn
-                    entry={active}
-                    pending={pendingId === active.id}
-                    onRetry={() => run(active)}
-                    selected={selected}
-                    onSelect={setSelected}
-                  />
+                  active.turns.map((turn) => (
+                    <TurnView
+                      key={turn.id}
+                      entry={turn}
+                      region={active.region}
+                      pending={pendingId === turn.id}
+                      onRetry={() => retry(turn)}
+                      selected={selected?.turnId === turn.id ? selected.number : null}
+                      onSelect={(number) => setSelected({ turnId: turn.id, number })}
+                    />
+                  ))
                 ) : (
                   <EmptyState />
                 )}
@@ -121,10 +154,13 @@ export default function App() {
             </div>
 
             <div className="shrink-0 bg-background px-4 pb-3 pt-1">
-              <div className="mx-auto w-full max-w-3xl">
+              <div className="mx-auto w-full max-w-3xl space-y-2">
+                {notice && (
+                  <p role="status" className="rounded-xl border bg-muted/40 p-3 text-sm leading-6">{notice}</p>
+                )}
                 <Composer
                   question={question}
-                  onQuestionChange={setQuestion}
+                  onQuestionChange={(value) => { setQuestion(value); setNotice(null) }}
                   region={region}
                   onRegionChange={handleRegionChange}
                   canSend={canSend}
@@ -134,11 +170,11 @@ export default function App() {
             </div>
           </div>
 
-          {sourceOpen && active?.answer && (
+          {sourceOpen && selectedTurn?.answer && (
             <SourcePanel
-              citations={active.answer.citations}
-              selected={selected!}
-              onSelect={setSelected}
+              citations={selectedTurn.answer.citations}
+              selected={selected!.number}
+              onSelect={(number) => setSelected({ turnId: selectedTurn.id, number })}
               onClose={closeSource}
               layout={wide ? 'side' : 'sheet'}
             />
@@ -163,22 +199,27 @@ function EmptyState() {
 }
 
 type TurnProps = {
-  entry: HistoryEntry
+  entry: Turn
+  region: Region
   pending: boolean
   onRetry: () => void
   selected: number | null
   onSelect: (number: number) => void
 }
 
-// One question and its answer: the question on the right, the answer below it.
-function Turn({ entry, pending, onRetry, selected, onSelect }: TurnProps) {
+// One question and its answer: the question on the right, the answer below it. A follow-up that the
+// server rewrote shows what was actually searched ("Interpreted as"), so every citation stays traceable.
+function TurnView({ entry, region, pending, onRetry, selected, onSelect }: TurnProps) {
   const interrupted = !pending && !entry.answer && !entry.error // the page closed before the answer came
 
   return (
     <div className="space-y-8">
       <div className="ml-auto w-fit max-w-[85%] space-y-1 rounded-3xl bg-muted px-5 py-3">
         <p className="whitespace-pre-wrap text-[15px] leading-7">{entry.query}</p>
-        <p className="text-xs text-muted-foreground">{regionLabel(entry.region)}</p>
+        <p className="text-xs text-muted-foreground">{regionLabel(region)}</p>
+        {entry.answer?.interpreted_as && (
+          <p className="text-xs text-muted-foreground">Interpreted as: {entry.answer.interpreted_as}</p>
+        )}
       </div>
 
       <div className="flex gap-4">

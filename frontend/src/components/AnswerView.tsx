@@ -11,6 +11,12 @@ type AnswerViewProps = {
   onSelect: (number: number) => void
 }
 
+// Titles for the notices that replace an answer (abstention reasons from the API).
+const NOTICE_TITLES: Record<string, string> = {
+  language: 'English questions only',
+  unclear_follow_up: 'Please ask the full question',
+}
+
 // Labels for citations that are not current law (chunk status from the corpus).
 const STATUS_LABELS: Record<string, string> = {
   deleted: 'Deleted',
@@ -25,7 +31,7 @@ export function AnswerView({ answer, selected, onSelect }: AnswerViewProps) {
   return (
     <section aria-label="Answer" className="space-y-6">
       {answer.status === 'abstained' && answer.abstention && (
-        <Notice title={answer.abstention.reason === 'language' ? 'English questions only' : 'Outside what GetRight covers'}>
+        <Notice title={NOTICE_TITLES[answer.abstention.reason] ?? 'Outside what GetRight covers'}>
           <p className="whitespace-pre-wrap">{answer.abstention.message}</p>
         </Notice>
       )}

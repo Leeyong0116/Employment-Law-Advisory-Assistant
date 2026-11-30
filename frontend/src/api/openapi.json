@@ -176,7 +176,8 @@
             "enum": [
               "language",
               "low_score",
-              "no_candidates"
+              "no_candidates",
+              "unclear_follow_up"
             ],
             "title": "Reason"
           },
@@ -287,6 +288,14 @@
               }
             ],
             "title": "Region"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/HistoryTurn"
+            },
+            "type": "array",
+            "maxItems": 2,
+            "title": "History"
           }
         },
         "type": "object",
@@ -566,6 +575,17 @@
             ],
             "title": "Limits"
           },
+          "interpreted_as": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interpreted As"
+          },
           "disclaimer": {
             "type": "string",
             "title": "Disclaimer",
@@ -669,6 +689,43 @@
         },
         "type": "object",
         "title": "HTTPValidationError"
+      },
+      "HistoryTurn": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Question"
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 1000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Answer"
+          },
+          "citations": {
+            "items": {
+              "type": "string",
+              "maxLength": 300
+            },
+            "type": "array",
+            "maxItems": 10,
+            "title": "Citations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "HistoryTurn",
+        "description": "One earlier turn of a conversation, kept in the browser and sent back with a follow-up.\nUsed only to resolve what the follow-up refers to (src/generation/condense.py); never a source."
       },
       "Meta": {
         "properties": {

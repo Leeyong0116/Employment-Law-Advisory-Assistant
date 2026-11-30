@@ -1,0 +1,228 @@
+[
+  {
+    "region": "peninsular",
+    "q1": "How many days of annual leave do I get?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Employment Act 1955, s. 60E(1)",
+      "Employment Act 1955, s. 60E(1A)",
+      "Employment Act 1955, s. 60E(3B)"
+    ],
+    "q2": "What if I have worked there for 6 years?",
+    "decision_probe": "rewrite",
+    "status": "answered",
+    "interpreted_as": "How many days of annual leave do I get if I have worked for the same employer for 6 years?",
+    "abstain_reason": null,
+    "citations": [
+      "Employment Act 1955, s. 60E(1)"
+    ],
+    "answer": "If you have worked for the same employer for 6 years, you are entitled to 16 days of paid annual leave for every 12 months of continuous service [1].\n\n## Entitlement\n- The 16-day entitlement applies where the employee has been employed by that employer for a period of five years or more [1].\n- The leave is calculated for every twelve months of continuous service with the same employer [1]."
+  },
+  {
+    "region": "sarawak",
+    "q1": "What is the minimum wage?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Minimum Wages Order 2024, para. 3",
+      "Minimum Wages Order 2024, para. 5",
+      "Minimum Wages Order 2024, para. 4"
+    ],
+    "q2": "Does it apply to my maid?",
+    "decision_probe": "rewrite",
+    "status": "abstained",
+    "interpreted_as": "Does the minimum wage apply to my maid?",
+    "abstain_reason": "low_score",
+    "citations": [],
+    "answer": null
+  },
+  {
+    "region": "peninsular",
+    "q1": "When must my employer pay my wages?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Employment Act 1955, s. 19(1)"
+    ],
+    "q2": "Can you explain the second one?",
+    "decision_probe": "rewrite",
+    "status": "abstained",
+    "interpreted_as": "Can you explain the second point in your previous answer about when wages must be paid?",
+    "abstain_reason": "low_score",
+    "citations": [],
+    "answer": null
+  },
+  {
+    "region": "peninsular",
+    "q1": "What is the overtime rate on a normal working day?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Employment Act 1955, s. 60A(3), definition of “overtime”"
+    ],
+    "q2": "And on a public holiday?",
+    "decision_probe": "rewrite",
+    "status": "answered",
+    "interpreted_as": "What is the overtime rate for work done on a public holiday?",
+    "abstain_reason": null,
+    "citations": [
+      "Employment Act 1955, s. 60D(3)",
+      "Employment Act 1955, s. 60I(1), definition of “ordinary rate of pay”"
+    ],
+    "answer": "In Peninsular Malaysia and Labuan, overtime work in excess of normal hours on a paid public holiday is paid at not less than three times the hourly rate of pay for employees on monthly, weekly, daily, hourly or similar rates [1]. For piece-rate employees, it is not less than three times the ordinary rate per piece [1].\n\n## Overtime rate on a paid public holiday\n- For employees paid monthly, weekly, daily, hourly or similarly, overtime beyond normal hours on a paid public holiday is at least three times the hourly rate of pay [1].\n- For piece-rate employees, overtime beyond normal hours on a paid public holiday is at least three times the ordinary rate per piece [1].\n- The hourly rate of pay is the ordinary rate of pay divided by the normal hours of work [2].\n\n## Pay for working on the holiday itself\n- In addition to holiday pay, an employee required to work on a paid public holiday is paid two days’ wages at the ordinary rate of pay, or twice the ordinary rate per piece, even if the work is less than normal hours [1].\n- This holiday-work pay is separate from the overtime pay for hours beyond normal hours on that paid public holiday [1]."
+  },
+  {
+    "region": "sabah",
+    "q1": "How many days of paid sick leave am I entitled to?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Labour Ordinance (Sabah), s. 104E(1)",
+      "Labour Ordinance (Sabah), s. 104E(2)",
+      "Labour Ordinance (Sabah), s. 104E(4)",
+      "Labour Ordinance (Sabah), s. 104E(5)"
+    ],
+    "q2": "What if I am hospitalised?",
+    "decision_probe": "rewrite",
+    "status": "answered",
+    "interpreted_as": "How many days of paid sick leave am I entitled to if I am hospitalised?",
+    "abstain_reason": null,
+    "citations": [
+      "Labour Ordinance (Sabah), s. 104E(1)"
+    ],
+    "answer": "In Sabah, if hospitalisation is necessary and certified, an employee is entitled to 60 days of paid sick leave in aggregate in each calendar year [1].\n\n## Hospitalisation\n- The 60 days applies where a registered medical practitioner or medical officer certifies that hospitalisation is necessary [1].\n- If an employee is certified as needing hospitalisation but is not hospitalised for any reason, the employee is treated as hospitalised for this entitlement [1]."
+  },
+  {
+    "region": "peninsular",
+    "q1": "How long is maternity leave?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Employment Act 1955, s. 37(1), definition of “children”"
+    ],
+    "q2": "Can my employer deduct money from my salary for uniforms?",
+    "decision_probe": "keep",
+    "status": "abstained",
+    "interpreted_as": null,
+    "abstain_reason": "low_score",
+    "citations": [],
+    "answer": null
+  },
+  {
+    "region": "peninsular",
+    "q1": "My employer has 3 workers. What is the minimum wage he must pay?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Minimum Wages Order 2024, para. 5",
+      "Minimum Wages Order 2024, para. 3",
+      "National Wages Consultative Council Act 2011, s. 43",
+      "National Wages Consultative Council Act 2011, s. 44(1)"
+    ],
+    "q2": "What if the company has 10 workers instead?",
+    "decision_probe": "rewrite",
+    "status": "abstained",
+    "interpreted_as": "What is the minimum wage an employer must pay if the company has 10 workers instead of 3?",
+    "abstain_reason": "low_score",
+    "citations": [],
+    "answer": null
+  },
+  {
+    "region": "peninsular",
+    "q1": "What is the minimum wage?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "National Wages Consultative Council Act 2011, s. 2, definition of “minimum wages”",
+      "Minimum Wages Order 2024, para. 3",
+      "Minimum Wages Order 2024, para. 5",
+      "National Wages Consultative Council Act 2011, s. 43"
+    ],
+    "q2": "And my EPF?",
+    "decision_probe": "rewrite",
+    "status": "abstained",
+    "interpreted_as": "What about EPF contributions in relation to the minimum wage?",
+    "abstain_reason": "low_score",
+    "citations": [],
+    "answer": null
+  },
+  {
+    "region": "sabah",
+    "q1": "How many days of annual leave do I get?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Labour Ordinance (Sabah), s. 104D(1)",
+      "Labour Ordinance (Sabah), s. 104D(2)",
+      "Labour Ordinance (Sabah), s. 104D(8)",
+      "Labour Ordinance (Sabah), s. 104D(4)",
+      "Labour Ordinance (Sabah), s. 104D(6)"
+    ],
+    "q2": "Berapa hari cuti sakit?",
+    "decision_probe": "keep",
+    "status": "abstained",
+    "interpreted_as": null,
+    "abstain_reason": "language",
+    "citations": [],
+    "answer": null
+  },
+  {
+    "region": "peninsular",
+    "q1": "Can my employer terminate a pregnant employee?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Employment Act 1955, s. 41A(1)",
+      "Employment Act 1955, s. 41A(2)",
+      "Award No. 1942 of 2025, para 115",
+      "Award No. 1942 of 2025, para 95",
+      "Employment Act 1955, s. 37(1), definition of “children”",
+      "Employment Act 1955, s. 37(4)",
+      "Employment Act 1955, s. 42(1)"
+    ],
+    "q2": "What does that mean for me?",
+    "decision_probe": "rewrite",
+    "status": "answered",
+    "interpreted_as": "What does the rule on termination of a pregnant employee mean for me?",
+    "abstain_reason": null,
+    "citations": [
+      "Employment Act 1955, s. 41A(1)",
+      "Employment Act 1955, s. 41A(2)",
+      "Award No. 1942 of 2025, para 115",
+      "Employment Act 1955, s. 42(1)",
+      "Employment Act 1955, s. 37(1), definition of “children”",
+      "Employment Act 1955, s. 37(4)",
+      "Award No. 1942 of 2025, para 83"
+    ],
+    "answer": "In Peninsular Malaysia and Labuan, a female employee who is pregnant or suffering illness arising out of pregnancy cannot be terminated or given notice of termination except on limited grounds, and if she is terminated the employer must prove the termination was not because of pregnancy or pregnancy-related illness [1][2].\n\n## The protection\n- It is an offence for the employer to terminate her services or give her notice of termination while she is pregnant or suffering illness arising out of pregnancy, unless the ground is wilful breach of a condition of the employment contract, misconduct, or closure of the employer’s business [1].\n- In one case, the court set out that the prohibition on terminating a pregnant employee is subject to three grounds: wilful breach of contract, misconduct, and closure of the employer’s business [3].\n\n## Proof and timing\n- If her service is terminated, the employer bears the burden of proving that the termination was not on the ground of pregnancy or illness arising out of pregnancy [2].\n- After the eligible period, if she remains absent because of illness certified by a registered medical practitioner as arising out of pregnancy and confinement and making her unfit for work, it is an offence for the employer to terminate her or give notice until 90 days after the eligible period ends [4].\n- The eligible period is a maternity leave period of at least 98 consecutive days [5].\n- An employer who terminates her service during the period in which she is entitled to maternity leave commits an offence, except where the ground is closure of the employer’s business [6].\n\n## Closure ground in one case\n- In one case, it was argued for the claimant that the closure-of-business ground must be read strictly as the cessation of the employer’s entire trade, not just one department [7]."
+  },
+  {
+    "region": "sarawak",
+    "q1": "How long is maternity leave?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Labour Ordinance of Sarawak (Amendment) Act 2025, s. 24"
+    ],
+    "q2": "Is it paid?",
+    "decision_probe": "rewrite",
+    "status": "answered",
+    "interpreted_as": "Is maternity leave paid?",
+    "abstain_reason": null,
+    "citations": [
+      "Labour Ordinance of Sarawak (Amendment) Act 2025, s. 24",
+      "Labour Ordinance (Sarawak), s. 86",
+      "Labour Ordinance (Sarawak), s. 88(2)"
+    ],
+    "answer": "In Sarawak, maternity leave is paid through a maternity allowance for the eligible period, subject to the conditions in that Chapter [1]. The eligible period is maternity leave of not less than 98 consecutive days [1].\n\n## Paid through a maternity allowance\n- A female employee is entitled to maternity leave for the eligible period and, subject to the Chapter, to receive a maternity allowance calculated or prescribed under the relevant subsection [1].\n- The maternity allowance accruing in each wage period under the contract of service is paid in the same manner as wages earned during that wage period [2].\n\n## Notice before leave\n- A female employee must notify her employer within the 60 days immediately before her expected confinement of the confinement and the date she intends to start maternity leave [3].\n- If she starts maternity leave without giving that notice, payment of maternity allowance may be suspended until the notice is given [3].\n\n## Length of the eligible period\n- The eligible period means maternity leave of not less than 98 consecutive days [1]."
+  },
+  {
+    "region": "peninsular",
+    "q1": "What does the law say about rest days?",
+    "a1_status": "answered",
+    "a1_citations": [
+      "Employment Act 1955, s. 59(1)",
+      "Employment Act 1955, s. 59(1A)",
+      "Employment Act 1955, s. 60(1)",
+      "Employment Act 1955, s. 59(2)",
+      "Employment Act 1955, s. 59(1B)"
+    ],
+    "q2": "Explain the third one",
+    "decision_probe": "unclear",
+    "status": "abstained",
+    "interpreted_as": null,
+    "abstain_reason": "unclear_follow_up",
+    "citations": [],
+    "answer": null
+  }
+]

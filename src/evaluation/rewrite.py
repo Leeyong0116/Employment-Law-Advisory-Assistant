@@ -38,26 +38,8 @@ REWRITE_RULES = ("Rewrite the user's question into formal Malaysian employment-l
 
 REWRITE_PROMPT = ChatPromptTemplate.from_messages([("system", REWRITE_RULES), ("human", "{question}")])
 
-LABEL = re.compile(r"^(?:rewritten|formal|rephrased)?\s*(?:question|query)\s*:\s*", re.IGNORECASE)
-UNITS = "one|two|three|four|five|six|seven|eight|nine"
-TEENS = "ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen"
-TENS = "twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety"
-NUMBER = re.compile(rf"\b(?:\d+(?:\.\d+)?|(?:{TENS})(?:-(?:{UNITS}))?|{TEENS}|{UNITS}|hundred|thousand)\b", re.IGNORECASE)
-
-
-def clean_rewrite(text: str) -> str:
-    """The rewritten sentence alone: first non-empty line, no label, no surrounding quotes."""
-    for line in text.splitlines():
-        line = LABEL.sub("", line.strip()).strip().strip("\"'\u201c\u201d").strip()
-        if line:
-            return line
-    raise ValueError("empty rewrite")
-
-
-def added_numbers(original: str, rewrite: str) -> list[str]:
-    """Numbers (digits or words) in the rewrite that the original does not contain."""
-    present = {n.lower() for n in NUMBER.findall(original)}
-    return list(dict.fromkeys(n for n in NUMBER.findall(rewrite) if n.lower() not in present))
+# clean_rewrite / added_numbers now live in src/generation/condense.py (follow-up questions, 2026-11-30).
+from src.generation.condense import NUMBER, added_numbers, clean_rewrite  # noqa: E402,F401
 
 
 def rewrite_query(chain, question: str, retries: int = 3) -> str:

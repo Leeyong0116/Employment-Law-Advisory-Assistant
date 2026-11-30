@@ -109,7 +109,7 @@ def create_app(engine: Engine) -> FastAPI:
     # Plain def: FastAPI runs it in its threadpool, so a 10 to 30 s generator call does not block the loop.
     @app.post("/api/ask", response_model=GeneratedAnswer)
     def ask(request: AskRequest) -> GeneratedAnswer:
-        return engine.ask(request.query, request.region)
+        return engine.ask(request.query, request.region, request.history)
 
     @app.post("/api/ask/stream")
     def ask_stream(request: AskRequest) -> StreamingResponse:

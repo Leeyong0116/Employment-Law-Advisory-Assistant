@@ -4,6 +4,19 @@ import { server } from '../test/server'
 import { askQuestion } from './client'
 
 describe('askQuestion', () => {
+  it('sends a follow-up with the earlier turns', async () => {
+    let sentBody: unknown = null
+    server.use(
+      http.post('/api/ask', async ({ request }) => {
+        sentBody = await request.json()
+        return HttpResponse.json({ status: 'answered' })
+      }),
+    )
+    const history = [{ question: 'Annual leave?', answer: 'Eight days [1].', citations: ['[1] Employment Act 1955, s. 60E(1)'] }]
+    await askQuestion('What if 6 years?', 'peninsular', history)
+    expect(sentBody).toEqual({ query: 'What if 6 years?', region: 'peninsular', history })
+  })
+
   // Test 1 
   it('sends the question and region, and returns the answer', async () => {
     let sentBody: unknown = null

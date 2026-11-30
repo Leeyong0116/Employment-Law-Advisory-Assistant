@@ -131,3 +131,62 @@ def test_logs_never_contain_text(caplog):
     assert "overtime" not in caplog.text
     assert "rest day" not in caplog.text and "EA1955" not in caplog.text
     assert "answered" in caplog.text and "peninsular" in caplog.text
+
+
+# Follow-up questions (plan 2026-11-30, Section 8)
+
+def _turn(question="How many days of annual leave do I get?"):
+    from src.generation.condense import Turn
+    return Turn(question=question, answer="Eight, twelve or sixteen days [1].",
+                citations=("[1] Employment Act 1955, s. 60E(1)",))
+
+
+def test_no_history_is_the_single_turn_path():
+    """Without history nothing is resolved and the answerer's resolver is never called."""
+    answerer = FakeAnswerer()
+    engine, retriever, _ = engine_with([answerer])
+    answer = engine.ask("rest day", "sabah")
+    assert retriever.seen == [("rest day", "sabah", "hybrid_rerank", True)]
+    assert answerer.resolved == [] and answer.interpreted_as is None and answer.query == "rest day"
+
+
+def test_a_rewritten_follow_up_is_searched_and_shown():
+    from src.generation.condense import Resolution
+    rewritten = "How many days of annual leave do I get if I have worked for 6 years?"
+    answerer = FakeAnswerer(resolution=Resolution("rewrite", rewritten))
+    engine, retriever, _ = engine_with([answerer])
+    answer = engine.ask("What if I've worked 6 years?", "peninsular", [_turn()])
+    assert retriever.seen == [(rewritten, "peninsular", "hybrid_rerank", True)]
+    assert answerer.resolved == [("What if I've worked 6 years?", [_turn()])]
+    assert answer.query == "What if I've worked 6 years?" and answer.interpreted_as == rewritten
+
+
+def test_a_kept_follow_up_searches_the_exact_question():
+    engine, retriever, _ = engine_with([FakeAnswerer()])
+    answer = engine.ask("Can my employer deduct money for uniforms?", "peninsular", [_turn()])
+    assert retriever.seen[0][0] == "Can my employer deduct money for uniforms?" and answer.interpreted_as is None
+
+
+def test_an_unclear_follow_up_is_not_searched_or_guessed():
+    from src.generation.condense import Resolution
+    engine, retriever, _ = engine_with([FakeAnswerer(resolution=Resolution("unclear", "Explain the second one"))])
+    answer = engine.ask("Explain the second one", "peninsular", [_turn()])
+    assert retriever.calls == 0
+    assert answer.status == "abstained" and answer.abstention.reason == "unclear_follow_up"
+    assert "complete question" in answer.abstention.message and answer.citations == []
+
+
+def test_a_non_english_follow_up_is_stopped_before_resolution():
+    answerer = FakeAnswerer()
+    engine, _, _ = engine_with([answerer])
+    answer = engine.ask("Berapa hari cuti sakit?", "sabah", [_turn()])
+    assert answerer.resolved == [] and answer.abstention.reason == "language"
+
+
+def test_logs_never_contain_history_or_the_rewrite(caplog):
+    from src.generation.condense import Resolution
+    caplog.set_level(logging.DEBUG, logger="getright.api")
+    engine, _, _ = engine_with([FakeAnswerer(resolution=Resolution("rewrite", "annual leave after six years"))])
+    engine.ask("what if six years", "peninsular", [_turn("How many days of annual leave?")])
+    assert "annual leave" not in caplog.text and "six years" not in caplog.text
+    assert "decision=rewrite" in caplog.text

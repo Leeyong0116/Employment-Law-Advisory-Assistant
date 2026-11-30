@@ -19,6 +19,7 @@ gives its exact command).
 | `answer_run_summary.py` | Summarises a gold answer run: automatic checks, and which answers to read by eye. |
 | `award_lane_probe.py` | Award lane scores on the gold questions (how the provisional award threshold was chosen). |
 | `award_lane_demo.py` | Award answers end to end; `--fixtures` refreshes the frontend award fixtures. |
+| `follow_up_checks.py` | Live acceptance for follow-up questions: backward compatibility, independence test, 12 conversations (2026-11-30). |
 | `frontend_demo_run.py` | Final run of the 8 demo questions through the real API; saves the frontend test fixtures. |
 | `dump_openapi.py` | Writes the API's OpenAPI schema for `npm run gen:types`. |
 

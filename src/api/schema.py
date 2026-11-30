@@ -7,20 +7,35 @@ exposes none of the parser's internal fields (parse_rule, row_id, doc_id...).
 
 from __future__ import annotations
 
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, StringConstraints, field_validator
 
 from src.retrieval.schema import DocType
 
 Region = Literal["peninsular", "sabah", "sarawak"]
 
 MAX_QUERY_CHARS = 2000
+MAX_HISTORY_TURNS = 2
+MAX_HISTORY_ANSWER_CHARS = 1000
+MAX_HISTORY_CITATIONS = 10
+
+
+class HistoryTurn(BaseModel):
+    """One earlier turn of a conversation, kept in the browser and sent back with a follow-up.
+    Used only to resolve what the follow-up refers to (src/generation/condense.py); never a source."""
+    question: str = Field(min_length=1, max_length=MAX_QUERY_CHARS)
+    answer: str | None = Field(default=None, max_length=MAX_HISTORY_ANSWER_CHARS)
+    citations: list[Annotated[str, StringConstraints(max_length=300)]] = Field(
+        default_factory=list, max_length=MAX_HISTORY_CITATIONS)
 
 
 class AskRequest(BaseModel):
     query: str = Field(min_length=1, max_length=MAX_QUERY_CHARS)
     region: Region | None = None
+    # Follow-up questions (2026-11-30): the last turns of this conversation, oldest first.
+    # Empty (the default, and every first question) means the single-turn path, unchanged.
+    history: list[HistoryTurn] = Field(default_factory=list, max_length=MAX_HISTORY_TURNS)
 
     @field_validator("query", mode="before")
     @classmethod

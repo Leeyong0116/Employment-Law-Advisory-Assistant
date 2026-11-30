@@ -77,3 +77,20 @@ def test_unexpected_error_log_has_no_answer_text(caplog):
     error = ValueError("1 validation error, input_value='my employer withheld my overtime pay'")
     _stream(_client([FakeAnswerer(error=error)]), {"query": "my employer withheld my overtime pay"})
     assert "overtime" not in caplog.text and "ValueError" in caplog.text
+
+
+def test_unclear_follow_up_stream_skips_generating():
+    from src.generation.condense import Resolution
+    client = _client([FakeAnswerer(resolution=Resolution("unclear", "the second one?"))])
+    _, events = _stream(client, {"query": "the second one?", "region": "peninsular", "history": [{"question": "q"}]})
+    assert [e for e, _ in events] == ["stage", "retrieval", "answer"]
+    assert events[1][1]["abstain_reason"] == "unclear_follow_up"
+    assert events[2][1]["abstention"]["reason"] == "unclear_follow_up"
+
+
+def test_rewritten_follow_up_stream_answer_carries_the_interpretation():
+    from src.generation.condense import Resolution
+    client = _client([FakeAnswerer(resolution=Resolution("rewrite", "rest day after six years"))])
+    _, events = _stream(client, {"query": "and six years?", "region": "peninsular", "history": [{"question": "rest day"}]})
+    assert [e for e, _ in events] == ["stage", "retrieval", "stage", "answer"]
+    assert events[-1][1]["interpreted_as"] == "rest day after six years" and events[-1][1]["query"] == "and six years?"

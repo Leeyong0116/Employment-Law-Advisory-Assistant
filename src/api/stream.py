@@ -38,13 +38,19 @@ def sse(event: str, data: dict | BaseModel) -> str:
 def ask_events(engine: Engine, request: AskRequest) -> Iterator[str]:
     try:
         yield sse("stage", {"stage": "retrieving"})
-        result = engine.retrieve(request.query, request.region)
+        resolution = engine.resolve(request.query, request.history)
+        if resolution.decision == "unclear":  # a follow-up that could not be resolved: nothing searched
+            yield sse("retrieval", {"abstained": True, "abstain_reason": "unclear_follow_up",
+                                    "jurisdictions_found": [], "multiple_jurisdictions": False})
+            yield sse("answer", engine.unclear(request.query, request.region))
+            return
+        result = engine.retrieve(resolution.query, request.region)
         yield sse("retrieval", {"abstained": result.abstained, "abstain_reason": result.abstain_reason,
                                 "jurisdictions_found": result.jurisdictions_found,
                                 "multiple_jurisdictions": result.multiple_jurisdictions})
         if not result.abstained:
             yield sse("stage", {"stage": "generating"})
-        yield sse("answer", engine.answer(result))
+        yield sse("answer", engine.interpreted(engine.answer(result), request.query, resolution))
     except Exception as exc:  # the stream has started: report in-band, never cut the connection
         mapped = error_for(exc)
         if mapped is None:

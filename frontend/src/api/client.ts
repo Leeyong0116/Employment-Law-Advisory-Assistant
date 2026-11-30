@@ -1,4 +1,4 @@
-import type { GeneratedAnswer, Provision, Region } from './types'
+import type { GeneratedAnswer, HistoryTurn, Provision, Region } from './types'
 
 const FALLBACK_MESSAGE = 'GetRight could not reach the server. Please try again.'
 
@@ -27,11 +27,12 @@ async function errorMessage(response: Response): Promise<string> {
   return FALLBACK_MESSAGE
 }
 
-export function askQuestion(query: string, region: Region): Promise<GeneratedAnswer> {
+/** A first question is sent exactly as before; a follow-up also carries the earlier turns. */
+export function askQuestion(query: string, region: Region, history: HistoryTurn[] = []): Promise<GeneratedAnswer> {
   return fetchJson<GeneratedAnswer>('/api/ask', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query, region }),
+    body: JSON.stringify(history.length ? { query, region, history } : { query, region }),
   })
 }
 

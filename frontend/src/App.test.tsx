@@ -117,18 +117,73 @@ test('an API error shows its message, and Retry answers the same history entry',
   expect(within(history()).getAllByRole('button', { name: /Annual leave\?/ })).toHaveLength(1)
 })
 
-test('a second question is a new entry; an old entry opens with its stored answer', async () => {
-  serveAnswers(answered, abstained)
+test('a second question in an open conversation is a follow-up sent with the earlier turn', async () => {
+  const sent = serveAnswers(answered, abstained)
   render(<App />)
 
   await ask('Annual leave?')
   await screen.findByRole('list', { name: 'Sources' })
   await ask('EPF withdrawal?')
   expect(await screen.findByText('Outside what GetRight covers')).toBeInTheDocument()
-  expect(screen.queryByText('Annual leave?', { selector: 'p' })).not.toBeInTheDocument()
+  expect(screen.getByText('Annual leave?', { selector: 'p' })).toBeInTheDocument() // same conversation
+  expect(sent[1]).toEqual({ query: 'EPF withdrawal?', region: 'sabah', history: [{
+    question: 'Annual leave?', answer: answered.answer!.slice(0, 1000),
+    citations: answered.citations.map((c) => `[${c.number}] ${c.citation}`) }] })
+  expect(within(history()).getAllByRole('button')).toHaveLength(1)
+})
 
-  await userEvent.click(within(history()).getByRole('button', { name: /Annual leave\?/ }))
-  expect(screen.getByRole('list', { name: 'Sources' })).toBeInTheDocument()
+test('New conversation starts fresh: the next question is sent without history', async () => {
+  const sent = serveAnswers(answered, answered)
+  render(<App />)
+  await ask('Annual leave?')
+  await screen.findByRole('list', { name: 'Sources' })
+
+  await userEvent.click(screen.getByRole('button', { name: 'New conversation' }))
+  await ask('Sick leave?')
+  await screen.findByRole('list', { name: 'Sources' })
+  expect(sent[1]).toEqual({ query: 'Sick leave?', region: 'sabah' })
+  expect(within(history()).getAllByRole('button')).toHaveLength(2)
+})
+
+test('choosing another region starts a new conversation', async () => {
+  const sent = serveAnswers(answered, answered)
+  render(<App />)
+  await ask('Annual leave?')
+  await screen.findByRole('list', { name: 'Sources' })
+
+  await pickRegion('Sarawak')
+  expect(screen.getByRole('heading', { name: /What would you like to know/ })).toBeInTheDocument()
+  await ask('Annual leave?')
+  await screen.findByRole('list', { name: 'Sources' })
+  expect(sent[1]).toEqual({ query: 'Annual leave?', region: 'sarawak' })
+})
+
+test('a follow-up naming another territory is not sent; the user is told to start a new conversation', async () => {
+  const sent = serveAnswers(answered)
+  render(<App />)
+  await ask('Annual leave?', 'Peninsular Malaysia and Labuan')
+  await screen.findByRole('list', { name: 'Sources' })
+
+  await ask('What about in Sabah?')
+  expect(screen.getByRole('status')).toHaveTextContent('This conversation is about Peninsular Malaysia and Labuan')
+  expect(screen.getByRole('status')).toHaveTextContent('choose Sabah as the region')
+  expect(sent).toHaveLength(1)
+  expect(questionBox()).toHaveValue('What about in Sabah?')
+})
+
+test('a rewritten follow-up shows what was searched; an unclear one asks for the full question', async () => {
+  const rewritten: GeneratedAnswer = { ...answered, query: 'What if 6 years?', interpreted_as: 'How many days of annual leave after 6 years?' }
+  const unclear: GeneratedAnswer = { ...abstained, query: 'The second one?',
+    abstention: { ...abstained.abstention!, reason: 'unclear_follow_up', message: 'Please ask it again as a complete question.' } }
+  serveAnswers(answered, rewritten, unclear)
+  render(<App />)
+  await ask('Annual leave?')
+  await screen.findByRole('list', { name: 'Sources' })
+
+  await ask('What if 6 years?')
+  expect(await screen.findByText('Interpreted as: How many days of annual leave after 6 years?')).toBeInTheDocument()
+  await ask('The second one?')
+  expect(await screen.findByText('Please ask the full question')).toBeInTheDocument()
 })
 
 test('works where scrollTo returns a Promise (recent Chrome and Edge)', async () => {
@@ -139,20 +194,20 @@ test('works where scrollTo returns a Promise (recent Chrome and Edge)', async ()
     render(<App />)
     await ask('Annual leave?')
     expect(await screen.findByRole('list', { name: 'Sources' })).toBeInTheDocument()
-    await userEvent.click(screen.getByRole('button', { name: 'New question' }))
+    await userEvent.click(screen.getByRole('button', { name: 'New conversation' }))
     expect(screen.getByRole('heading', { name: /What would you like to know/ })).toBeInTheDocument()
   } finally {
     Element.prototype.scrollTo = original
   }
 })
 
-test('New question clears the page; history and region survive a reload', async () => {
+test('New conversation clears the page; history and region survive a reload', async () => {
   serveAnswers(answered)
   const { unmount } = render(<App />)
   await ask('Annual leave?')
   await screen.findByRole('list', { name: 'Sources' })
 
-  await userEvent.click(screen.getByRole('button', { name: 'New question' }))
+  await userEvent.click(screen.getByRole('button', { name: 'New conversation' }))
   expect(screen.getByRole('heading', { name: /What would you like to know/ })).toBeInTheDocument()
 
   unmount()
