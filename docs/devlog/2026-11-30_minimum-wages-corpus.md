@@ -237,3 +237,20 @@ The config was last saved 21:50; retrieval ran at 22:00 and answers at 22:13, al
 The check counts any citation of a deleted, not-yet-in-force or unaccompanied superseded chunk, including a correct statement that it is not the law. These three look like false positives of the check, not wrong answers; this needs reading by the author.
 
 Possible later refinement, not made: count only sentences that cite such a chunk without "not in force", "deleted", "not current" wording. That is the same approach as `award_rule_sentences`.
+
+## 13. Fix: no "does not hold" warning for statutes the corpus holds
+
+`cross_references_external` lists every other statute a provision names, held or not. `answer.py` turned it into "Part of this depends on X, which GetRight does not hold". In the gold v2 baseline that note was wrong for 2 answers: SWK-091 (the Employment Act 1955) and SWK-092 (the Industrial Relations Act 1967).
+
+**Fix** (`src/generation/answer.py`, no chunk metadata, index or embedding change):
+- `Answerer` reads the registry and drops a reference that **exactly** matches a held document's `short_name`, optionally followed by its own "[act_number]". Case and spacing are ignored.
+- No substring matching: "Employment (Amendment) Act 2022" and "Employment Act 1955 [Act 999]" stay flagged.
+
+**Test:** `test_external_dependencies_leave_out_statutes_the_corpus_holds` (held with and without act number, a lookalike name, a wrong act number, genuinely missing statutes).
+
+**Recomputed on the baseline answers' citations:**
+- SWK-091 now flags only "Minimum Wages Order 2022" (not held);
+- SWK-092 flags nothing;
+- JTKSM-37, SWK-124 and SWK-152 are unchanged (National Service Acts, Health Act, Dental Act, none held).
+
+Answer text, citations and baseline counts are unaffected. Backend 659 tests.

@@ -195,3 +195,19 @@ def test_award_rule_sentences_check_is_filled():
     answer = Answerer(model, CONFIG).answer(_result([_chunk("IRA1967_s20_1"), award]))
     assert answer.checks.award_rule_sentences == 1
     assert answer.citations[1].doc_type == "award" and answer.generator.prompt_version == "m4-v4"
+
+
+def test_external_dependencies_leave_out_statutes_the_corpus_holds():
+    """Only statutes GetRight does not hold are flagged; matching is exact on the registry name
+    (optionally with its act number), so a different statute with a similar name stays flagged."""
+    config = {**CONFIG, "corpus": {"documents": [
+        {"short_name": "Employment Act 1955", "act_number": "Act 265", "jurisdiction_label": EA},
+        {"short_name": "Industrial Relations Act 1967", "act_number": "Act 177", "jurisdiction_label": "Malaysia"},
+    ]}}
+    named = ["Employment Act 1955 [Act 265]", "Employment Act 1955", "industrial relations act 1967  [Act 177]",
+             "Employment (Amendment) Act 2022", "Employment Act 1955 [Act 999]",
+             "Workmen’s Compensation Act 1952 [Act 273]", "Minimum Wages Order 2022"]
+    answer = Answerer(_fake("Leave is eight days [1]."), config).answer(
+        _result([_chunk("EA1955_s60E_1", cross_references_external=named)]))
+    assert answer.external_dependencies == ["Employment (Amendment) Act 2022", "Employment Act 1955 [Act 999]",
+                                            "Minimum Wages Order 2022", "Workmen’s Compensation Act 1952 [Act 273]"]

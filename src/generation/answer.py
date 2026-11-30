@@ -71,6 +71,11 @@ class Answerer:
         self.jurisdiction_notes = config.get("jurisdiction_notes") or {}
         self.caveats = {d["short_name"]: " ".join(d["currency_caveat"].split())
                         for d in config["corpus"]["documents"] if d.get("currency_caveat")}
+        # A statute the registry holds is not an external dependency. Exact match on the registry
+        # name, optionally followed by its own act number ("Employment Act 1955 [Act 265]").
+        self.held = [re.compile(re.escape(d["short_name"]) + (rf"(?: \[{re.escape(d['act_number'])}\])?"
+                                if d.get("act_number") else ""), re.IGNORECASE)
+                     for d in config["corpus"]["documents"]]
         self.chain = PROMPT | model
 
     @classmethod
@@ -107,7 +112,8 @@ class Answerer:
         resolved = resolve(text, prompt.blocks)
         cited = {c.chunk_id for c in resolved.citations}
         cited_blocks = [block for block in prompt.blocks if block.chunk_id in cited]
-        dependencies = sorted({ref for block in cited_blocks for ref in block.cross_references_external})
+        dependencies = sorted({ref for block in cited_blocks for ref in block.cross_references_external
+                               if not any(h.fullmatch(" ".join(ref.split())) for h in self.held)})
         caveats = list(dict.fromkeys(self.caveats[b.statute] for b in cited_blocks if b.statute in self.caveats))
         checks = AnswerChecks(invalid_markers=resolved.invalid_markers, uncited_sentences=resolved.uncited_sentences,
                               provision_mentions=resolved.provision_mentions, truncated=truncated,

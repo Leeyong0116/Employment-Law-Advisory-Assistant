@@ -160,7 +160,7 @@ Full milestone history: `docs/status-history.md`. How everything works, every nu
   - After the s.2 change, re-run gold v1 answers once (covers the Sarawak fix too).
 - **Not adopted (kept as evidence):** two-signal gate, query rewrite (author's preference: "original first, else rewrite"), `context_min_ratio` (off). Limits for the report: `docs/system-guide.md` Section 9.
 - **Open data issues:**
-  - `cross_references_external` also lists statutes GetRight holds (15 existing entries, 9 new); `answer.py` then says "which GetRight does not hold" for them. EA s.60K(4)'s Act 732 reference is now stale;
+  - `cross_references_external` lists every other statute a provision names, held or not (chunk metadata unchanged). **Fixed at answer time 2026-11-30:** `answer.py` drops a reference that exactly matches a registry `short_name` (optionally with its "[act_number]"), so held statutes no longer get "which GetRight does not hold";
   - EA s.37(1) citation label names the whole subsection after a mid-sentence definition;
   - empowering sections for the EA regulations have empty `cross_references_external`;
   - the Labuan basis is not in the corpus (EA s.1(2) says Peninsular only);
