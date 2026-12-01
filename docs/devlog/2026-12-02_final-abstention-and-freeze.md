@@ -214,3 +214,20 @@ So both parts are needed.
 - The EA applies to Peninsular Malaysia and Labuan; Sabah and Sarawak have their own provisions.
 
 **Freeze:** `rag-freeze-2026-12-02` stays on `89f4272`. This fix is a critical-defect change to query understanding after the freeze (retrieval, reranker and gate untouched). Backend 700, frontend 77.
+
+## 10. Merge and handover (2026-12-02)
+
+- **Readiness check:**
+  - no tracked changes (only the author's untracked raw PDFs, `scripts/_tmp_flags.py` and the 11-24 copies);
+  - `main` (`f044862`) is an ancestor of `query-understanding`;
+  - backend 700, frontend 77.
+- **API smoke:** 6/7, twice. The stream check compares the citations of two separate DeepSeek calls. The stream answer also cited Sarawak s.84(1)/(3) beside A1754 s.24, and both answers were correct. This is the known flake, not a defect.
+- **Merge:** `main` fast-forwarded to `5369367` and pushed. Both freeze tags unchanged (`rag-freeze-2026-11-30` on `d4b8b0f`, `rag-freeze-2026-12-02` on `89f4272`).
+- **Handover:** `docs/HANDOVER.md` for a fresh session. Next phase:
+  - final gold v2 answer run on the frozen configuration (none exists yet);
+  - RAGAS (judge model to choose);
+  - manual legal answer review;
+  - usability testing;
+  - demo preparation;
+  - the report.
+  - No architectural changes unless the evaluation finds a material defect.
