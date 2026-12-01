@@ -104,6 +104,16 @@ V6_FMT_LAYOUT_BULLETS = (
 assert SYSTEM_RULES_V6.count(V6_LAYOUT_BULLET) == 1
 SYSTEM_RULES_V6_FMT = SYSTEM_RULES_V6.replace(V6_LAYOUT_BULLET, V6_FMT_LAYOUT_BULLETS)
 
+# m4-v6-layout (plan docs/plans/2026-12-02-m4-v6-layout-only.md, the final prompt experiment): m4-v6's own
+# layout bullet with two edits only: a short paragraph is allowed under a heading, and "No bold text and no
+# tables." becomes the bold and table bullets. No "keep short" line (m4-v6-fmt's likely cause of dropped conditions).
+V6_LAYOUT_ONLY_BULLETS = V6_LAYOUT_BULLET.replace(
+    'write short bullet points starting with "- ".',
+    'write short bullet points starting with "- ", or a short paragraph where that reads more clearly.').replace(
+    ' No bold text and no tables.', '') + "\n" + V6_FMT_LAYOUT_BULLETS.split("\n", 1)[1]
+assert V6_LAYOUT_ONLY_BULLETS.count("or a short paragraph") == 1 and "No bold" not in V6_LAYOUT_ONLY_BULLETS
+SYSTEM_RULES_V6_LAYOUT = SYSTEM_RULES_V6.replace(V6_LAYOUT_BULLET, V6_LAYOUT_ONLY_BULLETS)
+
 # m4-v7: the experiment baseline (never adopted), kept for the comparison arm.
 SYSTEM_RULES_V7 = f"""{ROLE}
 
@@ -287,6 +297,7 @@ PROMPT = ChatPromptTemplate.from_messages([("system", SYSTEM_RULES), ("human", U
 PROMPTS = {
     "m4-v6": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6), ("human", USER_TEMPLATE)]),
     "m4-v6-fmt": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6_FMT), ("human", USER_TEMPLATE)]),
+    "m4-v6-layout": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6_LAYOUT), ("human", USER_TEMPLATE)]),
     "m4-v7": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V7), ("human", USER_TEMPLATE)]),
     PROMPT_VERSION: PROMPT,
     # Message objects, not templates: demonstration text is sent as is (no {} parsing).
@@ -298,5 +309,8 @@ PROMPTS = {
 
 
 def version_for(settings: dict) -> str:
-    """The prompt version a generation config selects: `few_shot: true` adds the demonstrations."""
+    """The prompt version a generation config selects: `prompt_version` names any arm of PROMPTS; without it,
+    `few_shot: true` adds the demonstrations (the readability experiment's switch)."""
+    if settings.get("prompt_version"):
+        return settings["prompt_version"]
     return FEW_SHOT_VERSION if settings.get("few_shot") else PROMPT_VERSION

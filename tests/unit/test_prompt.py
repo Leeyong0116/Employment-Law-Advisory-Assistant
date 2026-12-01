@@ -248,7 +248,7 @@ def _system(version):
 
 
 def test_versions_and_the_few_shot_switch():
-    assert set(PROMPTS) == {"m4-v6", "m4-v6-fmt", "m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
+    assert set(PROMPTS) == {"m4-v6", "m4-v6-fmt", "m4-v6-layout", "m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
     assert PROMPT is PROMPTS["m4-v8.2"]
     assert version_for({}) == version_for({"few_shot": False}) == "m4-v8.2"
     assert version_for({"few_shot": True}) == "m4-v8.2-2shot"
@@ -347,3 +347,26 @@ def test_m4_v6_fmt_allows_bold_tables_and_adaptive_layout_and_has_no_demonstrati
     assert "short paragraphs" in fmt and "Keep a simple answer short." in fmt and "at most three" in fmt
     assert DEMO_LABEL not in fmt
     assert len(PROMPTS["m4-v6-fmt"].format_messages(**build_prompt(_result([_chunk("X_1")]), NOTES).variables)) == 2
+
+
+# m4-v6-layout (plan 2026-12-02-m4-v6-layout-only.md): the final prompt experiment
+
+def test_m4_v6_layout_keeps_every_m4_v6_layout_sentence_except_no_bold_and_no_tables():
+    from src.generation.prompt import V6_LAYOUT_BULLET, V6_LAYOUT_ONLY_BULLETS
+    v6, layout = _system("m4-v6"), _system("m4-v6-layout")
+    assert layout == v6.replace(V6_LAYOUT_BULLET, V6_LAYOUT_ONLY_BULLETS)
+    for kept in ("- Then add at most three short sections, only for what the direct answer has not already said.",
+                 'For each section, start the line with "## " and a plain heading, for example "## What your employer '
+                 'must pay" or "## What you can do".',
+                 'Under each heading write short bullet points starting with "- "',
+                 "Do not repeat a point you have already made."):
+        assert kept in V6_LAYOUT_BULLET and kept in layout
+    assert "No bold text and no tables" not in layout and "Keep a simple answer short" not in layout
+    assert "or a short paragraph where that reads more clearly" in layout
+    assert "**like this**" in layout and "Markdown table" in layout and "marker in every cell that states the law" in layout
+    assert DEMO_LABEL not in layout
+
+
+def test_prompt_version_can_be_chosen_in_config():
+    assert version_for({"prompt_version": "m4-v6-layout", "few_shot": True}) == "m4-v6-layout"
+    assert version_for({"few_shot": True}) == "m4-v8.2-2shot"

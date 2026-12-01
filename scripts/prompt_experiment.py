@@ -1,7 +1,7 @@
 # Run: docker compose run --rm ml python -m scripts.prompt_experiment contexts [gold]      (loads the models: stop the API first)
 #      docker compose run --rm ml python -m scripts.prompt_experiment answers <arm> [gold] [run]  (an arm of PROMPTS; resumable)
 #      docker compose run --rm ml python -m scripts.prompt_experiment compare [gold] [run | all]
-#      docker compose run --rm ml python -m scripts.prompt_experiment blind [dev2]
+#      docker compose run --rm ml python -m scripts.prompt_experiment blind [dev2 | dev3]
 """Prompt selection on the development set (plan docs/plans/2026-12-02-answer-readability-two-shot.md).
 
 Items: the 25 dev questions (data/eval/dev_questions.jsonl) and the 11 single-turn regression cases of
@@ -26,6 +26,8 @@ gold: the same steps on gold v2 (77 items), the final evaluation AFTER selection
 
 dev2: the formatting-only variant check (plan docs/plans/2026-12-02-m4-v6-formatting-only.md): the fresh
       data/eval/dev_questions_v2.jsonl (24), m4-v6 against m4-v6-fmt, two runs -> <DATE>_prompt_dev2_*.
+dev3: the final prompt experiment (plan docs/plans/2026-12-02-m4-v6-layout-only.md): the fresh
+      data/eval/dev_questions_v3.jsonl (24), m4-v6 against m4-v6-layout, two runs -> <DATE>_prompt_dev3_*.
 
 Items whose topic a demonstration covers (DEMO_TOPIC) are flagged and reported apart: the two-shot arm has
 a worked answer for them. Traceability, not verification: nothing here judges legal correctness.
@@ -46,10 +48,13 @@ SEED = 20261202
 DEMO_TOPIC = {"dev_in_01", "reg_03", "dev_in_08", "reg_01"}  # annual leave (shot 1), pay cut / deductions (shot 2)
 GOLD_ARMS = ("m4-v6", "m4-v8.2-2shot")
 DEV2_ARMS = ("m4-v6", "m4-v6-fmt")
+# Fresh validation sets: questions file and arms (baseline first, candidate second).
+FRESH = {"dev2": ("data/eval/dev_questions_v2.jsonl", DEV2_ARMS),
+         "dev3": ("data/eval/dev_questions_v3.jsonl", ("m4-v6", "m4-v6-layout"))}
 
 
 def _file(which, name):
-    return RUNS / f"{DATE}_prompt_{ {'gold': 'gold-v2', 'dev2': 'dev2'}.get(which, 'dev') }_{name}"
+    return RUNS / f"{DATE}_prompt_{ {'gold': 'gold-v2', 'dev2': 'dev2', 'dev3': 'dev3'}.get(which, 'dev') }_{name}"
 
 
 def _answers_file(which, arm, run="1"):
@@ -80,9 +85,9 @@ def gold_items():
              "expect": g["expected_chunk_ids"] if g["scope_class"] == "in_scope" else None} for g in _load("data/eval/gold_set_v2.jsonl")]
 
 
-def dev2_items():
+def fresh_items(which="dev2"):
     return [{"id": d["id"], "question": d["question"], "region": d["region"], "scope": "in" if d["in_scope"] else "out",
-             "expect": d["expect"]} for d in _load("data/eval/dev_questions_v2.jsonl")]
+             "expect": d["expect"]} for d in _load(FRESH[which][0])]
 
 
 def contexts(which="dev"):
@@ -92,7 +97,7 @@ def contexts(which="dev"):
         sys.exit(f"{path} exists: saved contexts are never rebuilt (every arm must answer the same ones)")
     engine = Engine.from_config()
     with open(path, "w", encoding="utf-8") as f:
-        for item in {"gold": gold_items, "dev2": dev2_items}.get(which, items)():
+        for item in (fresh_items(which) if which in FRESH else gold_items() if which == "gold" else items()):
             resolution = engine.resolve(item["question"], [])
             result = None
             if resolution.decision in ("unclear", "clarify"):
@@ -210,7 +215,7 @@ def compare(which="dev", run="1"):
     ea_awards = {c["doc_id"] for c in _load("data/processed/award_chunks.jsonl") if "Employment Act 1955" in c["statutes_applied"]}
     report = {"contexts": {o: sum(r["outcome"] == o for r in ctx.values()) for o in sorted({r["outcome"] for r in ctx.values()})},
               "demo_topic_items": sorted(DEMO_TOPIC)}
-    for arm in {"gold": GOLD_ARMS, "dev2": DEV2_ARMS}.get(which, ARMS):
+    for arm in FRESH[which][1] if which in FRESH else GOLD_ARMS if which == "gold" else ARMS:
         runs = ("1", "2") if run == "all" else (run,)
         rows = [row for n in runs for row in _load(_answers_file(which, arm, n))]  # "all": both runs pooled
         report[arm] = measures(rows, ctx, ea_awards)
@@ -235,7 +240,7 @@ def _answer_md(answer):
 
 
 def blind(which="dev"):
-    arms, comparisons = (DEV2_ARMS, (("m4-v6-fmt", "m4-v6"),)) if which == "dev2" else (ARMS, PAIRS)
+    arms, comparisons = (FRESH[which][1], (FRESH[which][1][::-1],)) if which in FRESH else (ARMS, PAIRS)
     ctx = {r["id"]: r for r in _load(_file(which, "contexts.jsonl"))}
     runs = {arm: {r["id"]: r["answer"] for r in _load(_answers_file(which, arm))} for arm in arms}  # run 1
     rng = random.Random(SEED)

@@ -60,9 +60,17 @@ def test_uncited_kinds_split_the_unchanged_count():
 
 
 def test_dev2_items_are_the_fresh_set():
-    from scripts.prompt_experiment import _file, dev2_items
-    items = dev2_items()
+    from scripts.prompt_experiment import _file, fresh_items
+    items = fresh_items("dev2")
     assert len(items) == 24 and sum(i["scope"] == "in" for i in items) == 16
     assert all(i["expect"] for i in items if i["scope"] == "in")
     assert _file("dev2", "contexts.jsonl").name == "2026-12-02_prompt_dev2_contexts.jsonl"
     assert _file("dev", "contexts.jsonl").name == "2026-12-02_prompt_dev_contexts.jsonl"
+
+
+def test_dev3_is_the_final_experiment_set():
+    from scripts.prompt_experiment import FRESH, _file, fresh_items
+    items = fresh_items("dev3")
+    assert len(items) == 24 and sum(i["scope"] == "in" for i in items) == 15
+    assert FRESH["dev3"][1] == ("m4-v6", "m4-v6-layout")
+    assert _file("dev3", "contexts.jsonl").name == "2026-12-02_prompt_dev3_contexts.jsonl"
