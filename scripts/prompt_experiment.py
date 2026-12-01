@@ -1,6 +1,6 @@
 # Run: docker compose run --rm ml python -m scripts.prompt_experiment contexts [gold]      (loads the models: stop the API first)
-#      docker compose run --rm ml python -m scripts.prompt_experiment answers <arm> [gold]  (an arm of PROMPTS; resumable)
-#      docker compose run --rm ml python -m scripts.prompt_experiment compare [gold]
+#      docker compose run --rm ml python -m scripts.prompt_experiment answers <arm> [gold] [run]  (an arm of PROMPTS; resumable)
+#      docker compose run --rm ml python -m scripts.prompt_experiment compare [gold] [run | all]
 #      docker compose run --rm ml python -m scripts.prompt_experiment blind
 """Prompt selection on the development set (plan docs/plans/2026-12-02-answer-readability-two-shot.md).
 
@@ -20,7 +20,9 @@ blind:    pairs for the blind reading, arm labels hidden and order shuffled (see
 
 gold: the same steps on gold v2 (77 items), the final evaluation AFTER selection (decision file
       2026-12-02_prompt_dev_decision.md): the adopted m4-v8.2-2shot against m4-v6, the `main` baseline ->
-      <DATE>_prompt_gold-v2_*. Never used to choose or change a prompt.
+      <DATE>_prompt_gold-v2_*. Never used to choose or change a prompt. run 2 (the author's repeat, 2026-12-02)
+      answers the same saved contexts again -> ..._answers_<arm>_run2.jsonl, ..._comparison_run2.json;
+      "all" pools both runs -> ..._comparison_all.json. Run 1 files keep their original names.
 
 Items whose topic a demonstration covers (DEMO_TOPIC) are flagged and reported apart: the two-shot arm has
 a worked answer for them. Traceability, not verification: nothing here judges legal correctness.
@@ -44,6 +46,10 @@ GOLD_ARMS = ("m4-v6", "m4-v8.2-2shot")
 
 def _file(which, name):
     return RUNS / f"{DATE}_prompt_{'gold-v2' if which == 'gold' else 'dev'}_{name}"
+
+
+def _answers_file(which, arm, run="1"):
+    return _file(which, f"answers_{arm}.jsonl" if run == "1" else f"answers_{arm}_run{run}.jsonl")
 
 
 CONTEXTS = _file("dev", "contexts.jsonl")
@@ -91,7 +97,7 @@ def contexts(which="dev"):
             print(item["id"], outcome, "|", resolution.query[:90], flush=True)
 
 
-def answers(arm, which="dev"):
+def answers(arm, which="dev", run="1"):
     import os
     import yaml
     from dotenv import load_dotenv
@@ -101,7 +107,7 @@ def answers(arm, which="dev"):
     load_dotenv()
     config = yaml.safe_load(Path("config/config.yaml").read_text(encoding="utf-8"))
     answerer = Answerer(build_chat_model(config["generation"], os.environ), config, prompt_version=arm)
-    out = _file(which, f"answers_{arm}.jsonl")
+    out = _answers_file(which, arm, run)
     done = {r["id"] for r in _load(out)} if out.exists() else set()
     todo = [r for r in _load(_file(which, "contexts.jsonl")) if r["outcome"] == "context" and r["id"] not in done]
 
@@ -125,6 +131,31 @@ def _cites_expected(citations, expect):
     """expect: a chunk id prefix (regression cases) or a list of exact chunk ids (gold v2)."""
     cited = [c["chunk_id"] for c in citations]
     return any(c.startswith(expect) for c in cited) if isinstance(expect, str) else bool(set(cited) & set(expect))
+
+
+LIMITATION = re.compile(r"GetRight (?:did not|could not|cannot|does not)|[Tt]he sources? (?:do|does) not|not among (?:these|the) sources")
+
+
+def uncited_kinds(text):
+    """The uncited count split by kind (it sums to citations._uncited_sentences; that count is unchanged).
+    headings: "## " lines of 6+ words; limitation_statements: what GetRight did not find (rule 10 asks for
+    them, with no marker); table_cells; other: the rest, to be read by hand (framing or an uncited legal claim)."""
+    from src.generation.citations import MARKER, MIN_SENTENCE_WORDS, SENTENCE_BREAK, _uncited_sentences
+    plain = "\n".join(line for line in text.splitlines() if not line.strip().startswith("|"))
+    kinds = {"table_cells": _uncited_sentences(text) - _uncited_sentences(plain), "headings": 0,
+             "limitation_statements": 0, "other": []}
+    for line in plain.splitlines():
+        for sentence in SENTENCE_BREAK.split(line.strip()):
+            if (not sentence or sentence.endswith(":") or MARKER.search(sentence)
+                    or len(re.findall(r"[A-Za-z]+", sentence)) < MIN_SENTENCE_WORDS):
+                continue
+            if sentence.startswith("#"):
+                kinds["headings"] += 1
+            elif LIMITATION.search(sentence):
+                kinds["limitation_statements"] += 1
+            else:
+                kinds["other"].append(sentence)
+    return kinds
 
 
 def measures(rows, ctx, ea_awards):
@@ -151,6 +182,9 @@ def measures(rows, ctx, ea_awards):
         "section_names_in_prose": flagged("provision_mentions"),
         "award_stated_as_rule": flagged("award_rule_sentences"),
         "uncited_per_answer": round(sum(r["answer"]["checks"]["uncited_sentences"] for r in answered) / max(len(answered), 1), 2),
+        "uncited_breakdown": {k: sum(len(v) if isinstance(v, list) else v for v in [uncited_kinds(r["answer"]["answer"])[k] for r in answered])
+                              for k in ("headings", "limitation_statements", "table_cells", "other")},
+        "uncited_other": {r["id"]: o for r in answered if (o := uncited_kinds(r["answer"]["answer"])["other"])},
         "demonstration_copies": copies,  # WARNING: read each by hand (legal phrases can overlap by chance)
         "words": {"median": median(words) if words else None, "max": max(words, default=None)},
         "latency_ms": {"median": median(lat) if lat else None, "p95": _pct(lat, 0.95)},
@@ -162,17 +196,18 @@ def measures(rows, ctx, ea_awards):
     }
 
 
-def compare(which="dev"):
+def compare(which="dev", run="1"):
     ctx = {r["id"]: r for r in _load(_file(which, "contexts.jsonl"))}
     ea_awards = {c["doc_id"] for c in _load("data/processed/award_chunks.jsonl") if "Employment Act 1955" in c["statutes_applied"]}
     report = {"contexts": {o: sum(r["outcome"] == o for r in ctx.values()) for o in sorted({r["outcome"] for r in ctx.values()})},
               "demo_topic_items": sorted(DEMO_TOPIC)}
     for arm in (GOLD_ARMS if which == "gold" else ARMS):
-        rows = _load(_file(which, f"answers_{arm}.jsonl"))
+        runs = ("1", "2") if run == "all" else (run,)
+        rows = [row for n in runs for row in _load(_answers_file(which, arm, n))]  # "all": both runs pooled
         report[arm] = measures(rows, ctx, ea_awards)
         if which == "dev":
             report[arm + " (without demo-topic items)"] = measures([r for r in rows if r["id"] not in DEMO_TOPIC], ctx, ea_awards)
-    out = _file(which, "comparison.json")
+    out = _file(which, "comparison.json" if run == "1" else f"comparison_{'all' if run == 'all' else 'run' + run}.json")
     out.write_text(json.dumps(report, indent=1, ensure_ascii=False))
     print(json.dumps({k: v for k, v in report.items() if "without" not in k}, indent=1, ensure_ascii=False)[:6000], "\n->", out)
 
@@ -226,6 +261,6 @@ def blind():
 
 if __name__ == "__main__":
     if sys.argv[1] == "answers":
-        answers(*sys.argv[2:4])
+        answers(*sys.argv[2:5])
     else:
-        {"contexts": contexts, "compare": compare, "blind": blind}[sys.argv[1]](*sys.argv[2:3])
+        {"contexts": contexts, "compare": compare, "blind": blind}[sys.argv[1]](*sys.argv[2:4])

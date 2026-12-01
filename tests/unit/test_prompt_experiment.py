@@ -43,3 +43,17 @@ def test_gold_items_carry_exact_expected_ids_and_match_them_exactly():
     assert _cites_expected([{"chunk_id": "EA1955_s60E_1"}], ["EA1955_s60E_1"])
     assert not _cites_expected([{"chunk_id": "EA1955_s60E_1A"}], ["EA1955_s60E_1"])  # exact for gold, not a prefix
     assert _cites_expected([{"chunk_id": "EA1955_s60E_1A"}], "EA1955_s60E")
+
+
+def test_uncited_kinds_split_the_unchanged_count():
+    from scripts.prompt_experiment import uncited_kinds
+    from src.generation.citations import _uncited_sentences
+    text = ("## What your employer must pay you each month\n"
+            "GetRight did not find a provision on the time limit for that claim.\n"
+            "The sources also show how the process is started.\n"
+            "Wages must be paid within seven days [1].\n\n"
+            "| Service | Leave |\n|---|---|\n| Less than 2 years | 8 days |")
+    kinds = uncited_kinds(text)
+    assert (kinds["headings"], kinds["limitation_statements"], kinds["table_cells"]) == (1, 1, 1)
+    assert kinds["other"] == ["The sources also show how the process is started."]
+    assert 1 + 1 + 1 + len(kinds["other"]) == _uncited_sentences(text)
