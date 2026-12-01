@@ -194,7 +194,7 @@ def test_award_rule_sentences_check_is_filled():
     model = _fake("A workman may make representations [1]. The employer bears the burden of proof [2].")
     answer = Answerer(model, CONFIG).answer(_result([_chunk("IRA1967_s20_1"), award]))
     assert answer.checks.award_rule_sentences == 1
-    assert answer.citations[1].doc_type == "award" and answer.generator.prompt_version == "m4-v4"
+    assert answer.citations[1].doc_type == "award" and answer.generator.prompt_version == PROMPT_VERSION
 
 
 def test_external_dependencies_leave_out_statutes_the_corpus_holds():
@@ -211,3 +211,29 @@ def test_external_dependencies_leave_out_statutes_the_corpus_holds():
         _result([_chunk("EA1955_s60E_1", cross_references_external=named)]))
     assert answer.external_dependencies == ["Employment (Amendment) Act 2022", "Employment Act 1955 [Act 999]",
                                             "Minimum Wages Order 2022", "Workmen’s Compensation Act 1952 [Act 273]"]
+
+
+
+# Prompt m4-v5: the FOLLOW-UPS line becomes suggested questions, checked like LIMITS
+
+def test_follow_ups_line_becomes_suggested_questions():
+    reply = ("Your employer must give notice [1].\nLIMITS: Was there an inquiry into misconduct before you were dismissed?\n"
+             "FOLLOW-UPS: How much notice must my employer give? | What can I do about unpaid wages? | Can I claim pay in lieu?")
+    answer = Answerer(_fake(reply), CONFIG).answer(_result([_chunk("EA1955_s12_2")]))
+    assert answer.follow_up_questions == ["How much notice must my employer give?", "What can I do about unpaid wages?",
+                                          "Can I claim pay in lieu?"]
+    assert answer.limits == "Was there an inquiry into misconduct before you were dismissed?"
+    assert "FOLLOW-UPS" not in answer.answer and "LIMITS" not in answer.answer
+
+
+def test_follow_ups_keep_only_short_plain_questions():
+    """No markers, no statements, at most 3 and at most 120 characters: a suggestion is never a legal claim."""
+    reply = ("Eight days [1].\nFOLLOW-UPS: Is that paid [1]? | You are owed 16 days. | " + "Why " * 40 + "? | "
+             "What about sick leave? | Can I carry leave over? | What about rest days? | And public holidays?")
+    answer = Answerer(_fake(reply), CONFIG).answer(_result([_chunk("EA1955_s60E_1")]))
+    assert answer.follow_up_questions == ["What about sick leave?", "Can I carry leave over?", "What about rest days?"]
+
+
+def test_no_follow_ups_line_gives_an_empty_list():
+    answer = Answerer(_fake("Eight days [1]."), CONFIG).answer(_result([_chunk("EA1955_s60E_1")]))
+    assert answer.follow_up_questions == []

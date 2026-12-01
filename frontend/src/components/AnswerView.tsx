@@ -1,6 +1,7 @@
 import { Fragment } from 'react'
 import { Info, TriangleAlert } from 'lucide-react'
 import type { Citation, GeneratedAnswer } from '@/api/types'
+import { QuestionChips } from '@/components/QuestionChips'
 import { Badge } from '@/components/ui/badge'
 import { parseAnswer, type Statement } from '@/lib/answerText'
 import { chipLabel } from '@/lib/citations'
@@ -9,6 +10,7 @@ type AnswerViewProps = {
   answer: GeneratedAnswer
   selected: number | null // the citation open in the source panel
   onSelect: (number: number) => void
+  onAsk?: (question: string) => void // a suggested follow-up was picked: fill the question box
 }
 
 // Titles for the notices that replace an answer (abstention reasons from the API).
@@ -25,7 +27,7 @@ const STATUS_LABELS: Record<string, string> = {
   not_yet_in_force: 'Not yet in force',
 }
 
-export function AnswerView({ answer, selected, onSelect }: AnswerViewProps) {
+export function AnswerView({ answer, selected, onSelect, onAsk }: AnswerViewProps) {
   const byNumber = new Map(answer.citations.map((c) => [c.number, c]))
 
   return (
@@ -52,15 +54,19 @@ export function AnswerView({ answer, selected, onSelect }: AnswerViewProps) {
       {answer.limits && (
         <aside
           role="note"
-          aria-label="What the sources cannot tell you"
+          aria-label="About your situation"
           className="flex gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm leading-6"
         >
           <TriangleAlert className="mt-1 size-4 shrink-0 text-amber-600 dark:text-amber-400" aria-hidden />
           <div>
-            <p className="font-semibold">What the sources cannot tell you</p>
+            <p className="font-semibold">About your situation</p>
             <p>{answer.limits}</p>
           </div>
         </aside>
+      )}
+
+      {onAsk && (
+        <QuestionChips label="You can also ask" questions={answer.follow_up_questions ?? []} onPick={onAsk} />
       )}
 
       {answer.external_dependencies.length > 0 && (

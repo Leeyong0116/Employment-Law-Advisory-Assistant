@@ -145,6 +145,7 @@ export default function App() {
                       onRetry={() => retry(turn)}
                       selected={selected?.turnId === turn.id ? selected.number : null}
                       onSelect={(number) => setSelected({ turnId: turn.id, number })}
+                      onAsk={(text) => { setQuestion(text); setNotice(null) }}
                     />
                   ))
                 ) : (
@@ -205,11 +206,12 @@ type TurnProps = {
   onRetry: () => void
   selected: number | null
   onSelect: (number: number) => void
+  onAsk: (question: string) => void
 }
 
 // One question and its answer: the question on the right, the answer below it. A follow-up that the
 // server rewrote shows what was actually searched ("Interpreted as"), so every citation stays traceable.
-function TurnView({ entry, region, pending, onRetry, selected, onSelect }: TurnProps) {
+function TurnView({ entry, region, pending, onRetry, selected, onSelect, onAsk }: TurnProps) {
   const interrupted = !pending && !entry.answer && !entry.error // the page closed before the answer came
 
   return (
@@ -247,7 +249,7 @@ function TurnView({ entry, region, pending, onRetry, selected, onSelect }: TurnP
             </div>
           )}
 
-          {entry.answer && <AnswerView answer={entry.answer} selected={selected} onSelect={onSelect} />}
+          {entry.answer && <AnswerView answer={entry.answer} selected={selected} onSelect={onSelect} onAsk={onAsk} />}
         </div>
       </div>
     </div>

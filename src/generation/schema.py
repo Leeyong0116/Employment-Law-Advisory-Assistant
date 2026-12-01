@@ -103,6 +103,9 @@ class GeneratedAnswer(BaseModel):
     # Follow-up questions (2026-11-30): the standalone question actually searched and answered,
     # when a follow-up was rewritten from the conversation; null for every other question.
     interpreted_as: str | None = None
+    # Prompt m4-v5: up to 3 short questions the user could ask next (the FOLLOW-UPS line), shown as
+    # buttons that fill the question box. Suggestions only, never a statement of law; [] when none.
+    follow_up_questions: list[str] = []
     disclaimer: str = DISCLAIMER
 
     @model_validator(mode="after")

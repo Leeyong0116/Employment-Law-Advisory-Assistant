@@ -35,7 +35,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v4"
+    assert PROMPT_VERSION == "m4-v5"
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -109,7 +109,7 @@ def test_question_is_last():
 def test_rules_forbid_advice_and_section_names():
     system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
     assert "Do not name Acts, Ordinances or section numbers yourself." in system
-    assert "Do not tell the user what they should do, and do not give legal advice." in system
+    assert "Do not tell the user what to decide, and do not give legal advice." in system
     assert "reply exactly INSUFFICIENT_CONTEXT" in system
 
 
@@ -133,8 +133,8 @@ def test_rules_ask_for_direct_answer_sections_and_limits_line():
     system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
     assert "Start with a direct answer to the question in one or two sentences" in system
     assert 'start the line with "## "' in system
-    assert 'one line that starts "LIMITS: "' in system
-    assert "Say this only on that line, not in the answer above it." in system
+    assert 'add one line that starts "LIMITS: "' in system
+    assert "No markers." in system  # the LIMITS line carries no citation (m4-v5 wording)
 
 
 def test_rules_use_only_sources_that_bear_on_the_question():
@@ -181,3 +181,31 @@ def test_rules_say_an_award_is_one_case_not_a_general_rule():
     assert ("A source marked AWARD shows how the Industrial Court decided one case on its facts. "
             "Do not state it as a general rule of law; say that in one case the court held or found ..., and cite it. "
             "Do not name the parties.") in system
+
+
+
+# Prompt m4-v5 (2026-11-30, investigation 2026-11-30_dismissal-answer-quality.md)
+
+def test_m4_v5_writes_for_the_user_and_states_conditions_as_conditions():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert 'Explain in plain English what the law says for the person asking ("you", "your employer").' in system
+    assert "is a condition, not the answer" in system and "never assume that fact" in system
+
+
+def test_m4_v5_never_turns_missing_sources_into_missing_law():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert "say that GetRight did not find a provision on that point" in system
+    assert "Never say or suggest that the law has no rule on it." in system
+
+
+def test_m4_v5_allows_steps_the_sources_provide_for():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert "You may describe the steps the sources provide for" in system
+
+
+def test_m4_v5_asks_for_clarification_and_follow_up_lines():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert 'add one line that starts "LIMITS: "' in system and "Leave this line out when the answer is complete" in system
+    assert "Do not ask about a condition the answer already states" in system
+    assert 'add one line that starts "FOLLOW-UPS: "' in system and "Leave this line out otherwise." in system
+    assert "Do not repeat a point" in system

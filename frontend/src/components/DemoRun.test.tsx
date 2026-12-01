@@ -31,6 +31,6 @@ test.each(cases)('%s renders as the user should see it', (_, answer) => {
     expect(screen.queryByRole('list', { name: 'Sources' })).not.toBeInTheDocument()
   }
 
-  const callout = screen.queryByRole('note', { name: 'What the sources cannot tell you' })
+  const callout = screen.queryByRole('note', { name: 'About your situation' })
   expect(Boolean(callout)).toBe(Boolean(answer.limits))
 })

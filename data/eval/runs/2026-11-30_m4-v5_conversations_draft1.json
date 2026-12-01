@@ -1,0 +1,662 @@
+[
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "My boss fired me without any notice period.",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s14_1",
+        "EA1955_s81C",
+        "EA1955_s81E_1",
+        "TLB1980_r4_4",
+        "EA1955_s14_3",
+        "ICA2025_1900_p50"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 14(1)",
+        "Employment Act 1955, s. 81C",
+        "Award No. 1900 of 2025, para 50"
+      ],
+      "answer": "The sources provide for dismissal without notice where your employer has held a due inquiry and found misconduct inconsistent with your conditions of service [1], or where you are an employee and an inquiry into a sexual harassment complaint found sexual harassment proven [2]. Otherwise, GetRight did not find a provision in the sources on a general right to dismiss without notice outside those situations.\n\n## What else can follow a misconduct finding\n- After due inquiry, your employer may downgrade you or impose another lesser punishment instead of dismissal [1].\n- If the punishment is suspension without wages, it cannot exceed two weeks [1].\n\n## What else can follow a sexual harassment finding\n- If you are an employee and the employer is satisfied after its inquiry that sexual harassment is proven, the employer shall take disciplinary action [2].\n- That action may be dismissal without notice, downgrading, or any other lesser punishment, and suspension without wages cannot exceed two weeks [2].\n\n## One court case\n- In one case, the Industrial Court held that a termination with immediate effect did not accord with the contract clause requiring written notice or salary in lieu; the employee was summarily dismissed without notice, salary in lieu, or dues [3].",
+      "limits": "Did your employer hold a due inquiry into misconduct before dismissing you? Was there an inquiry into a sexual harassment complaint that found sexual harassment proven?",
+      "follow_up_questions": [
+        "What does a due inquiry into misconduct involve?",
+        "What can you do if you were dismissed without notice?",
+        "What notice or salary in lieu can a contract require?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "What if I also don't receive any wages?",
+      "status": "answered",
+      "interpreted_as": "If my boss fired me without any notice period, what if I also don't receive any wages?",
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s14_1",
+        "EA1955_s81C",
+        "EA1955_s21_2",
+        "EA1955_s21_1",
+        "EA1955_s18_2"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 14(1)",
+        "Employment Act 1955, s. 21(1)",
+        "Employment Act 1955, s. 81C"
+      ],
+      "answer": "If your employer dismissed you without notice after a due inquiry into misconduct, the sources allow dismissal without notice [1]. For a no-notice termination covered by source [2], your earned wages up to the day before the termination, less deductions your employer is entitled to make, must be paid no later than the day the contract ended [2].\n\n## What must be paid and when\n- The employer must pay wages earned up to and including the day immediately before the termination takes effect, after deductions the employer is entitled to make, not later than the day the contract is terminated [2].\n- Where the no-notice termination is one that also carries an indemnity under source [2], that indemnity must be paid by the same day [2].\n- The sources give this payment deadline, but GetRight did not find a provision in them on how to complain or claim if the wages are not paid.\n\n## When no-notice dismissal is permitted\n- The source's route to dismissal without notice is misconduct inconsistent with the express or implied conditions of your service, after due inquiry [1].\n- The employer may instead downgrade you or impose another lesser punishment, and any suspension without wages cannot exceed two weeks [1].\n\n## If sexual harassment was involved\n- If the employer held an inquiry into a sexual harassment complaint and was satisfied that sexual harassment was proven, it must take disciplinary action, which may include dismissal without notice, downgrading or another lesser punishment, and suspension without wages cannot exceed two weeks [3].\n- If the person complained against is not an employee, the employer must recommend that the person be brought before an appropriate disciplinary authority [3].",
+      "limits": "Was there a due inquiry into misconduct before you were dismissed? Was the dismissal connected to a sexual harassment complaint?",
+      "follow_up_questions": [
+        "What can I ask for if my final wages are paid late?",
+        "Can a no-notice dismissal be challenged if there was no inquiry?",
+        "How does resignation without notice affect final wages?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "How many days of annual leave do I get?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s60E_1",
+        "EA1955_s60E_3B",
+        "EA1955_s60E_3",
+        "EA1955_s60E_1A",
+        "EA1955_s60E_2",
+        "ICA2025_1900_p67"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 60E(1)",
+        "Employment Act 1955, s. 60E(3B)",
+        "Employment Act 1955, s. 60E(1A)",
+        "Employment Act 1955, s. 60E(3)",
+        "Employment Act 1955, s. 60E(2)"
+      ],
+      "answer": "In Peninsular Malaysia or Labuan, your paid annual leave for each 12 months of continuous service is 8 days if you have under 2 years' service, 12 days if you have 2 years or more but under 5 years, and 16 days if you have 5 years or more [1].\n\n## How your entitlement is adjusted\n- If your contract ends before you complete 12 months, your annual leave is proportionate to your completed months of service; a fraction under half a day is disregarded, and half a day or more counts as one day [1].\n- Unpaid leave of more than 30 days in aggregate in a 12-month period is disregarded when working out your length of service [2].\n- If you absent yourself without permission and without reasonable excuse for more than 10% of working days in the relevant 12 months, you are not entitled to that annual leave [1].\n- This annual leave is in addition to rest days and paid holidays [3].\n\n## Pay and timing\n- Your employer must pay your ordinary rate of pay for each day of paid annual leave; if you are monthly paid, receiving your monthly wages without abatement for that month is treated as annual leave pay [4].\n- Your employer must grant, and you must take, the leave no later than 12 months after the end of each 12 months of continuous service; if it is not taken by then, entitlement ceases, except that payment in lieu is due if your employer requests and you agree in writing not to take any or all of your leave [5].",
+      "limits": "How long have you worked continuously, and is your contract ending before you complete 12 months? In the relevant 12 months, did you have more than 30 days unpaid leave or absence without permission on more than 10% of working days?",
+      "follow_up_questions": [
+        "Can unused annual leave be carried into the next year?",
+        "When can my employer pay me instead of letting me take annual leave?",
+        "How do public holidays affect my annual leave entitlement?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "What if I have worked there for 6 years?",
+      "status": "answered",
+      "interpreted_as": "What if I have worked there for 6 years — how many days of annual leave do I get?",
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s60E_1",
+        "EA1955_s60E_3",
+        "EA1955_s60E_2",
+        "EA1955_s60E_3B",
+        "TLB1980_r5_1"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 60E(1)",
+        "Employment Act 1955, s. 60E(2)",
+        "Employment Act 1955, s. 60E(3)",
+        "Employment Act 1955, s. 60E(3B)"
+      ],
+      "answer": "In Peninsular Malaysia and Labuan, if you have completed six years of continuous service with the same employer, you get 16 days of paid annual leave for every 12 months of service [1].\n\n## When the leave must be taken and paid\n- Your employer must grant, and you must take, the leave not later than 12 months after the end of each 12-month period of continuous service [2].\n- If you do not take it by then, you cease to be entitled to it, unless your employer requests and you agree in writing to payment in lieu of any or all of it [2].\n- Your employer must pay your ordinary rate of pay for each day of paid annual leave [3].\n\n## Unpaid leave and absence\n- Leave of absence without pay exceeding 30 days in aggregate in any 12 months is disregarded when computing your length of service for annual leave [4].\n- You are not entitled to annual leave if you absent yourself without permission and without reasonable excuse for more than 10% of the working days during the relevant 12 months of continuous service [1].",
+      "limits": "Have you completed six years of continuous service with the same employer? Were you absent without permission or reasonable excuse for more than 10% of working days in the relevant 12 months?",
+      "follow_up_questions": [
+        "How is annual leave calculated when my employment ends?",
+        "When can I receive payment in lieu of annual leave?",
+        "Does unpaid leave affect my annual leave entitlement?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "sarawak",
+    "turn1": {
+      "question": "What is the minimum wage?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "NWCC2011_s2_def_minimum_wages",
+        "MWO2024_p3",
+        "MWO2024_p5",
+        "MWO2024_p4",
+        "NWCC2011_s43"
+      ],
+      "citations": [
+        "Minimum Wages Order 2024, para. 3",
+        "Minimum Wages Order 2024, para. 5",
+        "National Wages Consultative Council Act 2011, s. 43"
+      ],
+      "answer": "The current minimum wage shown is RM1,700 a month, with daily rates of RM65.38 for a 6-day week, RM78.46 for a 5-day week and RM98.08 for a 4-day week, and an hourly rate of RM8.72 [1][2]. If you are paid only by piece rate, tonnage, task, trip or commission, your monthly wages must be at least RM1,700 [1][2].\n\n## Which employers the rate applies to\n- The RM1,700 rate applies from 1 February 2025 to an employee of an employer who employs five or more employees, and also regardless of employee number to an employer carrying out a professional activity classified under MASCO [1].\n- The RM1,700 rate applies from 1 August 2025 to an employee of an employer who employs fewer than five employees, other than an employer covered by the professional-activity rule [2].\n\n## If minimum wage is not paid\n- An employer who fails to pay the basic wages specified in the minimum wages order commits an offence and, on conviction, can be fined not more than RM10,000 for each employee [3].",
+      "limits": "Does your employer employ five or more employees, or carry out a professional activity classified under MASCO? Are you paid basic wages or only by piece rate, tonnage, task, trip or commission?",
+      "follow_up_questions": [
+        "What can I do if my wages are below the minimum wage?",
+        "How do the daily and hourly rates apply to part-time work?",
+        "Are allowances counted when checking whether minimum wage is met?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "Does it apply to my maid?",
+      "status": "abstained",
+      "interpreted_as": "Does the minimum wage apply to my maid?",
+      "abstain_reason": "low_score",
+      "context": [],
+      "citations": [],
+      "answer": null,
+      "limits": null,
+      "follow_up_questions": [],
+      "prompt": null
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "When must my employer pay my wages?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s19_1",
+        "EA1955_s60E_3",
+        "NWCC2011_s43",
+        "NWCC2011_s44_1",
+        "EA1955_s21_2"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 19(1)",
+        "Employment Act 1955, s. 21(2)"
+      ],
+      "answer": "Your employer must pay you the wages you earned, less lawful deductions, no later than the seventh day after the last day of your wage period [1].\n\n## If you end your contract without notice\n- This applies only if you end your contract without notice in the circumstances the law allows: your employer must then pay your earned wages, less deductions they are entitled to make, up to and including the day before termination takes effect, no later than the third day after termination [2].",
+      "limits": "Are you asking about ordinary wages, or final wages after ending your contract without notice? If it is final wages, did you end the contract without notice in circumstances the law allows?",
+      "follow_up_questions": [
+        "What counts as a wage period?",
+        "What deductions can my employer make?",
+        "What can I do if my wages are paid late?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "Can you explain the second one?",
+      "status": "answered",
+      "interpreted_as": "Can you explain the second point — the rule on paying wages when an employee ends the contract without notice?",
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s21_2",
+        "EA1955_s21_1",
+        "EA1955_s13_1",
+        "EA1955_s14_3",
+        "EA1955_s14_1"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 21(2)",
+        "Employment Act 1955, s. 13(1)",
+        "Employment Act 1955, s. 14(3)"
+      ],
+      "answer": "If you end your contract without notice under the general no-notice rule, your employer must pay your earned wages, less deductions the employer is entitled to make, up to the day before termination, no later than the third day after termination [1][2]. The same third-day payment rule applies if you end without notice because you or your dependants are immediately threatened by danger to the person by violence or disease that you did not undertake to run under your contract [1][3]. This applies in Peninsular Malaysia and Labuan [1][2][3].\n\n## Indemnity under the general no-notice rule\n- Either party may end the contract without notice, or without waiting for notice already given, by paying the other an indemnity equal to the wages that would have accrued during the notice period or the unexpired part [2].\n- So if you use that general rule to end the contract, the sources describe an indemnity running from you to your employer, while the earned-wages payment above runs from your employer to you [1][2].",
+      "limits": "Did you end the contract under the general no-notice rule or because of an immediate threat of violence or disease? Has your employer said it is entitled to make deductions from your final wages?",
+      "follow_up_questions": [
+        "What is the indemnity if notice was already partly served?",
+        "What deductions can be made from final wages?",
+        "What must be shown to rely on the special-reasons route?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "What is the overtime rate on a normal working day?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s60A_3_def_overtime",
+        "OT1980_r2",
+        "EA1955_s60D_3",
+        "EA1955_s60C_1",
+        "EA1955_s2_1_def_day",
+        "EA1955_s60A_9_def_hours_of_work"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 60A(3), definition of “overtime”"
+      ],
+      "answer": "On a normal working day in Peninsular Malaysia and Labuan, overtime worked in excess of your normal hours must be paid at not less than one and a half times your hourly rate of pay, whatever basis your pay is fixed on [1].\n\n## What counts as overtime\n- Overtime means hours worked in excess of your normal hours of work per day [1].\n- If you work after the ten-hour spread-over period, the whole period from the end of that spread-over until you stop work for the day is treated as overtime [1].\n- Your normal hours are the usual daily hours agreed in your contract, and they must not exceed the prescribed limits [1].",
+      "limits": "What are your agreed normal daily hours, and what hourly rate does your contract use?",
+      "follow_up_questions": [
+        "What is the overtime rate for work on a paid public holiday?",
+        "Is there a monthly cap on overtime hours?",
+        "How is overtime calculated for shift work?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "And on a public holiday?",
+      "status": "answered",
+      "interpreted_as": "What is the overtime rate on a public holiday?",
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s19_2",
+        "EA1955_s60D_3",
+        "EA1955_s60I_1C",
+        "EA1955_s60A_3_def_overtime",
+        "EA1955_s60A_4",
+        "EA1955_s60I_1_def_ordinary_rate_of_pay",
+        "EA1955_s60A_9_def_hours_of_work"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 60D(3)",
+        "Employment Act 1955, s. 60A(3), definition of “overtime”",
+        "Employment Act 1955, s. 60I(1), definition of “ordinary rate of pay”"
+      ],
+      "answer": "If you work overtime beyond your normal hours on a paid public holiday, you are entitled, in addition to holiday pay, to at least three times your hourly rate of pay, or at least three times the ordinary rate per piece if you are on piece rates [1]. For work within normal hours on that paid holiday, you are entitled to holiday pay plus two days’ wages at the ordinary rate of pay, or twice the ordinary rate per piece [1].\n\n## What counts as overtime\n- Overtime means hours worked in excess of your normal hours of work per day, and work after a ten-hour spread over is treated as overtime [2].\n- Your hourly rate of pay is your ordinary rate of pay divided by your normal hours of work [3].",
+      "limits": "Are you paid monthly, weekly, daily or hourly, or by piece rate? Did you work beyond your normal hours on the paid public holiday?",
+      "follow_up_questions": [
+        "What is the overtime rate on a rest day?",
+        "How is holiday pay calculated when you do not work on a public holiday?",
+        "What can you do if your employer does not pay the holiday rate?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "sabah",
+    "turn1": {
+      "question": "How many days of paid sick leave am I entitled to?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "SBH67_s104E_1",
+        "SBH67_s104E_4",
+        "SBH67_s104E_2",
+        "SBH67_s104E_5",
+        "SBH67_s104D_3"
+      ],
+      "citations": [
+        "Labour Ordinance (Sabah), s. 104E(1)",
+        "Labour Ordinance (Sabah), s. 104E(4)",
+        "Labour Ordinance (Sabah), s. 104E(2)",
+        "Labour Ordinance (Sabah), s. 104E(5)"
+      ],
+      "answer": "In Sabah, you are entitled to 14 days of paid sick leave in aggregate per calendar year if you have been employed for less than two years, 18 days if two years or more but less than five years, and 22 days if five years or more, where no hospitalisation is necessary [1]. If hospitalisation is necessary and certified, the entitlement is 60 days in aggregate per calendar year [1].\n\n## Pay\n- Your employer must pay your ordinary rate of pay for every day of sick leave [2].\n- If you are monthly-rated, receiving your monthly wages without abatement for the month counts as sick leave pay [2].\n\n## Conditions and limits\n- The no-hospitalisation entitlement applies after examination at the employer’s expense by a registered medical practitioner appointed by the employer, or by another registered medical practitioner or medical officer in the circumstances set out in the source [1].\n- If you are certified as ill enough to need hospitalisation but are not hospitalised for any reason, you are treated as hospitalised for the 60-day entitlement [1].\n- Sick leave after examination by a dental surgeon is included within the same day limits [3].\n- You are not entitled to paid sick leave while entitled to maternity allowance or while receiving compensation or periodical payments for temporary disablement [4].",
+      "limits": "How long have you been employed? Has a registered medical practitioner or medical officer certified that hospitalisation is necessary or that you are ill enough to need it?",
+      "follow_up_questions": [
+        "Can sick leave be taken during annual leave?",
+        "What happens to annual leave already taken if I later get sick leave?",
+        "What can I do if my employer does not pay sick leave?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "What if I am hospitalised?",
+      "status": "answered",
+      "interpreted_as": "If I am hospitalised, what is my paid sick leave entitlement?",
+      "abstain_reason": null,
+      "context": [
+        "SBH67_s104E_1",
+        "SBH67_s104E_2",
+        "SBH67_s104D_3",
+        "SBH67_s104E_5",
+        "SBH67_s104E_4"
+      ],
+      "citations": [
+        "Labour Ordinance (Sabah), s. 104E(1)",
+        "Labour Ordinance (Sabah), s. 104E(2)",
+        "Labour Ordinance (Sabah), s. 104E(4)",
+        "Labour Ordinance (Sabah), s. 104E(5)"
+      ],
+      "answer": "In Sabah, your paid sick leave entitlement is 60 days in the aggregate in each calendar year if hospitalisation is necessary and it is certified by a registered medical practitioner or medical officer [1]. If you are certified as ill enough to need hospitalisation but are not hospitalised for any reason, you are treated as hospitalised for this entitlement [1].\n\n## How the examination works\n- The examination must be at your employer’s expense by a registered medical practitioner appointed by your employer, or, if none is appointed or one is not obtainable within a reasonable time or distance, by any other registered medical practitioner or medical officer [1].\n- A dental surgeon can also examine you for paid sick leave under the hospitalisation and non-hospitalisation entitlements, but those days are included within the same total [2].\n\n## Pay\n- Your employer must pay your ordinary rate of pay for every day of the sick leave [3].\n- If you are paid monthly, you are treated as having received sick leave pay if you receive your monthly wages without abatement for the month in which you were on sick leave [3].\n\n## When paid sick leave is not available\n- You are not entitled to paid sick leave while you are entitled to maternity allowance, or while receiving compensation or periodical payments for temporary disablement under the schemes mentioned in the source [4].",
+      "limits": "Was the hospitalisation certified as necessary by a registered medical practitioner or medical officer? Are you receiving maternity allowance or temporary-disablement compensation or periodical payments?",
+      "follow_up_questions": [
+        "What paid sick leave do I get if hospitalisation is not necessary?",
+        "What happens to my annual leave if I take sick leave while on it?",
+        "How is sick leave pay calculated for monthly-paid employees?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "How long is maternity leave?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s40_1",
+        "EA1955_s60E_1B",
+        "EA1955_s40_2",
+        "EA1955_s40_4"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 37(1), definition of “children”"
+      ],
+      "answer": "A female employee in Peninsular Malaysia or Labuan is entitled to maternity leave for an eligible period of not less than 98 consecutive days for each confinement [1]. The source sets this as a minimum length, not a maximum [1].",
+      "limits": "The sources cannot tell you your own confinement date or whether your employer will require you to start leave earlier on medical certification.",
+      "follow_up_questions": [
+        "When can maternity leave begin?",
+        "What maternity allowance is payable?",
+        "What notice must I give my employer before taking maternity leave?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "Can my employer deduct money from my salary for uniforms?",
+      "status": "abstained",
+      "interpreted_as": null,
+      "abstain_reason": "low_score",
+      "context": [],
+      "citations": [],
+      "answer": null,
+      "limits": null,
+      "follow_up_questions": [],
+      "prompt": null
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "My employer has 3 workers. What is the minimum wage he must pay?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "NWCC2011_s43",
+        "MWO2024_p3",
+        "MWO2024_p5",
+        "MWO2024_p4",
+        "NWCC2011_s44_1"
+      ],
+      "citations": [
+        "Minimum Wages Order 2024, para. 5",
+        "Minimum Wages Order 2024, para. 3",
+        "Minimum Wages Order 2024, para. 4",
+        "National Wages Consultative Council Act 2011, s. 43",
+        "National Wages Consultative Council Act 2011, s. 44(1)"
+      ],
+      "answer": "For an employer with 3 workers, the current minimum wage from 1 August 2025 is RM1,700 a month, or the corresponding daily or hourly rate, if your employer does not carry out a professional activity classified under MASCO [1]. If it does carry out that kind of professional activity, the same current rates apply under the rule for professional employers even though there are fewer than five employees [2].\n\n## The rates in more detail\n- Under the fewer-than-five rule, the daily rates are RM65.38 for a 6-day week, RM78.46 for a 5-day week and RM98.08 for a 4-day week, and the hourly rate is RM8.72 [1].\n- If you are not paid basic wages but only by piece rate, tonnage, task, trip or commission, the monthly amount must not be less than RM1,700 [2][1].\n- The earlier rule for employers with fewer than five employees is superseded by the rule effective from 1 August 2025 [3][1].\n\n## If the minimum is not paid\n- An employer who fails to pay the basic wages at the specified minimum commits an offence and can be fined up to RM10,000 for each employee [4].\n- If the employer is convicted, the court may order payment of the difference between the minimum rate and the basic wages paid, including outstanding differences, and other payments calculated from basic wages under the minimum rates [5].",
+      "limits": "Does your employer carry out a professional activity classified under MASCO, and are you paid basic wages or only piece rate, tonnage, task, trip or commission?",
+      "follow_up_questions": [
+        "What daily rate applies if I work fewer days a week?",
+        "What can I do if I am paid below the minimum wage?",
+        "Does the minimum wage apply to piece-rate or commission-only pay?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "What if the company has 10 workers instead?",
+      "status": "abstained",
+      "interpreted_as": "What is the minimum wage an employer with 10 workers must pay?",
+      "abstain_reason": "low_score",
+      "context": [],
+      "citations": [],
+      "answer": null,
+      "limits": null,
+      "follow_up_questions": [],
+      "prompt": null
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "What is the minimum wage?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "NWCC2011_s2_def_minimum_wages",
+        "MWO2024_p3",
+        "MWO2024_p5",
+        "MWO2024_p4",
+        "NWCC2011_s43"
+      ],
+      "citations": [
+        "Minimum Wages Order 2024, para. 3",
+        "Minimum Wages Order 2024, para. 5",
+        "National Wages Consultative Council Act 2011, s. 2, definition of “minimum wages”",
+        "National Wages Consultative Council Act 2011, s. 43"
+      ],
+      "answer": "The minimum wage is RM1,700 a month, or the corresponding daily or hourly rate, for employers with five or more employees and for professional-activity employers regardless of headcount from 1 February 2025 [1]; the same rates apply from 1 August 2025 to employers with fewer than five employees other than those professional-activity employers [2]. Minimum wages refers to basic wages determined under the minimum wages provision [3].\n\n## Rates\n- For a 6-day working week the daily rate is RM65.38; for 5 days RM78.46; for 4 days RM98.08; the hourly rate is RM8.72 [1][2].\n- If you are not paid basic wages and are paid only by piece rate, tonnage, task, trip or commission, your monthly wages must be at least RM1,700 [1][2].\n\n## Employer coverage\n- From 1 February 2025 the RM1,700 rate applies if your employer employs five or more employees [1].\n- It also applies from 1 February 2025 regardless of the number of employees if your employer carries out a professional activity classified under the official MASCO [1].\n- If your employer employs fewer than five employees and is not such a professional-activity employer, the RM1,700 rate applies from 1 August 2025 [2].\n\n## If you are paid below the minimum\n- An employer who fails to pay the basic wages specified in the minimum wages order commits an offence and, on conviction, can be fined up to RM10,000 for each employee [4].",
+      "limits": "How many employees does your employer have? Does your employer carry out a professional activity classified under MASCO?",
+      "follow_up_questions": [
+        "What counts as basic wages?",
+        "What can I do if my employer pays below the minimum wage?",
+        "How is the minimum wage enforced?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "And my EPF?",
+      "status": "abstained",
+      "interpreted_as": null,
+      "abstain_reason": "low_score",
+      "context": [],
+      "citations": [],
+      "answer": null,
+      "limits": null,
+      "follow_up_questions": [],
+      "prompt": null
+    }
+  },
+  {
+    "region": "sabah",
+    "turn1": {
+      "question": "How many days of annual leave do I get?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "SBH67_s104D_1",
+        "SBH67_s104D_8",
+        "SBH67_s104D_6",
+        "SBH67_s104D_4",
+        "SBH67_s104D_2",
+        "ICA2025_1900_p67"
+      ],
+      "citations": [
+        "Labour Ordinance (Sabah), s. 104D(1)",
+        "Labour Ordinance (Sabah), s. 104D(8)",
+        "Labour Ordinance (Sabah), s. 104D(4)",
+        "Labour Ordinance (Sabah), s. 104D(6)",
+        "Labour Ordinance (Sabah), s. 104D(2)"
+      ],
+      "answer": "In Sabah, you get paid annual leave for each 12 months of continuous service with the same employer: 8 days if you have been employed for less than two years, 12 days if two years or more but less than five years, and 16 days if five years or more [1]. If your contract ends before you complete 12 months of continuous service in that year, your entitlement is in direct proportion to your completed months of service [1].\n\n## Conditions that can affect your entitlement\n- You are not entitled to that leave if you absent yourself from work without your employer’s permission and without reasonable excuse for more than 10% of the working days during the 12 months in which the leave accrues [1].\n- If your employer grants you unpaid leave exceeding 30 days in aggregate in any 12-month period, that period is disregarded when computing your length of service [2].\n- Your employer must grant, and you must take, the leave not later than 12 months after the end of every 12 months of continuous service; if you fail to take it by then, you cease to be entitled to it, unless your employer requests and you agree in writing not to take any or all of it, in which case you are entitled to payment in lieu [3].\n\n## Pay and extra days\n- Your employer must pay your ordinary rate of pay for every day of paid annual leave [4].\n- If you are on a monthly rate, you are deemed to have received annual leave pay if you receive your monthly wages without abatement for the month in which you take the leave [4].\n- Annual leave is in addition to rest days and paid holidays [5].",
+      "limits": "How long have you worked continuously for this employer? Have you had unpaid leave over thirty days in a twelve-month period, or absences without permission or reasonable excuse?",
+      "follow_up_questions": [
+        "What counts as continuous service?",
+        "Can my employer decide when I take my annual leave?",
+        "How is annual leave pay calculated if I am not paid monthly?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "Berapa hari cuti sakit?",
+      "status": "abstained",
+      "interpreted_as": null,
+      "abstain_reason": "language",
+      "context": [],
+      "citations": [],
+      "answer": null,
+      "limits": null,
+      "follow_up_questions": [],
+      "prompt": null
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "Can my employer terminate a pregnant employee?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s41A_1",
+        "EA1955_s41A_2",
+        "EA1955_s42_1",
+        "EA1955_s37_4",
+        "EA1955_s60N",
+        "EA1955_s37_1_def_children",
+        "ICA2025_1942_p115",
+        "ICA2025_1942_p95"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 41A(1)",
+        "Employment Act 1955, s. 41A(2)",
+        "Employment Act 1955, s. 37(4)",
+        "Employment Act 1955, s. 42(1)",
+        "Employment Act 1955, s. 37(1), definition of “children”"
+      ],
+      "answer": "No. In Peninsular Malaysia and Labuan it is an offence for your employer to terminate your services or give you notice of termination while you are pregnant or suffering from an illness arising out of your pregnancy, unless one of three grounds applies [1].\n\n## The only grounds your employer can rely on\n- Wilful breach by you of a condition of the contract of service [1].\n- Misconduct by you [1].\n- Closure of the employer's business [1].\n\n## Who has to prove the reason\n- If your services are terminated, the burden of proving that the termination was not on the ground of your pregnancy, or of illness arising out of it, rests on your employer [2].\n\n## Protection that continues around maternity leave\n- Your employer commits an offence by terminating your services during the period in which you are entitled to maternity leave, except where the termination is on the ground of closure of the employer's business [3].\n- If you stay absent after the eligible period because of illness certified by a registered medical practitioner as arising out of pregnancy and confinement and making you unfit for work, your employer commits an offence by terminating your services or giving notice until ninety days after the eligible period ends [4].\n- The eligible period is maternity leave of not less than ninety-eight consecutive days [5].",
+      "limits": "Are you currently pregnant, or absent on certified illness arising out of pregnancy or confinement? Has your employer given you a stated reason for any termination or notice?",
+      "follow_up_questions": [
+        "What happens if my employer says my job was redundant?",
+        "What must my employer show if it claims misconduct?",
+        "How long does the protection after the eligible period last?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "What does that mean for me?",
+      "status": "answered",
+      "interpreted_as": "What does the protection against termination of a pregnant employee mean for me?",
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s41A_1",
+        "EA1955_s41A_2",
+        "EA1955_s42_1",
+        "EA1955_s37_4",
+        "TLB1980_r2_def_termination_or_lay_off_benefits_payment",
+        "EA1955_s37_1_def_children",
+        "ICA2025_1942_p114",
+        "ICA2025_1942_p83"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 41A(1)",
+        "Employment Act 1955, s. 41A(2)",
+        "Employment Act 1955, s. 42(1)",
+        "Employment Act 1955, s. 37(4)",
+        "Employment Act 1955, s. 37(1), definition of “children”",
+        "Award No. 1942 of 2025, para 114"
+      ],
+      "answer": "In Peninsular Malaysia and Labuan, if you are a female employee who is pregnant or suffering from an illness arising out of pregnancy, it is an offence for your employer to terminate your services or give you notice of termination except on limited grounds [1]. If your service is terminated in that situation, your employer bears the burden of proving that the termination was not on the ground of pregnancy or pregnancy-related illness [2].\n\n## When the protection does not apply\n- The exception applies only where the ground is wilful breach of a condition of your contract, misconduct, or closure of the employer’s business [1].\n- Those are conditions for the exception; the sources do not say those facts are true in your case [1].\n\n## Other protected periods\n- If you remain absent after the eligible period because of illness certified as arising out of pregnancy and confinement and making you unfit for work, your employer commits an offence by terminating your service or giving notice during the 90 days after the eligible period expires [3].\n- If you are entitled to maternity leave, your employer commits an offence by terminating your service during the period you are entitled to maternity leave, except on closure of the employer’s business [4].\n- The eligible period is maternity leave of not less than 98 consecutive days [5].\n\n## In one case\n- In one Industrial Court case, the court described protection against termination of pregnant employees as a pivotal issue that distinguished the case from standard retrenchment disputes [6].",
+      "limits": "Are you a female employee who is pregnant or suffering an illness arising from pregnancy, and has your employer given a reason for termination or notice? Are you within maternity leave or the period after the eligible period?",
+      "follow_up_questions": [
+        "What must an employer prove to rely on misconduct as a ground?",
+        "What counts as the eligible period for maternity leave?",
+        "What steps can I take if I receive a termination notice while pregnant?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "sarawak",
+    "turn1": {
+      "question": "How long is maternity leave?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "SWK76_s84_1",
+        "SWK76_s84_3",
+        "SWK76_s84_4",
+        "SWK76_s84_6",
+        "SWK76_s88_1",
+        "A1754_s24",
+        "SWK76_s84_11_def_children"
+      ],
+      "citations": [
+        "Labour Ordinance of Sarawak (Amendment) Act 2025, s. 24",
+        "Labour Ordinance (Sarawak), s. 84(1)",
+        "Labour Ordinance (Sarawak), s. 84(3)",
+        "Labour Ordinance (Sarawak), s. 84(4)"
+      ],
+      "answer": "In Sarawak, a female employee is entitled to maternity leave for an eligible period [1]. The eligible period means a period of maternity leave of not less than ninety-eight consecutive days [1].\n\n## Earlier rule\n- The earlier entitlement provision is superseded, so the amended rule applies [2][1].\n\n## When leave can start\n- Maternity leave cannot start earlier than 30 days before confinement or later than the day immediately following confinement [3].\n- If a medical officer or the employer’s registered medical practitioner certifies that advanced pregnancy prevents you from performing duties satisfactorily, you may be required to start leave at any time during the 14 days before confinement [3].\n- If you stop work earlier than 30 days before confinement, that earlier absence is not maternity leave and no maternity allowance is payable for the days beyond the 30-day period [4].",
+      "limits": "The sources give the statutory length but cannot tell you whether your own employment is covered or how your leave will be arranged around your confinement date.",
+      "follow_up_questions": [
+        "When can maternity leave start?",
+        "What must I show to qualify for maternity allowance?",
+        "What if I leave my job while pregnant?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "Is it paid?",
+      "status": "answered",
+      "interpreted_as": "Is maternity leave paid?",
+      "abstain_reason": null,
+      "context": [
+        "SWK76_s105D_3",
+        "SWK76_s105E_5",
+        "SWK76_s88_2",
+        "SWK76_s84_1",
+        "SWK76_s86",
+        "A1754_s24",
+        "SWK76_s84_11_def_children"
+      ],
+      "citations": [
+        "Labour Ordinance of Sarawak (Amendment) Act 2025, s. 24",
+        "Labour Ordinance (Sarawak), s. 86",
+        "Labour Ordinance (Sarawak), s. 88(2)"
+      ],
+      "answer": "Yes, in Sarawak maternity leave is paid through a maternity allowance: a female employee is entitled to maternity leave for an eligible period in respect of each confinement and, subject to the Chapter, to receive a maternity allowance from her employer for that period [1]. The eligible period is maternity leave of not less than 98 consecutive days [1].\n\n## How the allowance is paid\n- The maternity allowance accruing in each wage period is paid in the same manner as wages earned during that wage period [2].\n\n## Notice to your employer\n- You must notify your employer within 60 days immediately before your expected confinement of it and the date you intend to commence maternity leave [3].\n- If you commence maternity leave without giving that notice, payment of the maternity allowance may be suspended until you give it [3].\n\n## What GetRight did not find\n- GetRight did not find a provision in the sources setting out the full conditions for the maternity allowance or how the amount is calculated.",
+      "limits": "Are you a female employee in Sarawak, and did you notify your employer within 60 days before your expected confinement?",
+      "follow_up_questions": [
+        "What notice must I give my employer before maternity leave?",
+        "What conditions affect entitlement to maternity allowance?",
+        "How is maternity allowance paid?"
+      ],
+      "prompt": "m4-v5"
+    }
+  },
+  {
+    "region": "peninsular",
+    "turn1": {
+      "question": "What does the law say about rest days?",
+      "status": "answered",
+      "interpreted_as": null,
+      "abstain_reason": null,
+      "context": [
+        "EA1955_s60_1",
+        "EA1955_s59_1",
+        "EA1955_s59_1A",
+        "EA1955_s59_2",
+        "EA1955_s59_1B"
+      ],
+      "citations": [
+        "Employment Act 1955, s. 59(1)",
+        "Employment Act 1955, s. 59(2)",
+        "Employment Act 1955, s. 59(1B)",
+        "Employment Act 1955, s. 60(1)",
+        "Employment Act 1955, s. 59(1A)"
+      ],
+      "answer": "In Peninsular Malaysia and Labuan, you are entitled to one whole rest day in each week, on a day your employer determines, and if you are given more than one rest day in a week the last one is your rest day for this purpose [1].\n\n## Choosing and notifying rest days\n- Your employer must prepare a roster before the month in which the rest days fall and tell you the appointed rest days [2].\n- If the same day each week is the rest day for all employees at the workplace, your employer may instead display a notice in a conspicuous place [2].\n- The Director General may, on your employer's written application and any conditions imposed, permit the rest day for each week to be on any day of the month, and that day is then treated as your rest day [3].\n\n## Working on a rest day\n- Apart from the exception mentioned in the source, you cannot be compelled to work on a rest day unless your work is of a nature requiring it to be carried on continuously or continually by two or more shifts [4].\n- If there is a dispute about whether your work is that kind of work, the Director General decides [4].\n\n## Other situations\n- If you are engaged in shift work, any continuous period of not less than thirty hours is a rest day [5].\n- The weekly rest-day entitlement does not apply while you are on maternity leave, sick leave, or temporary disablement under the relevant compensation or social security schemes [1].",
+      "limits": "Are you a shift worker, and has your employer applied for any Director General permission about rest days? Have you been asked to work on a rest day, and is your work continuous or continual by two or more shifts?",
+      "follow_up_questions": [
+        "What pay applies if I work on a rest day?",
+        "What notice applies if my rest day is changed?",
+        "How do rest days interact with public holidays?"
+      ],
+      "prompt": "m4-v5"
+    },
+    "turn2": {
+      "question": "Explain the third one",
+      "status": "abstained",
+      "interpreted_as": null,
+      "abstain_reason": "unclear_follow_up",
+      "context": [],
+      "citations": [],
+      "answer": null,
+      "limits": null,
+      "follow_up_questions": [],
+      "prompt": null
+    }
+  }
+]

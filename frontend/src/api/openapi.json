@@ -586,6 +586,14 @@
             ],
             "title": "Interpreted As"
           },
+          "follow_up_questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Follow Up Questions",
+            "default": []
+          },
           "disclaimer": {
             "type": "string",
             "title": "Disclaimer",

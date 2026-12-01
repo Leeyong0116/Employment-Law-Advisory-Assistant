@@ -231,6 +231,11 @@ export interface components {
             /** Interpreted As */
             interpreted_as?: string | null;
             /**
+             * Follow Up Questions
+             * @default []
+             */
+            follow_up_questions: string[];
+            /**
              * Disclaimer
              * @default GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation.
              */

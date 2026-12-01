@@ -50,7 +50,7 @@ test('the selected citation highlights its sentence and its source card', () => 
 
 test('the limits are a callout under the answer, not part of its text', () => {
   view(structured)
-  const callout = screen.getByRole('note', { name: 'What the sources cannot tell you' })
+  const callout = screen.getByRole('note', { name: 'About your situation' })
   expect(callout).toHaveTextContent('The sources cannot tell you your own length of service.')
   expect(screen.getByRole('region', { name: 'Answer' })).toHaveTextContent(/16 days a year/)
 })
@@ -99,7 +99,7 @@ test('a real m4-v3 answer renders as headings, lists and a limits callout', () =
   expect(answer.querySelectorAll('ul > li')).toHaveLength(5) // bullets only; the Sources list is an ol
   expect(answer).not.toHaveTextContent('LIMITS')
   expect(answer.textContent).not.toMatch(/\s\./) // no gap before a full stop
-  expect(screen.getByRole('note', { name: 'What the sources cannot tell you' })).toHaveTextContent('due inquiry was held')
+  expect(screen.getByRole('note', { name: 'About your situation' })).toHaveTextContent('due inquiry was held')
 })
 
 // A5: Industrial Court awards (real m4-v4 answer, 2026-11-24)
@@ -124,4 +124,18 @@ test('an award chip says it is an Industrial Court award', () => {
   view(awardAnswer)
   const chip = screen.getAllByRole('button', { name: 'Source 2: Award No. 1900 of 2025, para 32, Industrial Court award' })[0]
   expect(chip).toHaveAttribute('title', 'Award No. 1900 of 2025, para 32, Industrial Court award')
+})
+
+test('suggested follow-up questions are buttons that hand the question to the question box', async () => {
+  const onAsk = vi.fn()
+  const withSuggestions: GeneratedAnswer = { ...answered, follow_up_questions: ['How much notice must my employer give?', 'What can I do about unpaid wages?'] }
+  render(<AnswerView answer={withSuggestions} selected={null} onSelect={vi.fn()} onAsk={onAsk} />)
+  const list = screen.getByRole('list', { name: 'You can also ask' })
+  await userEvent.click(within(list).getByRole('button', { name: 'What can I do about unpaid wages?' }))
+  expect(onAsk).toHaveBeenCalledWith('What can I do about unpaid wages?')
+})
+
+test('no suggestions, no row', () => {
+  render(<AnswerView answer={{ ...answered, follow_up_questions: [] }} selected={null} onSelect={vi.fn()} onAsk={vi.fn()} />)
+  expect(screen.queryByRole('list', { name: 'You can also ask' })).not.toBeInTheDocument()
 })

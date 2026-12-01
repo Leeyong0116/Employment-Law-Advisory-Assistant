@@ -269,3 +269,12 @@ test('on a narrow screen a chip opens the source as a full-width sheet', async (
   await userEvent.click((await screen.findAllByRole('button', { name: /^Source 1:/ }))[0])
   expect(await screen.findByRole('dialog', { name: 'Employment Act 1955, s. 60E(1)' })).toBeInTheDocument()
 })
+
+test('picking a suggested follow-up fills the question box without sending it', async () => {
+  const sent = serveAnswers({ ...answered, follow_up_questions: ['What can I do about unpaid wages?'] })
+  render(<App />)
+  await ask('My boss fired me without notice.')
+  await userEvent.click(await screen.findByRole('button', { name: 'What can I do about unpaid wages?' }))
+  expect(questionBox()).toHaveValue('What can I do about unpaid wages?')
+  expect(sent).toHaveLength(1)
+})

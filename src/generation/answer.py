@@ -23,7 +23,7 @@ from src.generation.citations import MARKER, award_rule_sentences, resolve
 from src.generation.condense import RESOLVE_PROMPT, Resolution, Turn
 from src.generation.condense import resolve as resolve_follow_up
 from src.generation.llm import GeneratorError, build_chat_model, invoke_with_retry
-from src.generation.prompt import INSUFFICIENT, LIMITS, PROMPT, PROMPT_VERSION, build_prompt
+from src.generation.prompt import FOLLOW_UPS, INSUFFICIENT, LIMITS, PROMPT, PROMPT_VERSION, build_prompt
 from src.generation.schema import Abstention, AnswerChecks, GeneratedAnswer, GeneratorInfo
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
@@ -60,6 +60,25 @@ def unclear_answer(query: str, region: str | None, index_version: str, statutes_
 
 
 LIMITS_LINE = re.compile(rf"^[ \t*_-]*{LIMITS}[ \t]*(.*)$", re.IGNORECASE | re.MULTILINE)
+
+
+FOLLOW_UPS_LINE = re.compile(rf"^[ \t*_-]*{FOLLOW_UPS}[ \t]*(.*)$", re.IGNORECASE | re.MULTILINE)
+MAX_FOLLOW_UPS, MAX_FOLLOW_UP_CHARS = 3, 120
+
+
+def split_follow_ups(text: str) -> tuple[str, list[str]]:
+    """Take the FOLLOW-UPS line out of the reply (prompt m4-v5): (answer text, suggested questions).
+
+    A suggestion is kept only if it is a short plain question (ends with "?", at most 120
+    characters, no source marker), at most 3: a suggestion invites a new search, it never
+    states the law."""
+    match = FOLLOW_UPS_LINE.search(text)
+    if not match:
+        return text, []
+    body = (text[:match.start()] + text[match.end():]).strip()
+    questions = [" ".join(q.split()).strip(" *_") for q in match.group(1).split("|")]
+    kept = [q for q in questions if q.endswith("?") and len(q) <= MAX_FOLLOW_UP_CHARS and not MARKER.search(q)]
+    return body, kept[:MAX_FOLLOW_UPS]
 
 
 def split_limits(text: str) -> tuple[str, str | None]:
@@ -130,7 +149,8 @@ class Answerer:
                                    notes=prompt.notes, external_dependencies=[], checks=AnswerChecks(truncated=truncated),
                                    generator=generator, context_chunk_ids=context_ids)
 
-        text, limits = split_limits(reply.text)
+        text, follow_ups = split_follow_ups(reply.text)
+        text, limits = split_limits(text)
         resolved = resolve(text, prompt.blocks)
         cited = {c.chunk_id for c in resolved.citations}
         cited_blocks = [block for block in prompt.blocks if block.chunk_id in cited]
@@ -143,4 +163,5 @@ class Answerer:
                               award_rule_sentences=award_rule_sentences(resolved.answer, resolved.citations))
         return GeneratedAnswer(**base, status="answered", answer=resolved.answer, citations=resolved.citations,
                                abstention=None, notes=prompt.notes + caveats, external_dependencies=dependencies,
-                               checks=checks, generator=generator, context_chunk_ids=context_ids, limits=limits)
+                               checks=checks, generator=generator, context_chunk_ids=context_ids, limits=limits,
+                               follow_up_questions=follow_ups)
