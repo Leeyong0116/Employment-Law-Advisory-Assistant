@@ -108,3 +108,8 @@ For each in-scope item, the four answers (two per arm) are compared. A condition
 - Either way, this is the last prompt experiment.
 
 **The running API:** after the runs, `generation.prompt_version` in config selects the version the API serves. A new config key read by `version_for`; `few_shot` stays for the earlier arms. It will serve m4-v6-layout for the author's manual testing, checked with `/api/meta`. If the decision keeps m4-v6, the merge into `main` brings m4-v6.
+
+## 5. Outcome and the author's decision (2026-12-02)
+
+- **Result under the pre-registered rule:** A1 and C1 failed on `dv3_out_06` (medical insurance, out of scope, answered in 2/2 runs); every other criterion was met. Report: `data/eval/runs/2026-12-02_prompt_dev3_report.md`.
+- **The author's explicit decision overrides that rule:** m4-v6-layout is the deployed prompt, for the balance of usability, readability and legal reliability (`data/eval/runs/2026-12-02_prompt_final_decision.md`). The variant did not pass all criteria, and the report says so.

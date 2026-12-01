@@ -19,7 +19,10 @@ from pydantic import BaseModel
 
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
-PROMPT_VERSION = "m4-v8.2"  # v8.2: revision 2, a final check list for rules 3, 4 and 9; v8.1: revision 1 after the dev run (no Act or section names as "legal terms", awards stay cases); v8: the model chooses the format (tables, bold), legal terms kept and explained, rule 11; v7: the author's draft (2026-12-02): role, answering approach, superseded without amending text, region rule; v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
+# The deployed prompt (author's decision 2026-12-02, overriding the pre-registered rule of the final prompt
+# experiment: data/eval/runs/2026-12-02_prompt_final_decision.md). Other versions stay as evaluated arms.
+PROMPT_VERSION = "m4-v6-layout"
+V8_VERSION = "m4-v8.2"  # v8.2: revision 2, a final check list for rules 3, 4 and 9; v8.1: revision 1 after the dev run (no Act or section names as "legal terms", awards stay cases); v8: the model chooses the format (tables, bold), legal terms kept and explained, rule 11; v7: the author's draft (2026-12-02): role, answering approach, superseded without amending text, region rule; v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
 FEW_SHOT_VERSION = "m4-v8.2-2shot"  # m4-v8.2 plus two demonstrations (generation.few_shot: true)
 INSUFFICIENT = "INSUFFICIENT_CONTEXT"
 LIMITS = "LIMITS:"
@@ -293,19 +296,21 @@ DEMONSTRATIONS = [
 - Deductions authorised by any other written law [2]."""),
 ]
 
-PROMPT = ChatPromptTemplate.from_messages([("system", SYSTEM_RULES), ("human", USER_TEMPLATE)])
 PROMPTS = {
     "m4-v6": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6), ("human", USER_TEMPLATE)]),
     "m4-v6-fmt": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6_FMT), ("human", USER_TEMPLATE)]),
     "m4-v6-layout": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6_LAYOUT), ("human", USER_TEMPLATE)]),
     "m4-v7": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V7), ("human", USER_TEMPLATE)]),
-    PROMPT_VERSION: PROMPT,
+    V8_VERSION: ChatPromptTemplate.from_messages([("system", SYSTEM_RULES), ("human", USER_TEMPLATE)]),
     # Message objects, not templates: demonstration text is sent as is (no {} parsing).
     FEW_SHOT_VERSION: ChatPromptTemplate.from_messages(
         [("system", SYSTEM_RULES)]
         + [m for d in DEMONSTRATIONS for m in (HumanMessage(d.human), AIMessage(d.answer))]
         + [("human", USER_TEMPLATE)]),
 }
+
+
+PROMPT = PROMPTS[PROMPT_VERSION]  # the deployed prompt
 
 
 def version_for(settings: dict) -> str:

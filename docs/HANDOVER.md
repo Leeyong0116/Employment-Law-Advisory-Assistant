@@ -22,7 +22,7 @@ Read this first, then `CLAUDE.md` (rules and current status). Details: `docs/sys
 | Abstention | statute gate 0.0325 (no generation below it); the model's own INSUFFICIENT_CONTEXT check after it |
 | Award lane | threshold 0.2, at most 2 paragraphs, after the statute gate (PROVISIONAL: never report this threshold) |
 | Query understanding | `api.query_understanding: true`: every English question goes through the resolver (`src/generation/condense.py`) with thinking off. KEEP / REWRITE / CLARIFY / UNCLEAR. There is no recovery retry. |
-| Generation | DeepSeek `deepseek-flash`, thinking on, prompt `m4-v6`; citations from chunk metadata only |
+| Generation | DeepSeek `deepseek-flash`, thinking on, prompt **`m4-v6-layout`** (deployed 2026-12-02 by the author's explicit decision, overriding the pre-registered rule: `data/eval/runs/2026-12-02_prompt_final_decision.md`); citations from chunk metadata only |
 | Language | English only; Malay is declined by the language gate |
 
 ## 3. Evaluation baselines already recorded (`data/eval/runs/`)
@@ -40,7 +40,7 @@ Read this first, then `CLAUDE.md` (rules and current status). Details: `docs/sys
 - **Answers, gold v2:**
   - the latest full run is m4-v5 with thinking on (`2026-12-01_answers_deepseek_m4-v5_gold-v2_think-on.jsonl`);
   - the recorded baseline is m4-v4 (`2026-11-30_answers_deepseek_m4-v4_gold-v2*`): 49/60 answered, 13/14 out of scope not answered.
-  - **There is no full gold v2 answer run yet on the final configuration** (m4-v6 + query understanding + CLARIFY). That is the first job of the final evaluation.
+  - Gold v2 answer runs on the frozen front end (saved contexts `2026-12-02_prompt_gold-v2_contexts.jsonl`): m4-v6 ×2 and m4-v8.2-2shot ×2 (`..._gold-v2_final_report.md`). The deployed m4-v6-layout final run comes next (the final evaluation).
 
 ## 4. Next phase (author's order)
 

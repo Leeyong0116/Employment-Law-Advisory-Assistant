@@ -69,3 +69,25 @@ After gold v2, the author decided against the two-shot prompt (its recurring off
 **Outcome:** under the pre-registered rule, **m4-v6 stays**. No further prompt experiments (the author's instruction).
 
 **The running API** serves `m4-v6-layout` for manual testing (`generation.prompt_version`), checked with `/api/meta` and a live answer. Set `prompt_version: m4-v6` to serve the baseline.
+
+
+## 5. The author's decision, the merge and the freeze (2026-12-02)
+
+**Decision:**
+- The author adopted **m4-v6-layout** as the deployed prompt, for the balance of usability, readability and legal reliability.
+- **This is an explicit author decision overriding the pre-registered rule.** The variant did not pass all criteria: A1 and C1 failed on the medical-insurance out-of-scope question, answered in 2/2 runs.
+- The samples were small, and all earlier results are kept.
+- Record: `data/eval/runs/2026-12-02_prompt_final_decision.md`.
+
+**Code:**
+- `PROMPT_VERSION` = m4-v6-layout (the code default), and `generation.prompt_version: m4-v6-layout` in config;
+- the other versions stay in `PROMPTS` as evaluated arms;
+- 4 tests that checked m4-v7 / m4-v8 wording through the default prompt are now pinned to their own versions;
+- backend 744, frontend 83, typecheck clean.
+
+**Merge and freeze:**
+- `main` was fast-forwarded to the prompt branches;
+- tag `rag-freeze-final-2026-12-02`;
+- the system guide, HANDOVER and CLAUDE.md are updated.
+
+**Next:** the final evaluation on the deployed prompt (gold v2 answers, RAGAS).

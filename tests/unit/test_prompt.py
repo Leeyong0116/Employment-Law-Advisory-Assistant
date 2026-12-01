@@ -36,7 +36,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v8.2"
+    assert PROMPT_VERSION == "m4-v6-layout"  # deployed (author 2026-12-02)
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -115,9 +115,10 @@ def test_rules_forbid_advice_and_section_names():
 
 
 def test_rules_say_non_current_sources_are_not_current_law():
-    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))  # deployed (m4-v6 wording)
     assert ("A source marked DELETED, OMITTED or NOT YET IN FORCE is not current law. "
-            "Do not state it as the current rule; if you mention it, say that it is deleted, omitted or not yet in force.") in system
+            "Do not state it as the current rule; if you mention it, say that it is deleted or not yet in force.") in system
+    assert "say that it is deleted, omitted or not yet in force." in PROMPTS["m4-v7"].messages[0].prompt.template
 
 
 def test_braces_in_content_do_not_break_the_template():
@@ -133,7 +134,7 @@ def test_abstained_result_raises():
 def test_rules_ask_for_direct_answer_sections_and_limits_line():
     system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
     assert "Start with a direct answer to the question in one or two sentences" in system
-    assert 'start with "## "' in system  # m4-v8: sections are one layout the model may choose
+    assert 'start the line with "## "' in system  # deployed m4-v6-layout keeps m4-v6's heading wording
     assert 'add one line that starts "LIMITS: "' in system
     assert "No markers." in system  # the LIMITS line carries no citation (m4-v5 wording)
 
@@ -227,7 +228,7 @@ def test_the_users_own_words_go_along_only_when_the_search_differs():
 # Prompt m4-v7 (2026-12-02, the author's draft, reviewed)
 
 def test_m4_v7_adds_the_authors_approach_and_safeguards():
-    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    system = PROMPTS["m4-v7"].format_messages(**build_prompt(_result([_chunk("X_1")]), NOTES).variables)[0].content
     assert system.startswith("You are GetRight, a Malaysian employment law information assistant.")
     assert "Understand the user's underlying concern before answering." in system
     assert "If the amending text is not among the sources, do not present the superseded wording as current law." in system
@@ -249,8 +250,8 @@ def _system(version):
 
 def test_versions_and_the_few_shot_switch():
     assert set(PROMPTS) == {"m4-v6", "m4-v6-fmt", "m4-v6-layout", "m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
-    assert PROMPT is PROMPTS["m4-v8.2"]
-    assert version_for({}) == version_for({"few_shot": False}) == "m4-v8.2"
+    assert PROMPT is PROMPTS["m4-v6-layout"]
+    assert version_for({}) == version_for({"few_shot": False}) == "m4-v6-layout"
     assert version_for({"few_shot": True}) == "m4-v8.2-2shot"
 
 

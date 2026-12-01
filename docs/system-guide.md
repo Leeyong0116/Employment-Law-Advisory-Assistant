@@ -352,8 +352,19 @@ Notes may be added above the sources. Example: Sarawak's A1754 s.2 replaced "wor
 - m4-v2: rule on non-current law; sentinel anywhere counts.
 - m4-v3: direct answer, sections, LIMITS, rule 2.
 - m4-v4: awards.
+- m4-v5 (2026-12-01): the user's viewpoint, conditions as conditions, rule 10, LIMITS and FOLLOW-UPS only when needed.
+- m4-v6 (2026-12-01): the user's own words beside an understood question (query understanding).
+- **m4-v6-layout (2026-12-02, deployed):** m4-v6 with its layout bullet edited in two places. A short paragraph is allowed under a heading, and "No bold text and no tables." became bold for a few amounts, deadlines and entitlements, plus Markdown tables only for comparisons the question needs, with a marker in every cell. The frontend renders both (`answerText.ts`, `AnswerView.tsx`), and the uncited check counts each unmarked table value cell. **This is the author's explicit decision, overriding the pre-registered rule of the final prompt experiment:**
+  - the variant answered one out-of-scope question (medical insurance) in 2/2 runs where m4-v6 declines it;
+  - small samples; AI-assisted, non-blind readings.
+  - Records: `data/eval/runs/2026-12-02_prompt_final_decision.md`.
+- **Evaluated and not deployed** (still in `PROMPTS` for reproducibility): m4-v7, m4-v8.2, m4-v8.2-2shot (two demonstrations; an off-topic out-of-scope answer on gold v2 in 2/2 runs, +53% words) and m4-v6-fmt.
+  - Devlogs `2026-12-02_answer-readability-two-shot.md` and `2026-12-02_m4-v6-formatting-only.md`.
+- **Selection:** `generation.prompt_version` in `config.yaml` (`version_for`); without it, `PROMPT_VERSION`.
 
-`PROMPT_VERSION` is stored in every answer.
+`PROMPT_VERSION` is stored in every answer (`generator.prompt_version`) and reported by `/api/meta`.
+
+**Known limit (report):** every looser-format prompt moved the model from INSUFFICIENT_CONTEXT towards answering. In scope this gave honest partial answers; out of scope, answers the strict m4-v6 declines.
 
 ### 4.10 Generator (`src/generation/llm.py`, `answer.py`)
 
