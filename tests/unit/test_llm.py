@@ -10,7 +10,8 @@ COOKIE = "mod_auth_openidc_session=secret-value-123"
 ENV = {"GENERATOR_BASE_URL": "https://ood.example/rnode/node1/8000/v1", "OOD_COOKIE_SECRET": COOKIE}
 SETTINGS = {
     "base_url_env": "GENERATOR_BASE_URL", "cookie_env": "OOD_COOKIE_SECRET", "api_key_env": None,
-    "model": "Qwen/Qwen3-14B-AWQ", "temperature": 0, "seed": 0, "max_tokens": 1024, "enable_thinking": False,
+    "model": "Qwen/Qwen3-14B-AWQ", "temperature": 0, "seed": 0, "max_tokens": 1024,
+    "extra_body": {"chat_template_kwargs": {"enable_thinking": False}},
     "timeout_seconds": 120, "retries": 3,
 }
 MESSAGES = [("system", "rules"), ("human", "question")]
@@ -61,7 +62,27 @@ def test_sends_cookie_and_body():
 def test_reply_fields():
     reply = _invoke(Recorder(httpx.Response(200, json=_completion())))
     assert (reply.text, reply.model, reply.finish_reason) == ("Eight days [1].", "Qwen/Qwen3-14B-AWQ", "stop")
-    assert (reply.prompt_tokens, reply.completion_tokens) == (100, 8)
+    assert (reply.prompt_tokens, reply.completion_tokens, reply.reasoning_tokens) == (100, 8, None)
+
+
+def test_provider_body_comes_from_config_and_reasoning_tokens_are_read():
+    """DeepSeek's own switch (not Qwen's chat_template_kwargs, which DeepSeek ignores)."""
+    completion = _completion()
+    completion["usage"]["completion_tokens_details"] = {"reasoning_tokens": 6}
+    rec = Recorder(httpx.Response(200, json=completion))
+    settings = {**API_SETTINGS, "extra_body": {"thinking": {"type": "disabled"}}}
+    reply = invoke_with_retry(build_chat_model(settings, API_ENV, transport=httpx.MockTransport(rec)), MESSAGES, retries=0)
+    body = json.loads(rec.requests[0].content)
+    assert body["thinking"] == {"type": "disabled"} and "chat_template_kwargs" not in body
+    assert reply.reasoning_tokens == 6
+
+
+def test_no_provider_body_sends_no_extra_keys():
+    rec = Recorder(httpx.Response(200, json=_completion()))
+    settings = {k: v for k, v in API_SETTINGS.items() if k != "extra_body"}
+    invoke_with_retry(build_chat_model(settings, API_ENV, transport=httpx.MockTransport(rec)), MESSAGES, retries=0)
+    body = json.loads(rec.requests[0].content)
+    assert "thinking" not in body and "chat_template_kwargs" not in body
 
 
 def test_redirect_to_login_raises_session_expired():

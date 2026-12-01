@@ -12,6 +12,7 @@ gets the same prompt (CLAUDE.md: deterministic Advanced RAG).
 from __future__ import annotations
 
 import os
+import time
 from pathlib import Path
 
 import yaml
@@ -101,8 +102,13 @@ def _non_current(cited_blocks: list[RetrievedChunk], cited: set[str]) -> list[st
             or (b.status == "superseded" and not cited & set(b.amended_by))]
 
 
+def resolver_settings(settings: dict) -> dict:
+    """Generation settings for the follow-up resolver: `resolver_overrides` replaces the keys it names."""
+    return {k: v for k, v in {**settings, **settings.get("resolver_overrides", {})}.items() if k != "resolver_overrides"}
+
+
 class Answerer:
-    def __init__(self, model: BaseChatModel, config: dict):
+    def __init__(self, model: BaseChatModel, config: dict, resolve_model: BaseChatModel | None = None):
         self.settings = config["generation"]
         self.jurisdiction_notes = config.get("jurisdiction_notes") or {}
         self.caveats = {d["short_name"]: " ".join(d["currency_caveat"].split())
@@ -113,7 +119,7 @@ class Answerer:
                                 if d.get("act_number") else ""), re.IGNORECASE)
                      for d in config["corpus"]["documents"]]
         self.chain = PROMPT | model
-        self.resolve_chain = RESOLVE_PROMPT | model  # follow-up questions only (condense.py)
+        self.resolve_chain = RESOLVE_PROMPT | (resolve_model or model)  # follow-up questions only (condense.py)
 
     @classmethod
     def from_config(cls, config_path: str | Path = "config/config.yaml") -> "Answerer":
@@ -121,7 +127,9 @@ class Answerer:
 
         load_dotenv()
         config = yaml.safe_load(Path(config_path).read_text(encoding="utf-8"))
-        return cls(build_chat_model(config["generation"], os.environ), config)
+        settings = config["generation"]
+        return cls(build_chat_model(settings, os.environ), config,
+                   resolve_model=build_chat_model(resolver_settings(settings), os.environ))
 
     def resolve(self, question: str, turns: list[Turn]) -> Resolution:
         """KEEP / REWRITE / UNCLEAR for a follow-up, with the same chat model (condense.py)."""
@@ -133,13 +141,16 @@ class Answerer:
             return abstained_answer(result)
 
         prompt = build_prompt(result, self.jurisdiction_notes)
+        start = time.perf_counter()
         reply = invoke_with_retry(self.chain, prompt.variables, retries=self.settings["retries"])
+        latency_ms = round((time.perf_counter() - start) * 1000)
         if not reply.text:
             raise GeneratorError("the generator returned an empty reply")  # never the query: errors reach logs
         generator = GeneratorInfo(model=reply.model or self.settings["model"], temperature=self.settings["temperature"],
                                   seed=self.settings["seed"], prompt_version=PROMPT_VERSION,
                                   finish_reason=reply.finish_reason, prompt_tokens=reply.prompt_tokens,
-                                  completion_tokens=reply.completion_tokens)
+                                  completion_tokens=reply.completion_tokens, reasoning_tokens=reply.reasoning_tokens,
+                                  extra_body=self.settings.get("extra_body"), latency_ms=latency_ms)
         context_ids = [block.chunk_id for block in prompt.blocks]
         truncated = reply.finish_reason == "length"
 

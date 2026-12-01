@@ -48,6 +48,7 @@ class Reply(BaseModel):
     finish_reason: str | None
     prompt_tokens: int | None
     completion_tokens: int | None
+    reasoning_tokens: int | None = None
 
 
 def _value(settings: dict, env: Mapping[str, str], key: str) -> str | None:
@@ -92,7 +93,7 @@ def build_chat_model(settings: dict, env: Mapping[str, str], transport: httpx.Ba
         timeout=settings["timeout_seconds"],
         max_retries=0,
         http_client=_client(settings, env, transport),
-        extra_body={"chat_template_kwargs": {"enable_thinking": settings["enable_thinking"]}},
+        extra_body=settings.get("extra_body"),  # provider-specific (thinking switch), from config as is
     )
 
 
@@ -119,6 +120,7 @@ def invoke_with_retry(model: Runnable, messages, retries: int, sleep: Callable[[
                 finish_reason=metadata.get("finish_reason"),
                 prompt_tokens=usage.get("input_tokens"),
                 completion_tokens=usage.get("output_tokens"),
+                reasoning_tokens=(usage.get("output_token_details") or {}).get("reasoning"),
             )
         sleep(2 ** (attempt + 1))
     raise AssertionError("unreachable")

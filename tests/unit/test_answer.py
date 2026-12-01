@@ -2,7 +2,8 @@
 from langchain_core.language_models import GenericFakeChatModel
 from langchain_core.messages import AIMessage
 
-from src.generation.answer import Answerer, abstention_message
+from src.generation.answer import Answerer, abstention_message, resolver_settings
+from src.generation.condense import Turn
 from src.generation.prompt import PROMPT_VERSION
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
@@ -82,6 +83,29 @@ def test_answered_fields():
     assert answer.index_version == "459843bf28ba"
     assert (answer.generator.model, answer.generator.prompt_version, answer.generator.prompt_tokens) == (
         "Qwen/Qwen3-14B-AWQ", PROMPT_VERSION, 900)
+    assert answer.generator.latency_ms is not None and answer.generator.extra_body is None
+
+
+def test_the_provider_body_is_recorded_with_every_answer():
+    """An evaluation run states its thinking setting (2026-12-01 thinking experiment)."""
+    config = {**CONFIG, "generation": {**CONFIG["generation"], "extra_body": {"thinking": {"type": "disabled"}}}}
+    answer = Answerer(_fake("Eight days [1]."), config).answer(_result([_chunk("EA1955_s60E_1")]))
+    assert answer.generator.extra_body == {"thinking": {"type": "disabled"}}
+
+
+def test_the_resolver_can_use_its_own_model():
+    answer_model, resolve_model = _fake("unused"), _fake("KEEP")
+    answerer = Answerer(answer_model, CONFIG, resolve_model=resolve_model)
+    answerer.resolve("How long is maternity leave?", [Turn("What is a rest day?", "One day a week [1].", ["[1] s. 59(1)"])])
+    assert (answer_model.calls, resolve_model.calls) == (0, 1)
+
+
+def test_resolver_settings_override_only_what_they_name():
+    settings = {"model": "deepseek-flash", "max_tokens": 1024, "extra_body": {"thinking": {"type": "enabled"}},
+                "resolver_overrides": {"extra_body": {"thinking": {"type": "disabled"}}}}
+    assert resolver_settings(settings) == {"model": "deepseek-flash", "max_tokens": 1024,
+                                           "extra_body": {"thinking": {"type": "disabled"}}}
+    assert resolver_settings({"model": "m"}) == {"model": "m"}
 
 
 def test_insufficient_context_status():

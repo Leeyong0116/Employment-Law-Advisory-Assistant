@@ -437,7 +437,19 @@ generation:
   temperature: 0
   seed: 0
   max_tokens: 1024
-  enable_thinking: false               # Qwen3 chat template switch
+  # Provider-specific request body, sent as is (src/generation/llm.py). DeepSeek thinks before
+  # answering unless told not to; its switch is `thinking`. Qwen3 on vLLM uses instead:
+  #   extra_body: {chat_template_kwargs: {enable_thinking: false}}
+  # Every answer records this body (generator.extra_body). Thinking experiment 2026-12-01
+  # (docs/devlog/2026-12-01_generator-thinking.md): answers keep thinking ON (off was 6.7x faster
+  # but followed the rules less: 6 more answers instead of INSUFFICIENT_CONTEXT, section names in
+  # the prose 8 vs 0, a LIMITS question in 52/58 vs 6/58).
+  extra_body: {thinking: {type: enabled}}
+  # Settings that differ for the follow-up resolver (src/generation/condense.py): any key above.
+  # Thinking OFF: same accuracy (independence 74/77 KEEP both ways, 11/11 conversation decisions
+  # the same), median 649 to 426 ms.
+  resolver_overrides:
+    extra_body: {thinking: {type: disabled}}
   timeout_seconds: 120
   retries: 3                           # 5xx and connection errors only; an expired session is never retried
   # The abstention threshold moved to retrieval.abstention_threshold: it is

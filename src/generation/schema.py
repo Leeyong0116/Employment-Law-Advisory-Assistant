@@ -82,6 +82,9 @@ class GeneratorInfo(BaseModel):
     finish_reason: str | None = None
     prompt_tokens: int | None = None
     completion_tokens: int | None = None
+    reasoning_tokens: int | None = None  # hidden thinking, included in completion_tokens
+    extra_body: dict | None = None  # the provider-specific request body (thinking on / off)
+    latency_ms: int | None = None  # the generator call, retries included
 
 
 class GeneratedAnswer(BaseModel):

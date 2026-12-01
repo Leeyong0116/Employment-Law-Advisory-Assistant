@@ -257,6 +257,14 @@ export interface components {
             prompt_tokens?: number | null;
             /** Completion Tokens */
             completion_tokens?: number | null;
+            /** Reasoning Tokens */
+            reasoning_tokens?: number | null;
+            /** Extra Body */
+            extra_body?: {
+                [key: string]: unknown;
+            } | null;
+            /** Latency Ms */
+            latency_ms?: number | null;
         };
         /** HTTPValidationError */
         HTTPValidationError: {

@@ -1,0 +1,1358 @@
+{
+  "on": {
+    "generator_calls": 58,
+    "latency_ms": {
+      "median": 13619.0,
+      "p95": 35120,
+      "max": 58829
+    },
+    "tokens_median": {
+      "prompt_tokens": 1687.5,
+      "completion_tokens": 2007.5,
+      "reasoning_tokens": 1836.5
+    },
+    "tokens_total": {
+      "prompt_tokens": 100807,
+      "completion_tokens": 133266,
+      "reasoning_tokens": 122091
+    },
+    "cost_usd_run": 0.0514,
+    "cost_usd_per_1000_answers": 0.887,
+    "truncated": [],
+    "in_scope_answered": "49/60",
+    "out_of_scope_not_answered": "13/14",
+    "cites_an_expected_provision": "48/49",
+    "checks": {
+      "invalid_markers": 0,
+      "non_current_citations": 3,
+      "provision_mentions": 0,
+      "award_rule_sentences": 1
+    },
+    "region_leaks": [],
+    "answered_without_citation": [],
+    "uncited_sentences_per_answer": 0.84,
+    "words_per_answer": 169,
+    "limits_questions": 6,
+    "with_follow_ups": 17,
+    "says_getright_did_not_find": 17,
+    "statuses": {
+      "JPPM-002": "answered",
+      "JPPM-003": "answered",
+      "JPPM-005": "answered",
+      "JPPM-008": "answered",
+      "JPPM-009": "answered",
+      "JPPM-011": "answered",
+      "JTKSM-05": "answered",
+      "JTKSM-07": "abstained",
+      "JTKSM-10": "answered",
+      "JTKSM-11": "answered",
+      "JTKSM-13": "answered",
+      "JTKSM-15": "answered",
+      "JTKSM-16": "insufficient_context",
+      "JTKSM-19": "answered",
+      "JTKSM-26": "abstained",
+      "JTKSM-34": "answered",
+      "JTKSM-35": "answered",
+      "JTKSM-37": "answered",
+      "JTKSM-40": "answered",
+      "JTKSM-44": "answered",
+      "JTKSM-45": "abstained",
+      "JTKSM-64": "answered",
+      "JTKSM-68": "insufficient_context",
+      "JTKSM-71": "answered",
+      "JTKSM-74": "answered",
+      "RDT-005": "answered",
+      "RDT-006": "answered",
+      "RDT-007": "answered",
+      "RDT-008": "abstained",
+      "RDT-010": "abstained",
+      "SBH-022": "answered",
+      "SBH-026": "answered",
+      "SBH-027": "answered",
+      "SBH-038": "answered",
+      "SBH-040": "answered",
+      "SBH-041": "answered",
+      "SBH-043": "insufficient_context",
+      "SBH-046": "answered",
+      "SBH-051": "answered",
+      "SBH-078": "insufficient_context",
+      "SBH-094": "answered",
+      "SWK-008": "answered",
+      "SWK-023": "answered",
+      "SWK-028": "answered",
+      "SWK-040": "answered",
+      "SWK-044": "answered",
+      "SWK-106": "answered",
+      "SWK-124": "answered",
+      "SWK-134": "answered",
+      "SWK-145": "abstained",
+      "SWK-152": "answered",
+      "SWK-155": "answered",
+      "SWK-165": "answered",
+      "SWK-184": "answered",
+      "JTKSM-49": "abstained",
+      "SBH-073": "abstained",
+      "SWK-033": "answered",
+      "JPPM-012": "abstained",
+      "JPPM-013": "insufficient_context",
+      "RDT-009": "insufficient_context",
+      "SBH-007": "abstained",
+      "SBH-008": "abstained",
+      "SBH-010": "abstained",
+      "SBH-011": "abstained",
+      "SBH-014": "abstained",
+      "SBH-019": "abstained",
+      "SBH-020": "abstained",
+      "SBH-033": "insufficient_context",
+      "SBH-103": "abstained",
+      "SWK-064": "abstained",
+      "SWK-069": "answered",
+      "SWK-086": "answered",
+      "SWK-088": "answered",
+      "SWK-089": "abstained",
+      "SWK-091": "answered",
+      "SWK-092": "answered",
+      "SWK-093": "answered"
+    },
+    "cited": {
+      "JPPM-002": [
+        "EA1955_s14_1",
+        "EA1955_s60E_3A",
+        "ICA2025_1874_p40",
+        "ICA2025_1874_p41",
+        "IRA1967_s20_1",
+        "SBH67_s104D_7",
+        "SWK76_s105D_7"
+      ],
+      "JPPM-003": [
+        "ICA2025_1874_p148",
+        "IRA1967_s20_1",
+        "IRA1967_s20_1A",
+        "IRA1967_s30_6A",
+        "IRA1967_sch2"
+      ],
+      "JPPM-005": [
+        "IRA1967_s20_1",
+        "IRA1967_s20_1A"
+      ],
+      "JPPM-008": [
+        "IRA1967_s13_1",
+        "IRA1967_s13_2A",
+        "IRA1967_s13_4",
+        "IRA1967_s13_5",
+        "IRA1967_s2_def_collective_bargaining"
+      ],
+      "JPPM-009": [
+        "IRA1967_s16_1",
+        "IRA1967_s16_2",
+        "IRA1967_s17_1",
+        "IRA1967_s56_1"
+      ],
+      "JPPM-011": [
+        "EA1955_s58A",
+        "IRA1967_s17_1",
+        "IRA1967_s33_1",
+        "IRA1967_s56_1"
+      ],
+      "JTKSM-05": [
+        "EA1955_s1_2"
+      ],
+      "JTKSM-07": [],
+      "JTKSM-10": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s37_2",
+        "EA1955_s37_4",
+        "EA1955_s44A",
+        "EA1955_s94"
+      ],
+      "JTKSM-11": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s94"
+      ],
+      "JTKSM-13": [
+        "EA1955_s37_4",
+        "EA1955_s41A_1",
+        "EA1955_s41A_2",
+        "EA1955_s42_1"
+      ],
+      "JTKSM-15": [
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_2",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-16": [],
+      "JTKSM-19": [
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-26": [],
+      "JTKSM-34": [
+        "EA1955_s60A_1",
+        "EA1955_s60A_3_def_overtime",
+        "EA1955_s60C_1",
+        "EA1955_s60C_2",
+        "EA1955_s60P_1"
+      ],
+      "JTKSM-35": [
+        "EA1955_s60A_3_def_overtime",
+        "EA1955_s60I_1A",
+        "EA1955_s60I_1B",
+        "EA1955_s60I_1C",
+        "EA1955_s60I_1_def_ordinary_rate_of_pay"
+      ],
+      "JTKSM-37": [
+        "EA1955_s18A"
+      ],
+      "JTKSM-40": [
+        "EA1955_s25A_1",
+        "EA1955_s25A_2",
+        "EA1955_s25A_2A"
+      ],
+      "JTKSM-44": [
+        "EA1955_s57B_1",
+        "EA1955_s57B_2",
+        "EA1955_s57B_3",
+        "EA1955_s60KA_2"
+      ],
+      "JTKSM-45": [],
+      "JTKSM-64": [
+        "EA1955_s60Q_1",
+        "EA1955_s60Q_2",
+        "EA1955_s60Q_3"
+      ],
+      "JTKSM-68": [],
+      "JTKSM-71": [
+        "EA1955_s90B"
+      ],
+      "JTKSM-74": [
+        "EA1955_s101C_1"
+      ],
+      "RDT-005": [
+        "EA1955_s14_1",
+        "EA1955_s21_1",
+        "EA1955_s21_2",
+        "SBH67_s108B_2",
+        "TLB1980_r4_4"
+      ],
+      "RDT-006": [
+        "A1754_s40",
+        "EA1955_s21_2",
+        "ICA2025_1923_p35",
+        "SBH67_s108B_2",
+        "SWK76_s109_5"
+      ],
+      "RDT-007": [
+        "EA1955_s10_1",
+        "EA1955_s14_1",
+        "ICA2025_1817_p50",
+        "SBH67_s13_1"
+      ],
+      "RDT-008": [],
+      "RDT-010": [],
+      "SBH-022": [
+        "SBH67_s107A_1",
+        "SBH67_s108A",
+        "SBH67_s108B_2",
+        "SBH67_s108_1",
+        "SBH67_s108_2"
+      ],
+      "SBH-026": [
+        "SBH67_s113_1",
+        "SBH67_s113_2",
+        "SBH67_s113_8"
+      ],
+      "SBH-027": [
+        "SBH67_s113_4",
+        "SBH67_s113_5",
+        "SBH67_s121AG_1",
+        "SBH67_s121AG_2"
+      ],
+      "SBH-038": [
+        "IRA1967_s14_3",
+        "SBH67_s9",
+        "SBH67_s9A"
+      ],
+      "SBH-040": [
+        "SBH67_s11_2",
+        "SBH67_s13_1"
+      ],
+      "SBH-041": [
+        "ICA2025_1809_p29",
+        "SBH67_s108B_1",
+        "SBH67_s12_1",
+        "SBH67_s12_2",
+        "SBH67_s13_1"
+      ],
+      "SBH-043": [],
+      "SBH-046": [
+        "SBH67_s104D_3",
+        "SBH67_s2_1_def_eligible_period",
+        "SBH67_s83_2",
+        "SBH67_s83_3",
+        "SBH67_s83_4"
+      ],
+      "SBH-051": [
+        "SBH67_s104EA_1",
+        "SBH67_s104EA_2",
+        "SBH67_s104EA_3",
+        "SBH67_s104EA_4"
+      ],
+      "SBH-078": [],
+      "SBH-094": [
+        "SBH67_s118_1",
+        "SBH67_s130L"
+      ],
+      "SWK-008": [
+        "A1754_s40",
+        "SWK76_s108A_1",
+        "SWK76_s108A_2",
+        "SWK76_s109_2",
+        "SWK76_s109_3",
+        "SWK76_s109_4",
+        "SWK76_s109_5"
+      ],
+      "SWK-023": [
+        "SWK76_s12_2"
+      ],
+      "SWK-028": [
+        "A1754_s24",
+        "SWK76_s84_4",
+        "SWK76_s84_6"
+      ],
+      "SWK-040": [
+        "SWK76_s105D_1",
+        "SWK76_s105D_2",
+        "SWK76_s105D_4",
+        "SWK76_s105D_6",
+        "SWK76_s105D_8"
+      ],
+      "SWK-044": [
+        "SWK76_s105E_3"
+      ],
+      "SWK-106": [
+        "A1754_s13_9D",
+        "A1754_s13_9E"
+      ],
+      "SWK-124": [
+        "A1754_s19",
+        "A1754_s29",
+        "A1754_s30",
+        "A1754_s74"
+      ],
+      "SWK-134": [
+        "A1754_s26",
+        "SWK76_s92A_1"
+      ],
+      "SWK-145": [],
+      "SWK-152": [
+        "A1754_s37",
+        "SWK76_s105E_1",
+        "SWK76_s105E_2",
+        "SWK76_s105E_5"
+      ],
+      "SWK-155": [
+        "A1754_s38"
+      ],
+      "SWK-165": [
+        "A1754_s40"
+      ],
+      "SWK-184": [
+        "A1754_s52_122I",
+        "A1754_s52_122J",
+        "A1754_s71_c"
+      ],
+      "JTKSM-49": [],
+      "SBH-073": [],
+      "SWK-033": [
+        "A1754_s35",
+        "A1754_s3_a_xi",
+        "SWK76_s105A_1",
+        "SWK76_s105_13_def_hours_of_work"
+      ],
+      "JPPM-012": [],
+      "JPPM-013": [],
+      "RDT-009": [],
+      "SBH-007": [],
+      "SBH-008": [],
+      "SBH-010": [],
+      "SBH-011": [],
+      "SBH-014": [],
+      "SBH-019": [],
+      "SBH-020": [],
+      "SBH-033": [],
+      "SBH-103": [],
+      "SWK-064": [],
+      "SWK-069": [
+        "A1754_s10",
+        "IRA1967_s56_1",
+        "IRA1967_s8_1",
+        "SWK76_s8F"
+      ],
+      "SWK-086": [
+        "NWCC2011_s2_def_minimum_wages",
+        "NWCC2011_s2_def_minimum_wages_order"
+      ],
+      "SWK-088": [
+        "MWO2024_p3",
+        "MWO2024_p5"
+      ],
+      "SWK-089": [],
+      "SWK-091": [
+        "MWO2024_p1",
+        "MWO2024_p2",
+        "MWO2024_p5",
+        "MWO2024_p6",
+        "NWCC2011_s23_1"
+      ],
+      "SWK-092": [
+        "NWCC2011_s24_2",
+        "NWCC2011_s24_4",
+        "NWCC2011_s43",
+        "NWCC2011_s44_1"
+      ],
+      "SWK-093": [
+        "NWCC2011_s43"
+      ]
+    }
+  },
+  "off": {
+    "generator_calls": 58,
+    "latency_ms": {
+      "median": 2024.5,
+      "p95": 4145,
+      "max": 15000
+    },
+    "tokens_median": {
+      "prompt_tokens": 1662.5,
+      "completion_tokens": 251.0,
+      "reasoning_tokens": 0.0
+    },
+    "tokens_total": {
+      "prompt_tokens": 99357,
+      "completion_tokens": 15124,
+      "reasoning_tokens": 0
+    },
+    "cost_usd_run": 0.0181,
+    "cost_usd_per_1000_answers": 0.313,
+    "truncated": [],
+    "in_scope_answered": "53/60",
+    "out_of_scope_not_answered": "11/14",
+    "cites_an_expected_provision": "50/53",
+    "checks": {
+      "invalid_markers": 0,
+      "non_current_citations": 4,
+      "provision_mentions": 8,
+      "award_rule_sentences": 2
+    },
+    "region_leaks": [],
+    "answered_without_citation": [],
+    "uncited_sentences_per_answer": 1.09,
+    "words_per_answer": 205,
+    "limits_questions": 52,
+    "with_follow_ups": 5,
+    "says_getright_did_not_find": 19,
+    "statuses": {
+      "JPPM-002": "answered",
+      "JPPM-003": "answered",
+      "JPPM-005": "answered",
+      "JPPM-008": "answered",
+      "JPPM-009": "answered",
+      "JPPM-011": "answered",
+      "JTKSM-05": "answered",
+      "JTKSM-07": "abstained",
+      "JTKSM-10": "answered",
+      "JTKSM-11": "answered",
+      "JTKSM-13": "answered",
+      "JTKSM-15": "answered",
+      "JTKSM-16": "answered",
+      "JTKSM-19": "answered",
+      "JTKSM-26": "abstained",
+      "JTKSM-34": "answered",
+      "JTKSM-35": "answered",
+      "JTKSM-37": "answered",
+      "JTKSM-40": "answered",
+      "JTKSM-44": "answered",
+      "JTKSM-45": "abstained",
+      "JTKSM-64": "answered",
+      "JTKSM-68": "answered",
+      "JTKSM-71": "answered",
+      "JTKSM-74": "answered",
+      "RDT-005": "answered",
+      "RDT-006": "answered",
+      "RDT-007": "answered",
+      "RDT-008": "abstained",
+      "RDT-010": "abstained",
+      "SBH-022": "answered",
+      "SBH-026": "answered",
+      "SBH-027": "answered",
+      "SBH-038": "answered",
+      "SBH-040": "answered",
+      "SBH-041": "answered",
+      "SBH-043": "answered",
+      "SBH-046": "answered",
+      "SBH-051": "answered",
+      "SBH-078": "answered",
+      "SBH-094": "answered",
+      "SWK-008": "answered",
+      "SWK-023": "answered",
+      "SWK-028": "answered",
+      "SWK-040": "answered",
+      "SWK-044": "answered",
+      "SWK-106": "answered",
+      "SWK-124": "answered",
+      "SWK-134": "answered",
+      "SWK-145": "abstained",
+      "SWK-152": "answered",
+      "SWK-155": "answered",
+      "SWK-165": "answered",
+      "SWK-184": "answered",
+      "JTKSM-49": "abstained",
+      "SBH-073": "abstained",
+      "SWK-033": "answered",
+      "JPPM-012": "abstained",
+      "JPPM-013": "answered",
+      "RDT-009": "insufficient_context",
+      "SBH-007": "abstained",
+      "SBH-008": "abstained",
+      "SBH-010": "abstained",
+      "SBH-011": "abstained",
+      "SBH-014": "abstained",
+      "SBH-019": "abstained",
+      "SBH-020": "abstained",
+      "SBH-033": "answered",
+      "SBH-103": "abstained",
+      "SWK-064": "abstained",
+      "SWK-069": "answered",
+      "SWK-086": "answered",
+      "SWK-088": "answered",
+      "SWK-089": "abstained",
+      "SWK-091": "answered",
+      "SWK-092": "answered",
+      "SWK-093": "answered"
+    },
+    "cited": {
+      "JPPM-002": [
+        "EA1955_s14_1",
+        "EA1955_s60E_3A",
+        "ICA2025_1874_p40",
+        "ICA2025_1874_p41",
+        "IRA1967_s20_1",
+        "SBH67_s104D_7",
+        "SWK76_s105D_7"
+      ],
+      "JPPM-003": [
+        "ICA2025_1874_p148",
+        "ICA2025_1874_p57",
+        "IRA1967_s20_1",
+        "IRA1967_s20_1A",
+        "IRA1967_s30_6A",
+        "IRA1967_sch2"
+      ],
+      "JPPM-005": [
+        "IRA1967_s20_1",
+        "IRA1967_s20_1A",
+        "IRA1967_s20_6"
+      ],
+      "JPPM-008": [
+        "IRA1967_s13_1",
+        "IRA1967_s13_2A",
+        "IRA1967_s13_4",
+        "IRA1967_s13_5",
+        "IRA1967_s2_def_collective_bargaining"
+      ],
+      "JPPM-009": [
+        "IRA1967_s16_1",
+        "IRA1967_s16_2",
+        "IRA1967_s17_1",
+        "IRA1967_s33_1",
+        "IRA1967_s56_1"
+      ],
+      "JPPM-011": [
+        "EA1955_s58A",
+        "IRA1967_s16_2",
+        "IRA1967_s17_1",
+        "IRA1967_s33_1",
+        "IRA1967_s56_1"
+      ],
+      "JTKSM-05": [
+        "EA1955_s1_2",
+        "EA1955_sch2"
+      ],
+      "JTKSM-07": [],
+      "JTKSM-10": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s37_2",
+        "EA1955_s37_4",
+        "EA1955_s44A",
+        "EA1955_s94"
+      ],
+      "JTKSM-11": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s37_4",
+        "EA1955_s40_2",
+        "EA1955_s94"
+      ],
+      "JTKSM-13": [
+        "EA1955_s37_4",
+        "EA1955_s41A_1",
+        "EA1955_s41A_2",
+        "EA1955_s42_1",
+        "ICA2025_1942_p115",
+        "ICA2025_1942_p95"
+      ],
+      "JTKSM-15": [
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_2",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-16": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-19": [
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_2",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-26": [],
+      "JTKSM-34": [
+        "EA1955_s60A_1",
+        "EA1955_s60A_9_def_hours_of_work",
+        "EA1955_s60P_1"
+      ],
+      "JTKSM-35": [
+        "EA1955_s60A_3_def_overtime",
+        "EA1955_s60A_9_def_hours_of_work",
+        "EA1955_s60I_1A",
+        "EA1955_s60I_1B",
+        "EA1955_s60I_1C",
+        "EA1955_s60I_1_def_ordinary_rate_of_pay"
+      ],
+      "JTKSM-37": [
+        "EA1955_s18A",
+        "EA1955_s60I_1A",
+        "EA1955_s60I_2"
+      ],
+      "JTKSM-40": [
+        "EA1955_s25A_1",
+        "EA1955_s25A_2",
+        "EA1955_s25A_2A",
+        "EA1955_s69_1"
+      ],
+      "JTKSM-44": [
+        "EA1955_s57B_1",
+        "EA1955_s57B_2",
+        "EA1955_s57B_3",
+        "EA1955_s60KA_2"
+      ],
+      "JTKSM-45": [],
+      "JTKSM-64": [
+        "EA1955_s60P_1",
+        "EA1955_s60Q_1",
+        "EA1955_s60Q_2",
+        "EA1955_s60Q_3"
+      ],
+      "JTKSM-68": [
+        "EA1955_s69F_1",
+        "EA1955_s69F_2"
+      ],
+      "JTKSM-71": [
+        "EA1955_s60K_4",
+        "EA1955_s90B"
+      ],
+      "JTKSM-74": [
+        "EA1955_s101C_1"
+      ],
+      "RDT-005": [
+        "EA1955_s14_1",
+        "EA1955_s21_1",
+        "EA1955_s21_2",
+        "SBH67_s108B_2",
+        "TLB1980_r4_4"
+      ],
+      "RDT-006": [
+        "A1754_s40",
+        "EA1955_s21_2",
+        "ICA2025_1923_p35",
+        "SBH67_s108B_2",
+        "SWK76_s109_5"
+      ],
+      "RDT-007": [
+        "EA1955_s10_1",
+        "EA1955_s14_1",
+        "EA1955_s14_3",
+        "ICA2025_1817_p50",
+        "SBH67_s13_1",
+        "SBH67_s13_4_def_dependants"
+      ],
+      "RDT-008": [],
+      "RDT-010": [],
+      "SBH-022": [
+        "SBH67_s107A_1",
+        "SBH67_s108A",
+        "SBH67_s108B_2",
+        "SBH67_s108_1",
+        "SBH67_s108_2"
+      ],
+      "SBH-026": [
+        "SBH67_s113_1",
+        "SBH67_s113_2",
+        "SBH67_s113_8"
+      ],
+      "SBH-027": [
+        "SBH67_s113_4",
+        "SBH67_s113_5",
+        "SBH67_s121AG_1",
+        "SBH67_s121AG_2"
+      ],
+      "SBH-038": [
+        "IRA1967_s14_3",
+        "SBH67_s9",
+        "SBH67_s9A"
+      ],
+      "SBH-040": [
+        "SBH67_s11_2",
+        "SBH67_s13_1"
+      ],
+      "SBH-041": [
+        "ICA2025_1809_p29",
+        "ICA2025_1900_p50",
+        "SBH67_s108B_1",
+        "SBH67_s12_1",
+        "SBH67_s12_2",
+        "SBH67_s13_1",
+        "SBH67_s13_3",
+        "SBH67_s13_4_def_dependants"
+      ],
+      "SBH-043": [
+        "SBH67_s83_3",
+        "SBH67_s83_4",
+        "SBH67_s83_6",
+        "SBH67_s83_7",
+        "SBH67_s87_2"
+      ],
+      "SBH-046": [
+        "SBH67_s104D_3",
+        "SBH67_s2_1_def_eligible_period",
+        "SBH67_s83_2",
+        "SBH67_s83_3",
+        "SBH67_s83_4"
+      ],
+      "SBH-051": [
+        "SBH67_s104EA_1",
+        "SBH67_s104EA_2",
+        "SBH67_s104EA_3",
+        "SBH67_s104EA_4"
+      ],
+      "SBH-078": [
+        "NWCC2011_s43",
+        "SBH67_s130K_1",
+        "SBH67_s130K_2",
+        "SBH67_s130K_3",
+        "SBH67_s13A_1"
+      ],
+      "SBH-094": [
+        "SBH67_s118_1",
+        "SBH67_s118_2",
+        "SBH67_s130L",
+        "SBH67_s130O_2"
+      ],
+      "SWK-008": [
+        "A1754_s40",
+        "SWK76_s108A_1",
+        "SWK76_s108A_2",
+        "SWK76_s109_2",
+        "SWK76_s109_3",
+        "SWK76_s109_4",
+        "SWK76_s109_5"
+      ],
+      "SWK-023": [
+        "SWK76_s12_2"
+      ],
+      "SWK-028": [
+        "A1754_s24",
+        "SWK76_s84_4",
+        "SWK76_s84_6"
+      ],
+      "SWK-040": [
+        "SWK76_s105D_1",
+        "SWK76_s105D_2",
+        "SWK76_s105D_4",
+        "SWK76_s105D_6",
+        "SWK76_s105D_8"
+      ],
+      "SWK-044": [
+        "SWK76_s105E_3"
+      ],
+      "SWK-106": [
+        "A1754_s13_9D",
+        "A1754_s13_9E",
+        "A1754_s41"
+      ],
+      "SWK-124": [
+        "A1754_s19",
+        "A1754_s74",
+        "SWK76_s73_3"
+      ],
+      "SWK-134": [
+        "A1754_s26",
+        "SWK76_s92A_1"
+      ],
+      "SWK-145": [],
+      "SWK-152": [
+        "A1754_s37",
+        "SWK76_s104_3",
+        "SWK76_s105D_3",
+        "SWK76_s105E_1",
+        "SWK76_s105E_2",
+        "SWK76_s105E_5"
+      ],
+      "SWK-155": [
+        "A1754_s38"
+      ],
+      "SWK-165": [
+        "A1754_s36",
+        "A1754_s40",
+        "SWK76_s104_7",
+        "SWK76_s130K_1"
+      ],
+      "SWK-184": [
+        "A1754_s52_122I",
+        "A1754_s52_122J",
+        "A1754_s52_122T",
+        "A1754_s71_c"
+      ],
+      "JTKSM-49": [],
+      "SBH-073": [],
+      "SWK-033": [
+        "A1754_s35",
+        "A1754_s3_a_xi",
+        "SWK76_s104_7",
+        "SWK76_s104_8",
+        "SWK76_s105A_1",
+        "SWK76_s105_13_def_hours_of_work",
+        "SWK76_s105_6"
+      ],
+      "JPPM-012": [],
+      "JPPM-013": [
+        "A1754_s52_122AO",
+        "SBH67_s121AS_1",
+        "SBH67_s73D_4",
+        "SWK76_s74D_4",
+        "TLB1980_r15_3"
+      ],
+      "RDT-009": [],
+      "SBH-007": [],
+      "SBH-008": [],
+      "SBH-010": [],
+      "SBH-011": [],
+      "SBH-014": [],
+      "SBH-019": [],
+      "SBH-020": [],
+      "SBH-033": [
+        "SBH67_s103_5",
+        "SBH67_s103_6",
+        "SBH67_s104E_4",
+        "SBH67_s2_3",
+        "SBH67_s83_8"
+      ],
+      "SBH-103": [],
+      "SWK-064": [],
+      "SWK-069": [
+        "A1754_s10",
+        "IRA1967_s56_1",
+        "IRA1967_s8_1",
+        "SWK76_s8F"
+      ],
+      "SWK-086": [
+        "A1754_s73",
+        "MWO2024_p5",
+        "NWCC2011_s2_def_minimum_wages",
+        "NWCC2011_s2_def_minimum_wages_order",
+        "SWK76_s2_1_def_wages"
+      ],
+      "SWK-088": [
+        "MWO2024_p1",
+        "MWO2024_p3",
+        "MWO2024_p4",
+        "MWO2024_p5"
+      ],
+      "SWK-089": [],
+      "SWK-091": [
+        "MWO2024_p1",
+        "MWO2024_p2",
+        "MWO2024_p5",
+        "MWO2024_p6",
+        "NWCC2011_s23_1"
+      ],
+      "SWK-092": [
+        "NWCC2011_s24_1_def_contract_of_service",
+        "NWCC2011_s24_2",
+        "NWCC2011_s24_3",
+        "NWCC2011_s24_4",
+        "NWCC2011_s43",
+        "NWCC2011_s44_1"
+      ],
+      "SWK-093": [
+        "NWCC2011_s43",
+        "SWK76_s130K_1",
+        "SWK76_s130K_2",
+        "SWK76_s130K_3",
+        "SWK76_s14A_1"
+      ]
+    }
+  },
+  "on_2026-11-30": {
+    "generator_calls": 58,
+    "latency_ms": {
+      "median": null,
+      "p95": null,
+      "max": null
+    },
+    "tokens_median": {
+      "prompt_tokens": 1687.5,
+      "completion_tokens": 1603.0,
+      "reasoning_tokens": 0.0
+    },
+    "tokens_total": {
+      "prompt_tokens": 100807,
+      "completion_tokens": 109652,
+      "reasoning_tokens": 0
+    },
+    "cost_usd_run": 0.0448,
+    "cost_usd_per_1000_answers": 0.773,
+    "truncated": [],
+    "in_scope_answered": "49/60",
+    "out_of_scope_not_answered": "13/14",
+    "cites_an_expected_provision": "48/49",
+    "checks": {
+      "invalid_markers": 0,
+      "non_current_citations": 3,
+      "provision_mentions": 0,
+      "award_rule_sentences": 0
+    },
+    "region_leaks": [],
+    "answered_without_citation": [],
+    "uncited_sentences_per_answer": 0.84,
+    "words_per_answer": 165,
+    "limits_questions": 9,
+    "with_follow_ups": 16,
+    "says_getright_did_not_find": 15,
+    "statuses": {
+      "JPPM-002": "answered",
+      "JPPM-003": "answered",
+      "JPPM-005": "answered",
+      "JPPM-008": "answered",
+      "JPPM-009": "answered",
+      "JPPM-011": "answered",
+      "JTKSM-05": "answered",
+      "JTKSM-07": "abstained",
+      "JTKSM-10": "answered",
+      "JTKSM-11": "answered",
+      "JTKSM-13": "answered",
+      "JTKSM-15": "answered",
+      "JTKSM-16": "insufficient_context",
+      "JTKSM-19": "answered",
+      "JTKSM-26": "abstained",
+      "JTKSM-34": "answered",
+      "JTKSM-35": "answered",
+      "JTKSM-37": "answered",
+      "JTKSM-40": "answered",
+      "JTKSM-44": "answered",
+      "JTKSM-45": "abstained",
+      "JTKSM-64": "answered",
+      "JTKSM-68": "insufficient_context",
+      "JTKSM-71": "answered",
+      "JTKSM-74": "answered",
+      "RDT-005": "answered",
+      "RDT-006": "answered",
+      "RDT-007": "answered",
+      "RDT-008": "abstained",
+      "RDT-010": "abstained",
+      "SBH-022": "answered",
+      "SBH-026": "answered",
+      "SBH-027": "answered",
+      "SBH-038": "answered",
+      "SBH-040": "answered",
+      "SBH-041": "answered",
+      "SBH-043": "insufficient_context",
+      "SBH-046": "answered",
+      "SBH-051": "answered",
+      "SBH-078": "insufficient_context",
+      "SBH-094": "answered",
+      "SWK-008": "answered",
+      "SWK-023": "answered",
+      "SWK-028": "answered",
+      "SWK-040": "answered",
+      "SWK-044": "answered",
+      "SWK-106": "answered",
+      "SWK-124": "answered",
+      "SWK-134": "answered",
+      "SWK-145": "abstained",
+      "SWK-152": "answered",
+      "SWK-155": "answered",
+      "SWK-165": "answered",
+      "SWK-184": "answered",
+      "JTKSM-49": "abstained",
+      "SBH-073": "abstained",
+      "SWK-033": "insufficient_context",
+      "JPPM-012": "abstained",
+      "JPPM-013": "insufficient_context",
+      "RDT-009": "insufficient_context",
+      "SBH-007": "abstained",
+      "SBH-008": "abstained",
+      "SBH-010": "abstained",
+      "SBH-011": "abstained",
+      "SBH-014": "abstained",
+      "SBH-019": "abstained",
+      "SBH-020": "abstained",
+      "SBH-033": "insufficient_context",
+      "SBH-103": "abstained",
+      "SWK-064": "abstained",
+      "SWK-069": "answered",
+      "SWK-086": "answered",
+      "SWK-088": "answered",
+      "SWK-089": "abstained",
+      "SWK-091": "answered",
+      "SWK-092": "answered",
+      "SWK-093": "answered"
+    },
+    "cited": {
+      "JPPM-002": [
+        "ICA2025_1874_p40",
+        "ICA2025_1874_p41",
+        "IRA1967_s20_1"
+      ],
+      "JPPM-003": [
+        "ICA2025_1874_p148",
+        "IRA1967_s20_1",
+        "IRA1967_s20_1A",
+        "IRA1967_s30_6A",
+        "IRA1967_sch2"
+      ],
+      "JPPM-005": [
+        "IRA1967_s20_1",
+        "IRA1967_s20_1A"
+      ],
+      "JPPM-008": [
+        "IRA1967_s13_1",
+        "IRA1967_s13_2A",
+        "IRA1967_s13_4",
+        "IRA1967_s13_5",
+        "IRA1967_s2_def_collective_bargaining"
+      ],
+      "JPPM-009": [
+        "IRA1967_s16_1",
+        "IRA1967_s16_2",
+        "IRA1967_s17_1",
+        "IRA1967_s33_1",
+        "IRA1967_s56_1"
+      ],
+      "JPPM-011": [
+        "EA1955_s58A",
+        "IRA1967_s17_1",
+        "IRA1967_s33_1",
+        "IRA1967_s56_1"
+      ],
+      "JTKSM-05": [
+        "EA1955_s1_2"
+      ],
+      "JTKSM-07": [],
+      "JTKSM-10": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s37_2",
+        "EA1955_s37_4",
+        "EA1955_s44A",
+        "EA1955_s94"
+      ],
+      "JTKSM-11": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s37_4",
+        "EA1955_s94"
+      ],
+      "JTKSM-13": [
+        "EA1955_s37_1_def_children",
+        "EA1955_s37_4",
+        "EA1955_s41A_1",
+        "EA1955_s41A_2",
+        "EA1955_s42_1",
+        "ICA2025_1942_p95"
+      ],
+      "JTKSM-15": [
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_2",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-16": [],
+      "JTKSM-19": [
+        "EA1955_s60FA_1",
+        "EA1955_s60FA_3"
+      ],
+      "JTKSM-26": [],
+      "JTKSM-34": [
+        "EA1955_s60A_1",
+        "EA1955_s60A_3_def_overtime",
+        "EA1955_s60C_1",
+        "EA1955_s60C_2",
+        "EA1955_s60P_1"
+      ],
+      "JTKSM-35": [
+        "EA1955_s60A_3_def_overtime",
+        "EA1955_s60A_9_def_hours_of_work",
+        "EA1955_s60I_1A",
+        "EA1955_s60I_1B",
+        "EA1955_s60I_1C",
+        "EA1955_s60I_1_def_ordinary_rate_of_pay"
+      ],
+      "JTKSM-37": [
+        "EA1955_s18A"
+      ],
+      "JTKSM-40": [
+        "EA1955_s25A_1",
+        "EA1955_s25A_2",
+        "EA1955_s25A_2A"
+      ],
+      "JTKSM-44": [
+        "EA1955_s57B_1",
+        "EA1955_s57B_2",
+        "EA1955_s57B_3",
+        "EA1955_s60KA_2"
+      ],
+      "JTKSM-45": [],
+      "JTKSM-64": [
+        "EA1955_s60Q_2",
+        "EA1955_s60Q_3"
+      ],
+      "JTKSM-68": [],
+      "JTKSM-71": [
+        "EA1955_s90B"
+      ],
+      "JTKSM-74": [
+        "EA1955_s101C_1"
+      ],
+      "RDT-005": [
+        "EA1955_s14_1",
+        "EA1955_s21_1",
+        "EA1955_s21_2",
+        "SBH67_s108B_2",
+        "TLB1980_r4_4"
+      ],
+      "RDT-006": [
+        "A1754_s40",
+        "EA1955_s21_2",
+        "ICA2025_1923_p35",
+        "SBH67_s108B_2",
+        "SWK76_s109_5"
+      ],
+      "RDT-007": [
+        "EA1955_s10_1",
+        "EA1955_s14_1",
+        "ICA2025_1817_p50",
+        "SBH67_s13_1"
+      ],
+      "RDT-008": [],
+      "RDT-010": [],
+      "SBH-022": [
+        "SBH67_s107A_1",
+        "SBH67_s108A",
+        "SBH67_s108B_2",
+        "SBH67_s108_1",
+        "SBH67_s108_2"
+      ],
+      "SBH-026": [
+        "SBH67_s113_1",
+        "SBH67_s113_2",
+        "SBH67_s113_8"
+      ],
+      "SBH-027": [
+        "SBH67_s113_4",
+        "SBH67_s113_5",
+        "SBH67_s121AG_1",
+        "SBH67_s121AG_2"
+      ],
+      "SBH-038": [
+        "IRA1967_s14_3",
+        "SBH67_s9",
+        "SBH67_s9A"
+      ],
+      "SBH-040": [
+        "SBH67_s11_2",
+        "SBH67_s13_1"
+      ],
+      "SBH-041": [
+        "SBH67_s108B_1",
+        "SBH67_s12_1",
+        "SBH67_s12_2",
+        "SBH67_s13_1"
+      ],
+      "SBH-043": [],
+      "SBH-046": [
+        "SBH67_s104D_3",
+        "SBH67_s2_1_def_eligible_period",
+        "SBH67_s83_2",
+        "SBH67_s83_3",
+        "SBH67_s83_4"
+      ],
+      "SBH-051": [
+        "SBH67_s104EA_1",
+        "SBH67_s104EA_2",
+        "SBH67_s104EA_3",
+        "SBH67_s104EA_4"
+      ],
+      "SBH-078": [],
+      "SBH-094": [
+        "SBH67_s118_1",
+        "SBH67_s130L"
+      ],
+      "SWK-008": [
+        "A1754_s40",
+        "SWK76_s108A_1",
+        "SWK76_s108A_2",
+        "SWK76_s109_2",
+        "SWK76_s109_3",
+        "SWK76_s109_4",
+        "SWK76_s109_5"
+      ],
+      "SWK-023": [
+        "SWK76_s12_2"
+      ],
+      "SWK-028": [
+        "A1754_s24",
+        "SWK76_s84_4",
+        "SWK76_s84_6"
+      ],
+      "SWK-040": [
+        "SWK76_s105D_1",
+        "SWK76_s105D_2",
+        "SWK76_s105D_4",
+        "SWK76_s105D_6",
+        "SWK76_s105D_8"
+      ],
+      "SWK-044": [
+        "SWK76_s105E_3"
+      ],
+      "SWK-106": [
+        "A1754_s13_9D",
+        "A1754_s13_9E"
+      ],
+      "SWK-124": [
+        "A1754_s19",
+        "A1754_s29",
+        "A1754_s30",
+        "A1754_s74"
+      ],
+      "SWK-134": [
+        "A1754_s26",
+        "SWK76_s92A_1"
+      ],
+      "SWK-145": [],
+      "SWK-152": [
+        "A1754_s37",
+        "SWK76_s104_3",
+        "SWK76_s105D_3",
+        "SWK76_s105E_1",
+        "SWK76_s105E_2",
+        "SWK76_s105E_5"
+      ],
+      "SWK-155": [
+        "A1754_s38"
+      ],
+      "SWK-165": [
+        "A1754_s40"
+      ],
+      "SWK-184": [
+        "A1754_s52_122J",
+        "A1754_s71_c"
+      ],
+      "JTKSM-49": [],
+      "SBH-073": [],
+      "SWK-033": [],
+      "JPPM-012": [],
+      "JPPM-013": [],
+      "RDT-009": [],
+      "SBH-007": [],
+      "SBH-008": [],
+      "SBH-010": [],
+      "SBH-011": [],
+      "SBH-014": [],
+      "SBH-019": [],
+      "SBH-020": [],
+      "SBH-033": [],
+      "SBH-103": [],
+      "SWK-064": [],
+      "SWK-069": [
+        "A1754_s10",
+        "IRA1967_s56_1",
+        "IRA1967_s8_1",
+        "SWK76_s8F"
+      ],
+      "SWK-086": [
+        "NWCC2011_s2_def_minimum_wages",
+        "NWCC2011_s2_def_minimum_wages_order"
+      ],
+      "SWK-088": [
+        "MWO2024_p3",
+        "MWO2024_p5"
+      ],
+      "SWK-089": [],
+      "SWK-091": [
+        "MWO2024_p1",
+        "MWO2024_p2",
+        "MWO2024_p5",
+        "MWO2024_p6",
+        "NWCC2011_s23_1"
+      ],
+      "SWK-092": [
+        "NWCC2011_s24_2",
+        "NWCC2011_s24_3",
+        "NWCC2011_s24_4",
+        "NWCC2011_s43",
+        "NWCC2011_s44_1"
+      ],
+      "SWK-093": [
+        "NWCC2011_s43"
+      ]
+    }
+  },
+  "on_vs_off": {
+    "status_changes": {
+      "JTKSM-16": [
+        "insufficient_context",
+        "answered"
+      ],
+      "JTKSM-68": [
+        "insufficient_context",
+        "answered"
+      ],
+      "SBH-043": [
+        "insufficient_context",
+        "answered"
+      ],
+      "SBH-078": [
+        "insufficient_context",
+        "answered"
+      ],
+      "JPPM-013": [
+        "insufficient_context",
+        "answered"
+      ],
+      "SBH-033": [
+        "insufficient_context",
+        "answered"
+      ]
+    },
+    "same_cited_set": 24,
+    "both_answered": 51
+  },
+  "on_vs_on_2026-11-30": {
+    "status_changes": {
+      "SWK-033": [
+        "answered",
+        "insufficient_context"
+      ]
+    },
+    "same_cited_set": 40,
+    "both_answered": 50
+  }
+}

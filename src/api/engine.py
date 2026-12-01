@@ -116,6 +116,7 @@ class Engine:
         """
         if not history or not self.retriever.language_gate.check(query).passed:
             return Resolution("keep", query)
+        start = time.perf_counter()
         answerer = self._get_answerer()
         try:
             resolution = answerer.resolve(query, list(history))
@@ -124,7 +125,7 @@ class Engine:
                 if self._answerer is answerer:
                     self._answerer = None
             raise
-        log.info("follow-up decision=%s turns=%d", resolution.decision, len(history))
+        log.info("follow-up decision=%s turns=%d ms=%d", resolution.decision, len(history), _ms(start))
         return resolution
 
     def unclear(self, query: str, region: str | None) -> GeneratedAnswer:

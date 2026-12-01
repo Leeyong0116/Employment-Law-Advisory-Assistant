@@ -367,7 +367,8 @@ Notes may be added above the sources. Example: Sarawak's A1754 s.2 replaced "wor
 | `max_tokens` | 1,024 | Room for the structured answer; `checks.truncated` flags a cut-off |
 | `timeout_seconds` | 120 | A slow call fails clearly |
 | `retries` | 3 | Only on 5xx and connection errors; never on an expired HPC session (`SessionExpired`) |
-| `enable_thinking` | false | Qwen3 switch (no effect on DeepSeek) |
+| `extra_body` | `{thinking: {type: enabled}}` | provider request body, sent as is; DeepSeek thinking ON for answers (2026-12-01 experiment); Qwen3: `{chat_template_kwargs: {enable_thinking: false}}` |
+| `resolver_overrides` | `{extra_body: {thinking: {type: disabled}}}` | settings that differ for the follow-up resolver: thinking OFF |
 
 **Outcomes:**
 - `answered`;
@@ -691,6 +692,8 @@ Before any change: note the current index version, and save a retrieval baseline
 - **Corpus currency:** the Sarawak principal text is amended to 2006 only, plus A1754. P.U. (A) 92/11 (termination benefits) status is unknown. Sabah / Sarawak overtime and termination regulations are not held.
 - **DeepSeek is not deterministic** (Section 6.8), and questions plus context go to an external API.
 - **Out-of-scope declined is 60%:** the gate is a safety net, not a guarantee. The model's own `INSUFFICIENT_CONTEXT` catches more (18/20 not answered overall).
+- **Answer latency (thinking on):** DeepSeek reasons before answering; median 13.6 s, P95 35 s, max 59 s on gold v2 (2026-12-01). Thinking off is about 2 s but follows the grounding rules less (devlog `2026-12-01_generator-thinking.md`); kept on by the author's decision: reliability before speed.
+- **Occasional empty reply (thinking on):** 1 in 77 gold v2 calls on 2026-12-01. It fails closed: the API returns 502 `generator_error`, nothing ungrounded is shown, and the user must resend (not retried automatically). An empty resolver reply becomes UNCLEAR.
 - **Faithfulness, not legal correctness:** a correctly cited answer can still misread the law; that is checked by reading, not measured automatically.
 
 ---
