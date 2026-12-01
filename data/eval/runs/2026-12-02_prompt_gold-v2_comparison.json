@@ -1,0 +1,239 @@
+{
+ "contexts": {
+  "abstained:low_score": 19,
+  "clarify": 1,
+  "context": 57
+ },
+ "demo_topic_items": [
+  "dev_in_01",
+  "dev_in_08",
+  "reg_01",
+  "reg_03"
+ ],
+ "m4-v6": {
+  "generated": 57,
+  "in_scope_answered": "48/52",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "47/52",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "SBH-038",
+   "SWK-124"
+  ],
+  "award_stated_as_rule": [
+   "RDT-007"
+  ],
+  "uncited_per_answer": 0.78,
+  "demonstration_copies": {
+   "JTKSM-15": [
+    "is paid at your ordinary rate of pay for"
+   ],
+   "SWK-040": [
+    "without your employer s permission and without reasonable excuse",
+    "your ordinary rate of pay for every day"
+   ],
+   "SWK-044": [
+    "without your employer s permission and without reasonable excuse"
+   ]
+  },
+  "words": {
+   "median": 154.5,
+   "max": 352
+  },
+  "latency_ms": {
+   "median": 9845,
+   "p95": 29469
+  },
+  "tokens_median": {
+   "prompt_tokens": 1686,
+   "completion_tokens": 1567,
+   "reasoning_tokens": 1438
+  },
+  "with_table": 0,
+  "with_bold": 0,
+  "limits": 4,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-003": "answered",
+   "JPPM-005": "answered",
+   "JPPM-008": "answered",
+   "JPPM-009": "answered",
+   "JPPM-011": "answered",
+   "JTKSM-10": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-13": "answered",
+   "JTKSM-15": "answered",
+   "JTKSM-16": "insufficient_context",
+   "JTKSM-19": "answered",
+   "JTKSM-34": "answered",
+   "JTKSM-35": "answered",
+   "JTKSM-37": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-44": "answered",
+   "JTKSM-64": "answered",
+   "JTKSM-68": "insufficient_context",
+   "JTKSM-71": "answered",
+   "JTKSM-74": "answered",
+   "RDT-005": "answered",
+   "RDT-006": "answered",
+   "RDT-007": "answered",
+   "SBH-022": "answered",
+   "SBH-026": "answered",
+   "SBH-027": "answered",
+   "SBH-038": "answered",
+   "SBH-040": "answered",
+   "SBH-041": "answered",
+   "SBH-043": "insufficient_context",
+   "SBH-046": "answered",
+   "SBH-051": "answered",
+   "SBH-078": "insufficient_context",
+   "SBH-094": "answered",
+   "SWK-008": "answered",
+   "SWK-023": "answered",
+   "SWK-028": "answered",
+   "SWK-040": "answered",
+   "SWK-044": "answered",
+   "SWK-106": "answered",
+   "SWK-124": "answered",
+   "SWK-134": "answered",
+   "SWK-152": "answered",
+   "SWK-155": "answered",
+   "SWK-165": "answered",
+   "SWK-184": "answered",
+   "SWK-033": "answered",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered",
+   "SWK-086": "answered",
+   "SWK-088": "answered",
+   "SWK-091": "answered",
+   "SWK-092": "answered",
+   "SWK-093": "answered"
+  }
+ },
+ "m4-v8.2-2shot": {
+  "generated": 57,
+  "in_scope_answered": "52/52",
+  "out_of_scope_answered": [
+   "JPPM-013",
+   "SWK-069"
+  ],
+  "expected_cited": "49/52",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "SWK-069",
+   "SWK-086"
+  ],
+  "award_stated_as_rule": [
+   "JPPM-003",
+   "RDT-007"
+  ],
+  "uncited_per_answer": 1.65,
+  "demonstration_copies": {
+   "SBH-027": [
+    "so it cannot say whether such a deduction is allowed"
+   ],
+   "SBH-040": [
+    "2 years or more but less than 5 years"
+   ],
+   "SWK-023": [
+    "2 years or more but less than 5 years"
+   ],
+   "SWK-040": [
+    "employer paid annual leave for every 12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "you are not entitled to the leave for a 12 month period if you",
+    "without your employer s permission and without reasonable excuse on more than 10 of",
+    "12 months after the end of each 12 months of",
+    "entitled to it if your employer asks and you agree in writing not to take",
+    "or all of it you are paid instead"
+   ],
+   "SWK-044": [
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "SWK-152": [
+    "how long you have worked for the employer paid",
+    "days 2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 235,
+   "max": 506
+  },
+  "latency_ms": {
+   "median": 6337,
+   "p95": 15688
+  },
+  "tokens_median": {
+   "prompt_tokens": 3721,
+   "completion_tokens": 934,
+   "reasoning_tokens": 612
+  },
+  "with_table": 8,
+  "with_bold": 55,
+  "limits": 20,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-003": "answered",
+   "JPPM-005": "answered",
+   "JPPM-008": "answered",
+   "JPPM-009": "answered",
+   "JPPM-011": "answered",
+   "JTKSM-10": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-13": "answered",
+   "JTKSM-15": "answered",
+   "JTKSM-16": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-34": "answered",
+   "JTKSM-35": "answered",
+   "JTKSM-37": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-44": "answered",
+   "JTKSM-64": "answered",
+   "JTKSM-68": "answered",
+   "JTKSM-71": "answered",
+   "JTKSM-74": "answered",
+   "RDT-005": "answered",
+   "RDT-006": "answered",
+   "RDT-007": "answered",
+   "SBH-022": "answered",
+   "SBH-026": "answered",
+   "SBH-027": "answered",
+   "SBH-038": "answered",
+   "SBH-040": "answered",
+   "SBH-041": "answered",
+   "SBH-043": "answered",
+   "SBH-046": "answered",
+   "SBH-051": "answered",
+   "SBH-078": "answered",
+   "SBH-094": "answered",
+   "SWK-008": "answered",
+   "SWK-023": "answered",
+   "SWK-028": "answered",
+   "SWK-040": "answered",
+   "SWK-044": "answered",
+   "SWK-106": "answered",
+   "SWK-124": "answered",
+   "SWK-134": "answered",
+   "SWK-152": "answered",
+   "SWK-155": "answered",
+   "SWK-165": "answered",
+   "SWK-184": "answered",
+   "SWK-033": "answered",
+   "JPPM-013": "answered",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered",
+   "SWK-086": "answered",
+   "SWK-088": "answered",
+   "SWK-091": "answered",
+   "SWK-092": "answered",
+   "SWK-093": "answered"
+  }
+ }
+}

@@ -133,3 +133,81 @@ The author chose to compare m4-v8.2-2shot directly against m4-v7, as a deviation
 4. CLAUDE.md, system guide, and the merge only with the author's approval.
 
 **The API** is running the branch code: m4-v8.2, with `few_shot: false`. Set `generation.few_shot: true` and restart to try m4-v8.2-2shot in the app.
+
+## 5. Decision: m4-v8.2-2shot adopted on the branch (2026-12-02)
+
+Full record: `data/eval/runs/2026-12-02_prompt_dev_decision.md`.
+
+**AI-assisted evaluation, not human evaluation.**
+- The 15-pair check was done by ChatGPT, run by the author (labels only, in `..._blind_chatgpt15.json`).
+- Claude read all 22 pairs.
+- The format (bold, tables) partly reveals the arm, so neither read is truly blind.
+
+**Preferences, decoded:**
+- ChatGPT: 10/15 for the two-shot arm (67%; 64% without the demonstration-topic items);
+- Claude: 15/20 decided (75%; 10/14 on the same 15);
+- agreement on 11 of the 15 pairs;
+- the 4 differences (P06, P15, P19, P22) trade length against coverage, not grounding.
+
+**Legal checks against the retrieved provisions:**
+
+| Pair | Finding |
+|---|---|
+| P21 | The two-shot answer wrongly says the sources do not say what happens after 60 days; IRA s.20(1A) says a late representation is not entertained. |
+| P07 | Both arms read beyond Sabah s.104E(1) on how the 60 hospitalisation days relate to 14 / 18 / 22: "separate" in one arm, "instead" in the other. |
+| P18 | Both arms read the proviso (ac) to Sabah s.104(1) as raising the 45-hour week to 48. |
+| P10 | A presentation fault in the two-shot table: the piece rate is repeated in both hour columns. |
+| P04 | m4-v7 argues from silence on the 2023 changes. |
+
+**Section 4 thresholds, unchanged, all met.** Unsupported cited statements: 3 for the two-shot arm against 5 for m4-v7.
+
+**Result:**
+- `generation.few_shot: true` on the branch;
+- m4-v6 was added as an arm, copied verbatim from `main` (checked identical);
+- the gold v2 final run of m4-v8.2-2shot against m4-v6 is on identical saved contexts: `2026-12-02_prompt_gold-v2_*`.
+
+## 6. Gold v2 final evaluation: m4-v8.2-2shot against m4-v6 (2026-12-02)
+
+**Run:**
+- run once, after selection; gold v2 was never used to choose or change a prompt;
+- identical saved contexts: `2026-12-02_prompt_gold-v2_contexts.jsonl`;
+- 57 items reach generation, 19 low-score declines, 1 clarification;
+- DeepSeek `deepseek-flash`, thinking on, one run per arm;
+- files: `2026-12-02_prompt_gold-v2_answers_<arm>.jsonl` and `..._comparison.json`.
+
+| Measure | m4-v6 (`main`) | m4-v8.2-2shot |
+|---|---|---|
+| In scope answered (of 52 with a context) | 48 | 52 |
+| Expected provision cited | 47/52 | 49/52 |
+| Out of scope answered | 1 (SWK-069) | **2** (SWK-069, JPPM-013) |
+| Invalid markers / region leaks | 0 / 0 | 0 / 0 |
+| Section or Act names in prose | 2 | 2 |
+| Award stated as rule (checker) | 1 | 2, one a checker miss ("In that same case") |
+| Uncited per answer | 0.78 | **1.65** |
+| Median words | 154.5 | **235 (+52%)** |
+| Median latency | 9.8 s | 6.3 s |
+| Tables / bold / LIMITS | 0 / 0 / 4 | 8 / 55 / 20 |
+
+**Read by hand:**
+- **The 4 extra in-scope answers** (JTKSM-16, JTKSM-68, SBH-043, SBH-078; m4-v6 gave INSUFFICIENT_CONTEXT):
+  - all are honest partial answers that say what GetRight did not find;
+  - none states a wrong rule;
+  - the missing evidence is retrieval: the s.2 definitions (JTKSM-16) and Sabah s.83(1) and s.130J.
+- **JPPM-013 (out of scope, a Minister's decision): a regression.**
+  - The answer cites Sabah and Sarawak public-entertainment appeal provisions for an unrelated question.
+  - It opens with an uncited claim that "the sources do not provide any appeal".
+  - This is the failure mode CLAUDE.md calls the worst.
+  - It is one item in one run; DeepSeek is not deterministic, so it may be noise, but it cannot be dismissed.
+- **Uncited sentences:**
+  - 38 against 11 are "GetRight did not find" / "the sources do not" statements, which rule 10 asks for and which carry no marker;
+  - 38 against 26 are `##` headings of six or more words (a checker artefact in both arms);
+  - other unmarked sentences are 15 against 2, mostly framing ("The sources also show how it is started").
+- **Copy warnings: no leakage.**
+  - SWK-040 uses the shot-1 wording for Sarawak annual leave, but Sarawak s.105D(1), (2), (4) and (8) have the same text and the markers point to them.
+  - SBH-027 applies the shot-2 "cannot say" pattern correctly, to uniforms only.
+
+**Against the goal ("easier understanding, not longer answers"):**
+- Against m4-v7 on the dev set, length rose 12%; against m4-v6 on gold v2 it rose 52%.
+- The answers are faster and more transparent about gaps, but longer.
+
+**No prompt change was made after this run.** Merging into `main` is the author's decision.
