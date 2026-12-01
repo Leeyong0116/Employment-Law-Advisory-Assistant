@@ -134,3 +134,12 @@ Otherwise the simpler prompt wins. The adopted arm's gold v2 run becomes the fin
 | Longer answers, slower replies | word and latency criteria |
 | Judging bias (Claude wrote the prompts) | blind labels and shuffled order; the author checks 15 pairs; small sample stated |
 | Tuning on gold | development on dev questions only; gold run once |
+
+## 7. Progress notes (2026-12-02, second session)
+
+- Step 2 done (`7de423f`): bold and tables in the frontend; uncited count is table-aware per value cell; the demonstration-copy check (`src/evaluation/copy_check.py`).
+- Step 3 done (`bc0de02`): m4-v8 and m4-v8-2shot, switch `generation.few_shot` (default false). Rules 1 to 10 are shared word for word with m4-v7; m4-v7 is rebuilt from the same pieces and checked identical to `9b124be`. m4-v8 adds rule 11 (no false exclusivity). Shot 2 shows s.24(1) and (2) only.
+- Step 4: `scripts/prompt_experiment.py` (contexts, answers, compare, blind). Contexts saved once: `data/eval/runs/2026-12-02_prompt_dev_contexts.jsonl` (36 items: 22 reach generation, 10 low-score declines, 2 clarify, 1 language, 1 judicial review decline).
+- **Dev set notes:**
+  - `dev_out_03` (current minimum wage) is labelled out of scope, but the Minimum Wages Order 2024 has been in the corpus since 2026-11-30, so it now passes the gate. The label is kept; an answer to it is correct, and the "out of scope answered" check reads it that way.
+  - **Demonstration topics in the dev set:** `dev_in_01` and `reg_03` are both "How many days of annual leave am I entitled to?" (Peninsular), the shot 1 topic. The two-shot arm has a worked answer for them, so the comparison reports every measure with and without them. `dev_in_08` and `reg_01` (pay cut, near shot 2) get a clarification and are never generated.

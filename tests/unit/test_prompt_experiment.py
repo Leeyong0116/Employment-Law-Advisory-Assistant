@@ -1,0 +1,35 @@
+"""Tests for scripts/prompt_experiment.py: the per-arm measures (plan 2026-12-02, Section 4)."""
+from scripts.prompt_experiment import items, measures
+from src.generation.prompt import DEMONSTRATIONS
+
+EA, SBH = "Peninsular Malaysia and Labuan", "Sabah"
+
+
+def _row(item, text, status="answered", citations=(), uncited=0, latency=1000):
+    return {"id": item, "answer": {
+        "status": status, "answer": text, "limits": None, "citations": list(citations),
+        "checks": {"invalid_markers": [], "uncited_sentences": uncited, "provision_mentions": [], "award_rule_sentences": 0},
+        "generator": {"latency_ms": latency, "prompt_tokens": 10, "completion_tokens": 5, "reasoning_tokens": 2}}}
+
+
+def test_measures():
+    ctx = {"a": {"scope": "in", "region": "peninsular", "expect": "EA1955_s60E"},
+           "b": {"scope": "in", "region": "sabah", "expect": None},
+           "c": {"scope": "out", "region": None, "expect": None}}
+    copied = DEMONSTRATIONS[0].answer.splitlines()[0]
+    rows = [_row("a", "| x | y |\n|---|---|\n| 1 | **8 days** [1] |", citations=[{"chunk_id": "EA1955_s60E_1", "jurisdiction": EA}]),
+            _row("b", copied, citations=[{"chunk_id": "EA1955_s60E_1", "jurisdiction": EA}], uncited=2, latency=3000),
+            _row("c", None, status="insufficient_context")]
+    m = measures(rows, ctx, ea_awards=set())
+    assert m["in_scope_answered"] == "2/2" and m["out_of_scope_answered"] == [] and m["expected_cited"] == "1/1"
+    assert m["region_leaks"] == ["b"] and m["uncited_per_answer"] == 1.0
+    assert list(m["demonstration_copies"]) == ["b"]
+    assert (m["with_table"], m["with_bold"]) == (1, 1)
+    assert m["latency_ms"]["median"] == 1000
+
+
+def test_items_are_the_dev_set_and_the_regression_cases():
+    all_items = items()
+    assert len(all_items) == 36 and len({i["id"] for i in all_items}) == 36
+    assert {i["scope"] for i in all_items} == {"in", "out", "clarify", "language"}
+    assert next(i for i in all_items if i["id"] == "reg_03")["question"] == "how many day annual leve i get"
