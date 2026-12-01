@@ -3,7 +3,7 @@ import { Info, TriangleAlert } from 'lucide-react'
 import type { Citation, GeneratedAnswer } from '@/api/types'
 import { QuestionChips } from '@/components/QuestionChips'
 import { Badge } from '@/components/ui/badge'
-import { parseAnswer, type Statement } from '@/lib/answerText'
+import { boldSegments, parseAnswer, type Statement } from '@/lib/answerText'
 import { chipLabel } from '@/lib/citations'
 
 type AnswerViewProps = {
@@ -145,17 +145,22 @@ type AnswerTextProps = {
   onSelect: (number: number) => void
 }
 
-// Headings, lists and paragraphs from the m4-v3 answer. Each sentence keeps the markers
-// that close it; the sentence of the selected citation is highlighted.
+// Statement text with its paired ** runs shown as strong text.
+function rich(text: string) {
+  return boldSegments(text).map((s, i) => (s.bold ? <strong key={i} className="font-semibold">{s.text}</strong> : s.text))
+}
+
+// Headings, lists, tables and paragraphs from the answer. Each sentence (or table cell) keeps the
+// markers that close it; the sentence of the selected citation is highlighted.
 function AnswerText({ text, citations, selected, onSelect }: AnswerTextProps) {
   const blocks = parseAnswer(text, new Set(citations.keys()))
   const inline = (statements: Statement[]) =>
     statements.map((s, i) => (
       <Fragment key={i}>
         {selected !== null && s.markers.includes(selected) ? (
-          <mark className="rounded-sm bg-amber-200/70 text-foreground dark:bg-amber-400/25">{s.text}</mark>
+          <mark className="rounded-sm bg-amber-200/70 text-foreground dark:bg-amber-400/25">{rich(s.text)}</mark>
         ) : (
-          s.text
+          rich(s.text)
         )}
         {s.markers.map((n) => (
           <Chip key={n} citation={citations.get(n)!} active={n === selected} onSelect={onSelect} />
@@ -175,6 +180,28 @@ function AnswerText({ text, citations, selected, onSelect }: AnswerTextProps) {
             <List key={i} className={`space-y-1.5 pl-5 ${block.ordered ? 'list-decimal' : 'list-disc'} marker:text-muted-foreground`}>
               {block.items.map((item, j) => <li key={j} className="pl-1">{inline(item)}</li>)}
             </List>
+          )
+        }
+        if (block.type === 'table') {
+          return (
+            <div key={i} className="overflow-x-auto rounded-xl border">
+              <table className="w-full border-collapse text-sm leading-6">
+                <thead className="bg-muted/40">
+                  <tr>
+                    {block.header.map((cell, j) => (
+                      <th key={j} scope="col" className="border-b px-3 py-2 text-left font-semibold">{inline(cell)}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, j) => (
+                    <tr key={j} className="border-b last:border-b-0">
+                      {row.map((cell, k) => <td key={k} className="px-3 py-2 align-top">{inline(cell)}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           )
         }
         return <p key={i}>{inline(block.inline)}</p>

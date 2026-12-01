@@ -63,7 +63,7 @@ class Abstention(BaseModel):
 class AnswerChecks(BaseModel):
     """Traceability checks on the generated text, for evaluation."""
     invalid_markers: list[int] = []      # markers with no matching context block, removed from the text
-    uncited_sentences: int = 0           # sentences of 6+ words with no marker
+    uncited_sentences: int = 0           # sentences of 6+ words with no marker, plus unmarked table value cells
     provision_mentions: list[str] = []   # Acts or sections named in the prose (the prompt forbids it)
     # Cited chunks that are not current law: deleted, omitted or not yet in force,
     # or superseded and cited without the amending chunk.

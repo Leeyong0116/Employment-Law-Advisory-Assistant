@@ -1,6 +1,23 @@
 # Plan: answer readability, flexible formatting and two-shot prompting (2026-12-02)
 
-Status: **draft, waiting for the author's approval.** Branch `prompt-m4-v7` (m4-v7 is uncommitted there).
+Status: **approved by the author 2026-12-02, with the adjustments below.** Branch `prompt-m4-v7`.
+
+**Prompt baselines:** **m4-v6** is the `main` baseline (the adopted prompt). **m4-v7** is the experiment baseline (the author's draft, reviewed, committed `9b124be`, never adopted).
+
+## 0. The author's adjustments (2026-12-02)
+
+1. **Frontend:** Claude implements bold and tables, keeping the existing design and the citation interactions.
+2. **Both variants:** m4-v8 zero-shot and m4-v8-2shot are built.
+3. **Copy check:** the 8-word copy check is a **warning** that needs manual verification (legal terms can overlap). Real demonstration leakage stays unacceptable.
+4. **Shot 2:** it must not include s.24(8) without its s.24(9) exceptions. Its sources are s.24(1) and (2) only.
+5. **Table citations:** citation validation checks each legal claim in a table cell, not just whether the row has a marker.
+6. **Prompt selection on the development set:**
+   - the three arms run on the development set (the 25 dev questions and the 11 single-turn regression cases), with the blind reading there;
+   - gold v2 is the final evaluation of the selected prompt against m4-v6;
+   - if gold v2 is ever used for selection, that limitation is stated.
+7. **m4-v6 vs m4-v7:** always named apart: m4-v6 is the `main` baseline, m4-v7 the experiment baseline.
+8. **Blind reading:** Claude does it; the author independently reviews 15 random pairs **before** seeing Claude's judgments.
+9. **The goal:** easier understanding of grounded information, not longer or more visual answers.
 
 Out of scope, unchanged: retrieval, reranker, gate 0.0325, query understanding, the API contract (the answer stays one string; citations, LIMITS and FOLLOW-UPS are unchanged).
 

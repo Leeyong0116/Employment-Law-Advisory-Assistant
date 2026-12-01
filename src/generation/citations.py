@@ -32,6 +32,8 @@ CASE_WORDING = re.compile(
     r"|industrial court (?:case|award|decision)s?"
     r"|court (?:held|found|decided|said|stated|ruled|noted|observed|accepted|considered|explained|applied|described)"
     r"|the award)\b", re.IGNORECASE)
+# A markdown table separator row ("|---|:---:|"); same rule as the frontend (answerText.ts).
+TABLE_SEPARATOR = re.compile(r"^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?$")
 STATUTE_MENTION = re.compile(r"\b(?:[A-Z][a-z]+ )+(?:Act|Ordinance)\b(?: \d{4})?|\b(?:EA|IRA)\b(?: \d{4})?|\bCap\. ?\d+")
 
 
@@ -52,10 +54,31 @@ def _numbers(group: str) -> list[int]:
     return list(dict.fromkeys(numbers))
 
 
+def _cells(line: str) -> list[str]:
+    return [cell.strip() for cell in re.sub(r"^\||\|$", "", line).split("|")]
+
+
 def _uncited_sentences(text: str) -> int:
+    """Sentences of 6+ words without a marker, plus unmarked table value cells.
+
+    A table is a "|" header row followed by a separator row, as the frontend reads it. The header
+    and separator are not claims. In each data row the first cell is the row label; every other
+    cell that states something (a letter or digit) must carry its own marker, so each unmarked
+    value cell counts as one uncited claim (the author's rule, plan 2026-12-02: per cell, not per row)."""
     count = 0
-    for line in text.splitlines():
-        for sentence in SENTENCE_BREAK.split(line.strip()):
+    lines = [line.strip() for line in text.splitlines()]
+    width = 0   # header width while inside a table, else 0
+    for i, line in enumerate(lines):
+        if not width and line.startswith("|") and i + 1 < len(lines) and TABLE_SEPARATOR.match(lines[i + 1]):
+            width = len(_cells(line))
+            continue
+        if width and line.startswith("|"):
+            if not TABLE_SEPARATOR.match(line):
+                count += sum(1 for cell in _cells(line)[1:width]
+                             if re.search(r"[A-Za-z0-9]", cell) and not MARKER.search(cell))
+            continue
+        width = 0
+        for sentence in SENTENCE_BREAK.split(line):
             if not sentence or sentence.endswith(":") or MARKER.search(sentence):
                 continue
             if len(re.findall(r"[A-Za-z]+", sentence)) >= MIN_SENTENCE_WORDS:

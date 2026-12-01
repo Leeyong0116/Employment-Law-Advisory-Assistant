@@ -70,6 +70,40 @@ def test_short_lines_and_headings_not_counted():
     assert r.uncited_sentences == 0
 
 
+TABLE = ("You get eight to sixteen days a year [1].\n\n"
+         "| Length of service | Paid annual leave | Sick leave |\n"
+         "|---|:---:|---|\n")
+
+
+def test_table_header_and_separator_not_counted():
+    r = resolve(TABLE + "| Less than 2 years | 8 days [1] | 14 days [1] |", _blocks(1))
+    assert r.uncited_sentences == 0
+
+
+def test_table_each_unmarked_value_cell_counts():
+    # The row label needs no marker; each value cell does, even when another cell in the row has one.
+    r = resolve(TABLE + "| Less than 2 years | 8 days [1] | 14 days |\n| 5 years or more | 16 days | 22 days |",
+                _blocks(1))
+    assert r.uncited_sentences == 3
+
+
+def test_table_empty_cells_and_extra_cells_not_counted():
+    # Cells past the header width are not shown by the frontend, so they are not counted either.
+    r = resolve(TABLE + "| Less than 2 years |  | - | extra text here |", _blocks(1))
+    assert r.uncited_sentences == 0
+
+
+def test_pipe_lines_without_separator_use_the_sentence_rule():
+    r = resolve("| This line has no separator below it at all |\n| Short |", _blocks(1))
+    assert r.uncited_sentences == 1
+
+
+def test_text_after_a_table_uses_the_sentence_rule_again():
+    r = resolve(TABLE + "| Less than 2 years | 8 days [1] | 14 days [1] |\n\nThe rule is long and has no marker at all.",
+                _blocks(1))
+    assert r.uncited_sentences == 1
+
+
 @pytest.mark.parametrize("text, mention", [
     ("Under section 60E you get eight days [1].", "section 60E"),
     ("As s. 60E(1) says, eight days [1].", "s. 60E(1)"),

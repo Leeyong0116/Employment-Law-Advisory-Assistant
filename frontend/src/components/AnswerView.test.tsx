@@ -23,6 +23,27 @@ test('headings and bullet lists are rendered as such', () => {
   expect(within(list).getAllByRole('listitem')).toHaveLength(2)
 })
 
+const tabled: GeneratedAnswer = {
+  ...answered,
+  answer: 'You get **8 to 16 days** a year [1].\n\n| Length of service | Paid annual leave |\n|---|---|\n| Less than 2 years | **8 days** [1] |\n| 5 years or more | 16 days [5] |',
+}
+
+test('bold is shown as strong text and a table as a table, with chips in its cells', async () => {
+  const onSelect = view(tabled)
+  expect(screen.getByText('8 to 16 days').tagName).toBe('STRONG')
+  const table = screen.getByRole('table')
+  expect(within(table).getAllByRole('columnheader').map((c) => c.textContent)).toEqual(['Length of service', 'Paid annual leave'])
+  expect(within(table).getAllByRole('row')).toHaveLength(3)
+  expect(within(table).getByText('8 days').tagName).toBe('STRONG')
+  await userEvent.click(within(table).getByRole('button', { name: /^Source 5:/ }))
+  expect(onSelect).toHaveBeenLastCalledWith(5)
+})
+
+test('the selected citation highlights its table cell', () => {
+  view(tabled, 5)
+  expect(within(screen.getByRole('table')).getByText('16 days').closest('mark')).not.toBeNull()
+})
+
 test('a chip names the section for hover and screen readers, and sits after the full stop', () => {
   view(structured)
   const chip = screen.getAllByRole('button', { name: 'Source 1: s. 60E(1), Employment Act 1955' })[0]
