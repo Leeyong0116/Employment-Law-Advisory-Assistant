@@ -46,7 +46,7 @@ ARMS = ("m4-v7", "m4-v8.2", "m4-v8.2-2shot")
 PAIRS = (("m4-v8.2-2shot", "m4-v7"),)  # (new arm, the arm it must beat). Author 2026-12-02: m4-v8.2 failed, so 2-shot vs m4-v7 directly
 SEED = 20261202
 DEMO_TOPIC = {"dev_in_01", "reg_03", "dev_in_08", "reg_01"}  # annual leave (shot 1), pay cut / deductions (shot 2)
-GOLD_ARMS = ("m4-v6", "m4-v8.2-2shot")
+GOLD_ARMS = ("m4-v6", "m4-v8.2-2shot", "m4-v6-layout")  # m4-v6-layout: the deployed prompt, final evaluation 2026-12-02
 DEV2_ARMS = ("m4-v6", "m4-v6-fmt")
 # Fresh validation sets: questions file and arms (baseline first, candidate second).
 FRESH = {"dev2": ("data/eval/dev_questions_v2.jsonl", DEV2_ARMS),

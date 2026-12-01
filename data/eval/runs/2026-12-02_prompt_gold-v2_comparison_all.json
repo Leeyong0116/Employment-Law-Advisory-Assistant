@@ -329,5 +329,158 @@
    "SWK-092": "answered",
    "SWK-093": "answered"
   }
+ },
+ "m4-v6-layout": {
+  "generated": 114,
+  "in_scope_answered": "99/104",
+  "out_of_scope_answered": [
+   "SWK-069",
+   "SWK-069"
+  ],
+  "expected_cited": "95/104",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "JPPM-011",
+   "JTKSM-10",
+   "SWK-069",
+   "SBH-078",
+   "SWK-069",
+   "SWK-086"
+  ],
+  "award_stated_as_rule": [
+   "RDT-007"
+  ],
+  "uncited_per_answer": 1.0,
+  "uncited_breakdown": {
+   "headings": 56,
+   "limitation_statements": 31,
+   "table_cells": 3,
+   "other": 11
+  },
+  "uncited_other": {
+   "JTKSM-16": [
+    "- No source given states what a \"confinement\" means, or whether the ending of a pregnancy at 22 weeks counts as one, so the effect of a miscarriage on the husband's entitlement cannot be stated from these sources."
+   ],
+   "JTKSM-35": [
+    "ORP means wages for normal hours for one day, excluding approved incentive payments and rest-day/public-holiday pay [7(a)].",
+    "- HRP is ORP divided by normal hours of work [7(b)].",
+    "- If ORP stays the same and normal hours fall from 8 to 7.5, HRP becomes ORP / 7.5 instead of ORP / 8, so HRP is higher [7(b)].",
+    "- Overtime for work beyond normal hours is paid at not less than **1.5 times** the hourly rate [2(a)].",
+    "- Normal hours are the hours agreed in the contract, subject to the prescribed limits [2(c)]."
+   ],
+   "RDT-005": [
+    "The sources do set out when dismissal for misconduct can happen and when wages or indemnity must be paid if a contract ends without notice."
+   ],
+   "SWK-069": [
+    "Where your complaint goes depends on what it is about."
+   ],
+   "SBH-040": [
+    "In Sabah, the notice period is the **same for both employer and employee**."
+   ]
+  },
+  "demonstration_copies": {
+   "RDT-005": [
+    "payment in lieu you are not entitled to"
+   ],
+   "SBH-027": [
+    "getright did not find a provision on deductions for"
+   ],
+   "SBH-040": [
+    "2 years or more but less than 5 years"
+   ],
+   "SWK-023": [
+    "2 years or more but less than 5 years"
+   ],
+   "SWK-040": [
+    "2 years or more but less than 5 years",
+    "employer paid annual leave for every 12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "SWK-044": [
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "SWK-152": [
+    "days 2 years or more but less than 5 years"
+   ],
+   "JTKSM-15": [
+    "is paid at your ordinary rate of pay for"
+   ]
+  },
+  "words": {
+   "median": 161,
+   "max": 403
+  },
+  "latency_ms": {
+   "median": 10577.5,
+   "p95": 33164
+  },
+  "tokens_median": {
+   "prompt_tokens": 1777.0,
+   "completion_tokens": 1398.5,
+   "reasoning_tokens": 1194.0
+  },
+  "with_table": 14,
+  "with_bold": 96,
+  "limits": 22,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-003": "answered",
+   "JPPM-005": "answered",
+   "JPPM-008": "answered",
+   "JPPM-009": "answered",
+   "JPPM-011": "answered",
+   "JTKSM-10": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-13": "answered",
+   "JTKSM-15": "answered",
+   "JTKSM-16": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-34": "answered",
+   "JTKSM-35": "answered",
+   "JTKSM-37": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-44": "answered",
+   "JTKSM-64": "answered",
+   "JTKSM-68": "insufficient_context",
+   "JTKSM-71": "answered",
+   "JTKSM-74": "answered",
+   "RDT-005": "answered",
+   "RDT-006": "answered",
+   "RDT-007": "answered",
+   "SBH-022": "answered",
+   "SBH-026": "answered",
+   "SBH-027": "answered",
+   "SBH-038": "answered",
+   "SBH-040": "answered",
+   "SBH-041": "answered",
+   "SBH-043": "insufficient_context",
+   "SBH-046": "answered",
+   "SBH-051": "answered",
+   "SBH-078": "answered",
+   "SBH-094": "answered",
+   "SWK-008": "answered",
+   "SWK-023": "answered",
+   "SWK-028": "answered",
+   "SWK-040": "answered",
+   "SWK-044": "answered",
+   "SWK-106": "answered",
+   "SWK-124": "answered",
+   "SWK-134": "answered",
+   "SWK-152": "answered",
+   "SWK-155": "answered",
+   "SWK-165": "answered",
+   "SWK-184": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered",
+   "SWK-086": "answered",
+   "SWK-088": "answered",
+   "SWK-091": "answered",
+   "SWK-092": "answered",
+   "SWK-093": "answered"
+  }
  }
 }

@@ -273,5 +273,130 @@
    "SWK-092": "answered",
    "SWK-093": "answered"
   }
+ },
+ "m4-v6-layout": {
+  "generated": 57,
+  "in_scope_answered": "50/52",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "47/52",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "SBH-078",
+   "SWK-069",
+   "SWK-086"
+  ],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 0.9,
+  "uncited_breakdown": {
+   "headings": 24,
+   "limitation_statements": 17,
+   "table_cells": 3,
+   "other": 2
+  },
+  "uncited_other": {
+   "RDT-005": [
+    "The sources do set out when dismissal for misconduct can happen and when wages or indemnity must be paid if a contract ends without notice."
+   ],
+   "SBH-040": [
+    "In Sabah, the notice period is the **same for both employer and employee**."
+   ]
+  },
+  "demonstration_copies": {
+   "JTKSM-15": [
+    "is paid at your ordinary rate of pay for"
+   ],
+   "SBH-027": [
+    "getright did not find a provision on deductions for"
+   ],
+   "SBH-040": [
+    "2 years or more but less than 5 years"
+   ],
+   "SWK-040": [
+    "2 years or more but less than 5 years",
+    "employer paid annual leave for every 12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "SWK-044": [
+    "without your employer s permission and without reasonable excuse"
+   ]
+  },
+  "words": {
+   "median": 164,
+   "max": 403
+  },
+  "latency_ms": {
+   "median": 9495,
+   "p95": 30035
+  },
+  "tokens_median": {
+   "prompt_tokens": 1777,
+   "completion_tokens": 1419,
+   "reasoning_tokens": 1283
+  },
+  "with_table": 7,
+  "with_bold": 49,
+  "limits": 11,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-003": "answered",
+   "JPPM-005": "answered",
+   "JPPM-008": "answered",
+   "JPPM-009": "answered",
+   "JPPM-011": "answered",
+   "JTKSM-10": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-13": "answered",
+   "JTKSM-15": "answered",
+   "JTKSM-16": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-34": "answered",
+   "JTKSM-35": "answered",
+   "JTKSM-37": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-44": "answered",
+   "JTKSM-64": "answered",
+   "JTKSM-68": "insufficient_context",
+   "JTKSM-71": "answered",
+   "JTKSM-74": "answered",
+   "RDT-005": "answered",
+   "RDT-006": "answered",
+   "RDT-007": "answered",
+   "SBH-022": "answered",
+   "SBH-026": "answered",
+   "SBH-027": "answered",
+   "SBH-038": "answered",
+   "SBH-040": "answered",
+   "SBH-041": "answered",
+   "SBH-043": "insufficient_context",
+   "SBH-046": "answered",
+   "SBH-051": "answered",
+   "SBH-078": "answered",
+   "SBH-094": "answered",
+   "SWK-008": "answered",
+   "SWK-023": "answered",
+   "SWK-028": "answered",
+   "SWK-040": "answered",
+   "SWK-044": "answered",
+   "SWK-106": "answered",
+   "SWK-124": "answered",
+   "SWK-134": "answered",
+   "SWK-152": "answered",
+   "SWK-155": "answered",
+   "SWK-165": "answered",
+   "SWK-184": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered",
+   "SWK-086": "answered",
+   "SWK-088": "answered",
+   "SWK-091": "answered",
+   "SWK-092": "answered",
+   "SWK-093": "answered"
+  }
  }
 }
