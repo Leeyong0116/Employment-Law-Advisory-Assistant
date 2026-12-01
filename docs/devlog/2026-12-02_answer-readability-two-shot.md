@@ -1,0 +1,113 @@
+# Devlog 2026-12-02: answer readability, bold and tables, m4-v8 and two-shot (development set)
+
+Branch `prompt-m4-v7`. Plan: `docs/plans/2026-12-02-answer-readability-two-shot.md` (approved with the author's adjustments, Section 0).
+
+**Prompt names:**
+- **m4-v6** is the `main` baseline (adopted).
+- **m4-v7** is the experiment baseline (`9b124be`, never adopted).
+
+Retrieval, reranker, gate 0.0325 and query understanding are unchanged. Gold v2 was not used.
+
+## 1. Built (TDD)
+
+- **Frontend** (`7de423f`):
+  - `**bold**` renders as `<strong>`, also inside a highlighted statement;
+  - a markdown table (a `|` header row followed by a separator row) renders as a `<table>` in an `overflow-x-auto` wrapper;
+  - each cell goes through the existing inline rendering, so citation chips and highlighting work per cell;
+  - without a separator row the lines stay paragraphs.
+- **Uncited count** (`src/generation/citations.py`):
+  - table-aware and checked per cell, not per row (the author's rule);
+  - header and separator rows are not claims;
+  - in each data row, every value cell after the row label that states something needs its own marker;
+  - cells past the header width are ignored, as the frontend hides them;
+  - same field, no API change.
+- **Demonstration-copy check** (`src/evaluation/copy_check.py`, evaluation only):
+  - each run of 8 or more words that an answer shares with a demonstration answer;
+  - markers, case and punctuation are ignored.
+- **Prompts** (`src/generation/prompt.py`):
+  - rules 1 to 10 are one shared string;
+  - m4-v7 is rebuilt from the shared pieces and checked byte-identical to `9b124be`;
+  - m4-v8 adds the formatting freedom, plain explanations of legal terms, "state each rule once" and rule 11 (no false exclusivity);
+  - `m4-v8-2shot` adds two demonstrations as earlier turns, labelled "EXAMPLE (not the user's question; its sources are not your sources)", built with the real block format from verbatim `chunks.jsonl` text (a test checks it);
+  - shot 1 covers EA s.60E(1), (2), (2A) and (3A), with a table;
+  - shot 2 covers EA s.24(1) and (2) only, and draws no conclusion on lateness.
+- **Switch:**
+  - `generation.few_shot` (default false);
+  - `Answerer(prompt_version=...)` lets the experiment run m4-v7;
+  - `/meta` reports the configured version.
+- **Experiment script:** `scripts/prompt_experiment.py` (contexts, answers, compare, blind).
+
+Tests: backend 736, frontend 83.
+
+## 2. Development run
+
+**Inputs:**
+- 25 dev questions and 11 single-turn regression cases, run once through the frozen front end: `2026-12-02_prompt_dev_contexts.jsonl`;
+- 22 items reach generation; the other 14 decline or clarify, the same for every arm;
+- DeepSeek `deepseek-flash` with thinking on, 4 workers for every arm;
+- one run per arm.
+
+**Dev set notes:**
+- `dev_out_03` (minimum wage) is out of date as "out of scope": the 2024 Order has been in the corpus since 2026-11-30, so every arm answers it.
+- `dev_in_01` and `reg_03` are the shot-1 question (annual leave), so measures are also reported without them.
+
+| Run | Arm | Section / Act names | Award as rule | Uncited per answer | Median words | Median latency |
+|---|---|---|---|---|---|---|
+| r0 | m4-v7 | 0 | 0 | 1.09 | 248.5 | 8.0 s |
+| r0 | m4-v8 | 2 | 1 | 1.00 | 282.5 | 11.8 s |
+| r0 | m4-v8-2shot | 3 | 1 | 1.36 | 293 | 6.1 s |
+| r1 | m4-v8.1 | 2 | 1 | 1.59 | 280 | 8.8 s |
+| r1 | m4-v8.1-2shot | 2 | 3 | 1.14 | 282.5 | 6.3 s |
+| r2 | m4-v8.2 | 1 | 2 | 2.00 | 295 | 7.7 s |
+| r2 | **m4-v8.2-2shot** | **0** | **0** | 1.32 | 278.5 | **5.7 s** |
+
+**Results that held in every run:**
+- in scope answered 21/21;
+- expected provision cited 5/5;
+- 0 invalid markers;
+- 0 region leaks.
+
+**Revisions (both allowed revisions used):**
+- **Revision 1 (m4-v8.1):**
+  - a legal term is never the name of an Act or section;
+  - combining sources never turns an award into a rule;
+  - no effect.
+- **Revision 2 (m4-v8.2):**
+  - a final "Before you reply, check that" list restating rules 3, 4 and 9;
+  - this fixed the two-shot arm, but not the zero-shot one.
+
+**What the flags were:**
+- naming the section the user asked about ("Section 92");
+- "Under the Employment Act 1955 ..." in an opening sentence;
+- closing "So ..." sentences that generalise from awards.
+
+One r2 award flag is the checker misreading a disclaimer ("These are decisions on their own facts, not general rules [4][5]").
+
+**Copy warnings, read by hand (r0 and r2): no leakage.**
+- Every copied run is wording of that item's own sources, with markers renumbered to the real blocks.
+- m4-v7, which saw no demonstration, gets 6 such hits too (statute wording such as "2 years or more but less than 5 years").
+- The demonstrations shape phrasing, not content.
+
+**Latency:** the two-shot arm thinks less (median reasoning tokens about 480 vs 960 for m4-v7), so it is the fastest arm.
+
+## 3. Where it stands
+
+Under the fixed criteria (plan Section 4), m4-v8.2 is not adopted over m4-v7: its uncited count is 2.00 against a limit of 1.39, with 1 name and 2 award flags.
+
+The plan only compares the two-shot arm against m4-v8. m4-v8.2-2shot passes every automatic grounding check against m4-v7, but it has not been read blind against it. **The author decides** whether to compare m4-v8.2-2shot directly against m4-v7 (a deviation from the plan, to be stated) or to stop with m4-v7.
+
+Not done yet:
+- the blind reading;
+- the author's 15 pairs;
+- the citation reading;
+- the gold v2 final run against m4-v6.
+
+**Run files** (`data/eval/runs/2026-12-02_prompt_dev_*`):
+- r0 and r1 are kept under their own names;
+- the r0 and r1 blind files were never read (superseded);
+- the r2 blind files are the current ones.
+
+**Limits:**
+- 22 items and one run per arm;
+- DeepSeek is not deterministic (earlier: cited sets the same 33/45 between runs), so differences of 1 or 2 flags are within noise.
+- The checks are pattern-based (traceability, not verification).
