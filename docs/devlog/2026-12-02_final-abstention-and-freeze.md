@@ -147,3 +147,70 @@ No further modules or optimisation experiments unless a critical defect is found
 ## 8. Next (author's order)
 
 RAGAS (judge model to be decided), usability testing, the report. `query-understanding` is not merged into `main` (the author's call).
+
+## 9. Post-freeze defect: a chosen meaning flipped in a follow-up (2026-12-02)
+
+**Report (author's manual test):**
+1. "can my emplyer cut my salery" gave the clarification options, and the author picked the deduction option.
+2. GetRight answered about lawful deductions.
+3. The follow-up "what the range of salary he can cut" was rewritten as "What is the range of wages my employer can **reduce**?", silently switching to the other meaning.
+
+**Investigation:**
+- **History is passed correctly.** `historyFor` sends the last 2 turns: the clarify turn and the picked question with its answer and citations.
+- **But the clarify turn went with `answer: null`.** The resolver could not see that turn 2 was the user's pick between two offered meanings.
+- **The prompt did not cover it.** Rule 0 said CLARIFY "when nothing in **the question** decides", and no rule said a meaning settled earlier carries over.
+- **Reproduced** with a real turn-2 answer: "reduce" in 1/10 resolver calls.
+
+**Probes on the reported conversation (development only, never a test set):**
+
+| Prompt | Options in history | Result |
+|---|---|---|
+| unchanged | no | 1/10 reduce |
+| unchanged | yes | **20/20 reduce** |
+| "the earlier conversation decides" only | no | 0/20 reduce, 10/20 asks again |
+| "the earlier conversation decides" only | yes | 14/20 reduce |
+| plus "if the user already chose one meaning, REWRITE with it, do not ask again" | no | 3/20 reduce |
+| same | yes | **20/20 deduct** |
+
+So both parts are needed.
+
+**Fix (generalisable; nothing about this question is hardcoded):**
+1. **Frontend `historyFor` (`frontend/src/state/history.ts`):** a clarify turn sends its message and options as that turn's answer, so the picked meaning is visible.
+2. **Resolver rules (`condense.py`):**
+   - rule 0: CLARIFY only when nothing in the question **or the earlier conversation** decides;
+   - rule 0: if the user already chose one meaning (for example by asking one of the offered options), REWRITE with it and do not ask again;
+   - rule 3: in a continuing question, a word whose meaning the user chose keeps that meaning unless the latest question clearly changes it.
+3. **The first wording of rule 3 caused leaks.** It said "or the topic of the last answer", and the independence test leaked unrelated earlier turns into standalone questions in 7/77. It was narrowed to "a meaning the user chose" (one revision; recorded here because the independence test is a test set).
+
+**Tests:**
+- **Multi-turn regression** (`scripts/query_understanding_eval.py follow_up_regression`, `data/eval/runs/2026-12-02_qu_follow_up_regression.json`): 3 cases, 5 calls each, **15/15**:
+  - the reported case gives "deduct" (never "reduce");
+  - the same pattern with another verb ("stop my pay", the user picked withholding; "how long he can stop it") gives withholding, never suspension;
+  - a control where the user explicitly switches ("what about lowering my pay rate from next month, can he cut it?") gives "reduce".
+- **Unit tests:**
+  - `test_a_meaning_the_user_chose_carries_over_to_a_follow_up` (rule wording);
+  - `historyFor` sends a clarify turn's options (frontend).
+- **The 11 single-turn regression cases:** 11/11.
+- **Follow-up set** (`2026-12-02_qu_followups.json`; the 2026-12-01 file is kept). Leaks from an unrelated turn, counted by added Act or topic names:
+  - old prompt: 3 and 4 in two runs;
+  - new prompt: 4 and 3 in two runs (the same items, JTKSM-05, JTKSM-07 and JTKSM-10, plus one varying);
+  - so no change beyond DeepSeek variance.
+- **Conversations: "Explain the third one" became UNCLEAR in both new runs** (each run generates a fresh first answer). Probed on three fresh answers:
+  - a clear list: rewritten correctly 4/4;
+  - an ambiguous one: CLARIFY "third source or third point";
+  - one where the third item is unclear: UNCLEAR 4/4, where the old prompt guessed three different meanings in 3 of 4 calls.
+  - More conservative, not a wrong interpretation.
+- **End to end through the API**, the three turns: clarify, then the deduction answer, then "What is the range of wages my employer may deduct from my wages?", answered from EA s.24(8) **and s.24(9)**.
+
+**The 50% limit (checked against the corpus text):**
+- **s.24(8):** total deductions in any one month must not exceed 50% of the wages earned that month.
+- **s.24(9) excludes three cases:**
+  - (a) deductions from the indemnity the employer pays under s.13(1);
+  - (b) deductions from the final wages for an amount still owed on termination;
+  - (c) housing-loan repayments, which may exceed 50% by up to a further 25% with the Director General's prior written permission.
+- **The turn-2 answer** stated the 50% limit without these exceptions, because s.24(9) was not retrieved for the broad question. It also omitted the deductions that need a written request, or the Director General's permission (s.24(3), (4)).
+- **The follow-up answer** retrieved s.24(9) and stated all three.
+- This is an answer completeness limit of top-5 retrieval (expansion adds amendments and definitions, not sibling subsections). Not changed: the retrieval architecture is frozen.
+- The EA applies to Peninsular Malaysia and Labuan; Sabah and Sarawak have their own provisions.
+
+**Freeze:** `rag-freeze-2026-12-02` stays on `89f4272`. This fix is a critical-defect change to query understanding after the freeze (retrieval, reranker and gate untouched). Backend 700, frontend 77.

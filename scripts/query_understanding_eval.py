@@ -1,4 +1,4 @@
-# Run: docker compose run --rm ml python -m scripts.query_understanding_eval dev|regression|retrieval|answers|followups|coarse_gate
+# Run: docker compose run --rm ml python -m scripts.query_understanding_eval dev|regression|follow_up_regression|retrieval|answers|followups|coarse_gate
 """Query understanding evaluation (plan docs/plans/2026-12-01-query-understanding.md, Section 7).
 
 regression the mandatory everyday-language cases (plan 2026-12-01-recovery-suggestions.md, Section 4): the
@@ -54,6 +54,25 @@ REGRESSION = [
     ("private employment agency licence fee how much", "sabah", "not answered", None),
 ]
 
+# Multi-turn cases (2026-12-02): a meaning settled by a picked clarification must carry over, unless the user
+# changes it. History as the browser sends it: the clarify turn carries its message and options.
+ASK = "Your question could mean more than one thing. Which do you mean? "
+DEDUCT, REDUCE = "Can my employer make a deduction from my wages?", "Can my employer reduce my wage rate?"
+WITHHOLD = "Can my employer withhold wages I have already earned?"
+SUSPEND = "Can my employer suspend me without pay?"
+DEDUCT_ANSWER = ("Your employer can deduct from your wages only if the deduction is permitted by the law [1][2]. "
+                 "The total deductions in any one month cannot exceed 50% of the wages you earned in that month [3].")
+WITHHOLD_ANSWER = "Your employer must pay your wages no later than the seventh day after the wage period [1]."
+# (history turns, follow-up, a word the rewrite must contain, a word it must not contain)
+FOLLOW_UP_REGRESSION = [
+    ([Turn("can my emplyer cut my salery", ASK + f"{DEDUCT} | {REDUCE}"), Turn(DEDUCT, DEDUCT_ANSWER)],
+     "what the range of salary he can cut", "deduct", "reduc"),
+    ([Turn("can my boss stop my pay", ASK + f"{WITHHOLD} | {SUSPEND}"), Turn(WITHHOLD, WITHHOLD_ANSWER)],
+     "how long he can stop it", "wages", "suspen"),
+    ([Turn("can my emplyer cut my salery", ASK + f"{DEDUCT} | {REDUCE}"), Turn(DEDUCT, DEDUCT_ANSWER)],
+     "ok and what about lowering my pay rate from next month, can he cut it?", "reduc", "deduct"),
+]
+
 
 def regression():
     engine = _engine(True)
@@ -77,6 +96,21 @@ def regression():
               f"      interpreted_as: {r['interpreted_as']} | options: {r['options']} | cited: {r['cited'][:3]}")
     print(f"{sum(r['ok'] for r in rows)}/{len(rows)} regression cases pass")
     (RUNS / "2026-12-02_qu_regression.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+    return rows
+
+
+def follow_up_regression(repeats=5):
+    """Each multi-turn case resolved `repeats` times (the resolver varies between calls): all must pass."""
+    engine, rows = _engine(True), []
+    for turns, question, must, never in FOLLOW_UP_REGRESSION:
+        with ThreadPoolExecutor(repeats) as pool:
+            out = list(pool.map(lambda _: engine.resolve(question, turns), range(repeats)))
+        for r in out:
+            ok = r.decision == "rewrite" and must in r.query.lower() and never not in r.query.lower()
+            rows.append({"question": question, "ok": ok, "decision": r.decision, "query": r.query, "options": r.options})
+            print(f"{'PASS' if ok else 'FAIL'} {r.decision:8} | {question}\n      -> {r.query} {r.options or ''}")
+    print(f"{sum(r['ok'] for r in rows)}/{len(rows)} follow-up resolutions pass")
+    (RUNS / "2026-12-02_qu_follow_up_regression.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     return rows
 
 
@@ -218,7 +252,7 @@ def followups():
         "independence_unclear": [r["id"] for r in independence if r["decision"] == "unclear"],
         "conversations_same_decision_as_before": f"{sum(c['decision'] == c['before']['decision'] for c in conversations)}/{len(conversations)}",
         "independence": independence, "conversations": conversations}
-    json.dump(report, open(RUNS / "2026-12-01_qu_followups.json", "w"), indent=2, ensure_ascii=False)
+    json.dump(report, open(RUNS / "2026-12-02_qu_followups.json", "w"), indent=2, ensure_ascii=False)
     print({k: v for k, v in report.items() if k not in ("independence", "conversations")})
     for r in independence:
         if r["decision"] != "keep" and r["query"] != r["alone_query"]:
@@ -280,5 +314,5 @@ def coarse_gate():
 
 
 if __name__ == "__main__":
-    {"dev": dev, "regression": regression, "retrieval": retrieval, "answers": answers, "followups": followups,
+    {"dev": dev, "regression": regression, "follow_up_regression": follow_up_regression, "retrieval": retrieval, "answers": answers, "followups": followups,
      "coarse_gate": coarse_gate}[sys.argv[1]]()

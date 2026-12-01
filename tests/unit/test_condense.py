@@ -146,3 +146,11 @@ def test_clarify_with_a_bad_or_missing_option_falls_back():
 def test_rules_fix_the_keep_and_terminology_conflict_and_allow_clarify():
     assert "even when it is spelled correctly" in RESOLVE_RULES and "CLARIFY" in RESOLVE_RULES
     assert "materially different" in RESOLVE_RULES
+
+
+def test_a_meaning_the_user_chose_carries_over_to_a_follow_up():
+    """2026-12-02: after picking "deduction" from a clarification, "how much can he cut" was rewritten as a
+    reduction. The earlier conversation decides between meanings; only a clear change of meaning overrides it."""
+    assert "nothing in the question or the earlier conversation decides between them" in RESOLVE_RULES
+    assert "If the user already chose one meaning" in RESOLVE_RULES
+    assert "keeps that meaning" in RESOLVE_RULES and "unless the latest question clearly changes it" in RESOLVE_RULES

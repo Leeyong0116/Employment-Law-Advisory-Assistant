@@ -11,7 +11,7 @@
    "Can my employer reduce my wage rate?"
   ],
   "cited": [],
-  "ms": 1212
+  "ms": 935
  },
  {
   "question": "my boss never pay my salary for 2 month",
@@ -25,10 +25,9 @@
    "EA1955_s15_1",
    "EA1955_s100_3",
    "EA1955_s100_2",
-   "EA1955_s16_2",
    "ICA2025_1923_p41"
   ],
-  "ms": 30361
+  "ms": 17536
  },
  {
   "question": "how many day annual leve i get",
@@ -40,10 +39,11 @@
   "options": [],
   "cited": [
    "EA1955_s60E_1",
+   "EA1955_s60E_1A",
    "EA1955_s60E_3B",
-   "EA1955_s60E_1A"
+   "EA1955_s60E_2"
   ],
-  "ms": 6598
+  "ms": 32586
  },
  {
   "question": "kena fired without notis, can or not",
@@ -56,11 +56,11 @@
   "cited": [
    "EA1955_s14_1",
    "EA1955_s81C",
+   "EA1955_s21_1",
    "ICA2025_1874_p122",
-   "ICA2025_1931_p47",
-   "EA1955_s21_1"
+   "ICA2025_1931_p47"
   ],
-  "ms": 17528
+  "ms": 21728
  },
  {
   "question": "my maid also need minimum wage?",
@@ -73,7 +73,7 @@
   "cited": [
    "MWO2024_p2"
   ],
-  "ms": 8053
+  "ms": 8280
  },
  {
   "question": "pregnant can kena sack?",
@@ -85,12 +85,12 @@
   "options": [],
   "cited": [
    "EA1955_s41A_1",
-   "EA1955_s41A_2",
    "EA1955_s37_4",
+   "EA1955_s41A_2",
    "EA1955_s42_1",
    "EA1955_s37_1_def_children"
   ],
-  "ms": 20296
+  "ms": 18152
  },
  {
   "question": "mc how many days",
@@ -98,16 +98,14 @@
   "required": "answered",
   "ok": true,
   "outcome": "answered",
-  "interpreted_as": "How many days of sick leave am I entitled to with a medical certificate?",
+  "interpreted_as": "How many days of sick leave am I entitled to?",
   "options": [],
   "cited": [
    "EA1955_s60F_1",
    "EA1955_s60F_1A",
-   "EA1955_s60F_2",
-   "EA1955_s60E_1B",
-   "EA1955_s60F_4"
+   "EA1955_s60F_3"
   ],
-  "ms": 19913
+  "ms": 22270
  },
  {
   "question": "how many days MC n hospital leave i get now after the 1 jan 2023 changes",
@@ -115,16 +113,12 @@
   "required": "answered",
   "ok": true,
   "outcome": "answered",
-  "interpreted_as": "How many days of medical certificate sick leave and hospitalisation leave am I entitled to now, after the changes effective 1 January 2023?",
+  "interpreted_as": "How many days of medical leave and hospitalisation leave am I entitled to now, after the changes effective 1 January 2023?",
   "options": [],
   "cited": [
-   "EA1955_s60F_1",
-   "EA1955_s60F_3",
-   "EA1955_s60F_2",
-   "EA1955_s60E_1B",
-   "EA1955_s60F_4"
+   "EA1955_s60F_1"
   ],
-  "ms": 21893
+  "ms": 13684
  },
  {
   "question": "boss suruh kerja OT tapi tak bayar",
@@ -146,7 +140,7 @@
   "interpreted_as": "What is judicial review?",
   "options": [],
   "cited": [],
-  "ms": 1387
+  "ms": 915
  },
  {
   "question": "private employment agency licence fee how much",
@@ -157,6 +151,6 @@
   "interpreted_as": "How much is the licence fee for a private employment agency?",
   "options": [],
   "cited": [],
-  "ms": 1037
+  "ms": 966
  }
 ]

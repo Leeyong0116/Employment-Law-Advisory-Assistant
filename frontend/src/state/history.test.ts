@@ -103,4 +103,14 @@ describe('historyFor: what a follow-up sends', () => {
   test('a first question sends nothing', () => {
     expect(historyFor(conversation(1, [turn(1)]), 't-1')).toEqual([])
   })
+
+  test('a clarification turn sends its question and options, so the picked meaning is visible', () => {
+    const options = ['Can my employer make a deduction from my wages?', 'Can my employer reduce my wage rate?']
+    const clarify: GeneratedAnswer = {
+      ...answered, status: 'abstained', answer: null, citations: [], follow_up_questions: options,
+      abstention: { reason: 'clarify', statutes_held: [], message: 'Your question could mean more than one thing. Which do you mean?' },
+    }
+    const [sent] = historyFor(conversation(1, [turn(1, clarify), turn(2)]), 't-2')
+    expect(sent.answer).toBe(`Your question could mean more than one thing. Which do you mean? ${options.join(' | ')}`)
+  })
 })

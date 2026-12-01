@@ -92,11 +92,19 @@ export function saveConversations(conversations: Conversation[]): void {
  * searched (its interpretation, if it had one).
  * Answers are cut and only the citation labels go along: the server uses them to understand what a
  * follow-up refers to, never as a legal source. */
+/** A clarification turn has no answer text: its question and options go instead, so the resolver can see
+ * which meaning the user picked next (2026-12-02: without them "cut" could flip back to the other meaning). */
+function clarification(answer: GeneratedAnswer | undefined): string | null {
+  return answer?.abstention?.reason === 'clarify'
+    ? `${answer.abstention.message} ${answer.follow_up_questions.join(' | ')}`
+    : null
+}
+
 export function historyFor(conversation: Conversation, turnId: string): HistoryTurn[] {
   const before = conversation.turns.slice(0, conversation.turns.findIndex((t) => t.id === turnId))
   return before.slice(-HISTORY_TURNS_SENT).map((t) => ({
     question: t.answer?.interpreted_as ?? t.query,
-    answer: t.answer?.answer ? t.answer.answer.slice(0, ANSWER_CHARS_SENT) : null,
+    answer: t.answer?.answer ? t.answer.answer.slice(0, ANSWER_CHARS_SENT) : clarification(t.answer),
     citations: (t.answer?.citations ?? []).slice(0, CITATIONS_SENT).map((c) => `[${c.number}] ${c.citation}`),
   }))
 }
