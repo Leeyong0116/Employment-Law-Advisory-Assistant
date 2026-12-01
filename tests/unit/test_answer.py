@@ -57,18 +57,21 @@ def test_abstained_result_makes_no_call():
     assert answer.status == "abstained" and answer.answer is None and answer.generator is None
     assert answer.abstention.reason == "low_score"
     assert answer.abstention.statutes_held == _result([]).statutes_held
-    assert answer.abstention.message == abstention_message("low_score", _result([]).statutes_held)
+    assert answer.abstention.message == abstention_message("low_score")
 
 
-def test_abstention_message_text():
-    message = abstention_message("low_score", ["Employment Act 1955 (Act 265), Peninsular Malaysia and Labuan"])
-    assert message == ("This question is outside what GetRight can answer from the statutes it holds. GetRight covers:\n"
-                       "Employment Act 1955 (Act 265), Peninsular Malaysia and Labuan\n"
-                       "For help with your situation, contact the Department of Labour (JTKSM, JTK Sabah or JTK Sarawak).")
+def test_a_low_score_decline_says_no_match_not_out_of_scope():
+    """Plan 2026-12-01: the law may be held; the wording did not match. The statutes are listed by the page."""
+    message = abstention_message("low_score")
+    assert message.startswith("GetRight could not find a provision that clearly matches this question")
+    assert '"wages" instead of "salary"' in message and "Department of Labour" in message
+    assert "outside" not in message and "Employment Act" not in message
+    assert abstention_message("no_candidates") == message
 
 
-def test_language_abstention_says_english_only():
-    assert abstention_message("language", ["X"]).startswith("GetRight answers questions in English only. ")
+def test_language_and_clarify_messages():
+    assert abstention_message("language").startswith("GetRight answers questions in English only.")
+    assert abstention_message("clarify") == "Your question could mean more than one thing. Which do you mean?"
 
 
 def test_answered_fields():

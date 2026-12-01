@@ -41,14 +41,16 @@ MAX_REWRITE_CHARS = 300
 
 RESOLVE_RULES = """You help a Malaysian employment-law search tool understand the user's latest question. The search works best on clear, standard English that uses the words of employment law.
 
-Reply with exactly one line, in one of these three forms:
+Reply with exactly one line, in one of these four forms:
 KEEP
 REWRITE: <the latest question as one standalone question in clear English>
+CLARIFY: <question 1> | <question 2>
 UNCLEAR
 
 Rules:
-1. KEEP if the latest question is already clear, standard English that can be understood on its own, with no misspellings, abbreviations or informal words. KEEP also when it is on a different topic from the earlier turns: then nothing in the earlier turns can complete it.
-2. REWRITE when the wording needs normalising: correct the spelling and grammar; write out abbreviations (MC means a medical certificate, that is sick leave; OT means overtime); use the plain words of employment law for everyday words (boss: employer; salary or pay: wages; fired or sacked: dismissed; quit: resign; maid: domestic servant); leave out filler such as "lah", "ah" or "can or not". Keep the short name of an Act as the user wrote it (for example "EA" or "IRA").
+0. First check for two meanings. CLARIFY when a word in the latest question gives two materially different legal questions and nothing in the question decides between them (verbs such as cut, stop, take or change applied to pay, hours or leave often do this: "can my boss stop my pay" can mean withholding wages already earned, or suspension without pay). Write each meaning as one full question in the words of employment law. In employment law, "cut" or "potong" applied to pay is either a deduction from wages (for something: lateness, uniforms, damage, advances) or a reduction of the wage rate (lower pay from now on); when the question does not say which, CLARIFY. Never choose one meaning yourself. Do not use CLARIFY for a question that is merely short or general.
+1. KEEP only if the latest question is already clear English that uses the words of employment law, has no misspellings, abbreviations or informal words, and can be understood on its own. KEEP also when it is on a different topic from the earlier turns: then nothing in the earlier turns can complete it.
+2. REWRITE when the wording needs normalising: correct the spelling and grammar; write out abbreviations (MC means a medical certificate, that is sick leave; OT means overtime); use the plain words of employment law for everyday words, even when it is spelled correctly (boss: employer; salary or pay: wages; fired or sacked: dismissed; quit: resign; maid: domestic servant); leave out filler such as "lah", "ah" or "can or not". Keep the short name of an Act as the user wrote it (for example "EA" or "IRA").
 3. REWRITE also when the latest question clearly continues the earlier conversation ("it", "that", "the second one", "what if ...", "and in my case?", "and on a public holiday?"). Replace only those references with what they refer to. Words such as "this amendment", "this Act" or "this" in a question about a different topic do not refer to the earlier turns: do not resolve them. Never add the name of an Act, Order or Ordinance from an earlier turn to a question about a different topic.
 4. Keep every fact the user stated, with the same meaning: every number, date, period, amount, person, condition and negation. Keep the user's point of view ("I", "my employer"). Do not narrow or widen the question.
 5. If the latest question states something that differs from earlier turns, the latest question wins.
@@ -104,8 +106,9 @@ class Turn:
 
 @dataclass(frozen=True)
 class Resolution:
-    decision: Literal["keep", "rewrite", "unclear"]
-    query: str  # what is searched: the user's exact text for keep and unclear
+    decision: Literal["keep", "rewrite", "unclear", "clarify"]
+    query: str  # what is searched: the user's exact text for keep, unclear and clarify
+    options: tuple[str, ...] = ()  # clarify: the two meanings offered to the user (never searched on a guess)
 
 
 def format_history(turns: Sequence[Turn]) -> str:
@@ -144,17 +147,31 @@ def parse_resolution(text: str, question: str, turns: Sequence[Turn]) -> Resolut
         return fallback
     if re.fullmatch(r"KEEP\W*", first, re.IGNORECASE):
         return Resolution("keep", question)
-    match = re.match(r"REWRITE\s*:\s*(.*)", first, re.IGNORECASE)
-    if match is None:
-        return fallback  # an unreadable reply: never guess what a follow-up means
+    return _rewrite_or_clarify(first, question, turns) or fallback
+
+
+def _checked(text: str, question: str, turns: Sequence[Turn]) -> str | None:
+    """One rewritten question that passes every check, or None."""
     try:
-        rewrite = clean_rewrite(match.group(1))
+        rewrite = clean_rewrite(text)
     except ValueError:
-        return fallback
+        return None
     # Twice the question, never below 300: a faithful rewrite of a long question must fit (bug fix 2026-12-01).
     if len(rewrite) > max(MAX_REWRITE_CHARS, 2 * len(question)) or _unsupported(rewrite, question, turns):
-        return fallback
-    return Resolution("rewrite", rewrite)
+        return None
+    return rewrite
+
+
+def _rewrite_or_clarify(first: str, question: str, turns: Sequence[Turn]) -> Resolution | None:
+    """REWRITE: <q> or CLARIFY: <q1> | <q2>, checked; None for anything else (the caller falls back)."""
+    if match := re.match(r"REWRITE\s*:\s*(.*)", first, re.IGNORECASE):
+        rewrite = _checked(match.group(1), question, turns)
+        return Resolution("rewrite", rewrite) if rewrite else None
+    if match := re.match(r"CLARIFY\s*:\s*(.*)", first, re.IGNORECASE):
+        options = [_checked(part, question, turns) for part in match.group(1).split("|")[:2]]
+        if len(options) == 2 and all(options) and options[0] != options[1]:
+            return Resolution("clarify", question, tuple(options))
+    return None  # an unreadable reply: never guessed
 
 
 def resolve(chain, question: str, turns: Sequence[Turn], retries: int = 3) -> Resolution:

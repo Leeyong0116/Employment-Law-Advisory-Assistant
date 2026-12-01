@@ -96,6 +96,8 @@ class FakeRetriever:
             raise self.error
         if query.startswith("Berapa"):
             return retrieval_result(query, region, abstained=True, reason="language")
+        if "NOMATCH" in query:  # a question the gate declines on score
+            return retrieval_result(query, region, abstained=True, reason="low_score")
         return retrieval_result(query, region)
 
 

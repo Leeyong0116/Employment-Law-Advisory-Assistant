@@ -67,12 +67,29 @@ test('a marker with no matching citation stays plain text', () => {
   expect(screen.getByRole('region', { name: 'Answer' })).toHaveTextContent('Something else [9].')
 })
 
-test('a gate abstention is a notice listing the statutes held, with no Sources', () => {
+test('a gate abstention says no matching provision was found, with the statutes held in a collapsible list', () => {
   view(abstained)
   const notice = screen.getByRole('status')
-  expect(notice).toHaveTextContent('Industrial Relations Act 1967 (Act 177), Malaysia')
+  expect(notice).toHaveTextContent('No matching provision found')
+  expect(notice).not.toHaveTextContent('Outside what GetRight covers')
   expect(notice).toHaveTextContent('Department of Labour')
+  const list = notice.querySelector('details')!
+  expect(list).not.toHaveAttribute('open') // collapsed until the user opens it
+  expect(within(list).getByText('Statutes GetRight holds')).toBeInTheDocument()
+  expect(list).toHaveTextContent('Industrial Relations Act 1967 (Act 177), Malaysia')
   expect(screen.queryByRole('list', { name: 'Sources' })).not.toBeInTheDocument()
+})
+
+test('a question with two meanings asks which one, as question buttons that fill the box', async () => {
+  const onAsk = vi.fn()
+  const options = ['Can my employer make deductions from my wages?', 'Can my employer reduce my wages?']
+  render(<AnswerView answer={{ ...abstained, follow_up_questions: options,
+    abstention: { ...abstained.abstention!, reason: 'clarify', message: 'Your question could mean more than one thing. Which do you mean?' } }}
+    selected={null} onSelect={() => {}} onAsk={onAsk} />)
+  const choices = screen.getByRole('list', { name: 'Choose one' })
+  await userEvent.click(within(choices).getByRole('button', { name: options[1] }))
+  expect(onAsk).toHaveBeenCalledWith(options[1])
+  expect(screen.getByRole('status').querySelector('details')).toBeNull() // no statute list for a clarification
 })
 
 test('a model refusal (insufficient context) is a notice, not an empty answer', () => {

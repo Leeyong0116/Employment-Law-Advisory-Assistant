@@ -242,3 +242,25 @@ def test_with_understanding_on_the_language_gate_still_comes_first():
     engine, _ = _understanding(answerer)
     assert engine.ask("Berapa hari cuti sakit?", "sabah").abstention.reason == "language"
     assert answerer.resolved == []
+
+
+# Clarification (plan docs/plans/2026-12-01-recovery-suggestions.md)
+
+DEDUCT, REDUCE = "Can my employer make deductions from my wages?", "Can my employer reduce my wages?"
+
+
+def test_a_materially_ambiguous_question_gets_options_and_no_search():
+    from src.generation.condense import Resolution
+    answerer = FakeAnswerer(resolution=Resolution("clarify", "cut my salery", (DEDUCT, REDUCE)))
+    engine, retriever = _understanding(answerer)
+    answer = engine.ask("cut my salery", "peninsular")
+    assert retriever.calls == 0 and answerer.originals == []
+    assert answer.status == "abstained" and answer.abstention.reason == "clarify"
+    assert answer.follow_up_questions == [DEDUCT, REDUCE]
+
+
+def test_a_low_score_decline_is_final_no_retry():
+    """Recovery was removed (author 2026-12-02): one search, then an honest decline."""
+    engine, retriever = _understanding(FakeAnswerer())
+    answer = engine.ask("NOMATCH question", "peninsular")
+    assert retriever.calls == 1 and answer.abstention.reason == "low_score"

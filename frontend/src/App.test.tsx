@@ -124,7 +124,7 @@ test('a second question in an open conversation is a follow-up sent with the ear
   await ask('Annual leave?')
   await screen.findByRole('list', { name: 'Sources' })
   await ask('EPF withdrawal?')
-  expect(await screen.findByText('Outside what GetRight covers')).toBeInTheDocument()
+  expect(await screen.findByText('No matching provision found')).toBeInTheDocument()
   expect(screen.getByText('Annual leave?', { selector: 'p' })).toBeInTheDocument() // same conversation
   expect(sent[1]).toEqual({ query: 'EPF withdrawal?', region: 'sabah', history: [{
     question: 'Annual leave?', answer: answered.answer!.slice(0, 1000),

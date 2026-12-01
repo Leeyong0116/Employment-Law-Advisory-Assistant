@@ -42,7 +42,7 @@ ONLINE (every question; src/retrieval/pipeline.py, then src/generation/answer.py
      ├─ 3 BM25 search (top 20, region filter)
      ├─ 4 RRF fusion (c = 60) -> top 20 candidates
      ├─ 5 reranker (bge-reranker-large) -> top 5
-     ├─ 6 abstention gate .......... top reranker score < 0.0325? -> "outside what GetRight covers", stop, NO LLM call
+     ├─ 6 abstention gate .......... top reranker score < 0.0325? -> "No matching provision found", stop, NO LLM call
      ├─ 7 expansion (amendments, same-section definitions; total cap 12)
      ├─ 8 award lane (up to 2 Industrial Court paragraphs scoring >= 0.2, region rule)
      ├─ 9 prompt m4-v4: numbered blocks [1]..[n] with metadata headers + 9 rules
@@ -266,7 +266,7 @@ The RRF score itself is nearly the same at the top for every question, so it car
 
 ### 4.6 Abstention gate
 
-**Why:** a confident answer with wrong citations is the worst failure (core contribution 3). If nothing retrieved is relevant enough, the system does not call the LLM and shows an informational "outside what GetRight covers" notice listing the statutes it holds.
+**Why:** a confident answer with wrong citations is the worst failure (core contribution 3). If nothing retrieved is relevant enough, the system does not call the LLM and shows an informational "No matching provision found" notice (since 2026-12-02; it was "outside what GetRight covers", which was wrong for a question the corpus covers but whose wording scored low). It suggests plain workplace words, points to the Department of Labour, and the page lists the statutes held in a collapsible "Statutes GetRight holds" list (from `Abstention.statutes_held`; no longer in the message text).
 
 **Gate score per mode:**
 
@@ -441,6 +441,13 @@ React + TypeScript + Tailwind + shadcn/ui on Vite. Types are generated from the 
 - The response carries `interpreted_as` when the question was rewritten.
 - In the browser, a conversation keeps one region; a follow-up naming another territory gets a notice instead of a search.
 - Devlog `2026-11-30_follow-up-questions.md` (review guide, independence test 97.4% KEEP, 12 live conversations).
+
+### 4.15 Query understanding and clarification (2026-12-01 / 12-02)
+
+- Since 2026-12-01 **every** English question (not only follow-ups) goes through the resolver, with thinking off (`api.query_understanding: true`). Devlog `2026-12-01_query-understanding.md`.
+- Four forms: KEEP (only when the question already uses the words of employment law), REWRITE (spelling, abbreviations, everyday words to legal words, applied even to correctly spelled English: salary to wages), **CLARIFY** (2026-12-02) and UNCLEAR (an unresolved follow-up).
+- **CLARIFY: `<q1> | <q2>`:** only when a word gives two materially different legal questions (for example "cut my salary": a deduction from wages, or a reduction of the wage rate). Both options must pass the same code checks as a rewrite, or the normal fallback applies. Nothing is searched or generated: status `abstained`, reason `clarify`, message "Your question could mean more than one thing. Which do you mean?", the options in `follow_up_questions`, shown as `QuestionChips` ("Choose one") that fill the question box. Options are not filtered by retrieval score.
+- **No recovery retry:** a low-score decline is final. A one-retry recovery was built and removed on 2026-12-02 (author's decision: simplicity; the questions it would rescue are the weak-evidence band where approach B gave a wrong answer). Devlog `2026-12-02_final-abstention-and-freeze.md`.
 
 ## 5. Every setting and threshold, and where it came from
 
@@ -695,6 +702,10 @@ Before any change: note the current index version, and save a retrieval baseline
 - **Out-of-scope declined is 60%:** the gate is a safety net, not a guarantee. The model's own `INSUFFICIENT_CONTEXT` catches more (18/20 not answered overall).
 - **Answer latency (thinking on):** DeepSeek reasons before answering; median 13.6 s, P95 35 s, max 59 s on gold v2 (2026-12-01). Thinking off is about 2 s but follows the grounding rules less (devlog `2026-12-01_generator-thinking.md`); kept on by the author's decision: reliability before speed.
 - **Occasional empty reply (thinking on):** 1 in 77 gold v2 calls on 2026-12-01. It fails closed: the API returns 502 `generator_error`, nothing ungrounded is shown, and the user must resend (not retried automatically). An empty resolver reply becomes UNCLEAR.
+- **Gate alternatives tested 2026-12-01 (`docs/investigations/2026-12-01_gate-and-reranker.md`):** a coarse gate calibrated from the out-of-scope side (B, 0.00157) newly answered 11 questions: 4 to 5 useful, 1 legally wrong (SWK-145) and 1 out-of-scope question answered about the wrong licence (NOISY-SBH-010). Not adopted; no gate (C) rejected on that evidence. bge-reranker-v2-m3 on the same candidate pools: no gain on everyday wording (AUC 0.87 raw, 0.930 vs 0.973 after understanding). Not adopted.
+- **Near-domain out-of-scope questions** (shutdown wages, EPF on leaving, how to complain, a Minister's decision) score inside the in-scope range; no threshold separates them. Only the model's own INSUFFICIENT_CONTEXT check stops them.
+- **Rewrite wording varies near the threshold:** the same EPF question passed the gate in one set and not the other on 2026-12-02 (0.050 vs 0.028); both were refused by the model.
+- **Clarification depends on the resolver noticing the ambiguity.** CLARIFY was never produced on gold v2 or the noisy set (0/117), only on the development case; an ambiguous question it misses is searched as one meaning, which `interpreted_as` shows.
 - **Query understanding (2026-12-01):** the noisy everyday set is synthetic and small (30 / 10). Rewritten questions make retrieval non-deterministic (32/40 identical text when repeated). The number check is literal ("x1.5", "10:00 p.m."), so some rewrites are rejected; inside a conversation that gives a clarification request (2/77 standalone questions in the independence test). Malay is still declined.
 - **Faithfulness, not legal correctness:** a correctly cited answer can still misread the law; that is checked by reading, not measured automatically.
 

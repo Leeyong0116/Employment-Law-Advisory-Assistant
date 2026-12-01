@@ -33,31 +33,38 @@ UNCLEAR_MESSAGE = ("GetRight could not tell what this follow-up question refers 
                    "the law. Please ask it again as a complete question, for example by naming the topic.")
 
 
-def abstention_message(reason: str, statutes_held: list[str]) -> str:
-    message = ("This question is outside what GetRight can answer from the statutes it holds. GetRight covers:\n"
-               + "".join(f"{statute}\n" for statute in statutes_held)
-               + "For help with your situation, contact the Department of Labour (JTKSM, JTK Sabah or JTK Sarawak).")
-    if reason == "unclear_follow_up":
-        return UNCLEAR_MESSAGE
-    return ("GetRight answers questions in English only. " + message) if reason == "language" else message
+HELP = "For help with your situation, contact the Department of Labour (JTKSM, JTK Sabah or JTK Sarawak)."
+# A low score means the wording matched no provision well, not that the law is not held (plan 2026-12-01).
+# The statutes held are not in the text: the page lists them from Abstention.statutes_held.
+NO_MATCH_MESSAGE = ("GetRight could not find a provision that clearly matches this question in the statutes it holds. "
+                    'Try naming the workplace issue in plain terms, for example "wages" instead of "salary" or '
+                    '"employer" instead of "boss". ' + HELP)
+CLARIFY_MESSAGE = "Your question could mean more than one thing. Which do you mean?"
+
+
+def abstention_message(reason: str) -> str:
+    return {"unclear_follow_up": UNCLEAR_MESSAGE, "clarify": CLARIFY_MESSAGE,
+            "language": "GetRight answers questions in English only. " + HELP}.get(reason, NO_MATCH_MESSAGE)
 
 
 def abstained_answer(result: RetrievalResult) -> GeneratedAnswer:
     """The notice for a gate abstention. Needs no model, so it works with no generator configured."""
     notice = Abstention(reason=result.abstain_reason, statutes_held=result.statutes_held,
-                        message=abstention_message(result.abstain_reason, result.statutes_held))
+                        message=abstention_message(result.abstain_reason))
     return GeneratedAnswer(query=result.query, region=result.region, index_version=result.index_version,
                            status="abstained", answer=None, citations=[], abstention=notice, notes=[],
                            external_dependencies=[], checks=AnswerChecks(), generator=None, context_chunk_ids=[])
 
 
-def unclear_answer(query: str, region: str | None, index_version: str, statutes_held: list[str]) -> GeneratedAnswer:
-    """The notice for a follow-up that could not be resolved: nothing searched, nothing guessed."""
-    notice = Abstention(reason="unclear_follow_up", statutes_held=statutes_held,
-                        message=abstention_message("unclear_follow_up", statutes_held))
+def unclear_answer(query: str, region: str | None, index_version: str, statutes_held: list[str],
+                   options: tuple[str, ...] = ()) -> GeneratedAnswer:
+    """Nothing searched, nothing guessed: a follow-up that could not be resolved, or (with `options`)
+    a question with two materially different meanings, offered to the user to choose."""
+    reason = "clarify" if options else "unclear_follow_up"
+    notice = Abstention(reason=reason, statutes_held=statutes_held, message=abstention_message(reason))
     return GeneratedAnswer(query=query, region=region, index_version=index_version, status="abstained", answer=None,
                            citations=[], abstention=notice, notes=[], external_dependencies=[], checks=AnswerChecks(),
-                           generator=None, context_chunk_ids=[])
+                           generator=None, context_chunk_ids=[], follow_up_questions=list(options))
 
 
 LIMITS_LINE = re.compile(rf"^[ \t*_-]*{LIMITS}[ \t]*(.*)$", re.IGNORECASE | re.MULTILINE)
@@ -119,7 +126,7 @@ class Answerer:
                                 if d.get("act_number") else ""), re.IGNORECASE)
                      for d in config["corpus"]["documents"]]
         self.chain = PROMPT | model
-        self.resolve_chain = RESOLVE_PROMPT | (resolve_model or model)  # follow-up questions only (condense.py)
+        self.resolve_chain = RESOLVE_PROMPT | (resolve_model or model)  # query understanding (condense.py)
 
     @classmethod
     def from_config(cls, config_path: str | Path = "config/config.yaml") -> "Answerer":

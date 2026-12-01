@@ -177,7 +177,8 @@
               "language",
               "low_score",
               "no_candidates",
-              "unclear_follow_up"
+              "unclear_follow_up",
+              "clarify"
             ],
             "title": "Reason"
           },

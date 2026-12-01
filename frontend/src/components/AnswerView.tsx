@@ -14,9 +14,11 @@ type AnswerViewProps = {
 }
 
 // Titles for the notices that replace an answer (abstention reasons from the API).
+// A low score means the wording matched no provision well, not that the law is not held (plan 2026-12-01).
 const NOTICE_TITLES: Record<string, string> = {
   language: 'English questions only',
   unclear_follow_up: 'Please ask the full question',
+  clarify: 'Which do you mean?',
 }
 
 // Labels for citations that are not current law (chunk status from the corpus).
@@ -33,8 +35,16 @@ export function AnswerView({ answer, selected, onSelect, onAsk }: AnswerViewProp
   return (
     <section aria-label="Answer" className="space-y-6">
       {answer.status === 'abstained' && answer.abstention && (
-        <Notice title={NOTICE_TITLES[answer.abstention.reason] ?? 'Outside what GetRight covers'}>
+        <Notice title={NOTICE_TITLES[answer.abstention.reason] ?? 'No matching provision found'}>
           <p className="whitespace-pre-wrap">{answer.abstention.message}</p>
+          {answer.abstention.reason !== 'clarify' && answer.abstention.statutes_held.length > 0 && (
+            <details className="mt-2">
+              <summary className="cursor-pointer font-medium">Statutes GetRight holds</summary>
+              <ul className="mt-1 list-disc pl-5">
+                {answer.abstention.statutes_held.map((statute) => <li key={statute}>{statute}</li>)}
+              </ul>
+            </details>
+          )}
         </Notice>
       )}
 
@@ -66,7 +76,8 @@ export function AnswerView({ answer, selected, onSelect, onAsk }: AnswerViewProp
       )}
 
       {onAsk && (
-        <QuestionChips label="You can also ask" questions={answer.follow_up_questions ?? []} onPick={onAsk} />
+        <QuestionChips label={answer.abstention?.reason === 'clarify' ? 'Choose one' : 'You can also ask'}
+                       questions={answer.follow_up_questions ?? []} onPick={onAsk} />
       )}
 
       {answer.external_dependencies.length > 0 && (

@@ -1,6 +1,11 @@
-# Run: docker compose run --rm ml python -m scripts.query_understanding_eval dev|retrieval|answers|followups
+# Run: docker compose run --rm ml python -m scripts.query_understanding_eval dev|regression|retrieval|answers|followups|coarse_gate
 """Query understanding evaluation (plan docs/plans/2026-12-01-query-understanding.md, Section 7).
 
+regression the mandatory everyday-language cases (plan 2026-12-01-recovery-suggestions.md, Section 4): the
+           whole pipeline (understanding, retrieval, generation); each must reach its required outcome
+coarse_gate approach B (2026-12-01): the gate threshold from the out-of-scope side by the rule fixed on
+           2026-10-21 (lowest threshold declining >= 70% of out-of-scope questions; src/evaluation/gate_rules.py),
+           calibrated on gold v2 and checked on noisy v1; answers for every question B newly lets through
 dev        the 8 everyday probe questions of 2026-12-01: the only place the resolver wording is
            checked (not in the noisy set; never tuned on the test sets)
 retrieval  gold v2 and noisy v1, understanding off vs on, the frozen retrieval and gate 0.0325:
@@ -32,6 +37,47 @@ DEV = [  # 2026-12-01 probes (everyday wording); development only
     "my boss never pay my salary for 2 month", "can my emplyer cut my salery", "how many day annual leve i get",
     "kena fired without notis, can or not", "boss suruh kerja OT tapi tak bayar", "my maid also need minimum wage?",
     "pregnant can kena sack?", "mc how many days"]
+
+
+# (question, region, required outcome, a chunk id prefix an answer must cite)
+REGRESSION = [
+    ("can my emplyer cut my salery", "peninsular", "clarify", None),
+    ("my boss never pay my salary for 2 month", "peninsular", "answered", None),
+    ("how many day annual leve i get", "peninsular", "answered", "EA1955_s60E"),
+    ("kena fired without notis, can or not", "peninsular", "answered", None),
+    ("my maid also need minimum wage?", "peninsular", "answered", "MWO2024"),
+    ("pregnant can kena sack?", "peninsular", "answered", "EA1955_s41A"),
+    ("mc how many days", "peninsular", "answered", "EA1955_s60F"),
+    ("how many days MC n hospital leave i get now after the 1 jan 2023 changes", "peninsular", "answered", "EA1955_s60F"),
+    ("boss suruh kerja OT tapi tak bayar", "peninsular", "language", None),
+    ("wat is judicial review", None, "not answered", None),
+    ("private employment agency licence fee how much", "sabah", "not answered", None),
+]
+
+
+def regression():
+    engine = _engine(True)
+
+    def run(case):
+        question, region, required, prefix = case
+        start = time.perf_counter()
+        a = engine.ask(question, region)
+        outcome = a.abstention.reason if a.abstention else a.status
+        cited = [c.chunk_id for c in a.citations]
+        ok = {"answered": a.status == "answered" and (prefix is None or any(c.startswith(prefix) for c in cited)),
+              "not answered": a.status != "answered"}.get(required, outcome == required)
+        return {"question": question, "region": region, "required": required, "ok": ok, "outcome": outcome,
+                "interpreted_as": a.interpreted_as, "options": a.follow_up_questions if outcome == "clarify" else [],
+                "cited": cited, "ms": round((time.perf_counter() - start) * 1000)}
+
+    with ThreadPoolExecutor(4) as pool:
+        rows = list(pool.map(run, REGRESSION))
+    for r in rows:
+        print(f"{'PASS' if r['ok'] else 'FAIL'} {r['outcome']:20} {r['ms']:6}ms | {r['question']}\n"
+              f"      interpreted_as: {r['interpreted_as']} | options: {r['options']} | cited: {r['cited'][:3]}")
+    print(f"{sum(r['ok'] for r in rows)}/{len(rows)} regression cases pass")
+    (RUNS / "2026-12-02_qu_regression.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+    return rows
 
 
 def _load(path):
@@ -101,6 +147,7 @@ def retrieval():
         report[name] = {
             "items": len(items),
             "keep": f"{sum(r['decision'] == 'keep' for r in mine)}/{len(mine)}",
+            "clarify_ids": [r["id"] for r in mine if r["decision"] == "clarify"],
             "stable_decision": f"{sum(r['decision'] == r['repeat_decision'] for r in mine)}/{len(mine)}",
             "stable_text": f"{sum(r['understood'] == r['repeat_understood'] for r in mine)}/{len(mine)}",
             "added_ms": {"median": median(r["ms"] for r in mine), "p95": _p95([r["ms"] for r in mine])},
@@ -109,9 +156,11 @@ def retrieval():
             "on": {"retrieval": retrieval_metrics(on, gold)["overall"], **_declines(on, gold),
                    "misses_at_5": retrieval_metrics(on, gold)["misses_at_5"]},
         }
-    with open(RUNS / "2026-12-01_qu_retrieval.jsonl", "w", encoding="utf-8") as f:
+    # Final check before the freeze (2026-12-02, resolver with CLARIFY and the terminology fix); the adopted
+    # 2026-12-01_qu_retrieval* files stay as they are.
+    with open(RUNS / "2026-12-02_qu_retrieval.jsonl", "w", encoding="utf-8") as f:
         f.writelines(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
-    json.dump(report, open(RUNS / "2026-12-01_qu_retrieval_report.json", "w"), indent=2)
+    json.dump(report, open(RUNS / "2026-12-02_qu_retrieval_report.json", "w"), indent=2)
     print(json.dumps(report, indent=2))
 
 
@@ -178,5 +227,58 @@ def followups():
         print(f"  {c['q2']:45} before {c['before']['decision']:7} {c['before']['query'][:60]} | now {c['decision']:7} {c['query'][:70]}")
 
 
+def coarse_gate():
+    from src.evaluation.gate_rules import MIN_OOS_DECLINED, select_oos_threshold
+    engine = _engine(True)
+    rows = []
+    for name, path in SETS.items():
+        for item in _load(path):
+            res = engine.resolve(item["question"], [])
+            row = {"set": name, "id": item["id"], "scope": item["scope_class"], "question": item["question"],
+                   "decision": res.decision, "understood": res.query, "options": list(res.options), "score": None}
+            if res.decision != "clarify":  # nothing is searched for a clarification
+                row["score"] = engine.retriever.retrieve(res.query, item["region"], MODE, gate=False).gate_score
+            rows.append(row)
+    def score(r):
+        return -1.0 if r["score"] is None else r["score"]
+    t = select_oos_threshold([score(r) for r in rows if r["set"] == "gold_v2" and r["scope"] == "out_of_scope"],
+                             MIN_OOS_DECLINED)
+    band = [r for r in rows if r["decision"] != "clarify" and t <= score(r) < THRESHOLD]
+    items = {(s, g["id"]): g for s, p in SETS.items() for g in _load(p)}
+
+    def run(r):
+        g = items[(r["set"], r["id"])]
+        result = engine.retriever.retrieve(r["understood"], g["region"], MODE, gate=False)
+        a = engine.answer(result, r["question"]).model_dump()
+        return {**r, "status": a["status"], "answer": a["answer"], "cited": [c["chunk_id"] for c in a["citations"]],
+                "expected": g["expected_chunk_ids"], "reference": g["reference_answer"], "checks": a["checks"],
+                "region": g["region"], "citations": a["citations"]}
+
+    with ThreadPoolExecutor(4) as pool:
+        answered = list(pool.map(run, band))
+    report = {"rule": f"lowest threshold declining >= {MIN_OOS_DECLINED:.0%} of gold v2 out-of-scope (2026-10-21)",
+              "threshold_B": t, "threshold_A": THRESHOLD}
+    for name in SETS:
+        mine = [r for r in rows if r["set"] == name]
+        for scope in ("in_scope", "out_of_scope"):
+            group = [r for r in mine if r["scope"] == scope]
+            report[f"{name}_{scope}"] = {
+                "n": len(group), "clarify": sum(r["decision"] == "clarify" for r in group),
+                "declined_A": sum(r["decision"] != "clarify" and score(r) < THRESHOLD for r in group),
+                "declined_B": sum(r["decision"] != "clarify" and score(r) < t for r in group),
+                "band_ids": [r["id"] for r in group if r in band]}
+    json.dump({"report": report, "rows": rows, "band_answers": answered},
+              open(RUNS / "2026-12-01_coarse_gate.json", "w"), indent=2, ensure_ascii=False)
+    print(json.dumps(report, indent=2))
+    for a in answered:
+        print(f"\n===== [{a['set']} {a['scope']}] {a['id']} score {a['score']:.4f} -> {a['status']}\n  Q: {a['question']}\n"
+              f"  searched: {a['understood']}\n  expected: {a['expected']} | cited: {a['cited']}\n  reference: {(a['reference'] or '')[:300]}\n"
+              f"  ANSWER: {(a['answer'] or '')[:1200]}")
+    for r in rows:
+        if r["decision"] == "clarify":
+            print(f"\nCLARIFY [{r['set']} {r['scope']}] {r['id']}: {r['question'][:100]} -> {r['options']}")
+
+
 if __name__ == "__main__":
-    {"dev": dev, "retrieval": retrieval, "answers": answers, "followups": followups}[sys.argv[1]]()
+    {"dev": dev, "regression": regression, "retrieval": retrieval, "answers": answers, "followups": followups,
+     "coarse_gate": coarse_gate}[sys.argv[1]]()

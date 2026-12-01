@@ -99,7 +99,7 @@ export interface components {
              * Reason
              * @enum {string}
              */
-            reason: "language" | "low_score" | "no_candidates" | "unclear_follow_up";
+            reason: "language" | "low_score" | "no_candidates" | "unclear_follow_up" | "clarify";
             /** Statutes Held */
             statutes_held: string[];
             /** Message */

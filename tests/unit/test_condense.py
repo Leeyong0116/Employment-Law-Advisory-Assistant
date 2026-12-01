@@ -125,3 +125,24 @@ def test_a_faithful_rewrite_of_a_long_question_is_not_cut_off():
                "the first 40 hours of the month, and after that only x1 per hour. Can I take legal action against my employer?")
     assert parse_resolution(rewrite, q, [LEAVE]).decision == "rewrite"
     assert parse_resolution("REWRITE: " + "very " * 80 + "long?", "What if?", [LEAVE]).decision == "unclear"
+
+
+# Clarification (plan docs/plans/2026-12-01-recovery-suggestions.md)
+
+CUT = "can my emplyer cut my salery"
+DEDUCT, REDUCE = "Can my employer make deductions from my wages?", "Can my employer reduce my wages?"
+
+
+def test_clarify_gives_two_checked_options():
+    assert parse_resolution(f"CLARIFY: {DEDUCT} | {REDUCE}", CUT, []) == Resolution("clarify", CUT, (DEDUCT, REDUCE))
+
+
+def test_clarify_with_a_bad_or_missing_option_falls_back():
+    assert parse_resolution(f"CLARIFY: {DEDUCT} | Can my employer reduce my wages by 10 percent?", CUT, []) == Resolution("keep", CUT)
+    assert parse_resolution(f"CLARIFY: {DEDUCT}", CUT, []) == Resolution("keep", CUT)
+    assert parse_resolution(f"CLARIFY: {DEDUCT}", "Is it cut?", [LEAVE]).decision == "unclear"
+
+
+def test_rules_fix_the_keep_and_terminology_conflict_and_allow_clarify():
+    assert "even when it is spelled correctly" in RESOLVE_RULES and "CLARIFY" in RESOLVE_RULES
+    assert "materially different" in RESOLVE_RULES

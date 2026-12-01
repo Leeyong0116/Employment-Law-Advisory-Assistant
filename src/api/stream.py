@@ -39,10 +39,11 @@ def ask_events(engine: Engine, request: AskRequest) -> Iterator[str]:
     try:
         yield sse("stage", {"stage": "retrieving"})
         resolution = engine.resolve(request.query, request.history)
-        if resolution.decision == "unclear":  # a follow-up that could not be resolved: nothing searched
-            yield sse("retrieval", {"abstained": True, "abstain_reason": "unclear_follow_up",
+        if resolution.decision in ("unclear", "clarify"):  # nothing searched on a guess
+            reason = "clarify" if resolution.options else "unclear_follow_up"
+            yield sse("retrieval", {"abstained": True, "abstain_reason": reason,
                                     "jurisdictions_found": [], "multiple_jurisdictions": False})
-            yield sse("answer", engine.unclear(request.query, request.region))
+            yield sse("answer", engine.unclear(request.query, request.region, resolution.options))
             return
         result = engine.retrieve(resolution.query, request.region)
         yield sse("retrieval", {"abstained": result.abstained, "abstain_reason": result.abstain_reason,

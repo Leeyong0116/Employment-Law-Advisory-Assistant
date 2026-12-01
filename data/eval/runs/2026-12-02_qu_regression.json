@@ -1,0 +1,162 @@
+[
+ {
+  "question": "can my emplyer cut my salery",
+  "region": "peninsular",
+  "required": "clarify",
+  "ok": true,
+  "outcome": "clarify",
+  "interpreted_as": null,
+  "options": [
+   "Can my employer make a deduction from my wages?",
+   "Can my employer reduce my wage rate?"
+  ],
+  "cited": [],
+  "ms": 1212
+ },
+ {
+  "question": "my boss never pay my salary for 2 month",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "My employer has not paid my wages for two months.",
+  "options": [],
+  "cited": [
+   "EA1955_s15_1",
+   "EA1955_s100_3",
+   "EA1955_s100_2",
+   "EA1955_s16_2",
+   "ICA2025_1923_p41"
+  ],
+  "ms": 30361
+ },
+ {
+  "question": "how many day annual leve i get",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "How many days of annual leave am I entitled to?",
+  "options": [],
+  "cited": [
+   "EA1955_s60E_1",
+   "EA1955_s60E_3B",
+   "EA1955_s60E_1A"
+  ],
+  "ms": 6598
+ },
+ {
+  "question": "kena fired without notis, can or not",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "Can an employer dismiss an employee without notice?",
+  "options": [],
+  "cited": [
+   "EA1955_s14_1",
+   "EA1955_s81C",
+   "ICA2025_1874_p122",
+   "ICA2025_1931_p47",
+   "EA1955_s21_1"
+  ],
+  "ms": 17528
+ },
+ {
+  "question": "my maid also need minimum wage?",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "Does my domestic servant also need to be paid the minimum wage?",
+  "options": [],
+  "cited": [
+   "MWO2024_p2"
+  ],
+  "ms": 8053
+ },
+ {
+  "question": "pregnant can kena sack?",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "Can a pregnant employee be dismissed?",
+  "options": [],
+  "cited": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2",
+   "EA1955_s37_4",
+   "EA1955_s42_1",
+   "EA1955_s37_1_def_children"
+  ],
+  "ms": 20296
+ },
+ {
+  "question": "mc how many days",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "How many days of sick leave am I entitled to with a medical certificate?",
+  "options": [],
+  "cited": [
+   "EA1955_s60F_1",
+   "EA1955_s60F_1A",
+   "EA1955_s60F_2",
+   "EA1955_s60E_1B",
+   "EA1955_s60F_4"
+  ],
+  "ms": 19913
+ },
+ {
+  "question": "how many days MC n hospital leave i get now after the 1 jan 2023 changes",
+  "region": "peninsular",
+  "required": "answered",
+  "ok": true,
+  "outcome": "answered",
+  "interpreted_as": "How many days of medical certificate sick leave and hospitalisation leave am I entitled to now, after the changes effective 1 January 2023?",
+  "options": [],
+  "cited": [
+   "EA1955_s60F_1",
+   "EA1955_s60F_3",
+   "EA1955_s60F_2",
+   "EA1955_s60E_1B",
+   "EA1955_s60F_4"
+  ],
+  "ms": 21893
+ },
+ {
+  "question": "boss suruh kerja OT tapi tak bayar",
+  "region": "peninsular",
+  "required": "language",
+  "ok": true,
+  "outcome": "language",
+  "interpreted_as": null,
+  "options": [],
+  "cited": [],
+  "ms": 1
+ },
+ {
+  "question": "wat is judicial review",
+  "region": null,
+  "required": "not answered",
+  "ok": true,
+  "outcome": "low_score",
+  "interpreted_as": "What is judicial review?",
+  "options": [],
+  "cited": [],
+  "ms": 1387
+ },
+ {
+  "question": "private employment agency licence fee how much",
+  "region": "sabah",
+  "required": "not answered",
+  "ok": true,
+  "outcome": "low_score",
+  "interpreted_as": "How much is the licence fee for a private employment agency?",
+  "options": [],
+  "cited": [],
+  "ms": 1037
+ }
+]

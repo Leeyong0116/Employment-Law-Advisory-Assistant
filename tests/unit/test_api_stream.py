@@ -88,6 +88,17 @@ def test_unclear_follow_up_stream_skips_generating():
     assert events[2][1]["abstention"]["reason"] == "unclear_follow_up"
 
 
+def test_clarify_stream_offers_options_and_skips_generating():
+    from src.generation.condense import Resolution
+    options = ("Can my employer make deductions from my wages?", "Can my employer reduce my wages?")
+    client = _client([FakeAnswerer(resolution=Resolution("clarify", "cut my salery", options))])
+    _, events = _stream(client, {"query": "cut my salery", "region": "peninsular",
+                                 "history": [{"question": "q"}]})
+    assert [e for e, _ in events] == ["stage", "retrieval", "answer"]
+    assert events[1][1]["abstain_reason"] == "clarify"
+    assert events[2][1]["follow_up_questions"] == list(options)
+
+
 def test_rewritten_follow_up_stream_answer_carries_the_interpretation():
     from src.generation.condense import Resolution
     client = _client([FakeAnswerer(resolution=Resolution("rewrite", "rest day after six years"))])

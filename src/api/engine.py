@@ -136,8 +136,9 @@ class Engine:
         log.info("understanding decision=%s turns=%d ms=%d", resolution.decision, len(history), _ms(start))
         return resolution
 
-    def unclear(self, query: str, region: str | None) -> GeneratedAnswer:
-        return unclear_answer(query, region, self.retriever.index_version, self.retriever.statutes_held)
+    def unclear(self, query: str, region: str | None, options: tuple[str, ...] = ()) -> GeneratedAnswer:
+        """An unresolved follow-up, or (with options) a question with two meanings: nothing searched."""
+        return unclear_answer(query, region, self.retriever.index_version, self.retriever.statutes_held, options)
 
     @staticmethod
     def interpreted(answer: GeneratedAnswer, query: str, resolution: Resolution) -> GeneratedAnswer:
@@ -148,8 +149,8 @@ class Engine:
 
     def ask(self, query: str, region: str | None, history: Sequence = ()) -> GeneratedAnswer:
         resolution = self.resolve(query, history)
-        if resolution.decision == "unclear":
-            return self.unclear(query, region)
+        if resolution.decision in ("unclear", "clarify"):
+            return self.unclear(query, region, resolution.options)
         result = self.retrieve(resolution.query, region)
         return self.interpreted(self.answer(result, query), query, resolution)
 
