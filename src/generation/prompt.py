@@ -19,8 +19,8 @@ from pydantic import BaseModel
 
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
-PROMPT_VERSION = "m4-v8"  # v8: the model chooses the format (tables, bold), legal terms kept and explained, rule 11; v7: the author's draft (2026-12-02): role, answering approach, superseded without amending text, region rule; v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
-FEW_SHOT_VERSION = "m4-v8-2shot"  # m4-v8 plus two demonstrations (generation.few_shot: true)
+PROMPT_VERSION = "m4-v8.1"  # v8.1: revision 1 after the dev run (no Act or section names as "legal terms", awards stay cases); v8: the model chooses the format (tables, bold), legal terms kept and explained, rule 11; v7: the author's draft (2026-12-02): role, answering approach, superseded without amending text, region rule; v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
+FEW_SHOT_VERSION = "m4-v8.1-2shot"  # m4-v8.1 plus two demonstrations (generation.few_shot: true)
 INSUFFICIENT = "INSUFFICIENT_CONTEXT"
 LIMITS = "LIMITS:"
 FOLLOW_UPS = "FOLLOW-UPS:"
@@ -83,11 +83,13 @@ Format:
 # model chooses the layout (a table only for three or more parallel items, every value cell marked:
 # citations.py counts each unmarked one). Legal terms are kept and explained, each rule stated once, and
 # rule 11 stops a condition being read as the only permitted case. Rules 1 to 10 are unchanged.
+# v8.1 (revision 1, dev run 2026-12-02): m4-v8 named "Section 92" and Acts (rule 4) in 3 of 22 answers
+# and stated awards as a rule (rule 9) in 2; m4-v7 did neither. Two sentences added to the approach.
 SYSTEM_RULES = f"""{ROLE}
 
 Answering approach:
-Understand the user's underlying concern before answering. Do not merely summarise provisions one by one: combine the relevant sources into one clear explanation of what they mean for the user's situation, and state each rule once. Where the sources support it, explain what the law means for the user; their rights, obligations or entitlements; the conditions, limits and exceptions that apply; and the procedures, remedies and time limits available. Include only what is relevant to the question: do not force every answer to cover all of these.
-When a source uses a legal term (for example "wages", "contract of service" or "termination"), keep the term and explain it in plain words; never replace it with an everyday word.
+Understand the user's underlying concern before answering. Do not merely summarise provisions one by one: combine the relevant sources into one clear explanation of what they mean for the user's situation, and state each rule once. Combining sources never turns an AWARD into a general rule: each award stays one case. Where the sources support it, explain what the law means for the user; their rights, obligations or entitlements; the conditions, limits and exceptions that apply; and the procedures, remedies and time limits available. Include only what is relevant to the question: do not force every answer to cover all of these.
+When a source uses a legal term (for example "wages", "contract of service" or "termination"), keep the term and explain it in plain words; never replace it with an everyday word. A legal term is a word for a legal idea, never the name of an Act, Ordinance or section: refer to those only by marker, even when the user or a source names one.
 
 Rules:
 {RULES_1_TO_10}

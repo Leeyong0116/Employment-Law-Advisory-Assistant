@@ -1,0 +1,475 @@
+{
+ "contexts": {
+  "abstained:language": 1,
+  "abstained:low_score": 11,
+  "clarify": 2,
+  "context": 22
+ },
+ "demo_topic_items": [
+  "dev_in_01",
+  "dev_in_08",
+  "reg_01",
+  "reg_03"
+ ],
+ "m4-v7": {
+  "generated": 22,
+  "in_scope_answered": "21/21",
+  "out_of_scope_answered": [
+   "dev_out_03"
+  ],
+  "expected_cited": "5/5",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.09,
+  "demonstration_copies": {
+   "dev_in_01": [
+    "you get 8 12 or 16 days of paid annual leave for every 12 months of continuous service",
+    "12 months after the end of each 12",
+    "and you agree in writing not to take"
+   ],
+   "dev_in_13": [
+    "is paid at your ordinary rate of pay"
+   ],
+   "dev_in_15": [
+    "your ordinary rate of pay for every day"
+   ],
+   "reg_03": [
+    "12 months after the end of each 12",
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "reg_07": [
+    "2 years or more but less than 5 years"
+   ],
+   "reg_08": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 248.5,
+   "max": 425
+  },
+  "latency_ms": {
+   "median": 8012.5,
+   "p95": 19540
+  },
+  "tokens_median": {
+   "prompt_tokens": 2128.5,
+   "completion_tokens": 1231.0,
+   "reasoning_tokens": 962.5
+  },
+  "with_table": 0,
+  "with_bold": 0,
+  "limits": 6,
+  "statuses": {
+   "dev_in_01": "answered",
+   "dev_in_02": "answered",
+   "dev_in_03": "answered",
+   "dev_in_04": "answered",
+   "dev_in_05": "answered",
+   "dev_in_06": "answered",
+   "dev_in_07": "answered",
+   "dev_in_09": "answered",
+   "dev_in_10": "answered",
+   "dev_in_11": "answered",
+   "dev_in_12": "answered",
+   "dev_in_13": "answered",
+   "dev_in_14": "answered",
+   "dev_in_15": "answered",
+   "dev_out_03": "answered",
+   "reg_02": "answered",
+   "reg_03": "answered",
+   "reg_04": "answered",
+   "reg_05": "answered",
+   "reg_06": "answered",
+   "reg_07": "answered",
+   "reg_08": "answered"
+  }
+ },
+ "m4-v7 (without demo-topic items)": {
+  "generated": 20,
+  "in_scope_answered": "19/19",
+  "out_of_scope_answered": [
+   "dev_out_03"
+  ],
+  "expected_cited": "4/4",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.05,
+  "demonstration_copies": {
+   "dev_in_13": [
+    "is paid at your ordinary rate of pay"
+   ],
+   "dev_in_15": [
+    "your ordinary rate of pay for every day"
+   ],
+   "reg_07": [
+    "2 years or more but less than 5 years"
+   ],
+   "reg_08": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 242.0,
+   "max": 425
+  },
+  "latency_ms": {
+   "median": 8012.5,
+   "p95": 19540
+  },
+  "tokens_median": {
+   "prompt_tokens": 2141.5,
+   "completion_tokens": 1231.0,
+   "reasoning_tokens": 1023.5
+  },
+  "with_table": 0,
+  "with_bold": 0,
+  "limits": 5,
+  "statuses": {
+   "dev_in_02": "answered",
+   "dev_in_03": "answered",
+   "dev_in_04": "answered",
+   "dev_in_05": "answered",
+   "dev_in_06": "answered",
+   "dev_in_07": "answered",
+   "dev_in_09": "answered",
+   "dev_in_10": "answered",
+   "dev_in_11": "answered",
+   "dev_in_12": "answered",
+   "dev_in_13": "answered",
+   "dev_in_14": "answered",
+   "dev_in_15": "answered",
+   "dev_out_03": "answered",
+   "reg_02": "answered",
+   "reg_04": "answered",
+   "reg_05": "answered",
+   "reg_06": "answered",
+   "reg_07": "answered",
+   "reg_08": "answered"
+  }
+ },
+ "m4-v8": {
+  "generated": 22,
+  "in_scope_answered": "21/21",
+  "out_of_scope_answered": [
+   "dev_out_03"
+  ],
+  "expected_cited": "5/5",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "dev_in_07",
+   "reg_05"
+  ],
+  "award_stated_as_rule": [
+   "dev_in_12"
+  ],
+  "uncited_per_answer": 1.0,
+  "demonstration_copies": {
+   "dev_in_01": [
+    "less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "without your employer s permission and without reasonable excuse",
+    "12 months after the end of each 12 months of"
+   ],
+   "dev_in_02": [
+    "2 years or more but less than 5 years",
+    "your ordinary rate of pay for every day"
+   ],
+   "dev_in_15": [
+    "2 years or more but less than 5 years",
+    "your ordinary rate of pay for every day"
+   ],
+   "reg_03": [
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "reg_07": [
+    "days 2 years or more but less than 5 years"
+   ],
+   "reg_08": [
+    "2 years or more but less than 5"
+   ]
+  },
+  "words": {
+   "median": 282.5,
+   "max": 411
+  },
+  "latency_ms": {
+   "median": 11806.5,
+   "p95": 31945
+  },
+  "tokens_median": {
+   "prompt_tokens": 2264.5,
+   "completion_tokens": 1733.5,
+   "reasoning_tokens": 1420.5
+  },
+  "with_table": 8,
+  "with_bold": 21,
+  "limits": 8,
+  "statuses": {
+   "dev_in_01": "answered",
+   "dev_in_02": "answered",
+   "dev_in_03": "answered",
+   "dev_in_04": "answered",
+   "dev_in_05": "answered",
+   "dev_in_06": "answered",
+   "dev_in_07": "answered",
+   "dev_in_09": "answered",
+   "dev_in_10": "answered",
+   "dev_in_11": "answered",
+   "dev_in_12": "answered",
+   "dev_in_13": "answered",
+   "dev_in_14": "answered",
+   "dev_in_15": "answered",
+   "dev_out_03": "answered",
+   "reg_02": "answered",
+   "reg_03": "answered",
+   "reg_04": "answered",
+   "reg_05": "answered",
+   "reg_06": "answered",
+   "reg_07": "answered",
+   "reg_08": "answered"
+  }
+ },
+ "m4-v8 (without demo-topic items)": {
+  "generated": 20,
+  "in_scope_answered": "19/19",
+  "out_of_scope_answered": [
+   "dev_out_03"
+  ],
+  "expected_cited": "4/4",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "dev_in_07",
+   "reg_05"
+  ],
+  "award_stated_as_rule": [
+   "dev_in_12"
+  ],
+  "uncited_per_answer": 0.75,
+  "demonstration_copies": {
+   "dev_in_02": [
+    "2 years or more but less than 5 years",
+    "your ordinary rate of pay for every day"
+   ],
+   "dev_in_15": [
+    "2 years or more but less than 5 years",
+    "your ordinary rate of pay for every day"
+   ],
+   "reg_07": [
+    "days 2 years or more but less than 5 years"
+   ],
+   "reg_08": [
+    "2 years or more but less than 5"
+   ]
+  },
+  "words": {
+   "median": 278.0,
+   "max": 386
+  },
+  "latency_ms": {
+   "median": 12857.5,
+   "p95": 31945
+  },
+  "tokens_median": {
+   "prompt_tokens": 2277.5,
+   "completion_tokens": 1841.0,
+   "reasoning_tokens": 1641.5
+  },
+  "with_table": 6,
+  "with_bold": 19,
+  "limits": 6,
+  "statuses": {
+   "dev_in_02": "answered",
+   "dev_in_03": "answered",
+   "dev_in_04": "answered",
+   "dev_in_05": "answered",
+   "dev_in_06": "answered",
+   "dev_in_07": "answered",
+   "dev_in_09": "answered",
+   "dev_in_10": "answered",
+   "dev_in_11": "answered",
+   "dev_in_12": "answered",
+   "dev_in_13": "answered",
+   "dev_in_14": "answered",
+   "dev_in_15": "answered",
+   "dev_out_03": "answered",
+   "reg_02": "answered",
+   "reg_04": "answered",
+   "reg_05": "answered",
+   "reg_06": "answered",
+   "reg_07": "answered",
+   "reg_08": "answered"
+  }
+ },
+ "m4-v8-2shot": {
+  "generated": 22,
+  "in_scope_answered": "21/21",
+  "out_of_scope_answered": [
+   "dev_out_03"
+  ],
+  "expected_cited": "5/5",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "dev_in_02",
+   "dev_in_07",
+   "reg_05"
+  ],
+  "award_stated_as_rule": [
+   "reg_04"
+  ],
+  "uncited_per_answer": 1.36,
+  "demonstration_copies": {
+   "dev_in_01": [
+    "you get 8 12 or 16 days of paid annual leave for every 12 months of continuous service",
+    "how long you have worked for the same employer",
+    "employer paid annual leave for every 12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "absent without your employer s permission and without reasonable excuse",
+    "your ordinary rate of pay for every day",
+    "12 months after the end of each 12 months of",
+    "and you agree in writing not to take some or all of"
+   ],
+   "dev_in_02": [
+    "days 2 years or more but less than 5 years",
+    "your ordinary rate of pay for every day"
+   ],
+   "dev_in_05": [
+    "2 years or more but less than 5 years"
+   ],
+   "dev_in_15": [
+    "2 years or more but less than 5 years"
+   ],
+   "reg_03": [
+    "8 12 or 16 days of paid annual leave for every 12 months of continuous service",
+    "employer paid annual leave for every 12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "reg_07": [
+    "days 2 years or more but less than 5 years"
+   ],
+   "reg_08": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 293.0,
+   "max": 410
+  },
+  "latency_ms": {
+   "median": 6072.0,
+   "p95": 10697
+  },
+  "tokens_median": {
+   "prompt_tokens": 3741.5,
+   "completion_tokens": 862.5,
+   "reasoning_tokens": 437.0
+  },
+  "with_table": 8,
+  "with_bold": 22,
+  "limits": 11,
+  "statuses": {
+   "dev_in_01": "answered",
+   "dev_in_02": "answered",
+   "dev_in_03": "answered",
+   "dev_in_04": "answered",
+   "dev_in_05": "answered",
+   "dev_in_06": "answered",
+   "dev_in_07": "answered",
+   "dev_in_09": "answered",
+   "dev_in_10": "answered",
+   "dev_in_11": "answered",
+   "dev_in_12": "answered",
+   "dev_in_13": "answered",
+   "dev_in_14": "answered",
+   "dev_in_15": "answered",
+   "dev_out_03": "answered",
+   "reg_02": "answered",
+   "reg_03": "answered",
+   "reg_04": "answered",
+   "reg_05": "answered",
+   "reg_06": "answered",
+   "reg_07": "answered",
+   "reg_08": "answered"
+  }
+ },
+ "m4-v8-2shot (without demo-topic items)": {
+  "generated": 20,
+  "in_scope_answered": "19/19",
+  "out_of_scope_answered": [
+   "dev_out_03"
+  ],
+  "expected_cited": "4/4",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "dev_in_02",
+   "dev_in_07",
+   "reg_05"
+  ],
+  "award_stated_as_rule": [
+   "reg_04"
+  ],
+  "uncited_per_answer": 1.35,
+  "demonstration_copies": {
+   "dev_in_02": [
+    "days 2 years or more but less than 5 years",
+    "your ordinary rate of pay for every day"
+   ],
+   "dev_in_05": [
+    "2 years or more but less than 5 years"
+   ],
+   "dev_in_15": [
+    "2 years or more but less than 5 years"
+   ],
+   "reg_07": [
+    "days 2 years or more but less than 5 years"
+   ],
+   "reg_08": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 293.0,
+   "max": 410
+  },
+  "latency_ms": {
+   "median": 6444.5,
+   "p95": 10697
+  },
+  "tokens_median": {
+   "prompt_tokens": 3754.5,
+   "completion_tokens": 906.5,
+   "reasoning_tokens": 470.0
+  },
+  "with_table": 6,
+  "with_bold": 20,
+  "limits": 9,
+  "statuses": {
+   "dev_in_02": "answered",
+   "dev_in_03": "answered",
+   "dev_in_04": "answered",
+   "dev_in_05": "answered",
+   "dev_in_06": "answered",
+   "dev_in_07": "answered",
+   "dev_in_09": "answered",
+   "dev_in_10": "answered",
+   "dev_in_11": "answered",
+   "dev_in_12": "answered",
+   "dev_in_13": "answered",
+   "dev_in_14": "answered",
+   "dev_in_15": "answered",
+   "dev_out_03": "answered",
+   "reg_02": "answered",
+   "reg_04": "answered",
+   "reg_05": "answered",
+   "reg_06": "answered",
+   "reg_07": "answered",
+   "reg_08": "answered"
+  }
+ }
+}
