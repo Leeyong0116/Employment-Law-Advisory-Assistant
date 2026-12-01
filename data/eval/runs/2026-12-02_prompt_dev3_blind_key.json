@@ -1,0 +1,79 @@
+[
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_12",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P01"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_04",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P02"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_09",
+  "A": "m4-v6",
+  "B": "m4-v6-layout",
+  "pair": "P03"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_02",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P04"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_14",
+  "A": "m4-v6",
+  "B": "m4-v6-layout",
+  "pair": "P05"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_07",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P06"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_01",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P07"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_10",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P08"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_08",
+  "A": "m4-v6",
+  "B": "m4-v6-layout",
+  "pair": "P09"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_in_13",
+  "A": "m4-v6",
+  "B": "m4-v6-layout",
+  "pair": "P10"
+ },
+ {
+  "comparison": "m4-v6-layout vs m4-v6",
+  "item": "dv3_out_02",
+  "A": "m4-v6-layout",
+  "B": "m4-v6",
+  "pair": "P11"
+ }
+]

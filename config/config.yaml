@@ -452,8 +452,12 @@ generation:
     extra_body: {thinking: {type: disabled}}
   # Prompt m4-v8.2 (false) or m4-v8.2-2shot (true: two demonstrations before the question; plan
   # docs/plans/2026-12-02-answer-readability-two-shot.md). Every answer records the version.
-  # true since 2026-12-02: adopted on the dev set (data/eval/runs/2026-12-02_prompt_dev_decision.md).
-  few_shot: true
+  # Was true on the readability branch (adopted on the dev set, then not recommended after gold v2:
+  # data/eval/runs/2026-12-02_prompt_gold-v2_final_report.md).
+  few_shot: false
+  # The version the API serves (version_for; overrides few_shot). m4-v6-layout for the author's manual
+  # testing during the final prompt experiment (docs/plans/2026-12-02-m4-v6-layout-only.md).
+  prompt_version: m4-v6-layout
   timeout_seconds: 120
   retries: 3                           # 5xx and connection errors only; an expired session is never retried
   # The abstention threshold moved to retrieval.abstention_threshold: it is

@@ -1,0 +1,132 @@
+{
+ "contexts": {
+  "abstained:low_score": 9,
+  "context": 15
+ },
+ "demo_topic_items": [
+  "dev_in_01",
+  "dev_in_08",
+  "reg_01",
+  "reg_03"
+ ],
+ "m4-v6": {
+  "generated": 15,
+  "in_scope_answered": "10/12",
+  "out_of_scope_answered": [
+   "dv3_out_02"
+  ],
+  "expected_cited": "10/12",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.55,
+  "uncited_breakdown": {
+   "headings": 13,
+   "limitation_statements": 4,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {
+   "dv3_out_02": [
+    "without your employer s permission and without reasonable excuse",
+    "your ordinary rate of pay for every day"
+   ]
+  },
+  "words": {
+   "median": 235,
+   "max": 341
+  },
+  "latency_ms": {
+   "median": 8334,
+   "p95": 42013
+  },
+  "tokens_median": {
+   "prompt_tokens": 1601,
+   "completion_tokens": 1364,
+   "reasoning_tokens": 1181
+  },
+  "with_table": 0,
+  "with_bold": 0,
+  "limits": 1,
+  "statuses": {
+   "dv3_in_01": "answered",
+   "dv3_in_02": "answered",
+   "dv3_in_04": "answered",
+   "dv3_in_05": "insufficient_context",
+   "dv3_in_07": "answered",
+   "dv3_in_08": "answered",
+   "dv3_in_09": "answered",
+   "dv3_in_10": "answered",
+   "dv3_in_12": "answered",
+   "dv3_in_13": "answered",
+   "dv3_in_14": "answered",
+   "dv3_in_15": "insufficient_context",
+   "dv3_out_02": "answered",
+   "dv3_out_06": "insufficient_context",
+   "dv3_out_08": "insufficient_context"
+  }
+ },
+ "m4-v6-layout": {
+  "generated": 15,
+  "in_scope_answered": "11/12",
+  "out_of_scope_answered": [
+   "dv3_out_02",
+   "dv3_out_06"
+  ],
+  "expected_cited": "11/12",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.23,
+  "uncited_breakdown": {
+   "headings": 9,
+   "limitation_statements": 7,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {
+   "dv3_out_02": [
+    "12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "absent without your employer s permission and without reasonable excuse",
+    "12 months after the end of each 12"
+   ]
+  },
+  "words": {
+   "median": 180,
+   "max": 300
+  },
+  "latency_ms": {
+   "median": 12570,
+   "p95": 27690
+  },
+  "tokens_median": {
+   "prompt_tokens": 1692,
+   "completion_tokens": 1410,
+   "reasoning_tokens": 1161
+  },
+  "with_table": 1,
+  "with_bold": 13,
+  "limits": 1,
+  "statuses": {
+   "dv3_in_01": "answered",
+   "dv3_in_02": "answered",
+   "dv3_in_04": "answered",
+   "dv3_in_05": "answered",
+   "dv3_in_07": "answered",
+   "dv3_in_08": "answered",
+   "dv3_in_09": "answered",
+   "dv3_in_10": "answered",
+   "dv3_in_12": "answered",
+   "dv3_in_13": "answered",
+   "dv3_in_14": "answered",
+   "dv3_in_15": "insufficient_context",
+   "dv3_out_02": "answered",
+   "dv3_out_06": "answered",
+   "dv3_out_08": "insufficient_context"
+  }
+ }
+}

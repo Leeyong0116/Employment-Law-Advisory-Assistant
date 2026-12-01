@@ -162,11 +162,17 @@ Full milestone history: `docs/status-history.md`. How everything works, every nu
   - **Claude's recommendation (after seeing gold v2):** keep m4-v6 on `main`; merge only the rendering and the checker (`7de423f`).
   - **Waiting:** the author's merge decision.
   - Backend 737, frontend 83.
-- **Formatting-only variant m4-v6-fmt (2026-12-02, branch `prompt-m4-v6-fmt`, plan `docs/plans/2026-12-02-m4-v6-formatting-only.md`, report `data/eval/runs/2026-12-02_prompt_dev2_report.md`, devlog `docs/devlog/2026-12-02_m4-v6-formatting-only.md`):**
-  - **What it is:** m4-v6 with only its layout bullet replaced (bold, tables, adaptive layout, "keep simple answers short"). Designed after gold v2 was observed; checked on a fresh dev set (`dev_questions_v2.jsonl`, 24 questions, two runs).
-  - **Held:** grounding and abstention, −13% words, appropriate tables, 77% preferred (AI-assisted, not blind).
-  - **Failed:** two fixed criteria. A1: one in-scope item answered in one run only. C13: 2 of 32 answers dropped a condition m4-v6 states.
-  - **Result:** m4-v6 stays under the fixed rule. **Waiting:** the author's decision.
+- **Prompt formatting experiments, closed (2026-12-02; devlogs `docs/devlog/2026-12-02_answer-readability-two-shot.md` and `docs/devlog/2026-12-02_m4-v6-formatting-only.md`):**
+  - **m4-v8.2-2shot:** gold v2, JPPM-013 answered off-topic in 2/2 runs, +53% words.
+  - **m4-v6-fmt:** 2 dropped conditions, 1 status flip.
+  - **m4-v6-layout, the final experiment** (`data/eval/runs/2026-12-02_prompt_dev3_report.md`): no lost conditions, +12% words, appropriate tables, preferred. But an out-of-scope question (medical insurance) is answered in 2/2 runs where m4-v6 declines it.
+  - **Outcome:** every arm failed its criteria, so **m4-v6 stays** the answer prompt. Looser formatting consistently moved the model from INSUFFICIENT_CONTEXT towards answering (a limitation for the report).
+  - **Infrastructure kept on the branches:**
+    - the frontend renders bold and tables (`7de423f`);
+    - `generation.prompt_version` selects the served arm;
+    - `scripts/prompt_experiment.py`.
+  - **Branch `prompt-m4-v6-layout`** serves m4-v6-layout for the author's manual testing.
+  - **Waiting:** the author's merge decision. Recommended: merge the renderer and tooling with `prompt_version: m4-v6`.
 - **Done:** M1 ingestion, M2 indexing, M3 retrieval, M4 generation, M5 API, M6 frontend, awards A1 to A5, Sarawak superseded fix (2026-11-27), cleanup R1 to R5 (2026-11-27, behaviour unchanged, 231/231 gold records identical), **minimum wages corpus (2026-11-30**, devlog `docs/devlog/2026-11-30_minimum-wages-corpus.md`): Act 732 (150 chunks, `NWCC2011_`), A1748 (2, supersedes only the s.2 "contract of service" definition), Minimum Wages Order 2024 (6, one per paragraph, `MWO2024_p<n>`, rate tables placed by position, para 4 superseded by para 5 with its dates as an in-force note); all 1,897 existing chunks byte-identical; registry options `wage_tables`, `split_subsections: false`, `status_overrides`.
 - **Running configuration:** index `043b2e106d76` (2,055 statute + 1,143 award chunks; award BM25 byte-identical to before), mode `hybrid_rerank`, statute gate 0.0325 (recalibrated on gold v2 2026-11-30: unchanged; dense / hybrid 0.5598), award lane ON with threshold 0.2 (PROVISIONAL, never report), prompt `m4-v6` (`m4-v4` is the recorded baseline), query understanding on (KEEP / REWRITE / CLARIFY / UNCLEAR, no recovery retry), generator DeepSeek `deepseek-flash` (thinking on for answers, off for the resolver since 2026-12-01) (author's decision 2026-11-26 for all remaining work and the presentation; Qwen3-14B on the HPC is one config switch away).
 - **Retrieval (hybrid + rerank), index `043b2e106d76`, 2026-11-30:** gold v2 (`data/eval/gold_set_v2.jsonl` = v1 with the 6 minimum-wage items in scope, SWK-089 corrected for A1748): hit@5 0.900, MRR 0.766, recall_final 0.794, AUC 0.949, **5-fold 71% out of scope declined / 10% in scope wrongly declined**. Gold v1 labels on the same index: hit@5 0.907 (one regression: SBH-078, Act 732 s.43 outranks Sabah s.130J), AUC 0.802. Before the corpus change (index `f31a260399bd`, gold v1): hit@5 0.926, MRR 0.793, AUC 0.918, 5-fold 60% / 11%.

@@ -42,3 +42,30 @@ After gold v2, the author decided against the two-shot prompt (its recurring off
 **Outcome under the fixed rule:** m4-v6 stays. No revision made.
 
 **Likely cause, untested:** the added "Keep a simple answer short." line.
+
+
+## 4. The final prompt experiment: m4-v6-layout (2026-12-02)
+
+**The author asked for a layout-only variant,** without "Keep a simple answer short.", as the final prompt experiment.
+
+**Plan:** `docs/plans/2026-12-02-m4-v6-layout-only.md`, with criteria pre-registered in `f350ecc`:
+- harmful against beneficial status changes;
+- material conditions in both directions;
+- drift of ±15%.
+
+**Report:** `data/eval/runs/2026-12-02_prompt_dev3_report.md`.
+
+**Built:**
+- `m4-v6-layout` is m4-v6's layout bullet with two edits only: a short paragraph is allowed, and "No bold text and no tables." becomes the bold and table rules;
+- a `generation.prompt_version` config key (`version_for`), so the API can serve any arm;
+- a fresh dev set, `dev_questions_v3.jsonl` (24);
+- a `dev3` mode in the script;
+- tests: backend 744.
+
+**Result (two runs each):**
+- **No condition lost in either direction;** +12% words; 2 appropriate tables; preferred 5/5 decided pairs.
+- **But A1 and C1 fail:** the out-of-scope `dv3_out_06` (medical insurance) is answered in both runs, honestly ("GetRight did not find"; the Sabah estate provisions are marked not yet in force), where m4-v6 declines it in both runs.
+
+**Outcome:** under the pre-registered rule, **m4-v6 stays**. No further prompt experiments (the author's instruction).
+
+**The running API** serves `m4-v6-layout` for manual testing (`generation.prompt_version`), checked with `/api/meta` and a live answer. Set `prompt_version: m4-v6` to serve the baseline.
