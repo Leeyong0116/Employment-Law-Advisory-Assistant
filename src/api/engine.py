@@ -32,7 +32,7 @@ from src.api.schema import Meta, Provision
 from src.generation.answer import abstained_answer, unclear_answer
 from src.generation.condense import Resolution
 from src.generation.llm import GeneratorError, SessionExpired
-from src.generation.prompt import PROMPT_VERSION
+from src.generation.prompt import version_for
 from src.generation.schema import DISCLAIMER, GeneratedAnswer
 from src.retrieval.schema import RetrievalResult
 
@@ -164,4 +164,4 @@ class Engine:
     def meta(self) -> Meta:
         return Meta(statutes_held=self.retriever.statutes_held, regions=self.config["retrieval"]["regions"],
                     disclaimer=DISCLAIMER, index_version=self.retriever.index_version,
-                    prompt_version=PROMPT_VERSION, model=self.config["generation"]["model"])
+                    prompt_version=version_for(self.config["generation"]), model=self.config["generation"]["model"])

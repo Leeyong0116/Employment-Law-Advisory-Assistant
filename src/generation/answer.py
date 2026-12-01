@@ -1,7 +1,7 @@
 """Answer a RetrievalResult (M4): prompt, one model call, typed result.
 
     gate abstained?  -> abstention notice, no model call
-    otherwise        -> PROMPT | chat model   (a fixed LangChain LCEL chain)
+    otherwise        -> PROMPTS[version] | chat model   (a fixed LangChain LCEL chain)
                      -> markers resolved to citations from chunk metadata
                      -> GeneratedAnswer
 
@@ -24,7 +24,7 @@ from src.generation.citations import MARKER, award_rule_sentences, resolve
 from src.generation.condense import RESOLVE_PROMPT, Resolution, Turn
 from src.generation.condense import resolve as resolve_follow_up
 from src.generation.llm import GeneratorError, build_chat_model, invoke_with_retry
-from src.generation.prompt import FOLLOW_UPS, INSUFFICIENT, LIMITS, PROMPT, PROMPT_VERSION, build_prompt
+from src.generation.prompt import FOLLOW_UPS, INSUFFICIENT, LIMITS, PROMPTS, build_prompt, version_for
 from src.generation.schema import Abstention, AnswerChecks, GeneratedAnswer, GeneratorInfo
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
@@ -115,8 +115,11 @@ def resolver_settings(settings: dict) -> dict:
 
 
 class Answerer:
-    def __init__(self, model: BaseChatModel, config: dict, resolve_model: BaseChatModel | None = None):
+    def __init__(self, model: BaseChatModel, config: dict, resolve_model: BaseChatModel | None = None,
+                 prompt_version: str | None = None):
         self.settings = config["generation"]
+        # From config (generation.few_shot) unless given: the prompt experiment also runs the m4-v7 arm.
+        self.prompt_version = prompt_version or version_for(self.settings)
         self.jurisdiction_notes = config.get("jurisdiction_notes") or {}
         self.caveats = {d["short_name"]: " ".join(d["currency_caveat"].split())
                         for d in config["corpus"]["documents"] if d.get("currency_caveat")}
@@ -125,7 +128,7 @@ class Answerer:
         self.held = [re.compile(re.escape(d["short_name"]) + (rf"(?: \[{re.escape(d['act_number'])}\])?"
                                 if d.get("act_number") else ""), re.IGNORECASE)
                      for d in config["corpus"]["documents"]]
-        self.chain = PROMPT | model
+        self.chain = PROMPTS[self.prompt_version] | model
         self.resolve_chain = RESOLVE_PROMPT | (resolve_model or model)  # query understanding (condense.py)
 
     @classmethod
@@ -154,7 +157,7 @@ class Answerer:
         if not reply.text:
             raise GeneratorError("the generator returned an empty reply")  # never the query: errors reach logs
         generator = GeneratorInfo(model=reply.model or self.settings["model"], temperature=self.settings["temperature"],
-                                  seed=self.settings["seed"], prompt_version=PROMPT_VERSION,
+                                  seed=self.settings["seed"], prompt_version=self.prompt_version,
                                   finish_reason=reply.finish_reason, prompt_tokens=reply.prompt_tokens,
                                   completion_tokens=reply.completion_tokens, reasoning_tokens=reply.reasoning_tokens,
                                   extra_body=self.settings.get("extra_body"), latency_ms=latency_ms)

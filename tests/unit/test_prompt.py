@@ -1,7 +1,8 @@
 """Tests for src/generation/prompt.py."""
 import pytest
 
-from src.generation.prompt import INSUFFICIENT, PROMPT, PROMPT_VERSION, build_prompt
+from src.generation.prompt import (DEMO_LABEL, DEMONSTRATIONS, INSUFFICIENT, PROMPT, PROMPT_VERSION, PROMPTS,
+                                   build_prompt, version_for)
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
 EA, SWK, MY = "Peninsular Malaysia and Labuan", "Sarawak", "Malaysia"
@@ -35,7 +36,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v7"
+    assert PROMPT_VERSION == "m4-v8"
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -132,7 +133,7 @@ def test_abstained_result_raises():
 def test_rules_ask_for_direct_answer_sections_and_limits_line():
     system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
     assert "Start with a direct answer to the question in one or two sentences" in system
-    assert 'start the line with "## "' in system
+    assert 'start with "## "' in system  # m4-v8: sections are one layout the model may choose
     assert 'add one line that starts "LIMITS: "' in system
     assert "No markers." in system  # the LIMITS line carries no citation (m4-v5 wording)
 
@@ -234,7 +235,80 @@ def test_m4_v7_adds_the_authors_approach_and_safeguards():
 
 
 def test_m4_v7_asks_only_for_what_the_display_shows_and_the_sources_support():
-    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    system = PROMPTS["m4-v7"].format_messages(**build_prompt(_result([_chunk("X_1")]), NOTES).variables)[0].content
     assert "No bold text and no tables" in system  # answerText.ts renders headings, bullets and paragraphs only
     assert "at most three short sections" in system
     assert "calculation" not in system.lower()  # no uncitable worked examples (core contribution 1)
+
+
+# Prompt m4-v8 and m4-v8-2shot (plan 2026-12-02-answer-readability-two-shot.md)
+
+def _system(version):
+    return PROMPTS[version].format_messages(**build_prompt(_result([_chunk("X_1")]), NOTES).variables)[0].content
+
+
+def test_versions_and_the_few_shot_switch():
+    assert set(PROMPTS) == {"m4-v7", "m4-v8", "m4-v8-2shot"}
+    assert PROMPT is PROMPTS["m4-v8"]
+    assert version_for({}) == version_for({"few_shot": False}) == "m4-v8"
+    assert version_for({"few_shot": True}) == "m4-v8-2shot"
+
+
+def test_m4_v8_keeps_rules_1_to_10_of_m4_v7_word_for_word():
+    v7, v8 = _system("m4-v7"), _system("m4-v8")
+    rules = v7[v7.index("Rules:"):v7.index("Format:")].strip()
+    assert rules in v8
+    assert _system("m4-v8-2shot") == v8  # the two-shot arm differs only in its demonstrations
+
+
+def test_m4_v8_lets_the_model_choose_the_format():
+    system = _system("m4-v8")
+    assert "No bold text and no tables" not in system and "at most three" not in system
+    assert "three or more parallel items" in system and "Every table cell that states the law needs its own marker" in system
+    assert "Use bold (**like this**) only for a few key entitlements, amounts, conditions or deadlines" in system
+    assert "Keep a simple answer short." in system
+
+
+def test_m4_v8_keeps_legal_terms_synthesises_and_avoids_false_exclusivity():
+    system = _system("m4-v8")
+    assert "keep the term and explain it in plain words; never replace it" in system
+    assert "state each rule once" in system
+    assert "11. Never present a condition in a source as the only situation" in system
+
+
+def test_two_shot_messages_come_before_the_real_question_and_are_labelled():
+    variables = build_prompt(_result([_chunk("X_1")]), NOTES).variables
+    messages = PROMPTS["m4-v8-2shot"].format_messages(**variables)
+    assert [m.type for m in messages] == ["system", "human", "ai", "human", "ai", "human"]
+    assert all(m.content.startswith(DEMO_LABEL + "\n") for m in messages[1:5:2])
+    assert messages[-1].content == PROMPTS["m4-v8"].format_messages(**variables)[1].content
+    assert len(PROMPTS["m4-v8"].format_messages(**variables)) == 2
+
+
+def test_demonstration_sources_are_the_corpus_text():
+    import json
+    corpus = {}
+    with open("data/processed/chunks.jsonl", encoding="utf-8") as f:
+        for line in f:
+            chunk = json.loads(line)
+            corpus[chunk["chunk_id"]] = chunk
+    for demo in DEMONSTRATIONS:
+        for n, chunk in enumerate(demo.chunks, start=1):
+            source = corpus[chunk.chunk_id]
+            assert (chunk.content, chunk.citation, chunk.section_title, chunk.jurisdiction, chunk.status) == (
+                source["content"], source["citation"], source["section_title"], source["jurisdiction"], source["status"])
+            assert f"[{n}] {source['citation']}" in demo.human
+    assert [c.chunk_id for c in DEMONSTRATIONS[0].chunks] == ["EA1955_s60E_1", "EA1955_s60E_2", "EA1955_s60E_2A", "EA1955_s60E_3A"]
+    # Shot 2 never shows s.24(8) without its s.24(9) exceptions: only s.24(1) and (2) (the author's instruction).
+    assert [c.chunk_id for c in DEMONSTRATIONS[1].chunks] == ["EA1955_s24_1", "EA1955_s24_2"]
+
+
+def test_demonstration_answers_cite_only_their_own_blocks():
+    from src.generation.citations import resolve
+    for demo in DEMONSTRATIONS:
+        resolved = resolve(demo.answer, demo.chunks)
+        assert resolved.invalid_markers == [] and resolved.provision_mentions == []
+        assert len(resolved.citations) == len(demo.chunks)
+    assert resolve(DEMONSTRATIONS[0].answer, DEMONSTRATIONS[0].chunks).uncited_sentences == 0  # every table cell marked
+    assert "unlawful" not in DEMONSTRATIONS[1].answer.lower()  # incomplete evidence: no conclusion either way
+    assert "GetRight did not find a provision" in DEMONSTRATIONS[1].answer

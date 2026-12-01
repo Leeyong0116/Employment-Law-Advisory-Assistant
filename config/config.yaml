@@ -450,6 +450,9 @@ generation:
   # the same), median 649 to 426 ms.
   resolver_overrides:
     extra_body: {thinking: {type: disabled}}
+  # Prompt m4-v8 (false) or m4-v8-2shot (true: two demonstrations before the question; plan
+  # docs/plans/2026-12-02-answer-readability-two-shot.md). Every answer records the version.
+  few_shot: false
   timeout_seconds: 120
   retries: 3                           # 5xx and connection errors only; an expired session is never retried
   # The abstention threshold moved to retrieval.abstention_threshold: it is
