@@ -1,6 +1,6 @@
-# Run: docker compose run --rm ml python -m scripts.prompt_experiment contexts      (loads the models: stop the API first)
-#      docker compose run --rm ml python -m scripts.prompt_experiment answers <arm>  (m4-v7 | m4-v8 | m4-v8-2shot; resumable)
-#      docker compose run --rm ml python -m scripts.prompt_experiment compare
+# Run: docker compose run --rm ml python -m scripts.prompt_experiment contexts [gold]      (loads the models: stop the API first)
+#      docker compose run --rm ml python -m scripts.prompt_experiment answers <arm> [gold]  (an arm of PROMPTS; resumable)
+#      docker compose run --rm ml python -m scripts.prompt_experiment compare [gold]
 #      docker compose run --rm ml python -m scripts.prompt_experiment blind
 """Prompt selection on the development set (plan docs/plans/2026-12-02-answer-readability-two-shot.md).
 
@@ -17,6 +17,10 @@ blind:    pairs for the blind reading, arm labels hidden and order shuffled (see
           <DATE>_prompt_dev_blind_pairs.md (all pairs, for Claude), <DATE>_prompt_dev_blind_author15.md
           (15 random pairs for the author, to read BEFORE Claude's judgments) and
           <DATE>_prompt_dev_blind_key.json (which arm is A / B: do not open before judging).
+
+gold: the same steps on gold v2 (77 items), the final evaluation AFTER selection (decision file
+      2026-12-02_prompt_dev_decision.md): the adopted m4-v8.2-2shot against m4-v6, the `main` baseline ->
+      <DATE>_prompt_gold-v2_*. Never used to choose or change a prompt.
 
 Items whose topic a demonstration covers (DEMO_TOPIC) are flagged and reported apart: the two-shot arm has
 a worked answer for them. Traceability, not verification: nothing here judges legal correctness.
@@ -35,7 +39,14 @@ ARMS = ("m4-v7", "m4-v8.2", "m4-v8.2-2shot")
 PAIRS = (("m4-v8.2-2shot", "m4-v7"),)  # (new arm, the arm it must beat). Author 2026-12-02: m4-v8.2 failed, so 2-shot vs m4-v7 directly
 SEED = 20261202
 DEMO_TOPIC = {"dev_in_01", "reg_03", "dev_in_08", "reg_01"}  # annual leave (shot 1), pay cut / deductions (shot 2)
-CONTEXTS = RUNS / f"{DATE}_prompt_dev_contexts.jsonl"
+GOLD_ARMS = ("m4-v6", "m4-v8.2-2shot")
+
+
+def _file(which, name):
+    return RUNS / f"{DATE}_prompt_{'gold-v2' if which == 'gold' else 'dev'}_{name}"
+
+
+CONTEXTS = _file("dev", "contexts.jsonl")
 
 
 def _load(path):
@@ -52,13 +63,21 @@ def items():
     return out
 
 
-def contexts():
+def gold_items():
+    """Gold v2 with the expected chunk ids (an exact-id match, as in scripts/answer_run_summary.py)."""
+    scope = {"in_scope": "in", "out_of_scope": "out"}
+    return [{"id": g["id"], "question": g["question"], "region": g["region"], "scope": scope.get(g["scope_class"], g["scope_class"]),
+             "expect": g["expected_chunk_ids"] if g["scope_class"] == "in_scope" else None} for g in _load("data/eval/gold_set_v2.jsonl")]
+
+
+def contexts(which="dev"):
     from src.api.engine import Engine
-    if CONTEXTS.exists():
-        sys.exit(f"{CONTEXTS} exists: saved contexts are never rebuilt (every arm must answer the same ones)")
+    path = _file(which, "contexts.jsonl")
+    if path.exists():
+        sys.exit(f"{path} exists: saved contexts are never rebuilt (every arm must answer the same ones)")
     engine = Engine.from_config()
-    with open(CONTEXTS, "w", encoding="utf-8") as f:
-        for item in items():
+    with open(path, "w", encoding="utf-8") as f:
+        for item in (gold_items() if which == "gold" else items()):
             resolution = engine.resolve(item["question"], [])
             result = None
             if resolution.decision in ("unclear", "clarify"):
@@ -72,7 +91,7 @@ def contexts():
             print(item["id"], outcome, "|", resolution.query[:90], flush=True)
 
 
-def answers(arm):
+def answers(arm, which="dev"):
     import os
     import yaml
     from dotenv import load_dotenv
@@ -82,9 +101,9 @@ def answers(arm):
     load_dotenv()
     config = yaml.safe_load(Path("config/config.yaml").read_text(encoding="utf-8"))
     answerer = Answerer(build_chat_model(config["generation"], os.environ), config, prompt_version=arm)
-    out = RUNS / f"{DATE}_prompt_dev_answers_{arm}.jsonl"
+    out = _file(which, f"answers_{arm}.jsonl")
     done = {r["id"] for r in _load(out)} if out.exists() else set()
-    todo = [r for r in _load(CONTEXTS) if r["outcome"] == "context" and r["id"] not in done]
+    todo = [r for r in _load(_file(which, "contexts.jsonl")) if r["outcome"] == "context" and r["id"] not in done]
 
     def run(row):
         result = RetrievalResult.model_validate(row["result"])
@@ -100,6 +119,12 @@ def answers(arm):
 def _pct(values, q):
     values = sorted(values)
     return values[min(len(values) - 1, round(q * (len(values) - 1)))] if values else None
+
+
+def _cites_expected(citations, expect):
+    """expect: a chunk id prefix (regression cases) or a list of exact chunk ids (gold v2)."""
+    cited = [c["chunk_id"] for c in citations]
+    return any(c.startswith(expect) for c in cited) if isinstance(expect, str) else bool(set(cited) & set(expect))
 
 
 def measures(rows, ctx, ea_awards):
@@ -120,7 +145,7 @@ def measures(rows, ctx, ea_awards):
         "generated": len(rows),
         "in_scope_answered": f"{sum(r['answer']['status'] == 'answered' for r in scope('in'))}/{len(scope('in'))}",
         "out_of_scope_answered": [r["id"] for r in scope("out") if r["answer"]["status"] == "answered"],
-        "expected_cited": f"{sum(any(c['chunk_id'].startswith(ctx[r['id']]['expect']) for c in r['answer']['citations']) for r in expected)}/{len(expected)}",
+        "expected_cited": f"{sum(_cites_expected(r['answer']['citations'], ctx[r['id']]['expect']) for r in expected)}/{len(expected)}",
         "invalid_markers": flagged("invalid_markers"),
         "region_leaks": [r["id"] for r in answered if _leaks(ctx[r["id"]]["region"], r["answer"]["citations"], ea_awards)],
         "section_names_in_prose": flagged("provision_mentions"),
@@ -137,16 +162,17 @@ def measures(rows, ctx, ea_awards):
     }
 
 
-def compare():
-    ctx = {r["id"]: r for r in _load(CONTEXTS)}
+def compare(which="dev"):
+    ctx = {r["id"]: r for r in _load(_file(which, "contexts.jsonl"))}
     ea_awards = {c["doc_id"] for c in _load("data/processed/award_chunks.jsonl") if "Employment Act 1955" in c["statutes_applied"]}
     report = {"contexts": {o: sum(r["outcome"] == o for r in ctx.values()) for o in sorted({r["outcome"] for r in ctx.values()})},
               "demo_topic_items": sorted(DEMO_TOPIC)}
-    for arm in ARMS:
-        rows = _load(RUNS / f"{DATE}_prompt_dev_answers_{arm}.jsonl")
+    for arm in (GOLD_ARMS if which == "gold" else ARMS):
+        rows = _load(_file(which, f"answers_{arm}.jsonl"))
         report[arm] = measures(rows, ctx, ea_awards)
-        report[arm + " (without demo-topic items)"] = measures([r for r in rows if r["id"] not in DEMO_TOPIC], ctx, ea_awards)
-    out = RUNS / f"{DATE}_prompt_dev_comparison.json"
+        if which == "dev":
+            report[arm + " (without demo-topic items)"] = measures([r for r in rows if r["id"] not in DEMO_TOPIC], ctx, ea_awards)
+    out = _file(which, "comparison.json")
     out.write_text(json.dumps(report, indent=1, ensure_ascii=False))
     print(json.dumps({k: v for k, v in report.items() if "without" not in k}, indent=1, ensure_ascii=False)[:6000], "\n->", out)
 
@@ -200,6 +226,6 @@ def blind():
 
 if __name__ == "__main__":
     if sys.argv[1] == "answers":
-        answers(sys.argv[2])
+        answers(*sys.argv[2:4])
     else:
-        {"contexts": contexts, "compare": compare, "blind": blind}[sys.argv[1]]()
+        {"contexts": contexts, "compare": compare, "blind": blind}[sys.argv[1]](*sys.argv[2:3])

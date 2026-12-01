@@ -33,3 +33,13 @@ def test_items_are_the_dev_set_and_the_regression_cases():
     assert len(all_items) == 36 and len({i["id"] for i in all_items}) == 36
     assert {i["scope"] for i in all_items} == {"in", "out", "clarify", "language"}
     assert next(i for i in all_items if i["id"] == "reg_03")["question"] == "how many day annual leve i get"
+
+
+def test_gold_items_carry_exact_expected_ids_and_match_them_exactly():
+    from scripts.prompt_experiment import _cites_expected, gold_items
+    gold = gold_items()
+    assert len(gold) == 77 and {g["scope"] for g in gold} == {"in", "out", "external"}
+    assert all(g["expect"] for g in gold if g["scope"] == "in") and not any(g["expect"] for g in gold if g["scope"] != "in")
+    assert _cites_expected([{"chunk_id": "EA1955_s60E_1"}], ["EA1955_s60E_1"])
+    assert not _cites_expected([{"chunk_id": "EA1955_s60E_1A"}], ["EA1955_s60E_1"])  # exact for gold, not a prefix
+    assert _cites_expected([{"chunk_id": "EA1955_s60E_1A"}], "EA1955_s60E")

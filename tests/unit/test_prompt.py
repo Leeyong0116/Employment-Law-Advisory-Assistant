@@ -248,7 +248,7 @@ def _system(version):
 
 
 def test_versions_and_the_few_shot_switch():
-    assert set(PROMPTS) == {"m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
+    assert set(PROMPTS) == {"m4-v6", "m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
     assert PROMPT is PROMPTS["m4-v8.2"]
     assert version_for({}) == version_for({"few_shot": False}) == "m4-v8.2"
     assert version_for({"few_shot": True}) == "m4-v8.2-2shot"

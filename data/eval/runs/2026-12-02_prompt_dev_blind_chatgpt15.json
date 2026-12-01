@@ -1,0 +1,5 @@
+{"judge": "ChatGPT (AI-assisted pairwise evaluation, run by the author; not human evaluation)",
+ "pairs_file": "2026-12-02_prompt_dev_blind_author15.md",
+ "preferences": {"P02": "A", "P07": "A", "P10": "A", "P11": "A", "P13": "A", "P18": "A", "P19": "A", "P20": "A",
+                 "P03": "B", "P04": "B", "P06": "B", "P14": "B", "P15": "B", "P21": "B", "P22": "B"},
+ "note": "Labels only, as given to Claude by the author. ChatGPT's reasons were not passed on."}
