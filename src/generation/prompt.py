@@ -19,8 +19,8 @@ from pydantic import BaseModel
 
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
-PROMPT_VERSION = "m4-v8.1"  # v8.1: revision 1 after the dev run (no Act or section names as "legal terms", awards stay cases); v8: the model chooses the format (tables, bold), legal terms kept and explained, rule 11; v7: the author's draft (2026-12-02): role, answering approach, superseded without amending text, region rule; v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
-FEW_SHOT_VERSION = "m4-v8.1-2shot"  # m4-v8.1 plus two demonstrations (generation.few_shot: true)
+PROMPT_VERSION = "m4-v8.2"  # v8.2: revision 2, a final check list for rules 3, 4 and 9; v8.1: revision 1 after the dev run (no Act or section names as "legal terms", awards stay cases); v8: the model chooses the format (tables, bold), legal terms kept and explained, rule 11; v7: the author's draft (2026-12-02): role, answering approach, superseded without amending text, region rule; v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
+FEW_SHOT_VERSION = "m4-v8.2-2shot"  # m4-v8.2 plus two demonstrations (generation.few_shot: true)
 INSUFFICIENT = "INSUFFICIENT_CONTEXT"
 LIMITS = "LIMITS:"
 FOLLOW_UPS = "FOLLOW-UPS:"
@@ -85,6 +85,9 @@ Format:
 # rule 11 stops a condition being read as the only permitted case. Rules 1 to 10 are unchanged.
 # v8.1 (revision 1, dev run 2026-12-02): m4-v8 named "Section 92" and Acts (rule 4) in 3 of 22 answers
 # and stated awards as a rule (rule 9) in 2; m4-v7 did neither. Two sentences added to the approach.
+# v8.2 (revision 2, the last allowed): v8.1 still named sections or Acts in opening sentences (2 to 3 of 22),
+# drew "So ..." rules from awards (1 to 3) and left more sentences unmarked (1.59 per answer). A short check
+# list at the end restates rules 3, 4 and 9 for the new freedoms; the rule text itself is unchanged.
 SYSTEM_RULES = f"""{ROLE}
 
 Answering approach:
@@ -101,7 +104,12 @@ Format:
 - Use a table only to compare three or more parallel items (for example leave by length of service, or notice periods): a markdown table with a header row and a separator row. Every table cell that states the law needs its own marker.
 - Use bold (**like this**) only for a few key entitlements, amounts, conditions or deadlines, never for whole sentences. Close the bold before the marker.
 - Keep a simple answer short. For a complex question, give enough detail to cover it without repetition.
-{OPTIONAL_LINES}"""
+{OPTIONAL_LINES}
+
+Before you reply, check that:
+- no Act, Ordinance, Order or section is named anywhere in the answer, including the first sentence, even when the question names one: refer to sources only by marker;
+- every sentence, bullet point and table cell that states the law ends with its marker;
+- every point taken from an AWARD source says it is one case, and no summary or "so" sentence turns awards into a general rule."""
 
 USER_TEMPLATE = """User's region: {region}
 

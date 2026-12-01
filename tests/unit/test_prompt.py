@@ -36,7 +36,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v8.1"
+    assert PROMPT_VERSION == "m4-v8.2"
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -248,21 +248,21 @@ def _system(version):
 
 
 def test_versions_and_the_few_shot_switch():
-    assert set(PROMPTS) == {"m4-v7", "m4-v8.1", "m4-v8.1-2shot"}
-    assert PROMPT is PROMPTS["m4-v8.1"]
-    assert version_for({}) == version_for({"few_shot": False}) == "m4-v8.1"
-    assert version_for({"few_shot": True}) == "m4-v8.1-2shot"
+    assert set(PROMPTS) == {"m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
+    assert PROMPT is PROMPTS["m4-v8.2"]
+    assert version_for({}) == version_for({"few_shot": False}) == "m4-v8.2"
+    assert version_for({"few_shot": True}) == "m4-v8.2-2shot"
 
 
 def test_m4_v8_keeps_rules_1_to_10_of_m4_v7_word_for_word():
-    v7, v8 = _system("m4-v7"), _system("m4-v8.1")
+    v7, v8 = _system("m4-v7"), _system("m4-v8.2")
     rules = v7[v7.index("Rules:"):v7.index("Format:")].strip()
     assert rules in v8
-    assert _system("m4-v8.1-2shot") == v8  # the two-shot arm differs only in its demonstrations
+    assert _system("m4-v8.2-2shot") == v8  # the two-shot arm differs only in its demonstrations
 
 
 def test_m4_v8_lets_the_model_choose_the_format():
-    system = _system("m4-v8.1")
+    system = _system("m4-v8.2")
     assert "No bold text and no tables" not in system and "at most three" not in system
     assert "three or more parallel items" in system and "Every table cell that states the law needs its own marker" in system
     assert "Use bold (**like this**) only for a few key entitlements, amounts, conditions or deadlines" in system
@@ -270,7 +270,7 @@ def test_m4_v8_lets_the_model_choose_the_format():
 
 
 def test_m4_v8_keeps_legal_terms_synthesises_and_avoids_false_exclusivity():
-    system = _system("m4-v8.1")
+    system = _system("m4-v8.2")
     assert "keep the term and explain it in plain words; never replace it" in system
     assert "state each rule once" in system
     assert "11. Never present a condition in a source as the only situation" in system
@@ -278,11 +278,11 @@ def test_m4_v8_keeps_legal_terms_synthesises_and_avoids_false_exclusivity():
 
 def test_two_shot_messages_come_before_the_real_question_and_are_labelled():
     variables = build_prompt(_result([_chunk("X_1")]), NOTES).variables
-    messages = PROMPTS["m4-v8.1-2shot"].format_messages(**variables)
+    messages = PROMPTS["m4-v8.2-2shot"].format_messages(**variables)
     assert [m.type for m in messages] == ["system", "human", "ai", "human", "ai", "human"]
     assert all(m.content.startswith(DEMO_LABEL + "\n") for m in messages[1:5:2])
-    assert messages[-1].content == PROMPTS["m4-v8.1"].format_messages(**variables)[1].content
-    assert len(PROMPTS["m4-v8.1"].format_messages(**variables)) == 2
+    assert messages[-1].content == PROMPTS["m4-v8.2"].format_messages(**variables)[1].content
+    assert len(PROMPTS["m4-v8.2"].format_messages(**variables)) == 2
 
 
 def test_demonstration_sources_are_the_corpus_text():
@@ -316,7 +316,15 @@ def test_demonstration_answers_cite_only_their_own_blocks():
 
 def test_m4_v8_1_names_no_act_or_section_and_keeps_awards_as_cases():
     # Revision 1 (dev run 2026-12-02): m4-v8 named "Section 92" and Acts in 3 answers and turned awards into a rule in 2.
-    system = _system("m4-v8.1")
+    system = _system("m4-v8.2")
     assert "A legal term is a word for a legal idea, never the name of an Act, Ordinance or section" in system
     assert "even when the user or a source names one" in system
     assert "Combining sources never turns an AWARD into a general rule" in system
+
+
+def test_m4_v8_2_ends_with_a_check_list_for_markers_names_and_awards():
+    system = _system("m4-v8.2")
+    tail = system[system.index("Before you reply, check that:"):]
+    assert system.endswith(tail) and "even when the question names one" in tail
+    assert "every sentence, bullet point and table cell that states the law ends with its marker" in tail
+    assert 'no summary or "so" sentence turns awards into a general rule' in tail

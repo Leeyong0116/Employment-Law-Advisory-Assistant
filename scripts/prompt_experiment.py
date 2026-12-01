@@ -31,8 +31,8 @@ from statistics import median
 
 RUNS = Path("data/eval/runs")
 DATE = "2026-12-02"
-ARMS = ("m4-v7", "m4-v8.1", "m4-v8.1-2shot")
-PAIRS = (("m4-v8.1", "m4-v7"), ("m4-v8.1-2shot", "m4-v8.1"))  # (new arm, the arm it must beat)
+ARMS = ("m4-v7", "m4-v8.2", "m4-v8.2-2shot")
+PAIRS = (("m4-v8.2", "m4-v7"), ("m4-v8.2-2shot", "m4-v8.2"))  # (new arm, the arm it must beat)
 SEED = 20261202
 DEMO_TOPIC = {"dev_in_01", "reg_03", "dev_in_08", "reg_01"}  # annual leave (shot 1), pay cut / deductions (shot 2)
 CONTEXTS = RUNS / f"{DATE}_prompt_dev_contexts.jsonl"

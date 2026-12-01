@@ -1,0 +1,310 @@
+[
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_07",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P01"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_02",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P02"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_04",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P03"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_04",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P04"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_05",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P05"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_04",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P06"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_09",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P07"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_13",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P08"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_12",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P09"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_01",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P10"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_11",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P11"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_14",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P12"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_09",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P13"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_03",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P14"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_02",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P15"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_06",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P16"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_02",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P17"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_08",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P18"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_out_03",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P19"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_13",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P20"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_06",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P21"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_03",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P22"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_05",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P23"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_01",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P24"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_15",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P25"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_03",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P26"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_14",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P27"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_11",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P28"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_10",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P29"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_08",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P30"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_06",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P31"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_06",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P32"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "reg_07",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P33"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "reg_04",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P34"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_out_03",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P35"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_07",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P36"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_02",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P37"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_12",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P38"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_07",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P39"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_10",
+  "A": "m4-v8.1-2shot",
+  "B": "m4-v8.1",
+  "pair": "P40"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_03",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P41"
+ },
+ {
+  "comparison": "m4-v8.1-2shot vs m4-v8.1",
+  "item": "dev_in_05",
+  "A": "m4-v8.1",
+  "B": "m4-v8.1-2shot",
+  "pair": "P42"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_05",
+  "A": "m4-v7",
+  "B": "m4-v8.1",
+  "pair": "P43"
+ },
+ {
+  "comparison": "m4-v8.1 vs m4-v7",
+  "item": "dev_in_15",
+  "A": "m4-v8.1",
+  "B": "m4-v7",
+  "pair": "P44"
+ }
+]

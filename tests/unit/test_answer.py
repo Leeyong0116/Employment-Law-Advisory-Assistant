@@ -269,6 +269,6 @@ def test_no_follow_ups_line_gives_an_empty_list():
 def test_prompt_version_follows_the_few_shot_switch_or_the_given_version():
     result = _result([_chunk("EA1955_s60E_1")])
     two_shot = {**CONFIG, "generation": {**CONFIG["generation"], "few_shot": True}}
-    assert Answerer(_fake("Eight days [1]."), two_shot).answer(result).generator.prompt_version == "m4-v8.1-2shot"
-    assert Answerer(_fake("Eight days [1]."), CONFIG).answer(result).generator.prompt_version == "m4-v8.1"
+    assert Answerer(_fake("Eight days [1]."), two_shot).answer(result).generator.prompt_version == "m4-v8.2-2shot"
+    assert Answerer(_fake("Eight days [1]."), CONFIG).answer(result).generator.prompt_version == "m4-v8.2"
     assert Answerer(_fake("Eight days [1]."), two_shot, prompt_version="m4-v7").answer(result).generator.prompt_version == "m4-v7"
