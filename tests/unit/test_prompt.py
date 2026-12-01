@@ -35,7 +35,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v6"
+    assert PROMPT_VERSION == "m4-v7"
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -116,7 +116,7 @@ def test_rules_forbid_advice_and_section_names():
 def test_rules_say_non_current_sources_are_not_current_law():
     system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
     assert ("A source marked DELETED, OMITTED or NOT YET IN FORCE is not current law. "
-            "Do not state it as the current rule; if you mention it, say that it is deleted or not yet in force.") in system
+            "Do not state it as the current rule; if you mention it, say that it is deleted, omitted or not yet in force.") in system
 
 
 def test_braces_in_content_do_not_break_the_template():
@@ -221,3 +221,20 @@ def test_the_users_own_words_go_along_only_when_the_search_differs():
     differs = build_prompt(result, NOTES, original="how many day annual leve i get")
     assert differs.variables["question"].startswith(result.query)
     assert "The user's own words (for reference, not a source): how many day annual leve i get" in differs.variables["question"]
+
+
+# Prompt m4-v7 (2026-12-02, the author's draft, reviewed)
+
+def test_m4_v7_adds_the_authors_approach_and_safeguards():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert system.startswith("You are GetRight, a Malaysian employment law information assistant.")
+    assert "Understand the user's underlying concern before answering." in system
+    assert "If the amending text is not among the sources, do not present the superseded wording as current law." in system
+    assert "do not apply a provision from another territory to the user's situation" in system
+
+
+def test_m4_v7_asks_only_for_what_the_display_shows_and_the_sources_support():
+    system, _ = _render(build_prompt(_result([_chunk("X_1")]), NOTES))
+    assert "No bold text and no tables" in system  # answerText.ts renders headings, bullets and paragraphs only
+    assert "at most three short sections" in system
+    assert "calculation" not in system.lower()  # no uncitable worked examples (core contribution 1)
