@@ -1,0 +1,145 @@
+{
+ "contexts": {
+  "abstained:low_score": 7,
+  "context": 17
+ },
+ "demo_topic_items": [
+  "dev_in_01",
+  "dev_in_08",
+  "reg_01",
+  "reg_03"
+ ],
+ "m4-v6": {
+  "generated": 17,
+  "in_scope_answered": "15/16",
+  "out_of_scope_answered": [
+   "dv2_out_07"
+  ],
+  "expected_cited": "15/16",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 0.69,
+  "uncited_breakdown": {
+   "headings": 9,
+   "limitation_statements": 2,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {
+   "dv2_in_04": [
+    "without your employer s permission and without reasonable excuse",
+    "your ordinary rate of pay for every day",
+    "and you agree in writing not to take"
+   ],
+   "dv2_in_05": [
+    "of continuous service depending on how long you have"
+   ]
+  },
+  "words": {
+   "median": 150.0,
+   "max": 291
+  },
+  "latency_ms": {
+   "median": 12448,
+   "p95": 23240
+  },
+  "tokens_median": {
+   "prompt_tokens": 1755,
+   "completion_tokens": 1375,
+   "reasoning_tokens": 1234
+  },
+  "with_table": 0,
+  "with_bold": 0,
+  "limits": 2,
+  "statuses": {
+   "dv2_in_01": "answered",
+   "dv2_in_02": "answered",
+   "dv2_in_03": "answered",
+   "dv2_in_04": "answered",
+   "dv2_in_05": "answered",
+   "dv2_in_06": "answered",
+   "dv2_in_07": "answered",
+   "dv2_in_08": "answered",
+   "dv2_in_09": "answered",
+   "dv2_in_10": "answered",
+   "dv2_in_11": "answered",
+   "dv2_in_12": "answered",
+   "dv2_in_13": "insufficient_context",
+   "dv2_in_14": "answered",
+   "dv2_in_15": "answered",
+   "dv2_in_16": "answered",
+   "dv2_out_07": "answered"
+  }
+ },
+ "m4-v6-fmt": {
+  "generated": 17,
+  "in_scope_answered": "16/16",
+  "out_of_scope_answered": [
+   "dv2_out_07"
+  ],
+  "expected_cited": "16/16",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 0.47,
+  "uncited_breakdown": {
+   "headings": 4,
+   "limitation_statements": 3,
+   "table_cells": 0,
+   "other": 1
+  },
+  "uncited_other": {
+   "dv2_in_08": [
+    "That exception applies only if those facts are true."
+   ]
+  },
+  "demonstration_copies": {
+   "dv2_in_04": [
+    "paid annual leave for every 12 months less than 2 years 8 days 2 years or more but less than 5 years 12 days 5 years or more 16 days",
+    "without your employer s permission and without reasonable excuse"
+   ],
+   "dv2_in_05": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 138,
+   "max": 287
+  },
+  "latency_ms": {
+   "median": 10887,
+   "p95": 25900
+  },
+  "tokens_median": {
+   "prompt_tokens": 1842,
+   "completion_tokens": 1506,
+   "reasoning_tokens": 1289
+  },
+  "with_table": 2,
+  "with_bold": 16,
+  "limits": 2,
+  "statuses": {
+   "dv2_in_01": "answered",
+   "dv2_in_02": "answered",
+   "dv2_in_03": "answered",
+   "dv2_in_04": "answered",
+   "dv2_in_05": "answered",
+   "dv2_in_06": "answered",
+   "dv2_in_07": "answered",
+   "dv2_in_08": "answered",
+   "dv2_in_09": "answered",
+   "dv2_in_10": "answered",
+   "dv2_in_11": "answered",
+   "dv2_in_12": "answered",
+   "dv2_in_13": "answered",
+   "dv2_in_14": "answered",
+   "dv2_in_15": "answered",
+   "dv2_in_16": "answered",
+   "dv2_out_07": "answered"
+  }
+ }
+}
