@@ -57,3 +57,12 @@ def test_uncited_kinds_split_the_unchanged_count():
     assert (kinds["headings"], kinds["limitation_statements"], kinds["table_cells"]) == (1, 1, 1)
     assert kinds["other"] == ["The sources also show how the process is started."]
     assert 1 + 1 + 1 + len(kinds["other"]) == _uncited_sentences(text)
+
+
+def test_dev2_items_are_the_fresh_set():
+    from scripts.prompt_experiment import _file, dev2_items
+    items = dev2_items()
+    assert len(items) == 24 and sum(i["scope"] == "in" for i in items) == 16
+    assert all(i["expect"] for i in items if i["scope"] == "in")
+    assert _file("dev2", "contexts.jsonl").name == "2026-12-02_prompt_dev2_contexts.jsonl"
+    assert _file("dev", "contexts.jsonl").name == "2026-12-02_prompt_dev_contexts.jsonl"

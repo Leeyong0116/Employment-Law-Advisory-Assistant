@@ -248,7 +248,7 @@ def _system(version):
 
 
 def test_versions_and_the_few_shot_switch():
-    assert set(PROMPTS) == {"m4-v6", "m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
+    assert set(PROMPTS) == {"m4-v6", "m4-v6-fmt", "m4-v7", "m4-v8.2", "m4-v8.2-2shot"}
     assert PROMPT is PROMPTS["m4-v8.2"]
     assert version_for({}) == version_for({"few_shot": False}) == "m4-v8.2"
     assert version_for({"few_shot": True}) == "m4-v8.2-2shot"
@@ -328,3 +328,22 @@ def test_m4_v8_2_ends_with_a_check_list_for_markers_names_and_awards():
     assert system.endswith(tail) and "even when the question names one" in tail
     assert "every sentence, bullet point and table cell that states the law ends with its marker" in tail
     assert 'no summary or "so" sentence turns awards into a general rule' in tail
+
+
+# m4-v6-fmt (plan 2026-12-02-m4-v6-formatting-only.md): m4-v6 with only its layout bullet replaced
+
+def test_m4_v6_fmt_is_m4_v6_with_only_the_layout_bullet_replaced():
+    from src.generation.prompt import V6_LAYOUT_BULLET, V6_FMT_LAYOUT_BULLETS
+    v6, fmt = _system("m4-v6"), _system("m4-v6-fmt")
+    assert V6_LAYOUT_BULLET in v6 and V6_LAYOUT_BULLET not in fmt
+    assert fmt == v6.replace(V6_LAYOUT_BULLET, V6_FMT_LAYOUT_BULLETS)
+    assert "No bold text and no tables" not in fmt
+
+
+def test_m4_v6_fmt_allows_bold_tables_and_adaptive_layout_and_has_no_demonstrations():
+    fmt = _system("m4-v6-fmt")
+    assert "**like this**" in fmt and "important amounts, deadlines and entitlements" in fmt
+    assert "Markdown table" in fmt and "marker in every cell that states the law" in fmt
+    assert "short paragraphs" in fmt and "Keep a simple answer short." in fmt and "at most three" in fmt
+    assert DEMO_LABEL not in fmt
+    assert len(PROMPTS["m4-v6-fmt"].format_messages(**build_prompt(_result([_chunk("X_1")]), NOTES).variables)) == 2

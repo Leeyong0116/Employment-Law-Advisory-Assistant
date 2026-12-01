@@ -84,6 +84,26 @@ Format:
 - Only if the answer turns on a fact the user has not told you, add one line that starts "{LIMITS} " with that fact as one short question (for example "Was there an inquiry into misconduct before you were dismissed?"). Do not ask about a condition the answer already states, or about a fact the question does not depend on. Leave this line out when the answer is complete for the question asked. No markers.
 - Only if a closely related point the user is likely to need next is not covered here, add one line that starts "{FOLLOW_UPS} " with one or two short questions about it, separated by " | ". Questions only: no facts, numbers or markers. Leave this line out otherwise."""
 
+# m4-v6-fmt (plan docs/plans/2026-12-02-m4-v6-formatting-only.md): m4-v6 with only its layout bullet replaced,
+# so the frontend's bold and tables can be used. Rules, direct answer, LIMITS and FOLLOW-UPS are m4-v6's own;
+# no demonstrations and no change to partial answers (the two-shot arm's off-topic JPPM-013 came from those).
+V6_LAYOUT_BULLET = ('- Then add at most three short sections, only for what the direct answer has not already said. '
+                    'For each section, start the line with "## " and a plain heading, for example "## What your employer '
+                    'must pay" or "## What you can do". Under each heading write short bullet points starting with "- ". '
+                    'Do not repeat a point you have already made. No bold text and no tables.')
+V6_FMT_LAYOUT_BULLETS = (
+    '- Then add only what the direct answer has not already said, in the layout that fits it: at most three short sections '
+    'that start with "## " and a plain heading (for example "## What your employer must pay" or "## What you can do"), '
+    'short bullet points starting with "- ", or short paragraphs. Keep a simple answer short. Do not repeat a point you '
+    'have already made.\n'
+    '- You may use bold (**like this**) for a few important amounts, deadlines and entitlements, never for whole '
+    'sentences. Close the bold before the marker.\n'
+    '- Use a Markdown table only when the answer compares several values or categories that the question needs (for '
+    'example leave or notice by length of service, or rates by pay basis), with a header row and a separator row, and a '
+    'marker in every cell that states the law.')
+assert SYSTEM_RULES_V6.count(V6_LAYOUT_BULLET) == 1
+SYSTEM_RULES_V6_FMT = SYSTEM_RULES_V6.replace(V6_LAYOUT_BULLET, V6_FMT_LAYOUT_BULLETS)
+
 # m4-v7: the experiment baseline (never adopted), kept for the comparison arm.
 SYSTEM_RULES_V7 = f"""{ROLE}
 
@@ -266,6 +286,7 @@ DEMONSTRATIONS = [
 PROMPT = ChatPromptTemplate.from_messages([("system", SYSTEM_RULES), ("human", USER_TEMPLATE)])
 PROMPTS = {
     "m4-v6": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6), ("human", USER_TEMPLATE)]),
+    "m4-v6-fmt": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V6_FMT), ("human", USER_TEMPLATE)]),
     "m4-v7": ChatPromptTemplate.from_messages([("system", SYSTEM_RULES_V7), ("human", USER_TEMPLATE)]),
     PROMPT_VERSION: PROMPT,
     # Message objects, not templates: demonstration text is sent as is (no {} parsing).
