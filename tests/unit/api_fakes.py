@@ -103,14 +103,15 @@ class FakeAnswerer:
     """`resolution`: what resolve() returns for a follow-up (default: keep the question)."""
 
     def __init__(self, error: Exception | None = None, resolution=None):
-        self.error, self.resolution, self.resolved = error, resolution, []
+        self.error, self.resolution, self.resolved, self.originals = error, resolution, [], []
 
     def resolve(self, question, turns):
         from src.generation.condense import Resolution
         self.resolved.append((question, list(turns)))
         return self.resolution or Resolution("keep", question)
 
-    def answer(self, result):
+    def answer(self, result, original=None):
+        self.originals.append(original)
         if self.error is not None and not result.abstained:
             raise self.error
         return generated(result)

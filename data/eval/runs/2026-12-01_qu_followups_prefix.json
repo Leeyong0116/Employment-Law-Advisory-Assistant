@@ -1,0 +1,827 @@
+{
+  "independence_keep_or_same_as_alone": "64/77",
+  "independence_unclear": [
+    "JTKSM-11",
+    "JTKSM-45",
+    "RDT-010"
+  ],
+  "conversations_same_decision_as_before": "10/11",
+  "independence": [
+    {
+      "id": "JPPM-002",
+      "donor": "SWK-069",
+      "question": "What can an employee do if they believe they have been unfairly dismissed?",
+      "decision": "keep",
+      "query": "What can an employee do if they believe they have been unfairly dismissed?",
+      "alone_decision": "keep",
+      "alone_query": "What can an employee do if they believe they have been unfairly dismissed?"
+    },
+    {
+      "id": "JPPM-003",
+      "donor": "JTKSM-15",
+      "question": "Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?",
+      "decision": "keep",
+      "query": "Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?",
+      "alone_decision": "keep",
+      "alone_query": "Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?"
+    },
+    {
+      "id": "JPPM-005",
+      "donor": "JPPM-009",
+      "question": "What are the requirements for filing a representation for reinstatement?",
+      "decision": "keep",
+      "query": "What are the requirements for filing a representation for reinstatement?",
+      "alone_decision": "keep",
+      "alone_query": "What are the requirements for filing a representation for reinstatement?"
+    },
+    {
+      "id": "JPPM-008",
+      "donor": "SBH-022",
+      "question": "What is meant by Collective Bargaining?",
+      "decision": "keep",
+      "query": "What is meant by Collective Bargaining?",
+      "alone_decision": "keep",
+      "alone_query": "What is meant by Collective Bargaining?"
+    },
+    {
+      "id": "JPPM-009",
+      "donor": "RDT-006",
+      "question": "How to obtain cognizance for a Collective Agreement?",
+      "decision": "keep",
+      "query": "How to obtain cognizance for a Collective Agreement?",
+      "alone_decision": "keep",
+      "alone_query": "How to obtain cognizance for a Collective Agreement?"
+    },
+    {
+      "id": "JPPM-011",
+      "donor": "RDT-005",
+      "question": "What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?",
+      "decision": "keep",
+      "query": "What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?",
+      "alone_decision": "keep",
+      "alone_query": "What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?"
+    },
+    {
+      "id": "JTKSM-05",
+      "donor": "JTKSM-13",
+      "question": "Does this amendment apply throughout Malaysia?",
+      "decision": "rewrite",
+      "query": "Does the amendment to the Employment Act 1955 on terminating the employment of a pregnant female employee apply throughout Malaysia?",
+      "alone_decision": "keep",
+      "alone_query": "Does this amendment apply throughout Malaysia?"
+    },
+    {
+      "id": "JTKSM-07",
+      "donor": "SWK-091",
+      "question": "Does this mean that high-salaried employees are also eligible for overtime pay?",
+      "decision": "rewrite",
+      "query": "Does the Minimum Wages Order 2024 mean that high-salaried employees are also eligible for overtime pay?",
+      "alone_decision": "keep",
+      "alone_query": "Does this mean that high-salaried employees are also eligible for overtime pay?"
+    },
+    {
+      "id": "JTKSM-10",
+      "donor": "JTKSM-05",
+      "question": "With the repeal of section 44A of this act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?",
+      "decision": "rewrite",
+      "query": "With the repeal of section 44A of the Employment Act 1955, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?",
+      "alone_decision": "rewrite",
+      "alone_query": "With the repeal of section 44A of this Act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?"
+    },
+    {
+      "id": "JTKSM-11",
+      "donor": "SWK-086",
+      "question": "Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?",
+      "decision": "unclear",
+      "query": "Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?",
+      "alone_decision": "keep",
+      "alone_query": "Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?"
+    },
+    {
+      "id": "JTKSM-13",
+      "donor": "JPPM-011",
+      "question": "Can employers terminate the employment of a pregnant female employee?",
+      "decision": "keep",
+      "query": "Can employers terminate the employment of a pregnant female employee?",
+      "alone_decision": "keep",
+      "alone_query": "Can employers terminate the employment of a pregnant female employee?"
+    },
+    {
+      "id": "JTKSM-15",
+      "donor": "SWK-092",
+      "question": "What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?",
+      "decision": "keep",
+      "query": "What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?",
+      "alone_decision": "keep",
+      "alone_query": "What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?"
+    },
+    {
+      "id": "JTKSM-16",
+      "donor": "SWK-023",
+      "question": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?",
+      "decision": "keep",
+      "query": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?",
+      "alone_decision": "keep",
+      "alone_query": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?"
+    },
+    {
+      "id": "JTKSM-19",
+      "donor": "JPPM-005",
+      "question": "When does paternity leave start, and can it be taken intermittently?",
+      "decision": "keep",
+      "query": "When does paternity leave start, and can it be taken intermittently?",
+      "alone_decision": "keep",
+      "alone_query": "When does paternity leave start, and can it be taken intermittently?"
+    },
+    {
+      "id": "JTKSM-26",
+      "donor": "JPPM-003",
+      "question": "What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?",
+      "decision": "keep",
+      "query": "What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?",
+      "alone_decision": "keep",
+      "alone_query": "What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?"
+    },
+    {
+      "id": "JTKSM-34",
+      "donor": "JPPM-011",
+      "question": "Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?",
+      "decision": "keep",
+      "query": "Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?",
+      "alone_decision": "keep",
+      "alone_query": "Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?"
+    },
+    {
+      "id": "JTKSM-35",
+      "donor": "JTKSM-40",
+      "question": "If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?",
+      "decision": "rewrite",
+      "query": "If an employer practising a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?",
+      "alone_decision": "keep",
+      "alone_query": "If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?"
+    },
+    {
+      "id": "JTKSM-37",
+      "donor": "JTKSM-44",
+      "question": "What is the formula for calculating the salary for an incomplete working month as stipulated by this amendment?",
+      "decision": "rewrite",
+      "query": "What is the formula for calculating the wages for an incomplete working month as stipulated by this amendment?",
+      "alone_decision": "keep",
+      "alone_query": "What is the formula for calculating the salary for an incomplete working month as stipulated by this amendment?"
+    },
+    {
+      "id": "JTKSM-40",
+      "donor": "SWK-134",
+      "question": "Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?",
+      "decision": "rewrite",
+      "query": "Does this amendment require prior approval from the Director General of JTKSM for wage payments by cheque or cash to employees other than domestic servants?",
+      "alone_decision": "keep",
+      "alone_query": "Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?"
+    },
+    {
+      "id": "JTKSM-44",
+      "donor": "SWK-092",
+      "question": "Is the employer also responsible for reporting to the Director General of JTKSM when a foreign worker terminates their own service or absconds from their place of employment?",
+      "decision": "keep",
+      "query": "Is the employer also responsible for reporting to the Director General of JTKSM when a foreign worker terminates their own service or absconds from their place of employment?",
+      "alone_decision": "keep",
+      "alone_query": "Is the employer also responsible for reporting to the Director General of JTKSM when a foreign worker terminates their own service or absconds from their place of employment?"
+    },
+    {
+      "id": "JTKSM-45",
+      "donor": "JPPM-003",
+      "question": "Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?",
+      "decision": "unclear",
+      "query": "Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?",
+      "alone_decision": "keep",
+      "alone_query": "Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?"
+    },
+    {
+      "id": "JTKSM-64",
+      "donor": "SWK-124",
+      "question": "What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?",
+      "decision": "keep",
+      "query": "What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?",
+      "alone_decision": "keep",
+      "alone_query": "What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?"
+    },
+    {
+      "id": "JTKSM-68",
+      "donor": "JTKSM-40",
+      "question": "I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?",
+      "decision": "keep",
+      "query": "I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?",
+      "alone_decision": "keep",
+      "alone_query": "I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?"
+    },
+    {
+      "id": "JTKSM-71",
+      "donor": "SWK-033",
+      "question": "What is defined as forced labour under this amendment?",
+      "decision": "keep",
+      "query": "What is defined as forced labour under this amendment?",
+      "alone_decision": "keep",
+      "alone_query": "What is defined as forced labour under this amendment?"
+    },
+    {
+      "id": "JTKSM-74",
+      "donor": "SWK-028",
+      "question": "What elements can prove that someone is an employee in the absence of a written employment contract?",
+      "decision": "keep",
+      "query": "What elements can prove that someone is an employee in the absence of a written employment contract?",
+      "alone_decision": "keep",
+      "alone_query": "What elements can prove that someone is an employee in the absence of a written employment contract?"
+    },
+    {
+      "id": "RDT-005",
+      "donor": "JTKSM-64",
+      "question": "I got fired an hour before work ended without any warning letter or termination letter. My boss told me not to come to work and that he'll pay me a month's worth of salary later, and asked me to give him a resignation letter. What do I do?",
+      "decision": "rewrite",
+      "query": "I was dismissed an hour before work ended without any warning letter or termination letter. My employer told me not to come to work and that he will pay me one month's wages later, and asked me to give him a resignation letter. What should I do?",
+      "alone_decision": "rewrite",
+      "alone_query": "I was dismissed an hour before work ended without any warning letter or termination letter. My employer told me not to come to work and that he will pay me a month's wages later, and asked me to give him a resignation letter. What should I do?"
+    },
+    {
+      "id": "RDT-006",
+      "donor": "SWK-040",
+      "question": "In my offer letter I need to give 1 month notice. But I haven't gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?",
+      "decision": "rewrite",
+      "query": "My offer letter requires one month's notice. I have not received my wages for three months, which led me to resign without notice. Does my employer still need to pay me my three months' wages, or do I need to pay my employer one month's wages as compensation as stated in the offer letter?",
+      "alone_decision": "keep",
+      "alone_query": "In my offer letter I need to give 1 month notice. But I haven't gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?"
+    },
+    {
+      "id": "RDT-007",
+      "donor": "SWK-165",
+      "question": "My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?",
+      "decision": "rewrite",
+      "query": "My supervisor said I am going to be dismissed and this month is my last month due to poor performance. There is no written contract between me and my employer (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?",
+      "alone_decision": "keep",
+      "alone_query": "My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?"
+    },
+    {
+      "id": "RDT-008",
+      "donor": "JTKSM-71",
+      "question": "The 3-year contract I have been offered requires three months' notice even during probation, and on top of that a penalty equal to my monthly salary for every unfulfilled month of the contract if I leave early. Is this allowed, and can I report them to the labour department?",
+      "decision": "keep",
+      "query": "The 3-year contract I have been offered requires three months' notice even during probation, and on top of that a penalty equal to my monthly salary for every unfulfilled month of the contract if I leave early. Is this allowed, and can I report them to the labour department?",
+      "alone_decision": "keep",
+      "alone_query": "The 3-year contract I have been offered requires three months' notice even during probation, and on top of that a penalty equal to my monthly salary for every unfulfilled month of the contract if I leave early. Is this allowed, and can I report them to the labour department?"
+    },
+    {
+      "id": "RDT-010",
+      "donor": "JPPM-002",
+      "question": "My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after that only x1 per hour. Can I actually sue my boss for this?",
+      "decision": "unclear",
+      "query": "My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after that only x1 per hour. Can I actually sue my boss for this?",
+      "alone_decision": "keep",
+      "alone_query": "My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after that only x1 per hour. Can I actually sue my boss for this?"
+    },
+    {
+      "id": "SBH-022",
+      "donor": "JTKSM-15",
+      "question": "When is the deadline for wage payment?",
+      "decision": "keep",
+      "query": "When is the deadline for wage payment?",
+      "alone_decision": "keep",
+      "alone_query": "When is the deadline for wage payment?"
+    },
+    {
+      "id": "SBH-026",
+      "donor": "SWK-028",
+      "question": "Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?",
+      "decision": "keep",
+      "query": "Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?",
+      "alone_decision": "keep",
+      "alone_query": "Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?"
+    },
+    {
+      "id": "SBH-027",
+      "donor": "SBH-040",
+      "question": "Can deductions be made for the purpose of paying for uniforms or accommodation rent?",
+      "decision": "keep",
+      "query": "Can deductions be made for the purpose of paying for uniforms or accommodation rent?",
+      "alone_decision": "keep",
+      "alone_query": "Can deductions be made for the purpose of paying for uniforms or accommodation rent?"
+    },
+    {
+      "id": "SBH-038",
+      "donor": "SBH-022",
+      "question": "Do terms and conditions that are less favorable to the employee apply?",
+      "decision": "keep",
+      "query": "Do terms and conditions that are less favorable to the employee apply?",
+      "alone_decision": "keep",
+      "alone_query": "Do terms and conditions that are less favorable to the employee apply?"
+    },
+    {
+      "id": "SBH-040",
+      "donor": "JTKSM-15",
+      "question": "What is the notice period that must be given by the employer or employee?",
+      "decision": "rewrite",
+      "query": "What is the notice period that must be given by the employer or employee for paternity leave?",
+      "alone_decision": "keep",
+      "alone_query": "What is the notice period that must be given by the employer or employee?"
+    },
+    {
+      "id": "SBH-041",
+      "donor": "JTKSM-37",
+      "question": "Under what circumstances can an employer terminate an employee’s contract without notice?",
+      "decision": "keep",
+      "query": "Under what circumstances can an employer terminate an employee’s contract without notice?",
+      "alone_decision": "keep",
+      "alone_query": "Under what circumstances can an employer terminate an employee’s contract without notice?"
+    },
+    {
+      "id": "SBH-043",
+      "donor": "SBH-027",
+      "question": "How many days of paid maternity leave is a female employee entitled to receive?",
+      "decision": "keep",
+      "query": "How many days of paid maternity leave is a female employee entitled to receive?",
+      "alone_decision": "keep",
+      "alone_query": "How many days of paid maternity leave is a female employee entitled to receive?"
+    },
+    {
+      "id": "SBH-046",
+      "donor": "JTKSM-05",
+      "question": "When can maternity leave be taken?",
+      "decision": "keep",
+      "query": "When can maternity leave be taken?",
+      "alone_decision": "keep",
+      "alone_query": "When can maternity leave be taken?"
+    },
+    {
+      "id": "SBH-051",
+      "donor": "JPPM-011",
+      "question": "How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?",
+      "decision": "rewrite",
+      "query": "How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?",
+      "alone_decision": "keep",
+      "alone_query": "How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?"
+    },
+    {
+      "id": "SBH-078",
+      "donor": "SBH-051",
+      "question": "What is the punishment if an employer is late in paying wages?",
+      "decision": "keep",
+      "query": "What is the punishment if an employer is late in paying wages?",
+      "alone_decision": "keep",
+      "alone_query": "What is the punishment if an employer is late in paying wages?"
+    },
+    {
+      "id": "SBH-094",
+      "donor": "JTKSM-13",
+      "question": "Is it an offence for someone to employ non-resident workers without an employment licence?",
+      "decision": "keep",
+      "query": "Is it an offence for someone to employ non-resident workers without an employment licence?",
+      "alone_decision": "keep",
+      "alone_query": "Is it an offence for someone to employ non-resident workers without an employment licence?"
+    },
+    {
+      "id": "SWK-008",
+      "donor": "SBH-041",
+      "question": "When is the last period of wage payment?",
+      "decision": "rewrite",
+      "query": "When is the last period of wage payment?",
+      "alone_decision": "keep",
+      "alone_query": "When is the last period of wage payment?"
+    },
+    {
+      "id": "SWK-023",
+      "donor": "SBH-022",
+      "question": "What is the notice period required to be given by the employer or the employee?",
+      "decision": "keep",
+      "query": "What is the notice period required to be given by the employer or the employee?",
+      "alone_decision": "keep",
+      "alone_query": "What is the notice period required to be given by the employer or the employee?"
+    },
+    {
+      "id": "SWK-028",
+      "donor": "SWK-093",
+      "question": "How many days of paid maternity leave are female employees eligible to receive?",
+      "decision": "keep",
+      "query": "How many days of paid maternity leave are female employees eligible to receive?",
+      "alone_decision": "keep",
+      "alone_query": "How many days of paid maternity leave are female employees eligible to receive?"
+    },
+    {
+      "id": "SWK-040",
+      "donor": "RDT-005",
+      "question": "How many days of annual leave is an employee entitled to?",
+      "decision": "keep",
+      "query": "How many days of annual leave is an employee entitled to?",
+      "alone_decision": "keep",
+      "alone_query": "How many days of annual leave is an employee entitled to?"
+    },
+    {
+      "id": "SWK-044",
+      "donor": "JPPM-005",
+      "question": "How long does it take for an employee to notify the employer about their sick leave?",
+      "decision": "keep",
+      "query": "How long does it take for an employee to notify the employer about their sick leave?",
+      "alone_decision": "keep",
+      "alone_query": "How long does it take for an employee to notify the employer about their sick leave?"
+    },
+    {
+      "id": "SWK-106",
+      "donor": "SWK-008",
+      "question": "If the Director determines under Section 9D that sexual harassment has occurred, may the employee terminate the contract of service without notice and claim compensation in lieu of notice and termination benefits from the employer?",
+      "decision": "keep",
+      "query": "If the Director determines under Section 9D that sexual harassment has occurred, may the employee terminate the contract of service without notice and claim compensation in lieu of notice and termination benefits from the employer?",
+      "alone_decision": "keep",
+      "alone_query": "If the Director determines under Section 9D that sexual harassment has occurred, may the employee terminate the contract of service without notice and claim compensation in lieu of notice and termination benefits from the employer?"
+    },
+    {
+      "id": "SWK-124",
+      "donor": "SWK-033",
+      "question": "Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?",
+      "decision": "keep",
+      "query": "Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?",
+      "alone_decision": "keep",
+      "alone_query": "Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?"
+    },
+    {
+      "id": "SWK-134",
+      "donor": "JTKSM-10",
+      "question": "Can an employer terminate the services of a pregnant female employee?",
+      "decision": "keep",
+      "query": "Can an employer terminate the services of a pregnant female employee?",
+      "alone_decision": "keep",
+      "alone_query": "Can an employer terminate the services of a pregnant female employee?"
+    },
+    {
+      "id": "SWK-145",
+      "donor": "SBH-040",
+      "question": "To implement the reduction of working hours from 48 hours to 45 hours per week, may the employer reduce the number of working days from six to five days per week and increase daily working hours from 8 hours to 9 hours?",
+      "decision": "keep",
+      "query": "To implement the reduction of working hours from 48 hours to 45 hours per week, may the employer reduce the number of working days from six to five days per week and increase daily working hours from 8 hours to 9 hours?",
+      "alone_decision": "keep",
+      "alone_query": "To implement the reduction of working hours from 48 hours to 45 hours per week, may the employer reduce the number of working days from six to five days per week and increase daily working hours from 8 hours to 9 hours?"
+    },
+    {
+      "id": "SWK-152",
+      "donor": "JPPM-011",
+      "question": "What is the new entitlement for sick leave and hospitalisation leave effective from 1 May 2025?",
+      "decision": "keep",
+      "query": "What is the new entitlement for sick leave and hospitalisation leave effective from 1 May 2025?",
+      "alone_decision": "keep",
+      "alone_query": "What is the new entitlement for sick leave and hospitalisation leave effective from 1 May 2025?"
+    },
+    {
+      "id": "SWK-155",
+      "donor": "SWK-088",
+      "question": "What are the requirements for a male employee to receive 7 days of paid paternity leave?",
+      "decision": "keep",
+      "query": "What are the requirements for a male employee to receive 7 days of paid paternity leave?",
+      "alone_decision": "keep",
+      "alone_query": "What are the requirements for a male employee to receive 7 days of paid paternity leave?"
+    },
+    {
+      "id": "SWK-165",
+      "donor": "RDT-007",
+      "question": "After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?",
+      "decision": "rewrite",
+      "query": "After the enactment of this amendment, can an employer pay wages for work done on rest days, public holidays, and overtime not later than the last day of the next wage period?",
+      "alone_decision": "keep",
+      "alone_query": "After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?"
+    },
+    {
+      "id": "SWK-184",
+      "donor": "SWK-093",
+      "question": "Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?",
+      "decision": "keep",
+      "query": "Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?",
+      "alone_decision": "keep",
+      "alone_query": "Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?"
+    },
+    {
+      "id": "JTKSM-49",
+      "donor": "SBH-051",
+      "question": "Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?",
+      "decision": "keep",
+      "query": "Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?",
+      "alone_decision": "keep",
+      "alone_query": "Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?"
+    },
+    {
+      "id": "SBH-073",
+      "donor": "SWK-155",
+      "question": "What is the rate of severance pay?",
+      "decision": "keep",
+      "query": "What is the rate of severance pay?",
+      "alone_decision": "keep",
+      "alone_query": "What is the rate of severance pay?"
+    },
+    {
+      "id": "SWK-033",
+      "donor": "JTKSM-37",
+      "question": "What is the limit for overtime work?",
+      "decision": "keep",
+      "query": "What is the limit for overtime work?",
+      "alone_decision": "keep",
+      "alone_query": "What is the limit for overtime work?"
+    },
+    {
+      "id": "JPPM-012",
+      "donor": "JTKSM-10",
+      "question": "What is a Judicial Review?",
+      "decision": "keep",
+      "query": "What is a Judicial Review?",
+      "alone_decision": "keep",
+      "alone_query": "What is a Judicial Review?"
+    },
+    {
+      "id": "JPPM-013",
+      "donor": "JPPM-005",
+      "question": "What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources",
+      "decision": "keep",
+      "query": "What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources",
+      "alone_decision": "keep",
+      "alone_query": "What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources"
+    },
+    {
+      "id": "RDT-009",
+      "donor": "JTKSM-44",
+      "question": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+      "decision": "rewrite",
+      "query": "My employer has failed to pay my EPF contributions for 6 months and I am resigning. HR says the full and final settlement will be processed within 45 days of the last working day. Will the settlement include the unpaid EPF contributions, should I wait for those 45 days, or should I complain to EPF?",
+      "alone_decision": "keep",
+      "alone_query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?"
+    },
+    {
+      "id": "SBH-007",
+      "donor": "SBH-026",
+      "question": "What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?",
+      "decision": "keep",
+      "query": "What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?",
+      "alone_decision": "keep",
+      "alone_query": "What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?"
+    },
+    {
+      "id": "SBH-008",
+      "donor": "JTKSM-11",
+      "question": "What are the requirements for applying for a PEA (Private Employment Agency) license?",
+      "decision": "keep",
+      "query": "What are the requirements for applying for a PEA (Private Employment Agency) license?",
+      "alone_decision": "keep",
+      "alone_query": "What are the requirements for applying for a PEA (Private Employment Agency) license?"
+    },
+    {
+      "id": "SBH-010",
+      "donor": "RDT-005",
+      "question": "How to apply for a PEA (Private Employment Agency) license?",
+      "decision": "keep",
+      "query": "How to apply for a PEA (Private Employment Agency) license?",
+      "alone_decision": "keep",
+      "alone_query": "How to apply for a PEA (Private Employment Agency) license?"
+    },
+    {
+      "id": "SBH-011",
+      "donor": "JTKSM-13",
+      "question": "What actions can be taken against individuals/agencies operating without a license?",
+      "decision": "keep",
+      "query": "What actions can be taken against individuals/agencies operating without a license?",
+      "alone_decision": "keep",
+      "alone_query": "What actions can be taken against individuals/agencies operating without a license?"
+    },
+    {
+      "id": "SBH-014",
+      "donor": "SWK-008",
+      "question": "Can a PEA (Private Employment Agency) open a branch?",
+      "decision": "keep",
+      "query": "Can a PEA (Private Employment Agency) open a branch?",
+      "alone_decision": "keep",
+      "alone_query": "Can a PEA (Private Employment Agency) open a branch?"
+    },
+    {
+      "id": "SBH-019",
+      "donor": "SBH-022",
+      "question": "What is the amount of the private employment agency licence fee?",
+      "decision": "keep",
+      "query": "What is the amount of the private employment agency licence fee?",
+      "alone_decision": "keep",
+      "alone_query": "What is the amount of the private employment agency licence fee?"
+    },
+    {
+      "id": "SBH-020",
+      "donor": "SWK-106",
+      "question": "What is the security deposit for a private employment agency licence?",
+      "decision": "keep",
+      "query": "What is the security deposit for a private employment agency licence?",
+      "alone_decision": "keep",
+      "alone_query": "What is the security deposit for a private employment agency licence?"
+    },
+    {
+      "id": "SBH-033",
+      "donor": "SWK-086",
+      "question": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+      "decision": "keep",
+      "query": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+      "alone_decision": "keep",
+      "alone_query": "During the shutdown period, are monthly-salaried employees entitled to wages?"
+    },
+    {
+      "id": "SBH-103",
+      "donor": "SBH-051",
+      "question": "What is the maximum age limit for the position of General Worker for a new license application under AP?",
+      "decision": "keep",
+      "query": "What is the maximum age limit for the position of General Worker for a new license application under AP?",
+      "alone_decision": "keep",
+      "alone_query": "What is the maximum age limit for the position of General Worker for a new license application under AP?"
+    },
+    {
+      "id": "SWK-064",
+      "donor": "JTKSM-35",
+      "question": "How much does it cost to file a complaint in the Labour Court?",
+      "decision": "keep",
+      "query": "How much does it cost to file a complaint in the Labour Court?",
+      "alone_decision": "keep",
+      "alone_query": "How much does it cost to file a complaint in the Labour Court?"
+    },
+    {
+      "id": "SWK-069",
+      "donor": "SBH-051",
+      "question": "How to file a complaint?",
+      "decision": "rewrite",
+      "query": "How does an employee file a complaint?",
+      "alone_decision": "keep",
+      "alone_query": "How to file a complaint?"
+    },
+    {
+      "id": "SWK-086",
+      "donor": "SBH-041",
+      "question": "What is the definition of minimum wage?",
+      "decision": "keep",
+      "query": "What is the definition of minimum wage?",
+      "alone_decision": "keep",
+      "alone_query": "What is the definition of minimum wage?"
+    },
+    {
+      "id": "SWK-088",
+      "donor": "JTKSM-35",
+      "question": "What is the minimum wage rate set under the Minimum Wage Order 2024?",
+      "decision": "keep",
+      "query": "What is the minimum wage rate set under the Minimum Wage Order 2024?",
+      "alone_decision": "keep",
+      "alone_query": "What is the minimum wage rate set under the Minimum Wage Order 2024?"
+    },
+    {
+      "id": "SWK-089",
+      "donor": "JTKSM-74",
+      "question": "Who is eligible to receive the minimum wage?",
+      "decision": "keep",
+      "query": "Who is eligible to receive the minimum wage?",
+      "alone_decision": "keep",
+      "alone_query": "Who is eligible to receive the minimum wage?"
+    },
+    {
+      "id": "SWK-091",
+      "donor": "JPPM-009",
+      "question": "What are the legal implications when the Minimum Wage Order 2024 is gazetted?",
+      "decision": "keep",
+      "query": "What are the legal implications when the Minimum Wage Order 2024 is gazetted?",
+      "alone_decision": "keep",
+      "alone_query": "What are the legal implications when the Minimum Wage Order 2024 is gazetted?"
+    },
+    {
+      "id": "SWK-092",
+      "donor": "SWK-069",
+      "question": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?",
+      "decision": "keep",
+      "query": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?",
+      "alone_decision": "keep",
+      "alone_query": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?"
+    },
+    {
+      "id": "SWK-093",
+      "donor": "JTKSM-15",
+      "question": "What are the penalties for employers who do not pay the minimum wage?",
+      "decision": "keep",
+      "query": "What are the penalties for employers who do not pay the minimum wage?",
+      "alone_decision": "keep",
+      "alone_query": "What are the penalties for employers who do not pay the minimum wage?"
+    }
+  ],
+  "conversations": [
+    {
+      "q1": "How many days of annual leave do I get?",
+      "q2": "What if I have worked there for 6 years?",
+      "before": {
+        "decision": "rewrite",
+        "query": "How many days of annual leave do I get if I have worked there for 6 years?",
+        "ms": 1589
+      },
+      "decision": "rewrite",
+      "query": "How many days of annual leave do I get if I have worked for my employer for 6 years?"
+    },
+    {
+      "q1": "What is the minimum wage?",
+      "q2": "Does it apply to my maid?",
+      "before": {
+        "decision": "rewrite",
+        "query": "Does the minimum wage apply to my maid?",
+        "ms": 510
+      },
+      "decision": "rewrite",
+      "query": "Does the minimum wage apply to my domestic servant?"
+    },
+    {
+      "q1": "When must my employer pay my wages?",
+      "q2": "Can you explain the second one?",
+      "before": {
+        "decision": "rewrite",
+        "query": "Can you explain the rule on payment of wages when I terminate my contract without notice?",
+        "ms": 650
+      },
+      "decision": "rewrite",
+      "query": "When must my employer pay the wages I earned up to and including the day before termination if I terminate my contract without notice in a situation the law permits?"
+    },
+    {
+      "q1": "What is the overtime rate on a normal working day?",
+      "q2": "And on a public holiday?",
+      "before": {
+        "decision": "rewrite",
+        "query": "What is the overtime rate on a public holiday?",
+        "ms": 499
+      },
+      "decision": "rewrite",
+      "query": "What is the overtime rate on a public holiday?"
+    },
+    {
+      "q1": "How many days of paid sick leave am I entitled to?",
+      "q2": "What if I am hospitalised?",
+      "before": {
+        "decision": "rewrite",
+        "query": "How many days of paid sick leave am I entitled to if I am hospitalised?",
+        "ms": 561
+      },
+      "decision": "rewrite",
+      "query": "What paid sick leave am I entitled to if I am hospitalised?"
+    },
+    {
+      "q1": "How long is maternity leave?",
+      "q2": "Can my employer deduct money from my salary for uniforms?",
+      "before": {
+        "decision": "keep",
+        "query": "Can my employer deduct money from my salary for uniforms?",
+        "ms": 416
+      },
+      "decision": "keep",
+      "query": "Can my employer deduct money from my salary for uniforms?"
+    },
+    {
+      "q1": "My employer has 3 workers. What is the minimum wage he must pay?",
+      "q2": "What if the company has 10 workers instead?",
+      "before": {
+        "decision": "rewrite",
+        "query": "What is the minimum wage an employer must pay if the company has 10 workers instead?",
+        "ms": 469
+      },
+      "decision": "rewrite",
+      "query": "What is the minimum wage my employer must pay if the company has 10 workers instead?"
+    },
+    {
+      "q1": "What is the minimum wage?",
+      "q2": "And my EPF?",
+      "before": {
+        "decision": "rewrite",
+        "query": "What are the EPF contribution requirements for me?",
+        "ms": 434
+      },
+      "decision": "rewrite",
+      "query": "What are my employer's obligations to contribute to the Employees Provident Fund for me?"
+    },
+    {
+      "q1": "Can my employer terminate a pregnant employee?",
+      "q2": "What does that mean for me?",
+      "before": {
+        "decision": "rewrite",
+        "query": "What does the prohibition on terminating a pregnant employee mean for me?",
+        "ms": 676
+      },
+      "decision": "rewrite",
+      "query": "What does the prohibition on an employer terminating a pregnant employee mean for me?"
+    },
+    {
+      "q1": "How long is maternity leave?",
+      "q2": "Is it paid?",
+      "before": {
+        "decision": "rewrite",
+        "query": "Is maternity leave in Sarawak paid?",
+        "ms": 503
+      },
+      "decision": "rewrite",
+      "query": "Is maternity leave paid?"
+    },
+    {
+      "q1": "What does the law say about rest days?",
+      "q2": "Explain the third one",
+      "before": {
+        "decision": "rewrite",
+        "query": "Explain the third point about rest days in the earlier answer.",
+        "ms": 783
+      },
+      "decision": "unclear",
+      "query": "Explain the third one"
+    }
+  ]
+}

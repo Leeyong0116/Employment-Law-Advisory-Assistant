@@ -50,7 +50,7 @@ def ask_events(engine: Engine, request: AskRequest) -> Iterator[str]:
                                 "multiple_jurisdictions": result.multiple_jurisdictions})
         if not result.abstained:
             yield sse("stage", {"stage": "generating"})
-        yield sse("answer", engine.interpreted(engine.answer(result), request.query, resolution))
+        yield sse("answer", engine.interpreted(engine.answer(result, request.query), request.query, resolution))
     except Exception as exc:  # the stream has started: report in-band, never cut the connection
         mapped = error_for(exc)
         if mapped is None:

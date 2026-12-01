@@ -18,7 +18,7 @@ from pydantic import BaseModel
 
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
-PROMPT_VERSION = "m4-v5"  # v5: the user's viewpoint, conditions, no absence as law, steps, FOLLOW-UPS (2026-11-30)
+PROMPT_VERSION = "m4-v6"  # v6: the user's own words beside an understood question (2026-12-01); v5: viewpoint, conditions, no absence as law, FOLLOW-UPS
 INSUFFICIENT = "INSUFFICIENT_CONTEXT"
 LIMITS = "LIMITS:"
 FOLLOW_UPS = "FOLLOW-UPS:"
@@ -108,8 +108,9 @@ def _jurisdiction_key(label: str) -> str:
     return label.lower().replace(" ", "_")
 
 
-def build_prompt(result: RetrievalResult, jurisdiction_notes: dict) -> Prompt:
-    """Template inputs and numbered blocks for one answerable RetrievalResult."""
+def build_prompt(result: RetrievalResult, jurisdiction_notes: dict, original: str | None = None) -> Prompt:
+    """Template inputs and numbered blocks for one answerable RetrievalResult. `original`: what the user
+    typed, added only when it differs from the searched question (query understanding, 2026-12-01)."""
     if result.abstained:
         raise ValueError("retrieval abstained: there is nothing to build a prompt from")
     blocks = list(result.chunks)
@@ -120,6 +121,7 @@ def build_prompt(result: RetrievalResult, jurisdiction_notes: dict) -> Prompt:
         "region": REGION_NAMES.get(result.region, result.region) if result.region else "not given",
         "notes": "".join(f"Note: {note}\n\n" for note in notes),
         "context": "\n\n".join(_block(n, chunk, position) for n, chunk in enumerate(blocks, start=1)),
-        "question": result.query,
+        "question": result.query if not original or original == result.query
+        else f"{result.query}\nThe user's own words (for reference, not a source): {original}",
     }
     return Prompt(variables=variables, blocks=blocks, notes=notes)

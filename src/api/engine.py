@@ -31,7 +31,7 @@ import yaml
 from src.api.schema import Meta, Provision
 from src.generation.answer import abstained_answer, unclear_answer
 from src.generation.condense import Resolution
-from src.generation.llm import SessionExpired
+from src.generation.llm import GeneratorError, SessionExpired
 from src.generation.prompt import PROMPT_VERSION
 from src.generation.schema import DISCLAIMER, GeneratedAnswer
 from src.retrieval.schema import RetrievalResult
@@ -91,14 +91,14 @@ class Engine:
                 self._answerer = self._factory()
             return self._answerer
 
-    def answer(self, result: RetrievalResult) -> GeneratedAnswer:
+    def answer(self, result: RetrievalResult, original: str | None = None) -> GeneratedAnswer:
         if result.abstained:  # no model call, so no answerer: works with no generator in .env
             log.info("answer region=%s status=abstained ms=0", result.region)
             return abstained_answer(result)
         start = time.perf_counter()
         answerer = self._get_answerer()
         try:
-            answer = answerer.answer(result)
+            answer = answerer.answer(result, original)
         except SessionExpired:
             with self._answerer_lock:
                 if self._answerer is answerer:  # a late failure must not drop one rebuilt meanwhile
@@ -108,13 +108,16 @@ class Engine:
         return answer
 
     def resolve(self, query: str, history: Sequence = ()) -> Resolution:
-        """What to search for (plan 2026-11-30, follow-up questions).
+        """What to search for (follow-ups 2026-11-30; query understanding 2026-12-01).
 
-        No history: the user's exact question, with no model call (the single-turn path).
-        A follow-up: the language gate on the raw text first (a Malay follow-up must not be
-        translated past it; retrieve() then abstains on it), then one KEEP / REWRITE / UNCLEAR call.
+        The language gate on the raw text comes first (Malay is never translated past it;
+        retrieve() then abstains on it). Then one KEEP / REWRITE / UNCLEAR call for a follow-up,
+        and for a first question too when `api.query_understanding` is on (otherwise the user's
+        exact text, with no model call). A first question falls back to the user's text if the
+        call fails; a follow-up never does.
         """
-        if not history or not self.retriever.language_gate.check(query).passed:
+        understand = history or self.config["api"].get("query_understanding", False)
+        if not understand or not self.retriever.language_gate.check(query).passed:
             return Resolution("keep", query)
         start = time.perf_counter()
         answerer = self._get_answerer()
@@ -125,7 +128,12 @@ class Engine:
                 if self._answerer is answerer:
                     self._answerer = None
             raise
-        log.info("follow-up decision=%s turns=%d ms=%d", resolution.decision, len(history), _ms(start))
+        except GeneratorError as error:
+            if history:
+                raise  # a follow-up is never searched on a guess
+            log.warning("query understanding failed type=%s: searching the user's text", type(error).__name__)
+            return Resolution("keep", query)
+        log.info("understanding decision=%s turns=%d ms=%d", resolution.decision, len(history), _ms(start))
         return resolution
 
     def unclear(self, query: str, region: str | None) -> GeneratedAnswer:
@@ -142,7 +150,8 @@ class Engine:
         resolution = self.resolve(query, history)
         if resolution.decision == "unclear":
             return self.unclear(query, region)
-        return self.interpreted(self.answer(self.retrieve(resolution.query, region)), query, resolution)
+        result = self.retrieve(resolution.query, region)
+        return self.interpreted(self.answer(result, query), query, resolution)
 
     def provision(self, chunk_id: str) -> Provision | None:
         chunk = self.retriever.chunks.get(chunk_id)

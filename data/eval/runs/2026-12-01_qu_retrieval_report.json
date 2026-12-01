@@ -1,0 +1,155 @@
+{
+  "gold_v2": {
+    "items": 77,
+    "keep": "75/77",
+    "stable_decision": "76/77",
+    "stable_text": "76/77",
+    "added_ms": {
+      "median": 691,
+      "p95": 981
+    },
+    "off": {
+      "retrieval": {
+        "n": 60,
+        "hit@1": 0.667,
+        "hit@5": 0.9,
+        "mrr": 0.766,
+        "recall_top5": 0.769,
+        "recall_final": 0.794,
+        "ragas_id_precision": 0.209,
+        "ragas_id_recall": 0.794
+      },
+      "in_scope_wrongly_declined": "7/60",
+      "in_scope_wrongly_declined_ids": [
+        "JTKSM-07",
+        "JTKSM-26",
+        "JTKSM-45",
+        "RDT-008",
+        "RDT-010",
+        "SWK-145",
+        "SWK-089"
+      ],
+      "out_of_scope_accepted": "4/14",
+      "out_of_scope_accepted_ids": [
+        "JPPM-013",
+        "RDT-009",
+        "SBH-033",
+        "SWK-069"
+      ],
+      "misses_at_5": [
+        "JTKSM-07",
+        "JTKSM-45",
+        "RDT-006",
+        "SBH-043",
+        "SBH-078",
+        "SWK-089"
+      ]
+    },
+    "on": {
+      "retrieval": {
+        "n": 60,
+        "hit@1": 0.683,
+        "hit@5": 0.9,
+        "mrr": 0.774,
+        "recall_top5": 0.772,
+        "recall_final": 0.797,
+        "ragas_id_precision": 0.214,
+        "ragas_id_recall": 0.797
+      },
+      "in_scope_wrongly_declined": "7/60",
+      "in_scope_wrongly_declined_ids": [
+        "JTKSM-07",
+        "JTKSM-26",
+        "JTKSM-45",
+        "RDT-008",
+        "RDT-010",
+        "SWK-145",
+        "SWK-089"
+      ],
+      "out_of_scope_accepted": "4/14",
+      "out_of_scope_accepted_ids": [
+        "JPPM-013",
+        "RDT-009",
+        "SBH-033",
+        "SWK-069"
+      ],
+      "misses_at_5": [
+        "JTKSM-07",
+        "JTKSM-45",
+        "RDT-006",
+        "SBH-043",
+        "SBH-078",
+        "SWK-089"
+      ]
+    }
+  },
+  "noisy_v1": {
+    "items": 40,
+    "keep": "8/40",
+    "stable_decision": "40/40",
+    "stable_text": "32/40",
+    "added_ms": {
+      "median": 699.0,
+      "p95": 988
+    },
+    "off": {
+      "retrieval": {
+        "n": 30,
+        "hit@1": 0.667,
+        "hit@5": 0.833,
+        "mrr": 0.731,
+        "recall_top5": 0.797,
+        "recall_final": 0.797,
+        "ragas_id_precision": 0.203,
+        "ragas_id_recall": 0.797
+      },
+      "in_scope_wrongly_declined": "6/30",
+      "in_scope_wrongly_declined_ids": [
+        "NOISY-JTKSM-26",
+        "NOISY-JTKSM-44",
+        "NOISY-JTKSM-68",
+        "NOISY-RDT-010",
+        "NOISY-SBH-027",
+        "NOISY-SWK-044"
+      ],
+      "out_of_scope_accepted": "2/10",
+      "out_of_scope_accepted_ids": [
+        "NOISY-JPPM-013",
+        "NOISY-SWK-069"
+      ],
+      "misses_at_5": [
+        "NOISY-JPPM-003",
+        "NOISY-RDT-005",
+        "NOISY-RDT-006",
+        "NOISY-SBH-027",
+        "NOISY-SWK-044"
+      ]
+    },
+    "on": {
+      "retrieval": {
+        "n": 30,
+        "hit@1": 0.7,
+        "hit@5": 0.933,
+        "mrr": 0.8,
+        "recall_top5": 0.872,
+        "recall_final": 0.872,
+        "ragas_id_precision": 0.229,
+        "ragas_id_recall": 0.872
+      },
+      "in_scope_wrongly_declined": "2/30",
+      "in_scope_wrongly_declined_ids": [
+        "NOISY-JTKSM-26",
+        "NOISY-RDT-010"
+      ],
+      "out_of_scope_accepted": "2/10",
+      "out_of_scope_accepted_ids": [
+        "NOISY-SBH-033",
+        "NOISY-SWK-069"
+      ],
+      "misses_at_5": [
+        "NOISY-JPPM-003",
+        "NOISY-RDT-006"
+      ]
+    }
+  }
+}

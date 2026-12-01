@@ -77,3 +77,51 @@ def test_resolve_calls_the_model_once_with_the_conversation():
     chain = RESOLVE_PROMPT | GenericFakeChatModel(messages=iter([message]))
     result = resolve(chain, "What if I have worked for 6 years?", [LEAVE], retries=0)
     assert result == Resolution("rewrite", "How many days of annual leave do I get if I have worked for 6 years?")
+
+
+# Query understanding for every question (plan 2026-12-01, Section 7)
+
+def test_a_first_question_is_never_unclear_it_falls_back_to_the_users_text():
+    q = "can my emplyer cut my salery"
+    for reply in ("UNCLEAR", "", "Sure, here it is", "REWRITE: Can my employer deduct 50 ringgit from my wages?"):
+        assert parse_resolution(reply, q, []) == Resolution("keep", q)
+
+
+def test_a_normalising_rewrite_of_a_first_question_is_used():
+    result = parse_resolution("REWRITE: Can my employer make deductions from my wages?", "can my emplyer cut my salery", [])
+    assert result == Resolution("rewrite", "Can my employer make deductions from my wages?")
+
+
+def test_a_rewrite_that_drops_a_number_is_rejected():
+    q = "my company 8 hrs a day 6 days a week, can they make it 5 days?"
+    assert parse_resolution("REWRITE: Can my employer change my working week to 5 days?", q, []) == Resolution("keep", q)
+    assert parse_resolution("REWRITE: How many days of leave do I get?", "What if I've worked 6 years?", [LEAVE]).decision == "unclear"
+
+
+def test_numbers_in_words_and_digits_count_as_the_same_fact():
+    text = "REWRITE: My employer has not paid my wages for two months. What can I do?"
+    assert parse_resolution(text, "my boss never pay my salary for 2 month", []).decision == "rewrite"
+    text = "REWRITE: What are the requirements for seven days of paid paternity leave?"
+    assert parse_resolution(text, "requirements for 7 day paternity leave w pay?", []).decision == "rewrite"
+
+
+def test_no_history_says_so():
+    assert format_history([]) == "No earlier conversation."
+
+
+def test_rules_normalise_wording_and_keep_every_fact():
+    assert "medical certificate" in RESOLVE_RULES and "domestic servant" in RESOLVE_RULES
+    assert "Keep every fact" in RESOLVE_RULES and "Do not translate" in RESOLVE_RULES
+
+
+def test_a_faithful_rewrite_of_a_long_question_is_not_cut_off():
+    """Bug found in the first follow-up run (2026-12-01): a 300-character cap made for short follow-ups
+    rejected normalised long questions (266 to 310 characters), so they became UNCLEAR after any turn."""
+    q = ("My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with "
+         "half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after "
+         "that only x1 per hour. Can I actually sue my boss for this?")
+    rewrite = ("REWRITE: My normal working hours are 10am to 7pm with a one-hour lunch, but my employer now makes us "
+               "work from 8.45am to 10pm with half an hour for each meal. For overtime we are paid only x1.5 for "
+               "the first 40 hours of the month, and after that only x1 per hour. Can I take legal action against my employer?")
+    assert parse_resolution(rewrite, q, [LEAVE]).decision == "rewrite"
+    assert parse_resolution("REWRITE: " + "very " * 80 + "long?", "What if?", [LEAVE]).decision == "unclear"

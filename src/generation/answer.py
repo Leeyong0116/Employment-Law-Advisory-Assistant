@@ -135,12 +135,12 @@ class Answerer:
         """KEEP / REWRITE / UNCLEAR for a follow-up, with the same chat model (condense.py)."""
         return resolve_follow_up(self.resolve_chain, question, turns, retries=self.settings["retries"])
 
-    def answer(self, result: RetrievalResult) -> GeneratedAnswer:
+    def answer(self, result: RetrievalResult, original: str | None = None) -> GeneratedAnswer:
         base = dict(query=result.query, region=result.region, index_version=result.index_version)
         if result.abstained:
             return abstained_answer(result)
 
-        prompt = build_prompt(result, self.jurisdiction_notes)
+        prompt = build_prompt(result, self.jurisdiction_notes, original)
         start = time.perf_counter()
         reply = invoke_with_retry(self.chain, prompt.variables, retries=self.settings["retries"])
         latency_ms = round((time.perf_counter() - start) * 1000)

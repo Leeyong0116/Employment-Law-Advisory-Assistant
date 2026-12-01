@@ -368,7 +368,8 @@ Notes may be added above the sources. Example: Sarawak's A1754 s.2 replaced "wor
 | `timeout_seconds` | 120 | A slow call fails clearly |
 | `retries` | 3 | Only on 5xx and connection errors; never on an expired HPC session (`SessionExpired`) |
 | `extra_body` | `{thinking: {type: enabled}}` | provider request body, sent as is; DeepSeek thinking ON for answers (2026-12-01 experiment); Qwen3: `{chat_template_kwargs: {enable_thinking: false}}` |
-| `resolver_overrides` | `{extra_body: {thinking: {type: disabled}}}` | settings that differ for the follow-up resolver: thinking OFF |
+| `resolver_overrides` | `{extra_body: {thinking: {type: disabled}}}` | settings that differ for the resolver (follow-ups and query understanding): thinking OFF |
+| `api.query_understanding` | true | every English query goes through the resolver before retrieval (2026-12-01); false = the frozen single-turn path |
 
 **Outcomes:**
 - `answered`;
@@ -694,6 +695,7 @@ Before any change: note the current index version, and save a retrieval baseline
 - **Out-of-scope declined is 60%:** the gate is a safety net, not a guarantee. The model's own `INSUFFICIENT_CONTEXT` catches more (18/20 not answered overall).
 - **Answer latency (thinking on):** DeepSeek reasons before answering; median 13.6 s, P95 35 s, max 59 s on gold v2 (2026-12-01). Thinking off is about 2 s but follows the grounding rules less (devlog `2026-12-01_generator-thinking.md`); kept on by the author's decision: reliability before speed.
 - **Occasional empty reply (thinking on):** 1 in 77 gold v2 calls on 2026-12-01. It fails closed: the API returns 502 `generator_error`, nothing ungrounded is shown, and the user must resend (not retried automatically). An empty resolver reply becomes UNCLEAR.
+- **Query understanding (2026-12-01):** the noisy everyday set is synthetic and small (30 / 10). Rewritten questions make retrieval non-deterministic (32/40 identical text when repeated). The number check is literal ("x1.5", "10:00 p.m."), so some rewrites are rejected; inside a conversation that gives a clarification request (2/77 standalone questions in the independence test). Malay is still declined.
 - **Faithfulness, not legal correctness:** a correctly cited answer can still misread the law; that is checked by reading, not measured automatically.
 
 ---

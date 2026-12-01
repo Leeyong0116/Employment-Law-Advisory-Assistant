@@ -35,7 +35,7 @@ def _render(prompt):
 
 
 def test_prompt_version_and_sentinel():
-    assert PROMPT_VERSION == "m4-v5"
+    assert PROMPT_VERSION == "m4-v6"
     assert INSUFFICIENT == "INSUFFICIENT_CONTEXT"
 
 
@@ -209,3 +209,15 @@ def test_m4_v5_asks_for_clarification_and_follow_up_lines():
     assert "Do not ask about a condition the answer already states" in system
     assert 'add one line that starts "FOLLOW-UPS: "' in system and "Leave this line out otherwise." in system
     assert "Do not repeat a point" in system
+
+
+# Query understanding (plan 2026-12-01): retrieval uses the understood question, generation sees both.
+
+def test_the_users_own_words_go_along_only_when_the_search_differs():
+    chunks = [_chunk("EA1955_s60E_1")]
+    result = _result(chunks)
+    same = build_prompt(result, NOTES, original=result.query)
+    assert same.variables == build_prompt(result, NOTES).variables  # a KEEP prompt is unchanged
+    differs = build_prompt(result, NOTES, original="how many day annual leve i get")
+    assert differs.variables["question"].startswith(result.query)
+    assert "The user's own words (for reference, not a source): how many day annual leve i get" in differs.variables["question"]

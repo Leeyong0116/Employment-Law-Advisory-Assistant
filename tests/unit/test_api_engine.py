@@ -53,7 +53,7 @@ def test_late_session_expiry_keeps_a_newer_answerer():
     fresh = FakeAnswerer()
 
     class Stale:
-        def answer(self, result):
+        def answer(self, result, original=None):
             engine._answerer = fresh  # another request rebuilt it from a refreshed .env meanwhile
             raise SessionExpired("cookie expired")
 
@@ -190,3 +190,55 @@ def test_logs_never_contain_history_or_the_rewrite(caplog):
     engine.ask("what if six years", "peninsular", [_turn("How many days of annual leave?")])
     assert "annual leave" not in caplog.text and "six years" not in caplog.text
     assert "decision=rewrite" in caplog.text
+
+
+# Query understanding for every question (plan 2026-12-01, Section 7)
+
+def _understanding(answerer):
+    engine, retriever, built = engine_with([answerer])
+    engine.config = {**engine.config, "api": {**engine.config["api"], "query_understanding": True}}
+    return engine, retriever
+
+
+def test_with_understanding_on_a_first_question_is_understood_and_both_texts_reach_generation():
+    from src.generation.condense import Resolution
+    answerer = FakeAnswerer(resolution=Resolution("rewrite", "Can my employer make deductions from my wages?"))
+    engine, retriever = _understanding(answerer)
+    answer = engine.ask("can my emplyer cut my salery", "peninsular")
+    assert answerer.resolved == [("can my emplyer cut my salery", [])]
+    assert retriever.seen[0][0] == "Can my employer make deductions from my wages?"
+    assert answerer.originals == ["can my emplyer cut my salery"]
+    assert answer.query == "can my emplyer cut my salery" and answer.interpreted_as == "Can my employer make deductions from my wages?"
+
+
+def test_with_understanding_on_a_failed_call_on_a_first_question_searches_the_users_text():
+    from src.generation.llm import GeneratorError
+
+    class Failing(FakeAnswerer):
+        def resolve(self, question, turns):
+            raise GeneratorError("the generator returned HTTP 500")
+
+    engine, retriever = _understanding(Failing())
+    answer = engine.ask("mc how many days", "peninsular")
+    assert retriever.seen[0][0] == "mc how many days" and answer.interpreted_as is None
+
+
+def test_with_understanding_on_a_failed_call_on_a_follow_up_still_fails():
+    """A context-dependent question is never searched on a guess: the error reaches the user."""
+    from src.generation.llm import GeneratorError
+
+    class Failing(FakeAnswerer):
+        def resolve(self, question, turns):
+            raise GeneratorError("the generator returned HTTP 500")
+
+    engine, retriever = _understanding(Failing())
+    with pytest.raises(GeneratorError):
+        engine.ask("Is it paid?", "peninsular", [_turn()])
+    assert retriever.calls == 0
+
+
+def test_with_understanding_on_the_language_gate_still_comes_first():
+    answerer = FakeAnswerer()
+    engine, _ = _understanding(answerer)
+    assert engine.ask("Berapa hari cuti sakit?", "sabah").abstention.reason == "language"
+    assert answerer.resolved == []

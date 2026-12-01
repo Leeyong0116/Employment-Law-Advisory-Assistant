@@ -458,6 +458,11 @@ generation:
 api:
   # M5 FastAPI layer. The mode is fixed here, not chosen by the client.
   retrieval_mode: hybrid_rerank
+  # Query understanding for every question, the first included (plan 2026-12-01): one resolver
+  # call (thinking off) normalises the wording before retrieval. ON since 2026-12-01: every adoption
+  # criterion fixed before the run was met (devlog 2026-12-01_query-understanding.md); false = the
+  # evaluated single-turn path of the rag-freeze-2026-11-30 baseline.
+  query_understanding: true
   cors_origins: ["http://localhost:5173"]   # the Vite dev server
 
 evaluation:
