@@ -154,8 +154,13 @@ Full milestone history: `docs/status-history.md`. How everything works, every nu
 - **Answer readability experiment (2026-12-02, branch `prompt-m4-v7`, plan `docs/plans/2026-12-02-answer-readability-two-shot.md`, devlog `docs/devlog/2026-12-02_answer-readability-two-shot.md`):**
   - **Built:** the frontend renders bold and tables (citation chips per cell); the uncited count checks each table value cell; prompts m4-v8.2 and m4-v8.2-2shot (`generation.few_shot`), after two recorded revisions.
   - **Selected on the dev set** against m4-v7: **m4-v8.2-2shot**, with `few_shot: true` on the branch. The preference read was AI-assisted, not human (ChatGPT 10/15, Claude 15/20) and not truly blind. Record: `data/eval/runs/2026-12-02_prompt_dev_decision.md`.
-  - **Gold v2 final run against m4-v6** (once): expected cited 49 vs 47, latency 6.3 vs 9.8 s. But out of scope answered 2 vs 1 (JPPM-013, off-topic), median words 235 vs 154.5 (+52%), uncited 1.65 vs 0.78.
-  - **Waiting:** the author's merge decision. `main` stays on m4-v6.
+  - **Gold v2 final run against m4-v6** (2 runs, identical contexts, `data/eval/runs/2026-12-02_prompt_gold-v2_final_report.md`):
+    - statuses identical between runs;
+    - expected cited 98/104 vs 94/104; latency 6.5 vs 11.4 s;
+    - but JPPM-013 is answered off-topic in 2/2 two-shot runs (out of scope 4/28 vs 2/28);
+    - words +53% with more repetition.
+  - **Claude's recommendation (after seeing gold v2):** keep m4-v6 on `main`; merge only the rendering and the checker (`7de423f`).
+  - **Waiting:** the author's merge decision.
   - Backend 737, frontend 83.
 - **Done:** M1 ingestion, M2 indexing, M3 retrieval, M4 generation, M5 API, M6 frontend, awards A1 to A5, Sarawak superseded fix (2026-11-27), cleanup R1 to R5 (2026-11-27, behaviour unchanged, 231/231 gold records identical), **minimum wages corpus (2026-11-30**, devlog `docs/devlog/2026-11-30_minimum-wages-corpus.md`): Act 732 (150 chunks, `NWCC2011_`), A1748 (2, supersedes only the s.2 "contract of service" definition), Minimum Wages Order 2024 (6, one per paragraph, `MWO2024_p<n>`, rate tables placed by position, para 4 superseded by para 5 with its dates as an in-force note); all 1,897 existing chunks byte-identical; registry options `wage_tables`, `split_subsections: false`, `status_overrides`.
 - **Running configuration:** index `043b2e106d76` (2,055 statute + 1,143 award chunks; award BM25 byte-identical to before), mode `hybrid_rerank`, statute gate 0.0325 (recalibrated on gold v2 2026-11-30: unchanged; dense / hybrid 0.5598), award lane ON with threshold 0.2 (PROVISIONAL, never report), prompt `m4-v6` (`m4-v4` is the recorded baseline), query understanding on (KEEP / REWRITE / CLARIFY / UNCLEAR, no recovery retry), generator DeepSeek `deepseek-flash` (thinking on for answers, off for the resolver since 2026-12-01) (author's decision 2026-11-26 for all remaining work and the presentation; Qwen3-14B on the HPC is one config switch away).

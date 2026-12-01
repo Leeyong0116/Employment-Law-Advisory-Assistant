@@ -211,3 +211,29 @@ Full record: `data/eval/runs/2026-12-02_prompt_dev_decision.md`.
 - The answers are faster and more transparent about gaps, but longer.
 
 **No prompt change was made after this run.** Merging into `main` is the author's decision.
+
+## 7. Gold v2 repeat and final recommendation (2026-12-02)
+
+**The author asked for one repeat** of both arms on the identical saved contexts, with unchanged settings and no prompt change.
+
+**What was done:**
+- `scripts/prompt_experiment.py` gained a run number (new `_run2` files; run 1 is unchanged) and a pooled compare;
+- an uncited breakdown (headings, limitation statements, table cells, other) sits beside the unchanged count.
+
+Full report: `data/eval/runs/2026-12-02_prompt_gold-v2_final_report.md`.
+
+**Results:**
+- **Statuses were identical between the runs** for every item in both arms.
+- **JPPM-013 is a recurring failure:** an off-topic answer in 2/2 two-shot runs, INSUFFICIENT_CONTEXT in 2/2 m4-v6 runs.
+- **Pooled:**
+  - expected cited 98/104 against 94/104;
+  - out of scope answered 4/28 against 2/28;
+  - median words 227.5 against 149;
+  - median latency 6.5 against 11.4 s.
+- **Uncited sentences** are mostly headings and limitation statements; genuinely unsupported uncited legal claims are about 1 in 110 answers.
+- **Tables:** 8 per run; 6 items appropriate, 3 drift.
+
+**Recommendation (made after seeing gold v2; the author decides):**
+- keep m4-v6 on `main`;
+- merge only the rendering and the checker (`7de423f`) plus the records;
+- keep the two-shot arm as documented future work.
