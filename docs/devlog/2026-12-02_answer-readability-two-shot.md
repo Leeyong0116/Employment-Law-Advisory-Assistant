@@ -111,3 +111,25 @@ Not done yet:
 - 22 items and one run per arm;
 - DeepSeek is not deterministic (earlier: cited sets the same 33/45 between runs), so differences of 1 or 2 flags are within noise.
 - The checks are pattern-based (traceability, not verification).
+
+## 4. After the author's decision (2026-12-02)
+
+The author chose to compare m4-v8.2-2shot directly against m4-v7, as a deviation from the plan (recorded in plan Section 7).
+
+**Blind pairs:**
+- 22 pairs: `2026-12-02_prompt_dev_blind_pairs.md`, with the key in `..._blind_key.json`;
+- the author's 15: `..._blind_author15.md`.
+- The pairs are not truly blind: the format shows the arm.
+
+**Claude's reading:**
+- Claude read all 22 pairs and did the citation reading of every answer in both arms;
+- the judgments were written before the key was opened;
+- they are kept in `..._blind_claude_READ-AFTER-YOUR-REVIEW.md`, not shown until the author has judged the 15 pairs.
+
+**Next:**
+1. The author's 15 pairs.
+2. Compare with Claude's judgments and decide under Section 4.
+3. If adopted: the gold v2 final run of the selected prompt against m4-v6, on identical saved contexts. m4-v6 needs adding as an arm: its text is on `main`.
+4. CLAUDE.md, system guide, and the merge only with the author's approval.
+
+**The API** is running the branch code: m4-v8.2, with `few_shot: false`. Set `generation.few_shot: true` and restart to try m4-v8.2-2shot in the app.
