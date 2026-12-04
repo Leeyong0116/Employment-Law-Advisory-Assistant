@@ -1,0 +1,183 @@
+{
+ "_note": "Draft v0, fixed 2026-12-05 BEFORE any experiment run. Append-only retrieval terms, never a legal conclusion. Patterns are case-insensitive regexes on word boundaries unless case_sensitive. Terms checked to occur in the corpus (data/processed/chunks.jsonl).",
+ "safe": [
+  {
+   "id": "salary",
+   "pattern": "\\bsalar(y|ies)\\b",
+   "terms": [
+    "wages"
+   ],
+   "corpus": "wages: 325 chunks, all instruments; salary: 1 (IRA)"
+  },
+  {
+   "id": "boss",
+   "pattern": "\\bboss(es)?\\b",
+   "terms": [
+    "employer"
+   ],
+   "corpus": "employer: 763; boss: 0"
+  },
+  {
+   "id": "deduct",
+   "pattern": "\\bdeduct(s|ed|ing)?\\b",
+   "terms": [
+    "deductions from wages"
+   ],
+   "corpus": "EA s.24, Sabah, Sarawak, A1754 'deductions from the wages'"
+  },
+  {
+   "id": "after_hours",
+   "pattern": "\\b(after|beyond|past) (office|working|work|normal) hours\\b|\\bextra hours\\b|\\blong hours\\b",
+   "terms": [
+    "overtime",
+    "normal hours of work"
+   ],
+   "corpus": "overtime 47, 'normal hours of work' 37 (EA s.60A, Sabah s.104, Sarawak s.105, OT Regs)"
+  },
+  {
+   "id": "OT",
+   "pattern": "\\bOT\\b",
+   "case_sensitive": true,
+   "terms": [
+    "overtime"
+   ],
+   "corpus": "overtime 47"
+  },
+  {
+   "id": "final_pay",
+   "pattern": "\\b(final|last) (salary|salaries|pay|paycheck|wages?)\\b",
+   "terms": [
+    "payment of wages on termination of contract"
+   ],
+   "corpus": "EA s.20 'Payment on normal termination of contract', s.21"
+  },
+  {
+   "id": "resign",
+   "pattern": "\\bresign(s|ed|ing|ation)?\\b|\\bquit (my|the|this) (job|work|company)\\b",
+   "terms": [
+    "termination of contract of service by the employee",
+    "notice of termination"
+   ],
+   "corpus": "'termination of contract' 49, 'notice of termination' 15; 'resign' only 5 (A1754, NWCC, Sabah)"
+  },
+  {
+   "id": "notice_period",
+   "pattern": "\\bnotice period\\b|\\bserve (my|the|his|her|their|your)? ?notice\\b",
+   "terms": [
+    "notice of termination of contract"
+   ],
+   "corpus": "EA s.12 'Notice of termination of contract'"
+  },
+  {
+   "id": "quit_without_notice",
+   "pattern": "\\b(quit|resign|resigned|leave my job|leave the company|walk out) without (giving )?(any )?notice\\b",
+   "terms": [
+    "termination of contract without notice",
+    "indemnity in lieu of notice"
+   ],
+   "corpus": "EA s.13 'Termination of contract without notice'; indemnity 31"
+  },
+  {
+   "id": "retrench",
+   "pattern": "\\bretrench(es|ed|ing|ment|ments)?\\b|\\bmade redundant\\b",
+   "terms": [
+    "redundancy",
+    "retrenchment",
+    "termination benefits"
+   ],
+   "corpus": "EA s.60N redundancy/retrenchment; TLB Regs termination benefits"
+  },
+  {
+   "id": "fired",
+   "pattern": "\\b(fired|sacked|sack|sacking|kicked out)\\b",
+   "terms": [
+    "dismissal",
+    "termination of contract of service by the employer"
+   ],
+   "corpus": "dismiss 39, dismissal 24 (EA s.14, IRA s.20)"
+  },
+  {
+   "id": "MC",
+   "pattern": "\\bMC\\b|(?i:\\bmedical certificates?\\b)",
+   "terms": [
+    "sick leave"
+   ],
+   "corpus": "sick leave 46; 'medical certificate' 0",
+   "case_sensitive": true
+  },
+  {
+   "id": "maid",
+   "pattern": "\\bmaids?\\b|\\bhousemaids?\\b",
+   "terms": [
+    "domestic employee",
+    "domestic servant"
+   ],
+   "corpus": "domestic employee 21 (EA, Sabah, A1754); domestic servant 9 (MWO2024, Sarawak, A1754)"
+  },
+  {
+   "id": "pregnant",
+   "pattern": "\\bpregnan(t|cy)\\b",
+   "terms": [
+    "maternity"
+   ],
+   "corpus": "maternity 76"
+  },
+  {
+   "id": "off_day",
+   "pattern": "\\boff ?days?\\b|\\bday off\\b",
+   "terms": [
+    "rest day"
+   ],
+   "corpus": "rest day 75"
+  }
+ ],
+ "context_dependent": [
+  {
+   "id": "pay_extra",
+   "pattern": "\\b(pay (me|us|them) extra|extra pay(ment)?)\\b",
+   "terms": [
+    "overtime payment"
+   ],
+   "why": "extra pay can be overtime, rest-day, holiday pay, allowance or bonus"
+  },
+  {
+   "id": "let_go",
+   "pattern": "\\blet(s|ting)? (me|us|him|her|them) go\\b",
+   "terms": [
+    "termination of contract of service"
+   ],
+   "why": "usually termination, but also 'let me leave early'"
+  },
+  {
+   "id": "complain",
+   "pattern": "\\b(complain|complaint|report)\\b",
+   "terms": [
+    "complaint to the Director",
+    "inquire into complaints"
+   ],
+   "why": "report can mean a police report or a report to the employer; complaints provisions are EA s.69, Sabah s.7A, Sarawak s.8A"
+  }
+ ],
+ "excluded": [
+  {
+   "expression": "pay cut / cut my pay",
+   "why": "deduction from wages or reduction of the wage rate; the resolver's CLARIFY handles it"
+  },
+  {
+   "expression": "leave without notice",
+   "why": "annual or sick leave without notifying, or quitting; only the quit/resign forms are in 'safe'"
+  },
+  {
+   "expression": "payslip",
+   "why": "no provision in the held corpus (the Employment Regulations are not held)"
+  },
+  {
+   "expression": "probation",
+   "why": "only 2 IRA chunks mention it; no equivalent legal term to add"
+  },
+  {
+   "expression": "bonus",
+   "why": "already the legal word; appears only in the wages definition"
+  }
+ ]
+}

@@ -1,0 +1,4516 @@
+{
+ "_label": "Newly authored DEVELOPMENT evaluation (Claude-authored 2026-12-05, author knew the glossary). Not an independent external benchmark. Read-only: frozen index 043b2e106d76, hybrid_rerank, gate 0.0325, query understanding on; glossary v0 safe entries, format F1, unchanged (data/eval/runs/2026-12-05_glossary_v0_draft.json).",
+ "dataset": "data/eval/glossary_heldout_v1.jsonl",
+ "metrics": {
+  "A_glossary_off": {
+   "in_scope_gate_pass": "15/20",
+   "false_abstentions": "5/20",
+   "out_of_scope_gate_pass_false_passes": "0/10",
+   "hit_at_5": "17/20",
+   "mrr": 0.597
+  },
+  "B_glossary_on": {
+   "in_scope_gate_pass": "19/20",
+   "false_abstentions": "1/20",
+   "out_of_scope_gate_pass_false_passes": "7/10",
+   "hit_at_5": "17/20",
+   "mrr": 0.689
+  },
+  "A_raw_no_resolver": {
+   "in_scope_gate_pass": "13/20",
+   "false_abstentions": "7/20",
+   "out_of_scope_gate_pass_false_passes": "0/10",
+   "hit_at_5": "17/20",
+   "mrr": 0.56
+  },
+  "B_raw_no_resolver": {
+   "in_scope_gate_pass": "19/20",
+   "false_abstentions": "1/20",
+   "out_of_scope_gate_pass_false_passes": "7/10",
+   "hit_at_5": "17/20",
+   "mrr": 0.689
+  }
+ },
+ "rows": [
+  {
+   "id": "GH-IS-01",
+   "question": "When does my company have to pay my salary every month?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s19_1"
+   ],
+   "expected_entries": [
+    "salary"
+   ],
+   "resolver": "keep",
+   "understood": "When does my company have to pay my salary every month?",
+   "options": [],
+   "fired": [
+    "salary"
+   ],
+   "A": {
+    "query": "When does my company have to pay my salary every month?",
+    "language_fail": false,
+    "gate_score": 0.26894,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.26894
+     ],
+     [
+      "EA1955_s18_1",
+      0.0156
+     ],
+     [
+      "EA1955_s60E_3",
+      0.01287
+     ],
+     [
+      "TLB1980_r11_1",
+      0.00909
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.26894
+   },
+   "B": {
+    "query": "When does my company have to pay my salary every month? (wages)",
+    "language_fail": false,
+    "gate_score": 0.34466,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.34466
+     ],
+     [
+      "EA1955_s60E_3",
+      0.02937
+     ],
+     [
+      "EA1955_s18_1",
+      0.01935
+     ],
+     [
+      "EA1955_s18A",
+      0.00752
+     ],
+     [
+      "EA1955_s20",
+      0.00641
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.34466
+   },
+   "fired_raw": [
+    "salary"
+   ],
+   "A_raw": {
+    "query": "When does my company have to pay my salary every month?",
+    "language_fail": false,
+    "gate_score": 0.26894,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.26894
+     ],
+     [
+      "EA1955_s18_1",
+      0.0156
+     ],
+     [
+      "EA1955_s60E_3",
+      0.01287
+     ],
+     [
+      "TLB1980_r11_1",
+      0.00909
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.26894
+   },
+   "B_raw": {
+    "query": "When does my company have to pay my salary every month? (wages)",
+    "language_fail": false,
+    "gate_score": 0.34466,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.34466
+     ],
+     [
+      "EA1955_s60E_3",
+      0.02937
+     ],
+     [
+      "EA1955_s18_1",
+      0.01935
+     ],
+     [
+      "EA1955_s18A",
+      0.00752
+     ],
+     [
+      "EA1955_s20",
+      0.00641
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.34466
+   }
+  },
+  {
+   "id": "GH-IS-02",
+   "question": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s19_1"
+   ],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+    "language_fail": false,
+    "gate_score": 0.04201,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s18_1",
+      0.04201
+     ],
+     [
+      "EA1955_s19_1",
+      0.02237
+     ],
+     [
+      "EA1955_s18_2",
+      0.02041
+     ],
+     [
+      "TLB1980_r3_1",
+      0.01201
+     ],
+     [
+      "EA1955_s15_1",
+      0.008
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.02237
+   },
+   "B": {
+    "query": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+    "language_fail": false,
+    "gate_score": 0.04201,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s18_1",
+      0.04201
+     ],
+     [
+      "EA1955_s19_1",
+      0.02237
+     ],
+     [
+      "EA1955_s18_2",
+      0.02041
+     ],
+     [
+      "TLB1980_r3_1",
+      0.01201
+     ],
+     [
+      "EA1955_s15_1",
+      0.008
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.02237
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+    "language_fail": false,
+    "gate_score": 0.04201,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s18_1",
+      0.04201
+     ],
+     [
+      "EA1955_s19_1",
+      0.02237
+     ],
+     [
+      "EA1955_s18_2",
+      0.02041
+     ],
+     [
+      "TLB1980_r3_1",
+      0.01201
+     ],
+     [
+      "EA1955_s15_1",
+      0.008
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.02237
+   },
+   "B_raw": {
+    "query": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+    "language_fail": false,
+    "gate_score": 0.04201,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s18_1",
+      0.04201
+     ],
+     [
+      "EA1955_s19_1",
+      0.02237
+     ],
+     [
+      "EA1955_s18_2",
+      0.02041
+     ],
+     [
+      "TLB1980_r3_1",
+      0.01201
+     ],
+     [
+      "EA1955_s15_1",
+      0.008
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s19_1": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.02237
+   }
+  },
+  {
+   "id": "GH-IS-03",
+   "question": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s24_1",
+    "EA1955_s24_2"
+   ],
+   "expected_entries": [
+    "boss",
+    "deduct"
+   ],
+   "resolver": "keep",
+   "understood": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that?",
+   "options": [],
+   "fired": [
+    "boss"
+   ],
+   "A": {
+    "query": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that?",
+    "language_fail": false,
+    "gate_score": 0.00032,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s59_2",
+      0.00032
+     ],
+     [
+      "EA1955_s60K_5",
+      0.0003
+     ],
+     [
+      "IRA1967_s59_5",
+      0.0003
+     ],
+     [
+      "EA1955_s57A_2",
+      0.00028
+     ],
+     [
+      "EA1955_s90B",
+      0.00028
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that? (employer)",
+    "language_fail": false,
+    "gate_score": 0.00046,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s59_2",
+      0.00046
+     ],
+     [
+      "EA1955_s90B",
+      0.00044
+     ],
+     [
+      "NWCC2011_s43",
+      0.00043
+     ],
+     [
+      "EA1955_s57A_2",
+      0.00038
+     ],
+     [
+      "EA1955_s60K_5",
+      0.00037
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "boss"
+   ],
+   "A_raw": {
+    "query": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that?",
+    "language_fail": false,
+    "gate_score": 0.00032,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s59_2",
+      0.00032
+     ],
+     [
+      "EA1955_s60K_5",
+      0.0003
+     ],
+     [
+      "IRA1967_s59_5",
+      0.0003
+     ],
+     [
+      "EA1955_s57A_2",
+      0.00028
+     ],
+     [
+      "EA1955_s90B",
+      0.00028
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that? (employer)",
+    "language_fail": false,
+    "gate_score": 0.00046,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s59_2",
+      0.00046
+     ],
+     [
+      "EA1955_s90B",
+      0.00044
+     ],
+     [
+      "NWCC2011_s43",
+      0.00043
+     ],
+     [
+      "EA1955_s57A_2",
+      0.00038
+     ],
+     [
+      "EA1955_s60K_5",
+      0.00037
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-IS-04",
+   "question": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s24_4",
+    "EA1955_s24_8"
+   ],
+   "expected_entries": [
+    "deduct"
+   ],
+   "resolver": "keep",
+   "understood": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take?",
+   "options": [],
+   "fired": [
+    "deduct"
+   ],
+   "A": {
+    "query": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take?",
+    "language_fail": false,
+    "gate_score": 0.01537,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_9",
+      0.01537
+     ],
+     [
+      "EA1955_s24_8",
+      0.00895
+     ],
+     [
+      "EA1955_s22_1",
+      0.00136
+     ],
+     [
+      "EA1955_s24_6",
+      0.00071
+     ],
+     [
+      "EA1955_s24_1",
+      0.00067
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_4": null,
+     "EA1955_s24_8": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.00895
+   },
+   "B": {
+    "query": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take? (deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.2559,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_8",
+      0.2559
+     ],
+     [
+      "EA1955_s24_9",
+      0.18728
+     ],
+     [
+      "EA1955_s24_2",
+      0.04895
+     ],
+     [
+      "EA1955_s24_1",
+      0.03027
+     ],
+     [
+      "EA1955_s24_6",
+      0.02566
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_4": 6,
+     "EA1955_s24_8": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.2559
+   },
+   "fired_raw": [
+    "deduct"
+   ],
+   "A_raw": {
+    "query": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take?",
+    "language_fail": false,
+    "gate_score": 0.01537,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_9",
+      0.01537
+     ],
+     [
+      "EA1955_s24_8",
+      0.00895
+     ],
+     [
+      "EA1955_s22_1",
+      0.00136
+     ],
+     [
+      "EA1955_s24_6",
+      0.00071
+     ],
+     [
+      "EA1955_s24_1",
+      0.00067
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_4": null,
+     "EA1955_s24_8": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.00895
+   },
+   "B_raw": {
+    "query": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take? (deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.2559,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_8",
+      0.2559
+     ],
+     [
+      "EA1955_s24_9",
+      0.18728
+     ],
+     [
+      "EA1955_s24_2",
+      0.04895
+     ],
+     [
+      "EA1955_s24_1",
+      0.03027
+     ],
+     [
+      "EA1955_s24_6",
+      0.02566
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_4": 6,
+     "EA1955_s24_8": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.2559
+   }
+  },
+  {
+   "id": "GH-IS-05",
+   "question": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60A_3_def_overtime",
+    "EA1955_s60A_1"
+   ],
+   "expected_entries": [
+    "after_hours"
+   ],
+   "resolver": "keep",
+   "understood": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+   "options": [],
+   "fired": [
+    "after_hours"
+   ],
+   "A": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+    "language_fail": false,
+    "gate_score": 0.10393,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.10393
+     ],
+     [
+      "EA1955_s60_3",
+      0.00838
+     ],
+     [
+      "EA1955_s60A_6",
+      0.0052
+     ],
+     [
+      "EA1955_s19_2",
+      0.0045
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00405
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 7
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.10393
+   },
+   "B": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours? (overtime; normal hours of work)",
+    "language_fail": false,
+    "gate_score": 0.96371,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.96371
+     ],
+     [
+      "EA1955_s60A_6",
+      0.10762
+     ],
+     [
+      "EA1955_s19_2",
+      0.0591
+     ],
+     [
+      "EA1955_s60A_4",
+      0.03733
+     ],
+     [
+      "OT1980_r2",
+      0.02442
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 10
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.96371
+   },
+   "fired_raw": [
+    "after_hours"
+   ],
+   "A_raw": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+    "language_fail": false,
+    "gate_score": 0.10393,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.10393
+     ],
+     [
+      "EA1955_s60_3",
+      0.00838
+     ],
+     [
+      "EA1955_s60A_6",
+      0.0052
+     ],
+     [
+      "EA1955_s19_2",
+      0.0045
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00405
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 7
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.10393
+   },
+   "B_raw": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours? (overtime; normal hours of work)",
+    "language_fail": false,
+    "gate_score": 0.96371,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.96371
+     ],
+     [
+      "EA1955_s60A_6",
+      0.10762
+     ],
+     [
+      "EA1955_s19_2",
+      0.0591
+     ],
+     [
+      "EA1955_s60A_4",
+      0.03733
+     ],
+     [
+      "OT1980_r2",
+      0.02442
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 10
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.96371
+   }
+  },
+  {
+   "id": "GH-IS-06",
+   "question": "How do I work out how much overtime I should be paid?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60A_3_def_overtime"
+   ],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "How do I work out how much overtime I should be paid?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "How do I work out how much overtime I should be paid?",
+    "language_fail": false,
+    "gate_score": 0.18272,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.18272
+     ],
+     [
+      "EA1955_s60A_6",
+      0.06572
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04725
+     ],
+     [
+      "EA1955_s19_2",
+      0.02199
+     ],
+     [
+      "EA1955_s60A_4",
+      0.01292
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.18272
+   },
+   "B": {
+    "query": "How do I work out how much overtime I should be paid?",
+    "language_fail": false,
+    "gate_score": 0.18272,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.18272
+     ],
+     [
+      "EA1955_s60A_6",
+      0.06572
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04725
+     ],
+     [
+      "EA1955_s19_2",
+      0.02199
+     ],
+     [
+      "EA1955_s60A_4",
+      0.01292
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.18272
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "How do I work out how much overtime I should be paid?",
+    "language_fail": false,
+    "gate_score": 0.18272,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.18272
+     ],
+     [
+      "EA1955_s60A_6",
+      0.06572
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04725
+     ],
+     [
+      "EA1955_s19_2",
+      0.02199
+     ],
+     [
+      "EA1955_s60A_4",
+      0.01292
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.18272
+   },
+   "B_raw": {
+    "query": "How do I work out how much overtime I should be paid?",
+    "language_fail": false,
+    "gate_score": 0.18272,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.18272
+     ],
+     [
+      "EA1955_s60A_6",
+      0.06572
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04725
+     ],
+     [
+      "EA1955_s19_2",
+      0.02199
+     ],
+     [
+      "EA1955_s60A_4",
+      0.01292
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.18272
+   }
+  },
+  {
+   "id": "GH-IS-07",
+   "question": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60_3"
+   ],
+   "expected_entries": [
+    "off_day",
+    "salary"
+   ],
+   "resolver": "keep",
+   "understood": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that?",
+   "options": [],
+   "fired": [
+    "salary",
+    "off_day"
+   ],
+   "A": {
+    "query": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that?",
+    "language_fail": false,
+    "gate_score": 0.02666,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s60E_3",
+      0.02666
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.02061
+     ],
+     [
+      "EA1955_s60_3",
+      0.01964
+     ],
+     [
+      "EA1955_s60D_3",
+      0.01799
+     ],
+     [
+      "EA1955_s60F_3",
+      0.00674
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60_3": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.01964
+   },
+   "B": {
+    "query": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that? (wages; rest day)",
+    "language_fail": false,
+    "gate_score": 0.23388,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60_3",
+      0.23388
+     ],
+     [
+      "EA1955_s19_2",
+      0.06176
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.02447
+     ],
+     [
+      "EA1955_s59_1A",
+      0.01909
+     ],
+     [
+      "EA1955_s60D_3",
+      0.01496
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60_3": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23388
+   },
+   "fired_raw": [
+    "salary",
+    "off_day"
+   ],
+   "A_raw": {
+    "query": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that?",
+    "language_fail": false,
+    "gate_score": 0.02666,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s60E_3",
+      0.02666
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.02061
+     ],
+     [
+      "EA1955_s60_3",
+      0.01964
+     ],
+     [
+      "EA1955_s60D_3",
+      0.01799
+     ],
+     [
+      "EA1955_s60F_3",
+      0.00674
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60_3": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.01964
+   },
+   "B_raw": {
+    "query": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that? (wages; rest day)",
+    "language_fail": false,
+    "gate_score": 0.23388,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60_3",
+      0.23388
+     ],
+     [
+      "EA1955_s19_2",
+      0.06176
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.02447
+     ],
+     [
+      "EA1955_s59_1A",
+      0.01909
+     ],
+     [
+      "EA1955_s60D_3",
+      0.01496
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60_3": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23388
+   }
+  },
+  {
+   "id": "GH-IS-08",
+   "question": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60D_3"
+   ],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+    "language_fail": false,
+    "gate_score": 0.07491,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60D_1",
+      0.07491
+     ],
+     [
+      "EA1955_s19_2",
+      0.06904
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04138
+     ],
+     [
+      "EA1955_s60D_2",
+      0.03247
+     ],
+     [
+      "EA1955_s60D_1B",
+      0.00881
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60D_3": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.04138
+   },
+   "B": {
+    "query": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+    "language_fail": false,
+    "gate_score": 0.07491,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60D_1",
+      0.07491
+     ],
+     [
+      "EA1955_s19_2",
+      0.06904
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04138
+     ],
+     [
+      "EA1955_s60D_2",
+      0.03247
+     ],
+     [
+      "EA1955_s60D_1B",
+      0.00881
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60D_3": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.04138
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+    "language_fail": false,
+    "gate_score": 0.07491,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60D_1",
+      0.07491
+     ],
+     [
+      "EA1955_s19_2",
+      0.06904
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04138
+     ],
+     [
+      "EA1955_s60D_2",
+      0.03247
+     ],
+     [
+      "EA1955_s60D_1B",
+      0.00881
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60D_3": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.04138
+   },
+   "B_raw": {
+    "query": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+    "language_fail": false,
+    "gate_score": 0.07491,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60D_1",
+      0.07491
+     ],
+     [
+      "EA1955_s19_2",
+      0.06904
+     ],
+     [
+      "EA1955_s60D_3",
+      0.04138
+     ],
+     [
+      "EA1955_s60D_2",
+      0.03247
+     ],
+     [
+      "EA1955_s60D_1B",
+      0.00881
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60D_3": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.04138
+   }
+  },
+  {
+   "id": "GH-IS-09",
+   "question": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s20"
+   ],
+   "expected_entries": [
+    "resign",
+    "final_pay"
+   ],
+   "resolver": "keep",
+   "understood": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+   "options": [],
+   "fired": [
+    "final_pay",
+    "resign"
+   ],
+   "A": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+    "language_fail": false,
+    "gate_score": 0.0297,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.0297
+     ],
+     [
+      "EA1955_s19_2",
+      0.01901
+     ],
+     [
+      "EA1955_s59_3",
+      0.00236
+     ],
+     [
+      "TLB1980_r12_1",
+      0.00151
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00129
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 13
+    },
+    "best_expected_rank": 13,
+    "best_expected_score": 0.00045
+   },
+   "B": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day? (payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.55206,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_1",
+      0.55206
+     ],
+     [
+      "EA1955_s21_2",
+      0.51908
+     ],
+     [
+      "EA1955_s12_1",
+      0.37949
+     ],
+     [
+      "EA1955_s81E_2",
+      0.313
+     ],
+     [
+      "EA1955_s13_2",
+      0.19683
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 6
+    },
+    "best_expected_rank": 6,
+    "best_expected_score": 0.17399
+   },
+   "fired_raw": [
+    "final_pay",
+    "resign"
+   ],
+   "A_raw": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+    "language_fail": false,
+    "gate_score": 0.0297,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.0297
+     ],
+     [
+      "EA1955_s19_2",
+      0.01901
+     ],
+     [
+      "EA1955_s59_3",
+      0.00236
+     ],
+     [
+      "TLB1980_r12_1",
+      0.00151
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00129
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 13
+    },
+    "best_expected_rank": 13,
+    "best_expected_score": 0.00045
+   },
+   "B_raw": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day? (payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.55206,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_1",
+      0.55206
+     ],
+     [
+      "EA1955_s21_2",
+      0.51908
+     ],
+     [
+      "EA1955_s12_1",
+      0.37949
+     ],
+     [
+      "EA1955_s81E_2",
+      0.313
+     ],
+     [
+      "EA1955_s13_2",
+      0.19683
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 6
+    },
+    "best_expected_rank": 6,
+    "best_expected_score": 0.17399
+   }
+  },
+  {
+   "id": "GH-IS-10",
+   "question": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s13_1"
+   ],
+   "expected_entries": [
+    "quit_without_notice"
+   ],
+   "resolver": "keep",
+   "understood": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+    "language_fail": false,
+    "gate_score": 0.08772,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_4",
+      0.08772
+     ],
+     [
+      "IRA1967_s43_1",
+      0.02061
+     ],
+     [
+      "IRA1967_s43_2",
+      0.01968
+     ],
+     [
+      "EA1955_s13_1",
+      0.00899
+     ],
+     [
+      "EA1955_s15_2",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.00899
+   },
+   "B": {
+    "query": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+    "language_fail": false,
+    "gate_score": 0.08772,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_4",
+      0.08772
+     ],
+     [
+      "IRA1967_s43_1",
+      0.02061
+     ],
+     [
+      "IRA1967_s43_2",
+      0.01968
+     ],
+     [
+      "EA1955_s13_1",
+      0.00899
+     ],
+     [
+      "EA1955_s15_2",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.00899
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+    "language_fail": false,
+    "gate_score": 0.08772,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_4",
+      0.08772
+     ],
+     [
+      "IRA1967_s43_1",
+      0.02061
+     ],
+     [
+      "IRA1967_s43_2",
+      0.01968
+     ],
+     [
+      "EA1955_s13_1",
+      0.00899
+     ],
+     [
+      "EA1955_s15_2",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.00899
+   },
+   "B_raw": {
+    "query": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+    "language_fail": false,
+    "gate_score": 0.08772,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_4",
+      0.08772
+     ],
+     [
+      "IRA1967_s43_1",
+      0.02061
+     ],
+     [
+      "IRA1967_s43_2",
+      0.01968
+     ],
+     [
+      "EA1955_s13_1",
+      0.00899
+     ],
+     [
+      "EA1955_s15_2",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.00899
+   }
+  },
+  {
+   "id": "GH-IS-11",
+   "question": "HR called me in this morning and said today is my last day, and that they'll pay me for my notice period instead. Is that allowed?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s13_1"
+   ],
+   "expected_entries": [
+    "notice_period"
+   ],
+   "resolver": "rewrite",
+   "understood": "My employer told me today that today is my last day and that it will pay me in lieu of my notice period instead. Is that allowed?",
+   "options": [],
+   "fired": [
+    "notice_period"
+   ],
+   "A": {
+    "query": "My employer told me today that today is my last day and that it will pay me in lieu of my notice period instead. Is that allowed?",
+    "language_fail": false,
+    "gate_score": 0.14978,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s42_2",
+      0.14978
+     ],
+     [
+      "EA1955_s12_4",
+      0.12614
+     ],
+     [
+      "EA1955_s25A_4",
+      0.0549
+     ],
+     [
+      "EA1955_s19_1",
+      0.04177
+     ],
+     [
+      "EA1955_s59_2",
+      0.02676
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "My employer told me today that today is my last day and that it will pay me in lieu of my notice period instead. Is that allowed? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.82935,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_1",
+      0.82935
+     ],
+     [
+      "EA1955_s12_4",
+      0.80022
+     ],
+     [
+      "EA1955_s13_1",
+      0.67373
+     ],
+     [
+      "EA1955_s12_3",
+      0.5893
+     ],
+     [
+      "EA1955_s57",
+      0.51112
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.67373
+   },
+   "fired_raw": [
+    "notice_period"
+   ],
+   "A_raw": {
+    "query": "HR called me in this morning and said today is my last day, and that they'll pay me for my notice period instead. Is that allowed?",
+    "language_fail": false,
+    "gate_score": 0.01983,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s12_4",
+      0.01983
+     ],
+     [
+      "EA1955_s25A_4",
+      0.01229
+     ],
+     [
+      "EA1955_s42_2",
+      0.00449
+     ],
+     [
+      "EA1955_s12_2",
+      0.00252
+     ],
+     [
+      "EA1955_s19_1",
+      0.00136
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "HR called me in this morning and said today is my last day, and that they'll pay me for my notice period instead. Is that allowed? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.50991,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_1",
+      0.50991
+     ],
+     [
+      "EA1955_s12_4",
+      0.44276
+     ],
+     [
+      "EA1955_s13_1",
+      0.25257
+     ],
+     [
+      "EA1955_s12_2",
+      0.23634
+     ],
+     [
+      "EA1955_s57",
+      0.21354
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 3
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.25257
+   }
+  },
+  {
+   "id": "GH-IS-12",
+   "question": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s12_2"
+   ],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+    "language_fail": false,
+    "gate_score": 0.34411,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.34411
+     ],
+     [
+      "TLB1980_r4_4",
+      0.07627
+     ],
+     [
+      "NWCC2011_s10_2",
+      0.05562
+     ],
+     [
+      "EA1955_s40_2",
+      0.03404
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.02096
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.34411
+   },
+   "B": {
+    "query": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+    "language_fail": false,
+    "gate_score": 0.34411,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.34411
+     ],
+     [
+      "TLB1980_r4_4",
+      0.07627
+     ],
+     [
+      "NWCC2011_s10_2",
+      0.05562
+     ],
+     [
+      "EA1955_s40_2",
+      0.03404
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.02096
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.34411
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+    "language_fail": false,
+    "gate_score": 0.34411,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.34411
+     ],
+     [
+      "TLB1980_r4_4",
+      0.07627
+     ],
+     [
+      "NWCC2011_s10_2",
+      0.05562
+     ],
+     [
+      "EA1955_s40_2",
+      0.03404
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.02096
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.34411
+   },
+   "B_raw": {
+    "query": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+    "language_fail": false,
+    "gate_score": 0.34411,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.34411
+     ],
+     [
+      "TLB1980_r4_4",
+      0.07627
+     ],
+     [
+      "NWCC2011_s10_2",
+      0.05562
+     ],
+     [
+      "EA1955_s40_2",
+      0.03404
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.02096
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.34411
+   }
+  },
+  {
+   "id": "GH-IS-13",
+   "question": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "TLB1980_r6_1",
+    "TLB1980_r4_1"
+   ],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+    "language_fail": false,
+    "gate_score": 0.04621,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r6_1",
+      0.04621
+     ],
+     [
+      "TLB1980_r5_1",
+      0.01898
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01343
+     ],
+     [
+      "TLB1980_r15_1",
+      0.00967
+     ],
+     [
+      "TLB1980_r3_1",
+      0.00941
+     ]
+    ],
+    "expected_ranks": {
+     "TLB1980_r6_1": 1,
+     "TLB1980_r4_1": 9
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.04621
+   },
+   "B": {
+    "query": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+    "language_fail": false,
+    "gate_score": 0.04621,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r6_1",
+      0.04621
+     ],
+     [
+      "TLB1980_r5_1",
+      0.01898
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01343
+     ],
+     [
+      "TLB1980_r15_1",
+      0.00967
+     ],
+     [
+      "TLB1980_r3_1",
+      0.00941
+     ]
+    ],
+    "expected_ranks": {
+     "TLB1980_r6_1": 1,
+     "TLB1980_r4_1": 9
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.04621
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+    "language_fail": false,
+    "gate_score": 0.04621,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r6_1",
+      0.04621
+     ],
+     [
+      "TLB1980_r5_1",
+      0.01898
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01343
+     ],
+     [
+      "TLB1980_r15_1",
+      0.00967
+     ],
+     [
+      "TLB1980_r3_1",
+      0.00941
+     ]
+    ],
+    "expected_ranks": {
+     "TLB1980_r6_1": 1,
+     "TLB1980_r4_1": 9
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.04621
+   },
+   "B_raw": {
+    "query": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+    "language_fail": false,
+    "gate_score": 0.04621,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r6_1",
+      0.04621
+     ],
+     [
+      "TLB1980_r5_1",
+      0.01898
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01343
+     ],
+     [
+      "TLB1980_r15_1",
+      0.00967
+     ],
+     [
+      "TLB1980_r3_1",
+      0.00941
+     ]
+    ],
+    "expected_ranks": {
+     "TLB1980_r6_1": 1,
+     "TLB1980_r4_1": 9
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.04621
+   }
+  },
+  {
+   "id": "GH-IS-14",
+   "question": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60N"
+   ],
+   "expected_entries": [
+    "retrench"
+   ],
+   "resolver": "keep",
+   "understood": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers?",
+   "options": [],
+   "fired": [
+    "retrench"
+   ],
+   "A": {
+    "query": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers?",
+    "language_fail": false,
+    "gate_score": 0.13029,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.13029
+     ],
+     [
+      "EA1955_s60M",
+      0.0043
+     ],
+     [
+      "EA1955_s60K_1",
+      0.00226
+     ],
+     [
+      "EA1955_s60K_3",
+      0.00115
+     ],
+     [
+      "EA1955_s57A_1",
+      0.00056
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.13029
+   },
+   "B": {
+    "query": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.85753,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.85753
+     ],
+     [
+      "EA1955_s60M",
+      0.26171
+     ],
+     [
+      "EA1955_s60KA_2",
+      0.03073
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0183
+     ],
+     [
+      "EA1955_s60J_2",
+      0.01778
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.85753
+   },
+   "fired_raw": [
+    "retrench"
+   ],
+   "A_raw": {
+    "query": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers?",
+    "language_fail": false,
+    "gate_score": 0.13029,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.13029
+     ],
+     [
+      "EA1955_s60M",
+      0.0043
+     ],
+     [
+      "EA1955_s60K_1",
+      0.00226
+     ],
+     [
+      "EA1955_s60K_3",
+      0.00115
+     ],
+     [
+      "EA1955_s57A_1",
+      0.00056
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.13029
+   },
+   "B_raw": {
+    "query": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.85753,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.85753
+     ],
+     [
+      "EA1955_s60M",
+      0.26171
+     ],
+     [
+      "EA1955_s60KA_2",
+      0.03073
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0183
+     ],
+     [
+      "EA1955_s60J_2",
+      0.01778
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.85753
+   }
+  },
+  {
+   "id": "GH-IS-15",
+   "question": "Can my employer fire me on the spot for misconduct without any investigation?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s14_1"
+   ],
+   "expected_entries": [
+    "fired"
+   ],
+   "resolver": "keep",
+   "understood": "Can my employer fire me on the spot for misconduct without any investigation?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "Can my employer fire me on the spot for misconduct without any investigation?",
+    "language_fail": false,
+    "gate_score": 0.64925,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s14_1",
+      0.64925
+     ],
+     [
+      "EA1955_s14_2",
+      0.08617
+     ],
+     [
+      "EA1955_s81C",
+      0.02002
+     ],
+     [
+      "EA1955_s81E_1",
+      0.01005
+     ],
+     [
+      "EA1955_s81B_3",
+      0.00196
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s14_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.64925
+   },
+   "B": {
+    "query": "Can my employer fire me on the spot for misconduct without any investigation?",
+    "language_fail": false,
+    "gate_score": 0.64925,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s14_1",
+      0.64925
+     ],
+     [
+      "EA1955_s14_2",
+      0.08617
+     ],
+     [
+      "EA1955_s81C",
+      0.02002
+     ],
+     [
+      "EA1955_s81E_1",
+      0.01005
+     ],
+     [
+      "EA1955_s81B_3",
+      0.00196
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s14_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.64925
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "Can my employer fire me on the spot for misconduct without any investigation?",
+    "language_fail": false,
+    "gate_score": 0.64925,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s14_1",
+      0.64925
+     ],
+     [
+      "EA1955_s14_2",
+      0.08617
+     ],
+     [
+      "EA1955_s81C",
+      0.02002
+     ],
+     [
+      "EA1955_s81E_1",
+      0.01005
+     ],
+     [
+      "EA1955_s81B_3",
+      0.00196
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s14_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.64925
+   },
+   "B_raw": {
+    "query": "Can my employer fire me on the spot for misconduct without any investigation?",
+    "language_fail": false,
+    "gate_score": 0.64925,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s14_1",
+      0.64925
+     ],
+     [
+      "EA1955_s14_2",
+      0.08617
+     ],
+     [
+      "EA1955_s81C",
+      0.02002
+     ],
+     [
+      "EA1955_s81E_1",
+      0.01005
+     ],
+     [
+      "EA1955_s81B_3",
+      0.00196
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s14_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.64925
+   }
+  },
+  {
+   "id": "GH-IS-16",
+   "question": "I think I was sacked unfairly. How long do I have to make a claim?",
+   "region": "sarawak",
+   "scope_class": "in_scope",
+   "expected": [
+    "IRA1967_s20_1A"
+   ],
+   "expected_entries": [
+    "fired"
+   ],
+   "resolver": "keep",
+   "understood": "I think I was sacked unfairly. How long do I have to make a claim?",
+   "options": [],
+   "fired": [
+    "fired"
+   ],
+   "A": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim?",
+    "language_fail": false,
+    "gate_score": 0.03691,
+    "passes": true,
+    "top5": [
+     [
+      "IRA1967_s33C_1",
+      0.03691
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.01133
+     ],
+     [
+      "IRA1967_s9_3",
+      0.00832
+     ],
+     [
+      "IRA1967_s12",
+      0.00654
+     ],
+     [
+      "SWK76_s3_3",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "IRA1967_s20_1A": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.01133
+   },
+   "B": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim? (dismissal; termination of contract of service by the employer)",
+    "language_fail": false,
+    "gate_score": 0.37182,
+    "passes": true,
+    "top5": [
+     [
+      "SWK76_s14_1",
+      0.37182
+     ],
+     [
+      "SWK76_s109_3",
+      0.13432
+     ],
+     [
+      "A1754_s41",
+      0.12929
+     ],
+     [
+      "SWK76_s109_5",
+      0.08961
+     ],
+     [
+      "SWK76_s105D_5",
+      0.07558
+     ]
+    ],
+    "expected_ranks": {
+     "IRA1967_s20_1A": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "fired"
+   ],
+   "A_raw": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim?",
+    "language_fail": false,
+    "gate_score": 0.03691,
+    "passes": true,
+    "top5": [
+     [
+      "IRA1967_s33C_1",
+      0.03691
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.01133
+     ],
+     [
+      "IRA1967_s9_3",
+      0.00832
+     ],
+     [
+      "IRA1967_s12",
+      0.00654
+     ],
+     [
+      "SWK76_s3_3",
+      0.00587
+     ]
+    ],
+    "expected_ranks": {
+     "IRA1967_s20_1A": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.01133
+   },
+   "B_raw": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim? (dismissal; termination of contract of service by the employer)",
+    "language_fail": false,
+    "gate_score": 0.37182,
+    "passes": true,
+    "top5": [
+     [
+      "SWK76_s14_1",
+      0.37182
+     ],
+     [
+      "SWK76_s109_3",
+      0.13432
+     ],
+     [
+      "A1754_s41",
+      0.12929
+     ],
+     [
+      "SWK76_s109_5",
+      0.08961
+     ],
+     [
+      "SWK76_s105D_5",
+      0.07558
+     ]
+    ],
+    "expected_ranks": {
+     "IRA1967_s20_1A": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-IS-17",
+   "question": "I've been working here just over a year. How many days of paid MC can I take?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60F_1"
+   ],
+   "expected_entries": [
+    "MC"
+   ],
+   "resolver": "keep",
+   "understood": "I've been working here just over a year. How many days of paid MC can I take?",
+   "options": [],
+   "fired": [
+    "MC"
+   ],
+   "A": {
+    "query": "I've been working here just over a year. How many days of paid MC can I take?",
+    "language_fail": false,
+    "gate_score": 0.03971,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60F_1",
+      0.03971
+     ],
+     [
+      "EA1955_s60FA_1",
+      0.00758
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00357
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0018
+     ],
+     [
+      "TLB1980_r3_2",
+      0.00073
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60F_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.03971
+   },
+   "B": {
+    "query": "I've been working here just over a year. How many days of paid MC can I take? (sick leave)",
+    "language_fail": false,
+    "gate_score": 0.55218,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60F_1",
+      0.55218
+     ],
+     [
+      "EA1955_s60E_1B",
+      0.02351
+     ],
+     [
+      "EA1955_s60F_3",
+      0.01991
+     ],
+     [
+      "EA1955_s60I_1D",
+      0.01548
+     ],
+     [
+      "EA1955_s60F_4",
+      0.00982
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60F_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.55218
+   },
+   "fired_raw": [
+    "MC"
+   ],
+   "A_raw": {
+    "query": "I've been working here just over a year. How many days of paid MC can I take?",
+    "language_fail": false,
+    "gate_score": 0.03971,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60F_1",
+      0.03971
+     ],
+     [
+      "EA1955_s60FA_1",
+      0.00758
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00357
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0018
+     ],
+     [
+      "TLB1980_r3_2",
+      0.00073
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60F_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.03971
+   },
+   "B_raw": {
+    "query": "I've been working here just over a year. How many days of paid MC can I take? (sick leave)",
+    "language_fail": false,
+    "gate_score": 0.55218,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60F_1",
+      0.55218
+     ],
+     [
+      "EA1955_s60E_1B",
+      0.02351
+     ],
+     [
+      "EA1955_s60F_3",
+      0.01991
+     ],
+     [
+      "EA1955_s60I_1D",
+      0.01548
+     ],
+     [
+      "EA1955_s60F_4",
+      0.00982
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60F_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.55218
+   }
+  },
+  {
+   "id": "GH-IS-18",
+   "question": "If I want to stop employing my maid, do I need to give her notice first?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s57"
+   ],
+   "expected_entries": [
+    "maid"
+   ],
+   "resolver": "rewrite",
+   "understood": "If I want to stop employing my domestic servant, do I need to give her notice first?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "If I want to stop employing my domestic servant, do I need to give her notice first?",
+    "language_fail": false,
+    "gate_score": 0.15078,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s57",
+      0.15078
+     ],
+     [
+      "TLB1980_r4_4",
+      0.00377
+     ],
+     [
+      "EA1955_s12_1",
+      0.00364
+     ],
+     [
+      "EA1955_s42_1",
+      0.00358
+     ],
+     [
+      "EA1955_s40_2",
+      0.00326
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s57": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.15078
+   },
+   "B": {
+    "query": "If I want to stop employing my domestic servant, do I need to give her notice first?",
+    "language_fail": false,
+    "gate_score": 0.15078,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s57",
+      0.15078
+     ],
+     [
+      "TLB1980_r4_4",
+      0.00377
+     ],
+     [
+      "EA1955_s12_1",
+      0.00364
+     ],
+     [
+      "EA1955_s42_1",
+      0.00358
+     ],
+     [
+      "EA1955_s40_2",
+      0.00326
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s57": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.15078
+   },
+   "fired_raw": [
+    "maid"
+   ],
+   "A_raw": {
+    "query": "If I want to stop employing my maid, do I need to give her notice first?",
+    "language_fail": false,
+    "gate_score": 0.01724,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s42_1",
+      0.01724
+     ],
+     [
+      "EA1955_s12_1",
+      0.01519
+     ],
+     [
+      "TLB1980_r4_4",
+      0.01234
+     ],
+     [
+      "EA1955_s57",
+      0.01009
+     ],
+     [
+      "EA1955_s41A_1",
+      0.00819
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s57": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.01009
+   },
+   "B_raw": {
+    "query": "If I want to stop employing my maid, do I need to give her notice first? (domestic employee; domestic servant)",
+    "language_fail": false,
+    "gate_score": 0.46165,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s57",
+      0.46165
+     ],
+     [
+      "EA1955_s2_1_def_domestic_employee",
+      0.32616
+     ],
+     [
+      "EA1955_s57A_1",
+      0.03397
+     ],
+     [
+      "EA1955_s57B_2",
+      0.0149
+     ],
+     [
+      "EA1955_s2_1_def_foreign_domestic_employee",
+      0.01041
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s57": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.46165
+   }
+  },
+  {
+   "id": "GH-IS-19",
+   "question": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid?",
+   "region": "sabah",
+   "scope_class": "in_scope",
+   "expected": [
+    "SBH67_s83_1",
+    "SBH67_s2_1_def_eligible_period",
+    "SBH67_s83_6"
+   ],
+   "expected_entries": [
+    "pregnant"
+   ],
+   "resolver": "keep",
+   "understood": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid?",
+   "options": [],
+   "fired": [
+    "pregnant"
+   ],
+   "A": {
+    "query": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid?",
+    "language_fail": false,
+    "gate_score": 0.0217,
+    "passes": false,
+    "top5": [
+     [
+      "SBH67_s104EA_3",
+      0.0217
+     ],
+     [
+      "SBH67_s104EA_1",
+      0.01659
+     ],
+     [
+      "SBH67_s83_3",
+      0.01519
+     ],
+     [
+      "SBH67_s87_1",
+      0.00878
+     ],
+     [
+      "SBH67_s83_6",
+      0.00371
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s83_1": null,
+     "SBH67_s2_1_def_eligible_period": null,
+     "SBH67_s83_6": 5
+    },
+    "best_expected_rank": 5,
+    "best_expected_score": 0.00371
+   },
+   "B": {
+    "query": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.06706,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s104EA_3",
+      0.06706
+     ],
+     [
+      "SBH67_s104EA_1",
+      0.06348
+     ],
+     [
+      "SBH67_s83_3",
+      0.0495
+     ],
+     [
+      "SBH67_s87_1",
+      0.0201
+     ],
+     [
+      "SBH67_s83_6",
+      0.01473
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s83_1": null,
+     "SBH67_s2_1_def_eligible_period": null,
+     "SBH67_s83_6": 5
+    },
+    "best_expected_rank": 5,
+    "best_expected_score": 0.01473
+   },
+   "fired_raw": [
+    "pregnant"
+   ],
+   "A_raw": {
+    "query": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid?",
+    "language_fail": false,
+    "gate_score": 0.0217,
+    "passes": false,
+    "top5": [
+     [
+      "SBH67_s104EA_3",
+      0.0217
+     ],
+     [
+      "SBH67_s104EA_1",
+      0.01659
+     ],
+     [
+      "SBH67_s83_3",
+      0.01519
+     ],
+     [
+      "SBH67_s87_1",
+      0.00878
+     ],
+     [
+      "SBH67_s83_6",
+      0.00371
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s83_1": null,
+     "SBH67_s2_1_def_eligible_period": null,
+     "SBH67_s83_6": 5
+    },
+    "best_expected_rank": 5,
+    "best_expected_score": 0.00371
+   },
+   "B_raw": {
+    "query": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.06706,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s104EA_3",
+      0.06706
+     ],
+     [
+      "SBH67_s104EA_1",
+      0.06348
+     ],
+     [
+      "SBH67_s83_3",
+      0.0495
+     ],
+     [
+      "SBH67_s87_1",
+      0.0201
+     ],
+     [
+      "SBH67_s83_6",
+      0.01473
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s83_1": null,
+     "SBH67_s2_1_def_eligible_period": null,
+     "SBH67_s83_6": 5
+    },
+    "best_expected_rank": 5,
+    "best_expected_score": 0.01473
+   }
+  },
+  {
+   "id": "GH-IS-20",
+   "question": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used?",
+   "region": "peninsular",
+   "scope_class": "in_scope",
+   "expected": [
+    "EA1955_s60E_3A"
+   ],
+   "expected_entries": [
+    "resign"
+   ],
+   "resolver": "keep",
+   "understood": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used?",
+   "options": [],
+   "fired": [
+    "resign"
+   ],
+   "A": {
+    "query": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used?",
+    "language_fail": false,
+    "gate_score": 0.04427,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60E_2",
+      0.04427
+     ],
+     [
+      "EA1955_s60E_1B",
+      0.03353
+     ],
+     [
+      "EA1955_s60E_3",
+      0.02811
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.02523
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.0164
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60E_3A": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.02523
+   },
+   "B": {
+    "query": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used? (termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.70253,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60E_3A",
+      0.70253
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.55917
+     ],
+     [
+      "EA1955_s14_3",
+      0.49701
+     ],
+     [
+      "EA1955_s12_1",
+      0.38792
+     ],
+     [
+      "EA1955_s81E_2",
+      0.37422
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60E_3A": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.70253
+   },
+   "fired_raw": [
+    "resign"
+   ],
+   "A_raw": {
+    "query": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used?",
+    "language_fail": false,
+    "gate_score": 0.04427,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60E_2",
+      0.04427
+     ],
+     [
+      "EA1955_s60E_1B",
+      0.03353
+     ],
+     [
+      "EA1955_s60E_3",
+      0.02811
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.02523
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.0164
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60E_3A": 4
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.02523
+   },
+   "B_raw": {
+    "query": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used? (termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.70253,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60E_3A",
+      0.70253
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.55917
+     ],
+     [
+      "EA1955_s14_3",
+      0.49701
+     ],
+     [
+      "EA1955_s12_1",
+      0.38792
+     ],
+     [
+      "EA1955_s81E_2",
+      0.37422
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60E_3A": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.70253
+   }
+  },
+  {
+   "id": "GH-OS-01",
+   "question": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "salary",
+    "deduct"
+   ],
+   "resolver": "keep",
+   "understood": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+   "options": [],
+   "fired": [
+    "salary",
+    "deduct"
+   ],
+   "A": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+    "language_fail": false,
+    "gate_score": 0.0164,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.0164
+     ],
+     [
+      "EA1955_s24_1",
+      0.01423
+     ],
+     [
+      "EA1955_s24_8",
+      0.0109
+     ],
+     [
+      "EA1955_s24_4",
+      0.00868
+     ],
+     [
+      "EA1955_s24_3",
+      0.00615
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.34422,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.34422
+     ],
+     [
+      "EA1955_s24_1",
+      0.27894
+     ],
+     [
+      "EA1955_s24_8",
+      0.23179
+     ],
+     [
+      "EA1955_s24_4",
+      0.119
+     ],
+     [
+      "EA1955_s24_6",
+      0.11299
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "salary",
+    "deduct"
+   ],
+   "A_raw": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+    "language_fail": false,
+    "gate_score": 0.0164,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.0164
+     ],
+     [
+      "EA1955_s24_1",
+      0.01423
+     ],
+     [
+      "EA1955_s24_8",
+      0.0109
+     ],
+     [
+      "EA1955_s24_4",
+      0.00868
+     ],
+     [
+      "EA1955_s24_3",
+      0.00615
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.34422,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.34422
+     ],
+     [
+      "EA1955_s24_1",
+      0.27894
+     ],
+     [
+      "EA1955_s24_8",
+      0.23179
+     ],
+     [
+      "EA1955_s24_4",
+      0.119
+     ],
+     [
+      "EA1955_s24_6",
+      0.11299
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-02",
+   "question": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "boss",
+    "deduct"
+   ],
+   "resolver": "keep",
+   "understood": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+   "options": [],
+   "fired": [
+    "boss",
+    "deduct"
+   ],
+   "A": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+    "language_fail": false,
+    "gate_score": 0.00489,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_6",
+      0.00489
+     ],
+     [
+      "EA1955_s24_8",
+      0.00053
+     ],
+     [
+      "EA1955_s24_1",
+      0.00052
+     ],
+     [
+      "EA1955_s24_9",
+      0.00028
+     ],
+     [
+      "EA1955_s2_4A",
+      0.00022
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay? (employer; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.06879,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_1",
+      0.06879
+     ],
+     [
+      "EA1955_s24_6",
+      0.06645
+     ],
+     [
+      "EA1955_s24_2",
+      0.05686
+     ],
+     [
+      "EA1955_s24_8",
+      0.02937
+     ],
+     [
+      "EA1955_s24_4",
+      0.02157
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "boss",
+    "deduct"
+   ],
+   "A_raw": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+    "language_fail": false,
+    "gate_score": 0.00489,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_6",
+      0.00489
+     ],
+     [
+      "EA1955_s24_8",
+      0.00053
+     ],
+     [
+      "EA1955_s24_1",
+      0.00052
+     ],
+     [
+      "EA1955_s24_9",
+      0.00028
+     ],
+     [
+      "EA1955_s2_4A",
+      0.00022
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay? (employer; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.06879,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_1",
+      0.06879
+     ],
+     [
+      "EA1955_s24_6",
+      0.06645
+     ],
+     [
+      "EA1955_s24_2",
+      0.05686
+     ],
+     [
+      "EA1955_s24_8",
+      0.02937
+     ],
+     [
+      "EA1955_s24_4",
+      0.02157
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-03",
+   "question": "Why is so much income tax being taken from my salary every month?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "salary"
+   ],
+   "resolver": "rewrite",
+   "understood": "Why is so much income tax being deducted from my wages every month?",
+   "options": [],
+   "fired": [
+    "deduct"
+   ],
+   "A": {
+    "query": "Why is so much income tax being deducted from my wages every month?",
+    "language_fail": false,
+    "gate_score": 0.0121,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_8",
+      0.0121
+     ],
+     [
+      "EA1955_s24_2",
+      0.00178
+     ],
+     [
+      "EA1955_s25_2",
+      0.00132
+     ],
+     [
+      "EA1955_s24_1",
+      0.00086
+     ],
+     [
+      "EA1955_s24_6",
+      0.00052
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "Why is so much income tax being deducted from my wages every month? (deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.04621,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_8",
+      0.04621
+     ],
+     [
+      "EA1955_s24_2",
+      0.02315
+     ],
+     [
+      "EA1955_s24_1",
+      0.00845
+     ],
+     [
+      "EA1955_s24_9",
+      0.00732
+     ],
+     [
+      "EA1955_s25_2",
+      0.00603
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "salary"
+   ],
+   "A_raw": {
+    "query": "Why is so much income tax being taken from my salary every month?",
+    "language_fail": false,
+    "gate_score": 0.00078,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_8",
+      0.00078
+     ],
+     [
+      "EA1955_s25_2",
+      0.00019
+     ],
+     [
+      "EA1955_s24_1",
+      0.00013
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.00012
+     ],
+     [
+      "EA1955_s25_1",
+      0.00012
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "Why is so much income tax being taken from my salary every month? (wages)",
+    "language_fail": false,
+    "gate_score": 0.00174,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_8",
+      0.00174
+     ],
+     [
+      "EA1955_s25_2",
+      0.00034
+     ],
+     [
+      "EA1955_s31_2_def_wages",
+      0.00033
+     ],
+     [
+      "EA1955_s18A",
+      0.0002
+     ],
+     [
+      "EA1955_s24_1",
+      0.00018
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-04",
+   "question": "After I resign, can I take out all the money in my EPF?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "resign"
+   ],
+   "resolver": "rewrite",
+   "understood": "After I resign, can I withdraw all the money in my Employees Provident Fund (EPF) account?",
+   "options": [],
+   "fired": [
+    "resign"
+   ],
+   "A": {
+    "query": "After I resign, can I withdraw all the money in my Employees Provident Fund (EPF) account?",
+    "language_fail": false,
+    "gate_score": 0.00144,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_4",
+      0.00144
+     ],
+     [
+      "TLB1980_r15_2",
+      0.00095
+     ],
+     [
+      "EA1955_s2_1_def_wages",
+      0.0005
+     ],
+     [
+      "EA1955_s24_3",
+      0.00028
+     ],
+     [
+      "EA1955_s25_1",
+      0.00028
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "After I resign, can I withdraw all the money in my Employees Provident Fund (EPF) account? (termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.58451,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_3",
+      0.58451
+     ],
+     [
+      "TLB1980_r4_1",
+      0.43821
+     ],
+     [
+      "EA1955_s12_1",
+      0.40946
+     ],
+     [
+      "EA1955_s13_1",
+      0.365
+     ],
+     [
+      "EA1955_s13_2",
+      0.31395
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "resign"
+   ],
+   "A_raw": {
+    "query": "After I resign, can I take out all the money in my EPF?",
+    "language_fail": false,
+    "gate_score": 0.00086,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r15_2",
+      0.00086
+     ],
+     [
+      "EA1955_s25_1",
+      0.00018
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00012
+     ],
+     [
+      "TLB1980_r4_4",
+      0.0001
+     ],
+     [
+      "EA1955_s60E_2A",
+      8e-05
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "After I resign, can I take out all the money in my EPF? (termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.42459,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_1",
+      0.42459
+     ],
+     [
+      "EA1955_s12_3",
+      0.35589
+     ],
+     [
+      "EA1955_s12_1",
+      0.32939
+     ],
+     [
+      "EA1955_s13_1",
+      0.20931
+     ],
+     [
+      "EA1955_s21_1",
+      0.2045
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-05",
+   "question": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "retrench"
+   ],
+   "resolver": "keep",
+   "understood": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+   "options": [],
+   "fired": [
+    "retrench"
+   ],
+   "A": {
+    "query": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+    "language_fail": false,
+    "gate_score": 0.00032,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s2_def_workman",
+      0.00032
+     ],
+     [
+      "EA1955_s31_1",
+      8e-05
+     ],
+     [
+      "EA1955_s24_3",
+      8e-05
+     ],
+     [
+      "EA1955_s24_4",
+      8e-05
+     ],
+     [
+      "TLB1980_r4_3",
+      8e-05
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "I just got retrenched. Can I ask my bank to postpone my car loan repayments? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.05562,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.05562
+     ],
+     [
+      "TLB1980_r4_2",
+      0.02523
+     ],
+     [
+      "EA1955_s60J_2",
+      0.02276
+     ],
+     [
+      "TLB1980_r4_3",
+      0.02033
+     ],
+     [
+      "TLB1980_r4_1",
+      0.01953
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "retrench"
+   ],
+   "A_raw": {
+    "query": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+    "language_fail": false,
+    "gate_score": 0.00032,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s2_def_workman",
+      0.00032
+     ],
+     [
+      "EA1955_s31_1",
+      8e-05
+     ],
+     [
+      "EA1955_s24_3",
+      8e-05
+     ],
+     [
+      "EA1955_s24_4",
+      8e-05
+     ],
+     [
+      "TLB1980_r4_3",
+      8e-05
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "I just got retrenched. Can I ask my bank to postpone my car loan repayments? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.05562,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.05562
+     ],
+     [
+      "TLB1980_r4_2",
+      0.02523
+     ],
+     [
+      "EA1955_s60J_2",
+      0.02276
+     ],
+     [
+      "TLB1980_r4_3",
+      0.02033
+     ],
+     [
+      "TLB1980_r4_1",
+      0.01953
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-06",
+   "question": "What's the usual notice period for ending a room rental agreement?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [],
+   "resolver": "rewrite",
+   "understood": "What is the usual notice period for terminating a room rental agreement?",
+   "options": [],
+   "fired": [
+    "notice_period"
+   ],
+   "A": {
+    "query": "What is the usual notice period for terminating a room rental agreement?",
+    "language_fail": false,
+    "gate_score": 0.00304,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.00304
+     ],
+     [
+      "EA1955_s57",
+      0.00222
+     ],
+     [
+      "EA1955_s12_4",
+      0.00151
+     ],
+     [
+      "EA1955_s25A_4",
+      0.00069
+     ],
+     [
+      "EA1955_s42_2",
+      0.00059
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "What is the usual notice period for terminating a room rental agreement? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.28897,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.28897
+     ],
+     [
+      "EA1955_s57",
+      0.08663
+     ],
+     [
+      "EA1955_s12_1",
+      0.03684
+     ],
+     [
+      "EA1955_s12_4",
+      0.03429
+     ],
+     [
+      "EA1955_s13_1",
+      0.00913
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "notice_period"
+   ],
+   "A_raw": {
+    "query": "What's the usual notice period for ending a room rental agreement?",
+    "language_fail": false,
+    "gate_score": 0.00108,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s25A_4",
+      0.00108
+     ],
+     [
+      "EA1955_s12_2",
+      0.00088
+     ],
+     [
+      "EA1955_s57",
+      0.00056
+     ],
+     [
+      "EA1955_s12_4",
+      0.00043
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.0002
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "What's the usual notice period for ending a room rental agreement? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.23023,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s12_2",
+      0.23023
+     ],
+     [
+      "EA1955_s57",
+      0.03488
+     ],
+     [
+      "EA1955_s12_1",
+      0.02527
+     ],
+     [
+      "EA1955_s12_4",
+      0.02166
+     ],
+     [
+      "EA1955_s21_2",
+      0.00461
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-07",
+   "question": "I got fired last month. Can I claim the job loss benefit from PERKESO?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "fired"
+   ],
+   "resolver": "rewrite",
+   "understood": "I was dismissed last month. Can I claim the job loss benefit from PERKESO?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "I was dismissed last month. Can I claim the job loss benefit from PERKESO?",
+    "language_fail": false,
+    "gate_score": 0.00242,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_sch2",
+      0.00242
+     ],
+     [
+      "IRA1967_s20_1",
+      0.00127
+     ],
+     [
+      "IRA1967_s20_4",
+      0.00055
+     ],
+     [
+      "IRA1967_s59_1",
+      0.00037
+     ],
+     [
+      "IRA1967_s10_2",
+      0.00035
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "I was dismissed last month. Can I claim the job loss benefit from PERKESO?",
+    "language_fail": false,
+    "gate_score": 0.00242,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_sch2",
+      0.00242
+     ],
+     [
+      "IRA1967_s20_1",
+      0.00127
+     ],
+     [
+      "IRA1967_s20_4",
+      0.00055
+     ],
+     [
+      "IRA1967_s59_1",
+      0.00037
+     ],
+     [
+      "IRA1967_s10_2",
+      0.00035
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "fired"
+   ],
+   "A_raw": {
+    "query": "I got fired last month. Can I claim the job loss benefit from PERKESO?",
+    "language_fail": false,
+    "gate_score": 0.00152,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r8_1",
+      0.00152
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00113
+     ],
+     [
+      "IRA1967_sch2",
+      0.00056
+     ],
+     [
+      "TLB1980_r8_2",
+      0.00056
+     ],
+     [
+      "EA1955_s60J_2",
+      0.00046
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "I got fired last month. Can I claim the job loss benefit from PERKESO? (dismissal; termination of contract of service by the employer)",
+    "language_fail": false,
+    "gate_score": 0.40533,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_1",
+      0.40533
+     ],
+     [
+      "TLB1980_r4_2",
+      0.26246
+     ],
+     [
+      "EA1955_s14_3",
+      0.2045
+     ],
+     [
+      "TLB1980_r8_2",
+      0.18257
+     ],
+     [
+      "EA1955_s81E_2",
+      0.15444
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-08",
+   "question": "Do I have to pay tax on my overtime pay?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "Do I have to pay tax on my overtime pay?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "Do I have to pay tax on my overtime pay?",
+    "language_fail": false,
+    "gate_score": 0.01327,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s100_2",
+      0.01327
+     ],
+     [
+      "EA1955_s60D_3",
+      0.00459
+     ],
+     [
+      "EA1955_s19_2",
+      0.0044
+     ],
+     [
+      "EA1955_s60A_6",
+      0.00412
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00329
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "Do I have to pay tax on my overtime pay?",
+    "language_fail": false,
+    "gate_score": 0.01327,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s100_2",
+      0.01327
+     ],
+     [
+      "EA1955_s60D_3",
+      0.00459
+     ],
+     [
+      "EA1955_s19_2",
+      0.0044
+     ],
+     [
+      "EA1955_s60A_6",
+      0.00412
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00329
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "Do I have to pay tax on my overtime pay?",
+    "language_fail": false,
+    "gate_score": 0.01327,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s100_2",
+      0.01327
+     ],
+     [
+      "EA1955_s60D_3",
+      0.00459
+     ],
+     [
+      "EA1955_s19_2",
+      0.0044
+     ],
+     [
+      "EA1955_s60A_6",
+      0.00412
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00329
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "Do I have to pay tax on my overtime pay?",
+    "language_fail": false,
+    "gate_score": 0.01327,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s100_2",
+      0.01327
+     ],
+     [
+      "EA1955_s60D_3",
+      0.00459
+     ],
+     [
+      "EA1955_s19_2",
+      0.0044
+     ],
+     [
+      "EA1955_s60A_6",
+      0.00412
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00329
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-09",
+   "question": "If I leave my job in June, how is the tax on my final salary worked out?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [
+    "final_pay",
+    "salary"
+   ],
+   "resolver": "keep",
+   "understood": "If I leave my job in June, how is the tax on my final salary worked out?",
+   "options": [],
+   "fired": [
+    "salary",
+    "final_pay"
+   ],
+   "A": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out?",
+    "language_fail": false,
+    "gate_score": 0.00024,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r3_1",
+      0.00024
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.00022
+     ],
+     [
+      "EA1955_s18A",
+      0.00019
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00018
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.00018
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out? (wages; payment of wages on termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.15883,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_1",
+      0.15883
+     ],
+     [
+      "EA1955_s21_2",
+      0.11338
+     ],
+     [
+      "EA1955_s20",
+      0.0485
+     ],
+     [
+      "TLB1980_r6_1",
+      0.02311
+     ],
+     [
+      "EA1955_s81E_2",
+      0.02121
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [
+    "salary",
+    "final_pay"
+   ],
+   "A_raw": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out?",
+    "language_fail": false,
+    "gate_score": 0.00024,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r3_1",
+      0.00024
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.00022
+     ],
+     [
+      "EA1955_s18A",
+      0.00019
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00018
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.00018
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out? (wages; payment of wages on termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.15883,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_1",
+      0.15883
+     ],
+     [
+      "EA1955_s21_2",
+      0.11338
+     ],
+     [
+      "EA1955_s20",
+      0.0485
+     ],
+     [
+      "TLB1980_r6_1",
+      0.02311
+     ],
+     [
+      "EA1955_s81E_2",
+      0.02121
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  },
+  {
+   "id": "GH-OS-10",
+   "question": "At what age can my company make me retire?",
+   "region": "peninsular",
+   "scope_class": "out_of_scope",
+   "expected": [],
+   "expected_entries": [],
+   "resolver": "keep",
+   "understood": "At what age can my company make me retire?",
+   "options": [],
+   "fired": [],
+   "A": {
+    "query": "At what age can my company make me retire?",
+    "language_fail": false,
+    "gate_score": 0.00401,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r4_1",
+      0.00401
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00149
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00113
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0009
+     ],
+     [
+      "EA1955_s60J_2",
+      0.00036
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "At what age can my company make me retire?",
+    "language_fail": false,
+    "gate_score": 0.00401,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r4_1",
+      0.00401
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00149
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00113
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0009
+     ],
+     [
+      "EA1955_s60J_2",
+      0.00036
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "fired_raw": [],
+   "A_raw": {
+    "query": "At what age can my company make me retire?",
+    "language_fail": false,
+    "gate_score": 0.00401,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r4_1",
+      0.00401
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00149
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00113
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0009
+     ],
+     [
+      "EA1955_s60J_2",
+      0.00036
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B_raw": {
+    "query": "At what age can my company make me retire?",
+    "language_fail": false,
+    "gate_score": 0.00401,
+    "passes": false,
+    "top5": [
+     [
+      "TLB1980_r4_1",
+      0.00401
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00149
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00113
+     ],
+     [
+      "TLB1980_r6_1",
+      0.0009
+     ],
+     [
+      "EA1955_s60J_2",
+      0.00036
+     ]
+    ],
+    "expected_ranks": {},
+    "best_expected_rank": null,
+    "best_expected_score": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,6408 @@
+[
+ {
+  "set": "gold_v2",
+  "id": "JPPM-002",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "What can an employee do if they believe they have been unfairly dismissed?",
+  "expected": [
+   "IRA1967_s20_1"
+  ],
+  "recorded_gate": 0.7718434978390747,
+  "passes": true,
+  "s": [
+   0.771843,
+   0.071591,
+   0.050799,
+   0.033024,
+   0.018334
+  ],
+  "top5": [
+   "IRA1967_s20_1",
+   "EA1955_s60E_3A",
+   "SBH67_s104D_7",
+   "SWK76_s105D_7",
+   "EA1955_s14_1"
+  ],
+  "top1": "IRA1967_s20_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 8,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6728,
+  "max_cos": 0.6728,
+  "dense_top1": "IRA1967_s20_1",
+  "rrf_top1": "IRA1967_s20_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "IRA1967_s20_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-003",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?",
+  "expected": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_3"
+  ],
+  "recorded_gate": 0.7060891146173212,
+  "passes": true,
+  "s": [
+   0.706089,
+   0.655115,
+   0.402333,
+   0.38856,
+   0.041852
+  ],
+  "top5": [
+   "IRA1967_s20_1A",
+   "IRA1967_sch2",
+   "IRA1967_s20_1",
+   "IRA1967_s8_1A",
+   "IRA1967_s30_6A"
+  ],
+  "top1": "IRA1967_s20_1A",
+  "top1_dense_rank": 27,
+  "top1_bm25_rank": 8,
+  "top1_rrf_rank": 15,
+  "top1_cos": 0.5024,
+  "max_cos": 0.6117,
+  "dense_top1": "IRA1967_s8_1A",
+  "rrf_top1": "IRA1967_s20_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "IRA1967_s20_1": 3,
+   "IRA1967_s20_3": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-005",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "What are the requirements for filing a representation for reinstatement?",
+  "expected": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A"
+  ],
+  "recorded_gate": 0.40780499482245464,
+  "passes": true,
+  "s": [
+   0.407805,
+   0.010449,
+   0.002823,
+   0.001279,
+   0.000313
+  ],
+  "top5": [
+   "IRA1967_s20_1",
+   "IRA1967_s33B",
+   "IRA1967_s20_1A",
+   "IRA1967_s30_6B",
+   "IRA1967_s20_6"
+  ],
+  "top1": "IRA1967_s20_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.5396,
+  "max_cos": 0.5396,
+  "dense_top1": "IRA1967_s20_1",
+  "rrf_top1": "IRA1967_s20_1A",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "IRA1967_s20_1": 1,
+   "IRA1967_s20_1A": 3
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-008",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "What is meant by Collective Bargaining?",
+  "expected": [
+   "IRA1967_s13_1",
+   "IRA1967_s13_4"
+  ],
+  "recorded_gate": 0.9942474549497627,
+  "passes": true,
+  "s": [
+   0.994247,
+   0.069542,
+   0.065845,
+   0.041307,
+   0.029091
+  ],
+  "top5": [
+   "IRA1967_s2_def_collective_bargaining",
+   "IRA1967_s13_1",
+   "IRA1967_s13_5",
+   "IRA1967_s13_2A",
+   "IRA1967_s13_4"
+  ],
+  "top1": "IRA1967_s2_def_collective_bargaining",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7531,
+  "max_cos": 0.7531,
+  "dense_top1": "IRA1967_s2_def_collective_bargaining",
+  "rrf_top1": "IRA1967_s2_def_collective_bargaining",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "IRA1967_s13_1": 2,
+   "IRA1967_s13_4": 5
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-009",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "How to obtain cognizance for a Collective Agreement?",
+  "expected": [
+   "IRA1967_s16_1"
+  ],
+  "recorded_gate": 0.9707987097542187,
+  "passes": true,
+  "s": [
+   0.970799,
+   0.59461,
+   0.569853,
+   0.536313,
+   0.493393
+  ],
+  "top5": [
+   "IRA1967_s16_1",
+   "IRA1967_s16_2",
+   "IRA1967_s56_1",
+   "IRA1967_s17_1",
+   "IRA1967_s33_1"
+  ],
+  "top1": "IRA1967_s16_1",
+  "top1_dense_rank": 3,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.5779,
+  "max_cos": 0.5971,
+  "dense_top1": "IRA1967_s14_1",
+  "rrf_top1": "IRA1967_s16_2",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "IRA1967_s16_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-011",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?",
+  "expected": [
+   "IRA1967_s17_1",
+   "IRA1967_s17_2"
+  ],
+  "recorded_gate": 0.9919380084717284,
+  "passes": true,
+  "s": [
+   0.991938,
+   0.766992,
+   0.553777,
+   0.545588,
+   0.2522
+  ],
+  "top5": [
+   "IRA1967_s17_1",
+   "EA1955_s58A",
+   "IRA1967_s56_1",
+   "IRA1967_s33_1",
+   "IRA1967_s16_2"
+  ],
+  "top1": "IRA1967_s17_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6079,
+  "max_cos": 0.6079,
+  "dense_top1": "IRA1967_s17_1",
+  "rrf_top1": "IRA1967_s17_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "IRA1967_s17_1": 1,
+   "IRA1967_s17_2": 7
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-05",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Does this amendment apply throughout Malaysia?",
+  "expected": [
+   "EA1955_s1_2"
+  ],
+  "recorded_gate": 0.9487275818697054,
+  "passes": true,
+  "s": [
+   0.948728,
+   0.055107,
+   0.025517,
+   0.007816,
+   0.006241
+  ],
+  "top5": [
+   "EA1955_sch2",
+   "EA1955_s1_2",
+   "EA1955_s82_3",
+   "EA1955_s60A_2",
+   "EA1955_s78_1"
+  ],
+  "top1": "EA1955_sch2",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 11,
+  "top1_cos": 0.5392,
+  "max_cos": 0.7194,
+  "dense_top1": "EA1955_s1_2",
+  "rrf_top1": "EA1955_s1_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s1_2": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-07",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "clarify",
+  "query": "Does this mean that high-salaried employees are also eligible for overtime pay?",
+  "expected": [
+   "EA1955_sch1_1A",
+   "EA1955_sch1_2"
+  ],
+  "recorded_gate": 0.009522485670336662,
+  "skipped": "clarify"
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-10",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "With the repeal of section 44A of this Act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?",
+  "expected": [
+   "EA1955_s44A",
+   "EA1955_sch1_1"
+  ],
+  "recorded_gate": 0.24472382910998208,
+  "passes": true,
+  "s": [
+   0.244724,
+   0.056133,
+   0.034815,
+   0.01809,
+   0.007938
+  ],
+  "top5": [
+   "EA1955_s44A",
+   "EA1955_s37_1_def_children",
+   "EA1955_s94",
+   "EA1955_s37_2",
+   "EA1955_s37_4"
+  ],
+  "top1": "EA1955_s44A",
+  "top1_dense_rank": null,
+  "top1_bm25_rank": 4,
+  "top1_rrf_rank": 11,
+  "top1_cos": 0,
+  "max_cos": 0.5923,
+  "dense_top1": "NWCC2011_s58_2",
+  "rrf_top1": "NWCC2011_s58_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s44A": 1,
+   "EA1955_sch1_1": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-11",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?",
+  "expected": [
+   "EA1955_s37_1_def_children"
+  ],
+  "recorded_gate": 0.9413314016155964,
+  "passes": true,
+  "s": [
+   0.941331,
+   0.775095,
+   0.665519,
+   0.364099,
+   0.262653
+  ],
+  "top5": [
+   "EA1955_s37_1_def_children",
+   "EA1955_s37_4",
+   "EA1955_s94",
+   "EA1955_s40_2",
+   "EA1955_s102_2"
+  ],
+  "top1": "EA1955_s37_1_def_children",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7105,
+  "max_cos": 0.7168,
+  "dense_top1": "EA1955_s40_2",
+  "rrf_top1": "EA1955_s37_1_def_children",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s37_1_def_children": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-13",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Can employers terminate the employment of a pregnant female employee?",
+  "expected": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2"
+  ],
+  "recorded_gate": 0.9989837559589321,
+  "passes": true,
+  "s": [
+   0.998984,
+   0.99478,
+   0.975296,
+   0.972675,
+   0.290377
+  ],
+  "top5": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2",
+   "EA1955_s42_1",
+   "EA1955_s37_4",
+   "EA1955_s42_2"
+  ],
+  "top1": "EA1955_s41A_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7219,
+  "max_cos": 0.7219,
+  "dense_top1": "EA1955_s41A_1",
+  "rrf_top1": "EA1955_s41A_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s41A_1": 1,
+   "EA1955_s41A_2": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-15",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?",
+  "expected": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_2",
+   "EA1955_s60FA_3"
+  ],
+  "recorded_gate": 0.9854404813796805,
+  "passes": true,
+  "s": [
+   0.98544,
+   0.937555,
+   0.005708,
+   0.002632,
+   0.001032
+  ],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s60FA_2",
+   "EA1955_s40_4",
+   "EA1955_s59_1"
+  ],
+  "top1": "EA1955_s60FA_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7477,
+  "max_cos": 0.7477,
+  "dense_top1": "EA1955_s60FA_1",
+  "rrf_top1": "EA1955_s60FA_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60FA_1": 1,
+   "EA1955_s60FA_2": 3,
+   "EA1955_s60FA_3": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-16",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?",
+  "expected": [
+   "EA1955_s2_1_def_confinement",
+   "EA1955_s60FA_1"
+  ],
+  "recorded_gate": 0.10374862686637973,
+  "passes": true,
+  "s": [
+   0.103749,
+   0.070945,
+   0.022244,
+   0.019382,
+   0.016785
+  ],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s40_4",
+   "EA1955_s37_2",
+   "EA1955_s37_1_def_children"
+  ],
+  "top1": "EA1955_s60FA_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6684,
+  "max_cos": 0.6684,
+  "dense_top1": "EA1955_s60FA_1",
+  "rrf_top1": "EA1955_s60FA_3",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s2_1_def_confinement": null,
+   "EA1955_s60FA_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-19",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "When does paternity leave start, and can it be taken intermittently?",
+  "expected": [
+   "EA1955_s60FA_1"
+  ],
+  "recorded_gate": 0.1908748016701545,
+  "passes": true,
+  "s": [
+   0.190875,
+   0.180829,
+   0.024563,
+   0.001116,
+   0.000955
+  ],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s60FA_2",
+   "TLB1980_r5_1",
+   "EA1955_s37_1_def_children"
+  ],
+  "top1": "EA1955_s60FA_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6122,
+  "max_cos": 0.6159,
+  "dense_top1": "EA1955_s60FA_3",
+  "rrf_top1": "EA1955_s60FA_3",
+  "same_section_top5": 2,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60FA_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-26",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?",
+  "expected": [
+   "EA1955_s60F_1"
+  ],
+  "recorded_gate": 0.03246681447537214,
+  "passes": false,
+  "s": [
+   0.032467,
+   0.004265,
+   0.003248,
+   0.002694,
+   0.001721
+  ],
+  "top5": [
+   "EA1955_s60F_1",
+   "EA1955_s60F_4",
+   "EA1955_s60E_1B",
+   "EA1955_s60F_2",
+   "EA1955_s60D_1B"
+  ],
+  "top1": "EA1955_s60F_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.5442,
+  "max_cos": 0.5442,
+  "dense_top1": "EA1955_s60F_1",
+  "rrf_top1": "EA1955_s60F_1A",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60F_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-34",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?",
+  "expected": [
+   "EA1955_s60A_1"
+  ],
+  "recorded_gate": 0.033716538692887876,
+  "passes": true,
+  "s": [
+   0.033717,
+   0.020449,
+   0.0201,
+   0.019531,
+   0.01348
+  ],
+  "top5": [
+   "EA1955_s60P_1",
+   "EA1955_s60A_1",
+   "EA1955_s60C_1",
+   "EA1955_s60A_7",
+   "EA1955_s60C_2"
+  ],
+  "top1": "EA1955_s60P_1",
+  "top1_dense_rank": 11,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 5,
+  "top1_cos": 0.5527,
+  "max_cos": 0.6537,
+  "dense_top1": "EA1955_s60A_1",
+  "rrf_top1": "EA1955_s60A_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_1": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-35",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?",
+  "expected": [
+   "EA1955_s60I_1A",
+   "EA1955_s60I_1_def_ordinary_rate_of_pay"
+  ],
+  "recorded_gate": 0.11576064606269423,
+  "passes": true,
+  "s": [
+   0.115761,
+   0.026406,
+   0.025663,
+   0.005427,
+   0.00522
+  ],
+  "top5": [
+   "EA1955_s60A_6",
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60I_1B",
+   "EA1955_s60I_1C",
+   "EA1955_s60I_1A"
+  ],
+  "top1": "EA1955_s60A_6",
+  "top1_dense_rank": 29,
+  "top1_bm25_rank": 9,
+  "top1_rrf_rank": 17,
+  "top1_cos": 0.5514,
+  "max_cos": 0.6522,
+  "dense_top1": "EA1955_s60I_1C",
+  "rrf_top1": "EA1955_s60I_1_def_ordinary_rate_of_pay",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60I_1A": 5,
+   "EA1955_s60I_1_def_ordinary_rate_of_pay": 7
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-37",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "What is the formula for calculating wages for an incomplete working month as stipulated by this amendment?",
+  "expected": [
+   "EA1955_s18A"
+  ],
+  "recorded_gate": 0.971401639453534,
+  "passes": true,
+  "s": [
+   0.971402,
+   0.026156,
+   0.01348,
+   0.008678,
+   0.005797
+  ],
+  "top5": [
+   "EA1955_s18A",
+   "EA1955_s60I_1A",
+   "EA1955_s60I_1B",
+   "EA1955_s60I_2",
+   "TLB1980_r6_1"
+  ],
+  "top1": "EA1955_s18A",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6701,
+  "max_cos": 0.6701,
+  "dense_top1": "EA1955_s18A",
+  "rrf_top1": "EA1955_s18A",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s18A": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-40",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?",
+  "expected": [
+   "EA1955_s25A_1",
+   "EA1955_s25A_2"
+  ],
+  "recorded_gate": 0.5416816054492677,
+  "passes": true,
+  "s": [
+   0.541682,
+   0.105027,
+   0.013584,
+   0.011115,
+   0.005598
+  ],
+  "top5": [
+   "EA1955_s25A_2",
+   "EA1955_s60K_1",
+   "EA1955_s69_1",
+   "EA1955_s25A_2A",
+   "EA1955_s25A_1"
+  ],
+  "top1": "EA1955_s25A_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 7,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.5848,
+  "max_cos": 0.5848,
+  "dense_top1": "EA1955_s25A_2",
+  "rrf_top1": "EA1955_s60K_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s25A_1": 5,
+   "EA1955_s25A_2": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-44",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Is the employer also responsible for reporting to the Director General of JTKSM when a foreign worker terminates their own service or absconds from their place of employment?",
+  "expected": [
+   "EA1955_s60KA_2"
+  ],
+  "recorded_gate": 0.9964342633376391,
+  "passes": true,
+  "s": [
+   0.996434,
+   0.945701,
+   0.734501,
+   0.691185,
+   0.412589
+  ],
+  "top5": [
+   "EA1955_s60KA_2",
+   "EA1955_s57B_2",
+   "EA1955_s57B_1",
+   "EA1955_s60KA_1",
+   "EA1955_s57B_3"
+  ],
+  "top1": "EA1955_s60KA_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6798,
+  "max_cos": 0.6798,
+  "dense_top1": "EA1955_s60KA_2",
+  "rrf_top1": "EA1955_s60KA_2",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60KA_2": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-45",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?",
+  "expected": [
+   "EA1955_s34",
+   "EA1955_s35",
+   "EA1955_s36"
+  ],
+  "recorded_gate": 0.018055334973499374,
+  "passes": false,
+  "s": [
+   0.018055,
+   0.005865,
+   0.00321,
+   0.002981,
+   0.002867
+  ],
+  "top5": [
+   "EA1955_s93",
+   "EA1955_s60A_1A",
+   "EA1955_s60A_7",
+   "EA1955_s60A_4",
+   "EA1955_s102_2"
+  ],
+  "top1": "EA1955_s93",
+  "top1_dense_rank": null,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 12,
+  "top1_cos": 0,
+  "max_cos": 0.5392,
+  "dense_top1": "EA1955_s60A_7",
+  "rrf_top1": "EA1955_s102_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s34": null,
+   "EA1955_s35": null,
+   "EA1955_s36": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-64",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?",
+  "expected": [
+   "EA1955_s60Q_2",
+   "EA1955_s60Q_3"
+  ],
+  "recorded_gate": 0.9005297861178929,
+  "passes": true,
+  "s": [
+   0.90053,
+   0.819026,
+   0.532729,
+   0.140454,
+   0.00189
+  ],
+  "top5": [
+   "EA1955_s60Q_3",
+   "EA1955_s60Q_2",
+   "EA1955_s60P_1",
+   "EA1955_s60Q_1",
+   "EA1955_s25A_2"
+  ],
+  "top1": "EA1955_s60Q_3",
+  "top1_dense_rank": 10,
+  "top1_bm25_rank": 7,
+  "top1_rrf_rank": 4,
+  "top1_cos": 0.5548,
+  "max_cos": 0.6843,
+  "dense_top1": "EA1955_s60Q_1",
+  "rrf_top1": "EA1955_s60P_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60Q_2": 2,
+   "EA1955_s60Q_3": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-68",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?",
+  "expected": [
+   "EA1955_s69F_1"
+  ],
+  "recorded_gate": 0.2841785299746162,
+  "passes": true,
+  "s": [
+   0.284179,
+   0.026305,
+   0.009708,
+   0.001416,
+   0.001073
+  ],
+  "top5": [
+   "EA1955_s69F_1",
+   "EA1955_s69F_2",
+   "EA1955_s60K_1",
+   "IRA1967_s23_5",
+   "IRA1967_s22_3"
+  ],
+  "top1": "EA1955_s69F_1",
+  "top1_dense_rank": 59,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.4531,
+  "max_cos": 0.5555,
+  "dense_top1": "EA1955_s81F",
+  "rrf_top1": "EA1955_s40_6",
+  "same_section_top5": 1,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s69F_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-71",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What is defined as forced labour under this amendment?",
+  "expected": [
+   "EA1955_s90B"
+  ],
+  "recorded_gate": 0.5760054410355633,
+  "passes": true,
+  "s": [
+   0.576005,
+   0.009126,
+   0.00117,
+   0.000958,
+   0.000523
+  ],
+  "top5": [
+   "EA1955_s90B",
+   "EA1955_s60K_4",
+   "EA1955_sch1_2",
+   "EA1955_s101C_1",
+   "EA1955_s31_1"
+  ],
+  "top1": "EA1955_s90B",
+  "top1_dense_rank": 20,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.4957,
+  "max_cos": 0.5318,
+  "dense_top1": "EA1955_s31_1",
+  "rrf_top1": "EA1955_sch1_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s90B": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-74",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What elements can prove that someone is an employee in the absence of a written employment contract?",
+  "expected": [
+   "EA1955_s101C_1"
+  ],
+  "recorded_gate": 0.9812389160218716,
+  "passes": true,
+  "s": [
+   0.981239,
+   0.060975,
+   0.042325,
+   0.007094,
+   0.00582
+  ],
+  "top5": [
+   "EA1955_s101C_1",
+   "EA1955_s15_2",
+   "EA1955_s67",
+   "EA1955_s2_3",
+   "TLB1980_r5_1"
+  ],
+  "top1": "EA1955_s101C_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 4,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6575,
+  "max_cos": 0.6575,
+  "dense_top1": "EA1955_s101C_1",
+  "rrf_top1": "EA1955_s101C_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s101C_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-005",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "I got fired an hour before work ended without any warning letter or termination letter. My boss told me not to come to work and that he'll pay me a month's worth of salary later, and asked me to give him a resignation letter. What do I do?",
+  "expected": [
+   "EA1955_s12_1",
+   "EA1955_s13_1",
+   "EA1955_s14_1",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_1",
+   "SBH67_s12_1",
+   "SBH67_s13_1",
+   "SWK76_s12_1",
+   "SWK76_s13_1",
+   "SWK76_s14_1"
+  ],
+  "recorded_gate": 0.3394990656414908,
+  "passes": true,
+  "s": [
+   0.339499,
+   0.116563,
+   0.102664,
+   0.098599,
+   0.095349
+  ],
+  "top5": [
+   "TLB1980_r4_4",
+   "EA1955_s14_1",
+   "EA1955_s21_1",
+   "SBH67_s108B_2",
+   "EA1955_s21_2"
+  ],
+  "top1": "TLB1980_r4_4",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": 12,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5927,
+  "max_cos": 0.6136,
+  "dense_top1": "SWK76_s109_5",
+  "rrf_top1": "TLB1980_r4_4",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s12_1": null,
+   "EA1955_s13_1": null,
+   "EA1955_s14_1": 2,
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_1A": null,
+   "SBH67_s11_1": null,
+   "SBH67_s12_1": null,
+   "SBH67_s13_1": null,
+   "SWK76_s12_1": null,
+   "SWK76_s13_1": null,
+   "SWK76_s14_1": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-006",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "My offer letter requires one month's notice. I have not received my wages for three months, which led me to resign without notice. Do my employers still need to pay me my three months' wages, or do I need to pay my employers one month's wages as compensation as stated in the offer letter?",
+  "expected": [
+   "EA1955_s15_1",
+   "EA1955_s13_2",
+   "SBH67_s13A_1",
+   "SBH67_s12_2",
+   "SWK76_s14A_1",
+   "SWK76_s13_2"
+  ],
+  "recorded_gate": 0.09585608228230953,
+  "passes": true,
+  "s": [
+   0.095856,
+   0.071851,
+   0.038394,
+   0.036978,
+   0.03378
+  ],
+  "top5": [
+   "EA1955_s21_2",
+   "SBH67_s108B_2",
+   "SWK76_s109_5",
+   "EA1955_s21_1",
+   "EA1955_s60E_3"
+  ],
+  "top1": "EA1955_s21_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 191,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6945,
+  "max_cos": 0.6945,
+  "dense_top1": "EA1955_s21_2",
+  "rrf_top1": "SBH67_s107C",
+  "same_section_top5": 1,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s15_1": null,
+   "EA1955_s13_2": null,
+   "SBH67_s13A_1": null,
+   "SBH67_s12_2": null,
+   "SWK76_s14A_1": null,
+   "SWK76_s13_2": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-007",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?",
+  "expected": [
+   "EA1955_s10_1",
+   "EA1955_s12_1",
+   "EA1955_s12_2",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_2",
+   "SWK76_s12_2"
+  ],
+  "recorded_gate": 0.04778006636357074,
+  "passes": true,
+  "s": [
+   0.04778,
+   0.026759,
+   0.018869,
+   0.005797,
+   0.005364
+  ],
+  "top5": [
+   "EA1955_s10_1",
+   "EA1955_s14_1",
+   "SBH67_s13_1",
+   "EA1955_s14_3",
+   "EA1955_s57"
+  ],
+  "top1": "EA1955_s10_1",
+  "top1_dense_rank": 59,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.4981,
+  "max_cos": 0.5598,
+  "dense_top1": "EA1955_s14_1",
+  "rrf_top1": "EA1955_s18_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s10_1": 1,
+   "EA1955_s12_1": null,
+   "EA1955_s12_2": null,
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_1A": null,
+   "SBH67_s11_2": null,
+   "SWK76_s12_2": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-008",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "The 3-year contract I have been offered requires three months' notice even during probation, and on top of that a penalty equal to my monthly salary for every unfulfilled month of the contract if I leave early. Is this allowed, and can I report them to the labour department?",
+  "expected": [
+   "EA1955_s12_2",
+   "EA1955_s13_1",
+   "SBH67_s11_2",
+   "SWK76_s12_2"
+  ],
+  "recorded_gate": 0.01802073993184697,
+  "passes": false,
+  "s": [
+   0.018021,
+   0.016466,
+   0.01302,
+   0.010489,
+   0.009304
+  ],
+  "top5": [
+   "SBH67_s11_2",
+   "SBH67_s12_1",
+   "EA1955_s12_2",
+   "TLB1980_r12_4",
+   "SWK76_s109_5"
+  ],
+  "top1": "SBH67_s11_2",
+  "top1_dense_rank": 6,
+  "top1_bm25_rank": 68,
+  "top1_rrf_rank": 12,
+  "top1_cos": 0.6227,
+  "max_cos": 0.6542,
+  "dense_top1": "IRA1967_s59_5",
+  "rrf_top1": "TLB1980_r6_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s12_2": 3,
+   "EA1955_s13_1": 9,
+   "SBH67_s11_2": 1,
+   "SWK76_s12_2": 7
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-010",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after that only x1 per hour. Can I actually sue my boss for this?",
+  "expected": [
+   "EA1955_s60A_1",
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s69_1",
+   "SBH67_s104_6",
+   "SWK76_s105_6"
+  ],
+  "recorded_gate": 0.01322282175230515,
+  "passes": false,
+  "s": [
+   0.013223,
+   0.009486,
+   0.009376,
+   0.009304,
+   0.008745
+  ],
+  "top5": [
+   "SBH67_s2_1_def_normal_hours_of_work",
+   "SBH67_s104_1",
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_1",
+   "EA1955_s60C_1"
+  ],
+  "top1": "SBH67_s2_1_def_normal_hours_of_work",
+  "top1_dense_rank": 36,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 14,
+  "top1_cos": 0.5726,
+  "max_cos": 0.6608,
+  "dense_top1": "EA1955_s60A_3_def_overtime",
+  "rrf_top1": "EA1955_s60A_3_def_overtime",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_1": 4,
+   "EA1955_s60A_3_def_overtime": 3,
+   "EA1955_s69_1": null,
+   "SBH67_s104_6": 6,
+   "SWK76_s105_6": 12
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-022",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "When is the deadline for wage payment?",
+  "expected": [
+   "SBH67_s108_1"
+  ],
+  "recorded_gate": 0.6502452005719263,
+  "passes": true,
+  "s": [
+   0.650245,
+   0.265119,
+   0.031619,
+   0.016466,
+   0.013902
+  ],
+  "top5": [
+   "SBH67_s108_1",
+   "SBH67_s108_2",
+   "SBH67_s108A",
+   "SBH67_s107A_1",
+   "SBH67_s108B_2"
+  ],
+  "top1": "SBH67_s108_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6486,
+  "max_cos": 0.6486,
+  "dense_top1": "SBH67_s108_1",
+  "rrf_top1": "SBH67_s108_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s108_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-026",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?",
+  "expected": [
+   "SBH67_s113_2"
+  ],
+  "recorded_gate": 0.9713473306904065,
+  "passes": true,
+  "s": [
+   0.971347,
+   0.145844,
+   0.142829,
+   0.095687,
+   0.072768
+  ],
+  "top5": [
+   "SBH67_s113_2",
+   "SBH67_s113_8",
+   "SBH67_s113_1",
+   "SBH67_s113_4",
+   "SBH67_s108_1"
+  ],
+  "top1": "SBH67_s113_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7197,
+  "max_cos": 0.7197,
+  "dense_top1": "SBH67_s113_2",
+  "rrf_top1": "SBH67_s113_2",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s113_2": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-027",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "Can deductions be made for the purpose of paying for uniforms or accommodation rent?",
+  "expected": [
+   "SBH67_s113_4"
+  ],
+  "recorded_gate": 0.3194397542668761,
+  "passes": true,
+  "s": [
+   0.31944,
+   0.28398,
+   0.217504,
+   0.020332,
+   0.002845
+  ],
+  "top5": [
+   "SBH67_s113_4",
+   "SBH67_s121AG_2",
+   "SBH67_s121AG_1",
+   "SBH67_s113_5",
+   "SBH67_s113_3"
+  ],
+  "top1": "SBH67_s113_4",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 4,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6595,
+  "max_cos": 0.6595,
+  "dense_top1": "SBH67_s113_4",
+  "rrf_top1": "SBH67_s113_4",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s113_4": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-038",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "Do terms and conditions that are less favorable to the employee apply?",
+  "expected": [
+   "SBH67_s9"
+  ],
+  "recorded_gate": 0.8327813311689884,
+  "passes": true,
+  "s": [
+   0.832781,
+   0.289874,
+   0.287568,
+   0.017376,
+   0.004298
+  ],
+  "top5": [
+   "SBH67_s9",
+   "IRA1967_s14_3",
+   "SBH67_s9A",
+   "SBH67_s13_1",
+   "SBH67_s120A_2"
+  ],
+  "top1": "SBH67_s9",
+  "top1_dense_rank": 3,
+  "top1_bm25_rank": 15,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6357,
+  "max_cos": 0.6607,
+  "dense_top1": "IRA1967_s14_3",
+  "rrf_top1": "SBH67_s2_9",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s9": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-040",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What is the notice period that must be given by the employer or employee?",
+  "expected": [
+   "SBH67_s11_2"
+  ],
+  "recorded_gate": 0.9078038011721642,
+  "passes": true,
+  "s": [
+   0.907804,
+   0.904819,
+   0.38885,
+   0.196209,
+   0.178812
+  ],
+  "top5": [
+   "SBH67_s121AC_1",
+   "SBH67_s11_2",
+   "SBH67_s87_2",
+   "SBH67_s13_1",
+   "SBH67_s110A_5"
+  ],
+  "top1": "SBH67_s121AC_1",
+  "top1_dense_rank": 5,
+  "top1_bm25_rank": 32,
+  "top1_rrf_rank": 12,
+  "top1_cos": 0.6534,
+  "max_cos": 0.7141,
+  "dense_top1": "SBH67_s11_2",
+  "rrf_top1": "SBH67_s87_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s11_2": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-041",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "Under what circumstances can an employer terminate an employee’s contract without notice?",
+  "expected": [
+   "SBH67_s12_2",
+   "SBH67_s13_1"
+  ],
+  "recorded_gate": 0.9985562441028796,
+  "passes": true,
+  "s": [
+   0.998556,
+   0.995977,
+   0.986205,
+   0.978219,
+   0.976311
+  ],
+  "top5": [
+   "SBH67_s13_3",
+   "SBH67_s13_1",
+   "SBH67_s12_1",
+   "SBH67_s108B_1",
+   "SBH67_s12_2"
+  ],
+  "top1": "SBH67_s13_3",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7322,
+  "max_cos": 0.7322,
+  "dense_top1": "SBH67_s13_3",
+  "rrf_top1": "SBH67_s13_3",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s12_2": 5,
+   "SBH67_s13_1": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-043",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "How many days of paid maternity leave is a female employee entitled to receive?",
+  "expected": [
+   "SBH67_s83_1",
+   "SBH67_s2_1_def_eligible_period"
+  ],
+  "recorded_gate": 0.9786311122448239,
+  "passes": true,
+  "s": [
+   0.978631,
+   0.943034,
+   0.92523,
+   0.854763,
+   0.853547
+  ],
+  "top5": [
+   "SBH67_s83_6",
+   "SBH67_s83_4",
+   "SBH67_s83_7",
+   "SBH67_s83_3",
+   "SBH67_s87_2"
+  ],
+  "top1": "SBH67_s83_6",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 10,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.7126,
+  "max_cos": 0.7126,
+  "dense_top1": "SBH67_s83_6",
+  "rrf_top1": "SBH67_s83_1",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s83_1": 8,
+   "SBH67_s2_1_def_eligible_period": 14
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-046",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "When can maternity leave be taken?",
+  "expected": [
+   "SBH67_s83_3"
+  ],
+  "recorded_gate": 0.3704531153352058,
+  "passes": true,
+  "s": [
+   0.370453,
+   0.155719,
+   0.121269,
+   0.086632,
+   0.073297
+  ],
+  "top5": [
+   "SBH67_s83_3",
+   "SBH67_s83_4",
+   "SBH67_s2_1_def_eligible_period",
+   "SBH67_s104D_3",
+   "SBH67_s83_2"
+  ],
+  "top1": "SBH67_s83_3",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 10,
+  "top1_rrf_rank": 5,
+  "top1_cos": 0.7387,
+  "max_cos": 0.7387,
+  "dense_top1": "SBH67_s83_3",
+  "rrf_top1": "SBH67_s87_2",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s83_3": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-051",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?",
+  "expected": [
+   "SBH67_s104EA_1"
+  ],
+  "recorded_gate": 0.9403530570548787,
+  "passes": true,
+  "s": [
+   0.940353,
+   0.889337,
+   0.764716,
+   0.057918,
+   0.002726
+  ],
+  "top5": [
+   "SBH67_s104EA_1",
+   "SBH67_s104EA_3",
+   "SBH67_s104EA_4",
+   "SBH67_s104EA_2",
+   "SBH67_s130O_2"
+  ],
+  "top1": "SBH67_s104EA_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6712,
+  "max_cos": 0.6712,
+  "dense_top1": "SBH67_s104EA_1",
+  "rrf_top1": "SBH67_s104EA_1",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s104EA_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-078",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What is the punishment if an employer is late in paying wages?",
+  "expected": [
+   "SBH67_s130J"
+  ],
+  "recorded_gate": 0.8953397977385916,
+  "passes": true,
+  "s": [
+   0.89534,
+   0.602997,
+   0.600423,
+   0.579162,
+   0.44062
+  ],
+  "top5": [
+   "NWCC2011_s43",
+   "SBH67_s13A_1",
+   "SBH67_s130K_1",
+   "SBH67_s130K_3",
+   "SBH67_s130K_2"
+  ],
+  "top1": "NWCC2011_s43",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": 18,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6367,
+  "max_cos": 0.6761,
+  "dense_top1": "SBH67_s130K_2",
+  "rrf_top1": "SBH67_s13_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s130J": 6
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-094",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "Is it an offence for someone to employ non-resident workers without an employment licence?",
+  "expected": [
+   "SBH67_s118_1",
+   "SBH67_s130L"
+  ],
+  "recorded_gate": 0.9825575152637948,
+  "passes": true,
+  "s": [
+   0.982558,
+   0.95846,
+   0.161452,
+   0.07343,
+   0.073032
+  ],
+  "top5": [
+   "SBH67_s130L",
+   "SBH67_s118_1",
+   "SBH67_s130O_2",
+   "SBH67_s96_4",
+   "SBH67_s118_2"
+  ],
+  "top1": "SBH67_s130L",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6527,
+  "max_cos": 0.6884,
+  "dense_top1": "SBH67_s118_1",
+  "rrf_top1": "SBH67_s118_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s118_1": 2,
+   "SBH67_s130L": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-008",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "When is the last period of wage payment?",
+  "expected": [
+   "A1754_s40"
+  ],
+  "recorded_gate": 0.30393836437764293,
+  "passes": true,
+  "s": [
+   0.303938,
+   0.071203,
+   0.039048,
+   0.023689,
+   0.010368
+  ],
+  "top5": [
+   "SWK76_s109_1",
+   "SWK76_s108A_1",
+   "SWK76_s108A_2",
+   "A1754_s40",
+   "SWK76_s109_2"
+  ],
+  "top1": "SWK76_s109_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6687,
+  "max_cos": 0.6867,
+  "dense_top1": "A1754_s40",
+  "rrf_top1": "A1754_s40",
+  "same_section_top5": 1,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "A1754_s40": 4
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-023",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What is the notice period required to be given by the employer or the employee?",
+  "expected": [
+   "SWK76_s12_2"
+  ],
+  "recorded_gate": 0.9309620718252101,
+  "passes": true,
+  "s": [
+   0.930962,
+   0.705684,
+   0.479473,
+   0.394609,
+   0.338952
+  ],
+  "top5": [
+   "SWK76_s12_2",
+   "SWK76_s111A_2",
+   "A1754_s52_122Z",
+   "SWK76_s88_2",
+   "A1754_s43"
+  ],
+  "top1": "SWK76_s12_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 14,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.7129,
+  "max_cos": 0.7129,
+  "dense_top1": "SWK76_s12_2",
+  "rrf_top1": "SWK76_s111A_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s12_2": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-028",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "How many days of paid maternity leave are female employees eligible to receive?",
+  "expected": [
+   "SWK76_s84_1",
+   "A1754_s24"
+  ],
+  "recorded_gate": 0.9890554225990201,
+  "passes": true,
+  "s": [
+   0.989055,
+   0.963984,
+   0.817137,
+   0.752377,
+   0.738481
+  ],
+  "top5": [
+   "SWK76_s84_1",
+   "SWK76_s84_6",
+   "SWK76_s84_4",
+   "SWK76_s84_7",
+   "A1754_s24"
+  ],
+  "top1": "SWK76_s84_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7324,
+  "max_cos": 0.7324,
+  "dense_top1": "SWK76_s84_1",
+  "rrf_top1": "SWK76_s84_1",
+  "same_section_top5": 3,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s84_1": 1,
+   "A1754_s24": 5
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-040",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "How many days of annual leave is an employee entitled to?",
+  "expected": [
+   "SWK76_s105D_1"
+  ],
+  "recorded_gate": 0.9688561694652216,
+  "passes": true,
+  "s": [
+   0.968856,
+   0.709523,
+   0.448366,
+   0.361841,
+   0.234757
+  ],
+  "top5": [
+   "SWK76_s105D_1",
+   "SWK76_s105D_8",
+   "SWK76_s105D_4",
+   "SWK76_s105D_6",
+   "SWK76_s105D_2"
+  ],
+  "top1": "SWK76_s105D_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 4,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7363,
+  "max_cos": 0.7363,
+  "dense_top1": "SWK76_s105D_1",
+  "rrf_top1": "SWK76_s105D_1",
+  "same_section_top5": 4,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s105D_1": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-044",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "How long does it take for an employee to notify the employer about their sick leave?",
+  "expected": [
+   "SWK76_s105E_3"
+  ],
+  "recorded_gate": 0.6256668524290883,
+  "passes": true,
+  "s": [
+   0.625667,
+   0.483877,
+   0.23793,
+   0.079782,
+   0.066448
+  ],
+  "top5": [
+   "SWK76_s88_2",
+   "SWK76_s105E_3",
+   "SWK76_s88_1",
+   "SWK76_s105E_1",
+   "SWK76_s12_2"
+  ],
+  "top1": "SWK76_s88_2",
+  "top1_dense_rank": 3,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6567,
+  "max_cos": 0.6865,
+  "dense_top1": "SWK76_s105E_3",
+  "rrf_top1": "SWK76_s105E_4",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SWK76_s105E_3": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-106",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "If the Director determines under Section 9D that sexual harassment has occurred, may the employee terminate the contract of service without notice and claim compensation in lieu of notice and termination benefits from the employer?",
+  "expected": [
+   "A1754_s13_9E"
+  ],
+  "recorded_gate": 0.9998736795756129,
+  "passes": true,
+  "s": [
+   0.999874,
+   0.955319,
+   0.795022,
+   0.32306,
+   0.320821
+  ],
+  "top5": [
+   "A1754_s13_9E",
+   "A1754_s13_9D",
+   "SWK76_s14_3",
+   "SWK76_s109_5",
+   "A1754_s41"
+  ],
+  "top1": "A1754_s13_9E",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.8342,
+  "max_cos": 0.8342,
+  "dense_top1": "A1754_s13_9E",
+  "rrf_top1": "A1754_s13_9E",
+  "same_section_top5": 1,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s13_9E": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-124",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?",
+  "expected": [
+   "SWK76_s73_3",
+   "A1754_s19"
+  ],
+  "recorded_gate": 0.6787529741649941,
+  "passes": true,
+  "s": [
+   0.678753,
+   0.317426,
+   0.007261,
+   0.002166,
+   0.001455
+  ],
+  "top5": [
+   "SWK76_s73_3",
+   "A1754_s19",
+   "A1754_s74",
+   "A1754_s30",
+   "A1754_s29"
+  ],
+  "top1": "SWK76_s73_3",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6495,
+  "max_cos": 0.6495,
+  "dense_top1": "SWK76_s73_3",
+  "rrf_top1": "SWK76_s73_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s73_3": 1,
+   "A1754_s19": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-134",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "Can an employer terminate the services of a pregnant female employee?",
+  "expected": [
+   "A1754_s26"
+  ],
+  "recorded_gate": 0.9900250791759213,
+  "passes": true,
+  "s": [
+   0.990025,
+   0.917154,
+   0.044932,
+   0.018618,
+   0.012871
+  ],
+  "top5": [
+   "A1754_s26",
+   "SWK76_s92A_1",
+   "SWK76_s88_3",
+   "SWK76_s119D",
+   "SWK76_s88_1"
+  ],
+  "top1": "A1754_s26",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7692,
+  "max_cos": 0.7692,
+  "dense_top1": "A1754_s26",
+  "rrf_top1": "A1754_s26",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s26": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-145",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "To implement the reduction of working hours from 48 hours to 45 hours per week, may the employer reduce the number of working days from six to five days per week and increase daily working hours from 8 hours to 9 hours?",
+  "expected": [
+   "SWK76_s105_1",
+   "A1754_s34"
+  ],
+  "recorded_gate": 0.028598360546466143,
+  "passes": false,
+  "s": [
+   0.028598,
+   0.010777,
+   0.006388,
+   0.003416,
+   0.002779
+  ],
+  "top5": [
+   "SWK76_s105_1",
+   "SWK76_s105A_1",
+   "SWK76_s105_11",
+   "SWK76_s105A_4",
+   "SWK76_s105_5"
+  ],
+  "top1": "SWK76_s105_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6637,
+  "max_cos": 0.6654,
+  "dense_top1": "SWK76_s105A_1",
+  "rrf_top1": "SWK76_s105A_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s105_1": 1,
+   "A1754_s34": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-152",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What is the new entitlement for sick leave and hospitalisation leave effective from 1 May 2025?",
+  "expected": [
+   "SWK76_s105E_1",
+   "A1754_s37"
+  ],
+  "recorded_gate": 0.0418521320924613,
+  "passes": true,
+  "s": [
+   0.041852,
+   0.008,
+   0.007636,
+   0.00518,
+   0.003299
+  ],
+  "top5": [
+   "SWK76_s105E_1",
+   "SWK76_s105E_2",
+   "SWK76_s105E_5",
+   "SWK76_s105D_3",
+   "SWK76_s104_3"
+  ],
+  "top1": "SWK76_s105E_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 9,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.5482,
+  "max_cos": 0.5482,
+  "dense_top1": "SWK76_s105E_1",
+  "rrf_top1": "SWK76_s105E_2",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s105E_1": 1,
+   "A1754_s37": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-155",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What are the requirements for a male employee to receive 7 days of paid paternity leave?",
+  "expected": [
+   "A1754_s38"
+  ],
+  "recorded_gate": 0.9863105223037255,
+  "passes": true,
+  "s": [
+   0.986311,
+   0.005385,
+   0.000747,
+   0.000707,
+   0.000646
+  ],
+  "top5": [
+   "A1754_s38",
+   "SWK76_s88_3",
+   "SWK76_s84_6",
+   "SWK76_s105D_1",
+   "SWK76_s88_2"
+  ],
+  "top1": "A1754_s38",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7295,
+  "max_cos": 0.7295,
+  "dense_top1": "A1754_s38",
+  "rrf_top1": "A1754_s38",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s38": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-165",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "After the enactment of this amendment, can an employer pay wages for work done on rest days, public holidays, and overtime not later than the last day of the next wage period?",
+  "expected": [
+   "A1754_s40"
+  ],
+  "recorded_gate": 0.9971328414066062,
+  "passes": true,
+  "s": [
+   0.997133,
+   0.67822,
+   0.252384,
+   0.244003,
+   0.238284
+  ],
+  "top5": [
+   "A1754_s40",
+   "SWK76_s109_1",
+   "SWK76_s104_7",
+   "SWK76_s130K_1",
+   "SWK76_s108"
+  ],
+  "top1": "A1754_s40",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7823,
+  "max_cos": 0.7823,
+  "dense_top1": "A1754_s40",
+  "rrf_top1": "A1754_s40",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s40": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-184",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?",
+  "expected": [
+   "A1754_s52_122J"
+  ],
+  "recorded_gate": 0.9943799635999729,
+  "passes": true,
+  "s": [
+   0.99438,
+   0.040163,
+   0.015131,
+   0.007121,
+   0.00522
+  ],
+  "top5": [
+   "A1754_s52_122J",
+   "A1754_s52_122I",
+   "A1754_s71_c",
+   "A1754_s52_122A",
+   "A1754_s52_122T"
+  ],
+  "top1": "A1754_s52_122J",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6231,
+  "max_cos": 0.6231,
+  "dense_top1": "A1754_s52_122J",
+  "rrf_top1": "A1754_s52_122J",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s52_122J": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-49",
+  "scope": "external",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?",
+  "expected": [],
+  "recorded_gate": 0.004117917643959035,
+  "passes": false,
+  "s": [
+   0.004118,
+   0.000685,
+   0.000477,
+   0.000424,
+   0.000278
+  ],
+  "top5": [
+   "EA1955_s31_1",
+   "EA1955_s2A_1",
+   "EA1955_s33_2",
+   "EA1955_s2_3",
+   "EA1955_s87A_2"
+  ],
+  "top1": "EA1955_s31_1",
+  "top1_dense_rank": 6,
+  "top1_bm25_rank": 94,
+  "top1_rrf_rank": 13,
+  "top1_cos": 0.5159,
+  "max_cos": 0.5292,
+  "dense_top1": "EA1955_s7",
+  "rrf_top1": "EA1955_s7A",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-073",
+  "scope": "external",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What is the rate of severance pay?",
+  "expected": [
+   "SBH67_s104F_1"
+  ],
+  "recorded_gate": 0.0011786720362815634,
+  "passes": false,
+  "s": [
+   0.001179,
+   0.000631,
+   0.000602,
+   0.000462,
+   0.00046
+  ],
+  "top5": [
+   "SBH67_s2_3",
+   "MWO2024_p3",
+   "MWO2024_p5",
+   "SBH67_s103_7",
+   "SBH67_s104E_4"
+  ],
+  "top1": "SBH67_s2_3",
+  "top1_dense_rank": 6,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5184,
+  "max_cos": 0.5379,
+  "dense_top1": "IRA1967_sch2",
+  "rrf_top1": "SBH67_s2_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s104F_1": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-033",
+  "scope": "external",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What is the limit for overtime work?",
+  "expected": [],
+  "recorded_gate": 0.09982066756762313,
+  "passes": true,
+  "s": [
+   0.099821,
+   0.079353,
+   0.060308,
+   0.059757,
+   0.055413
+  ],
+  "top5": [
+   "SWK76_s105_6",
+   "SWK76_s104_8",
+   "SWK76_s104_7",
+   "SWK76_s105A_1",
+   "SWK76_s2_1_def_overtime"
+  ],
+  "top1": "SWK76_s105_6",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6474,
+  "max_cos": 0.661,
+  "dense_top1": "SWK76_s2_1_def_overtime",
+  "rrf_top1": "SWK76_s2_1_def_overtime",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-012",
+  "scope": "out_of_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "What is a Judicial Review?",
+  "expected": [],
+  "recorded_gate": 0.000295957113513077,
+  "passes": false,
+  "s": [
+   0.000296,
+   0.000253,
+   0.000155,
+   0.000122,
+   0.000101
+  ],
+  "top5": [
+   "IRA1967_s51D_7",
+   "IRA1967_s29",
+   "NWCC2011_s2_def_court",
+   "EA1955_s76_2",
+   "IRA1967_s30_9"
+  ],
+  "top1": "IRA1967_s51D_7",
+  "top1_dense_rank": 13,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 20,
+  "top1_cos": 0.3815,
+  "max_cos": 0.4466,
+  "dense_top1": "NWCC2011_s2_def_court",
+  "rrf_top1": "NWCC2011_s25_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-013",
+  "scope": "out_of_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "What can a party aggrieved by a decision of the Minister of Human Resources do?",
+  "expected": [],
+  "recorded_gate": 0.3159469966500125,
+  "passes": true,
+  "s": [
+   0.315947,
+   0.019308,
+   0.016215,
+   0.012384,
+   0.003961
+  ],
+  "top5": [
+   "TLB1980_r15_3",
+   "SBH67_s121AS_1",
+   "SBH67_s73D_4",
+   "SWK76_s74D_4",
+   "EA1955_s2_1_def_minister"
+  ],
+  "top1": "TLB1980_r15_3",
+  "top1_dense_rank": 21,
+  "top1_bm25_rank": 9,
+  "top1_rrf_rank": 17,
+  "top1_cos": 0.5846,
+  "max_cos": 0.6412,
+  "dense_top1": "SBH67_s121AS_1",
+  "rrf_top1": "SBH67_s121AS_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-009",
+  "scope": "out_of_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+  "expected": [],
+  "recorded_gate": 0.08035746882220708,
+  "passes": true,
+  "s": [
+   0.080357,
+   0.029036,
+   0.005406,
+   0.004102,
+   0.003403
+  ],
+  "top5": [
+   "TLB1980_r12_3",
+   "TLB1980_r11_1",
+   "SBH67_s104D_1",
+   "EA1955_s60E_1",
+   "SBH67_s10_1"
+  ],
+  "top1": "TLB1980_r12_3",
+  "top1_dense_rank": 18,
+  "top1_bm25_rank": 15,
+  "top1_rrf_rank": 4,
+  "top1_cos": 0.597,
+  "max_cos": 0.6363,
+  "dense_top1": "SWK76_s109_1",
+  "rrf_top1": "SBH67_s104D_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-007",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?",
+  "expected": [],
+  "recorded_gate": 0.00010472557180794287,
+  "passes": false,
+  "s": [
+   0.000105,
+   9.4e-05,
+   8.5e-05,
+   8.3e-05,
+   8e-05
+  ],
+  "top5": [
+   "SBH67_s104F_2",
+   "SBH67_sch1_3",
+   "SBH67_s121AR_2",
+   "SBH67_sch2",
+   "SBH67_s72_2"
+  ],
+  "top1": "SBH67_s104F_2",
+  "top1_dense_rank": 62,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 14,
+  "top1_cos": 0.3661,
+  "max_cos": 0.4364,
+  "dense_top1": "SBH67_sch2",
+  "rrf_top1": "SBH67_s72_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-008",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What are the requirements for applying for a PEA (Private Employment Agency) license?",
+  "expected": [],
+  "recorded_gate": 0.0001753699377377387,
+  "passes": false,
+  "s": [
+   0.000175,
+   0.00014,
+   0.000123,
+   0.000117,
+   0.00011
+  ],
+  "top5": [
+   "SBH67_s72_2",
+   "IRA1967_s9_4B",
+   "SBH67_s121AO_2",
+   "SBH67_sch1_3",
+   "SBH67_sch2"
+  ],
+  "top1": "SBH67_s72_2",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": 22,
+  "top1_rrf_rank": 15,
+  "top1_cos": 0.4422,
+  "max_cos": 0.4734,
+  "dense_top1": "SBH67_s118_1",
+  "rrf_top1": "SBH67_s72_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-010",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "How to apply for a PEA (Private Employment Agency) license?",
+  "expected": [],
+  "recorded_gate": 9.461262661302226e-05,
+  "passes": false,
+  "s": [
+   9.5e-05,
+   8.5e-05,
+   8.2e-05,
+   8.2e-05,
+   8.1e-05
+  ],
+  "top5": [
+   "SBH67_sch1_3",
+   "SBH67_s72_2",
+   "SBH67_s120B_1",
+   "SBH67_s121AB_2",
+   "SBH67_s121X"
+  ],
+  "top1": "SBH67_sch1_3",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 8,
+  "top1_cos": 0.4525,
+  "max_cos": 0.4659,
+  "dense_top1": "SBH67_s118_1",
+  "rrf_top1": "SBH67_s118_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-011",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What actions can be taken against individuals/agencies operating without a license?",
+  "expected": [],
+  "recorded_gate": 0.0015669887925500435,
+  "passes": false,
+  "s": [
+   0.001567,
+   0.001065,
+   0.000412,
+   0.000313,
+   0.000276
+  ],
+  "top5": [
+   "SBH67_s130F_2",
+   "SBH67_s7S",
+   "NWCC2011_s32_2",
+   "SBH67_s130L",
+   "SBH67_s129B_2"
+  ],
+  "top1": "SBH67_s130F_2",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 13,
+  "top1_cos": 0.5424,
+  "max_cos": 0.5967,
+  "dense_top1": "SBH67_s130L",
+  "rrf_top1": "SBH67_s129B_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-014",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "Can a PEA (Private Employment Agency) open a branch?",
+  "expected": [],
+  "recorded_gate": 0.00023231418862275664,
+  "passes": false,
+  "s": [
+   0.000232,
+   9.7e-05,
+   8.6e-05,
+   8.2e-05,
+   8.2e-05
+  ],
+  "top5": [
+   "IRA1967_s9_4B",
+   "IRA1967_s29",
+   "NWCC2011_s28_5",
+   "IRA1967_s37_1",
+   "SBH67_s121AR_2"
+  ],
+  "top1": "IRA1967_s9_4B",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 99,
+  "top1_rrf_rank": 5,
+  "top1_cos": 0.4824,
+  "max_cos": 0.4824,
+  "dense_top1": "IRA1967_s9_4B",
+  "rrf_top1": "SBH67_s72_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-019",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What is the amount of the private employment agency licence fee?",
+  "expected": [],
+  "recorded_gate": 0.0002653023768982879,
+  "passes": false,
+  "s": [
+   0.000265,
+   0.000193,
+   0.000137,
+   0.00013,
+   0.000117
+  ],
+  "top5": [
+   "SBH67_s130O_2",
+   "MWO2024_p5",
+   "SBH67_s130L",
+   "MWO2024_p4",
+   "MWO2024_p3"
+  ],
+  "top1": "SBH67_s130O_2",
+  "top1_dense_rank": 11,
+  "top1_bm25_rank": 18,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.4692,
+  "max_cos": 0.5218,
+  "dense_top1": "SBH67_s130L",
+  "rrf_top1": "SBH67_s130L",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-020",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What is the security deposit for a private employment agency licence?",
+  "expected": [],
+  "recorded_gate": 0.0003682979260160596,
+  "passes": false,
+  "s": [
+   0.000368,
+   7.9e-05,
+   7.8e-05,
+   7.8e-05,
+   7.8e-05
+  ],
+  "top5": [
+   "SBH67_s130O_2",
+   "SBH67_s73D_2",
+   "SBH67_s7N_2",
+   "IRA1967_s16_4",
+   "SBH67_s116A_1"
+  ],
+  "top1": "SBH67_s130O_2",
+  "top1_dense_rank": 11,
+  "top1_bm25_rank": 14,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.4391,
+  "max_cos": 0.4906,
+  "dense_top1": "SBH67_s116A_1",
+  "rrf_top1": "SBH67_s130L",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-033",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+  "expected": [],
+  "recorded_gate": 0.042245495663688466,
+  "passes": true,
+  "s": [
+   0.042245,
+   0.018582,
+   0.006121,
+   0.00522,
+   0.004886
+  ],
+  "top5": [
+   "SBH67_s103_6",
+   "SBH67_s83_8",
+   "SBH67_s103_5",
+   "SBH67_s104E_4",
+   "SBH67_s2_3"
+  ],
+  "top1": "SBH67_s103_6",
+  "top1_dense_rank": 21,
+  "top1_bm25_rank": 9,
+  "top1_rrf_rank": 16,
+  "top1_cos": 0.545,
+  "max_cos": 0.6053,
+  "dense_top1": "SBH67_s91A_2",
+  "rrf_top1": "SBH67_s83_8",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-103",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "What is the maximum age limit for the position of General Worker for a new license application under AP?",
+  "expected": [],
+  "recorded_gate": 0.00035281326846124477,
+  "passes": false,
+  "s": [
+   0.000353,
+   0.000305,
+   0.00014,
+   8.3e-05,
+   8.1e-05
+  ],
+  "top5": [
+   "SBH67_s2_1_def_woman",
+   "SBH67_s72_2A",
+   "SBH67_s72_5",
+   "IRA1967_s23A_1",
+   "SBH67_s2_1_def_approved_incentive_payment_scheme"
+  ],
+  "top1": "SBH67_s2_1_def_woman",
+  "top1_dense_rank": 11,
+  "top1_bm25_rank": 11,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.4356,
+  "max_cos": 0.5139,
+  "dense_top1": "SBH67_s72_2A",
+  "rrf_top1": "SBH67_s72_2A",
+  "same_section_top5": 1,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-064",
+  "scope": "out_of_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "How much does it cost to file a complaint in the Labour Court?",
+  "expected": [],
+  "recorded_gate": 0.0001420236402299791,
+  "passes": false,
+  "s": [
+   0.000142,
+   0.000119,
+   9e-05,
+   8.4e-05,
+   8.2e-05
+  ],
+  "top5": [
+   "SWK76_s117A_1",
+   "A1754_s15",
+   "IRA1967_s62",
+   "A1754_s53",
+   "A1754_s47"
+  ],
+  "top1": "SWK76_s117A_1",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": 139,
+  "top1_rrf_rank": 15,
+  "top1_cos": 0.5016,
+  "max_cos": 0.5195,
+  "dense_top1": "IRA1967_s56_1",
+  "rrf_top1": "IRA1967_s56_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-069",
+  "scope": "out_of_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "How do I file a complaint?",
+  "expected": [],
+  "recorded_gate": 0.06221698130939033,
+  "passes": true,
+  "s": [
+   0.062217,
+   0.033086,
+   0.014064,
+   0.003622,
+   0.003075
+  ],
+  "top5": [
+   "IRA1967_s8_1",
+   "IRA1967_s56_1",
+   "SWK76_s105_8",
+   "IRA1967_s33C_1",
+   "SWK76_s8F"
+  ],
+  "top1": "IRA1967_s8_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6418,
+  "max_cos": 0.6454,
+  "dense_top1": "SWK76_s8F",
+  "rrf_top1": "IRA1967_s8_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-086",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What is the definition of minimum wage?",
+  "expected": [
+   "NWCC2011_s2_def_minimum_wages"
+  ],
+  "recorded_gate": 0.9873750507184357,
+  "passes": true,
+  "s": [
+   0.987375,
+   0.261519,
+   0.07627,
+   0.04778,
+   0.023735
+  ],
+  "top5": [
+   "NWCC2011_s2_def_minimum_wages",
+   "SWK76_sch_1",
+   "NWCC2011_s2_def_minimum_wages_order",
+   "SWK76_s2_1_def_wages",
+   "MWO2024_p5"
+  ],
+  "top1": "NWCC2011_s2_def_minimum_wages",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6862,
+  "max_cos": 0.6862,
+  "dense_top1": "NWCC2011_s2_def_minimum_wages",
+  "rrf_top1": "NWCC2011_s2_def_minimum_wages",
+  "same_section_top5": 1,
+  "same_statute_top5": 1,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "NWCC2011_s2_def_minimum_wages": 1
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-088",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What is the minimum wage rate set under the Minimum Wage Order 2024?",
+  "expected": [
+   "MWO2024_p3",
+   "MWO2024_p5"
+  ],
+  "recorded_gate": 0.9375547143860159,
+  "passes": true,
+  "s": [
+   0.937555,
+   0.917154,
+   0.897695,
+   0.261331,
+   0.054702
+  ],
+  "top5": [
+   "MWO2024_p4",
+   "MWO2024_p5",
+   "MWO2024_p3",
+   "MWO2024_p1",
+   "MWO2024_p6"
+  ],
+  "top1": "MWO2024_p4",
+  "top1_dense_rank": 6,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 6,
+  "top1_cos": 0.5788,
+  "max_cos": 0.6557,
+  "dense_top1": "MWO2024_p1",
+  "rrf_top1": "MWO2024_p1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "MWO2024_p3": 3,
+   "MWO2024_p5": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-089",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "Who is eligible to receive the minimum wage?",
+  "expected": [
+   "NWCC2011_s2_def_employee",
+   "MWO2024_p2",
+   "A1748_s2"
+  ],
+  "recorded_gate": 0.027014790337834466,
+  "passes": false,
+  "s": [
+   0.027015,
+   0.015785,
+   0.010408,
+   0.009522,
+   0.008611
+  ],
+  "top5": [
+   "NWCC2011_s43",
+   "NWCC2011_s24_4",
+   "NWCC2011_s2_def_minimum_wages",
+   "MWO2024_p5",
+   "MWO2024_p3"
+  ],
+  "top1": "NWCC2011_s43",
+  "top1_dense_rank": 9,
+  "top1_bm25_rank": 29,
+  "top1_rrf_rank": 18,
+  "top1_cos": 0.5494,
+  "max_cos": 0.5993,
+  "dense_top1": "NWCC2011_s2_def_minimum_wages",
+  "rrf_top1": "NWCC2011_s22_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "NWCC2011_s2_def_employee": 8,
+   "MWO2024_p2": null,
+   "A1748_s2": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-091",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What are the legal implications when the Minimum Wage Order 2024 is gazetted?",
+  "expected": [
+   "MWO2024_p6",
+   "NWCC2011_s24_2",
+   "NWCC2011_s24_1_def_contract_of_service"
+  ],
+  "recorded_gate": 0.19253935386136437,
+  "passes": true,
+  "s": [
+   0.192539,
+   0.074097,
+   0.043447,
+   0.018761,
+   0.009413
+  ],
+  "top5": [
+   "MWO2024_p1",
+   "MWO2024_p5",
+   "MWO2024_p6",
+   "MWO2024_p2",
+   "NWCC2011_s23_1"
+  ],
+  "top1": "MWO2024_p1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6562,
+  "max_cos": 0.6562,
+  "dense_top1": "MWO2024_p1",
+  "rrf_top1": "MWO2024_p1",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "MWO2024_p6": 3,
+   "NWCC2011_s24_2": 9,
+   "NWCC2011_s24_1_def_contract_of_service": null
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-092",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?",
+  "expected": [
+   "NWCC2011_s24_2"
+  ],
+  "recorded_gate": 0.9791157841059936,
+  "passes": true,
+  "s": [
+   0.979116,
+   0.871803,
+   0.761006,
+   0.715722,
+   0.599427
+  ],
+  "top5": [
+   "NWCC2011_s24_4",
+   "NWCC2011_s24_2",
+   "NWCC2011_s24_3",
+   "NWCC2011_s43",
+   "NWCC2011_s44_1"
+  ],
+  "top1": "NWCC2011_s24_4",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6743,
+  "max_cos": 0.6743,
+  "dense_top1": "NWCC2011_s24_4",
+  "rrf_top1": "NWCC2011_s24_2",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "NWCC2011_s24_2": 2
+  }
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-093",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "What are the penalties for employers who do not pay the minimum wage?",
+  "expected": [
+   "NWCC2011_s43",
+   "NWCC2011_s44_1",
+   "NWCC2011_s45",
+   "NWCC2011_s46",
+   "NWCC2011_s47"
+  ],
+  "recorded_gate": 0.9858276338086983,
+  "passes": true,
+  "s": [
+   0.985828,
+   0.628293,
+   0.512708,
+   0.338296,
+   0.256273
+  ],
+  "top5": [
+   "NWCC2011_s43",
+   "SWK76_s130K_1",
+   "SWK76_s130K_3",
+   "SWK76_s130K_2",
+   "SWK76_s14A_1"
+  ],
+  "top1": "NWCC2011_s43",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7007,
+  "max_cos": 0.7007,
+  "dense_top1": "NWCC2011_s43",
+  "rrf_top1": "NWCC2011_s43",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "NWCC2011_s43": 1,
+   "NWCC2011_s44_1": 6,
+   "NWCC2011_s45": null,
+   "NWCC2011_s46": null,
+   "NWCC2011_s47": null
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-13",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "Can an employer dismiss a pregnant employee?",
+  "expected": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2"
+  ],
+  "recorded_gate": 0.9752490288267888,
+  "passes": true,
+  "s": [
+   0.975249,
+   0.863046,
+   0.229708,
+   0.152537,
+   0.014504
+  ],
+  "top5": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2",
+   "EA1955_s37_4",
+   "EA1955_s42_1",
+   "EA1955_s14_1"
+  ],
+  "top1": "EA1955_s41A_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6738,
+  "max_cos": 0.6738,
+  "dense_top1": "EA1955_s41A_1",
+  "rrf_top1": "EA1955_s41A_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s41A_1": 1,
+   "EA1955_s41A_2": 2
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-15",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "What does a male employee need to qualify for 7 days of paid paternity leave?",
+  "expected": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_2",
+   "EA1955_s60FA_3"
+  ],
+  "recorded_gate": 0.995336345047618,
+  "passes": true,
+  "s": [
+   0.995336,
+   0.947284,
+   0.004925,
+   0.00347,
+   0.001421
+  ],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s40_4",
+   "EA1955_s60FA_2",
+   "EA1955_s59_1"
+  ],
+  "top1": "EA1955_s60FA_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7454,
+  "max_cos": 0.7454,
+  "dense_top1": "EA1955_s60FA_1",
+  "rrf_top1": "EA1955_s60FA_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60FA_1": 1,
+   "EA1955_s60FA_2": 4,
+   "EA1955_s60FA_3": 2
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-19",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "When does paternity leave start, and can it be taken a few days at a time?",
+  "expected": [
+   "EA1955_s60FA_1"
+  ],
+  "recorded_gate": 0.25201569553082487,
+  "passes": true,
+  "s": [
+   0.252016,
+   0.178526,
+   0.014616,
+   0.005512,
+   0.002463
+  ],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s60FA_2",
+   "EA1955_s37_1_def_children",
+   "TLB1980_r5_1"
+  ],
+  "top1": "EA1955_s60FA_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6299,
+  "max_cos": 0.6407,
+  "dense_top1": "EA1955_s60FA_3",
+  "rrf_top1": "EA1955_s60FA_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60FA_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-26",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "How many days of medical certificate (sick leave) and hospital leave am I entitled to now, after the changes effective 1 January 2023?",
+  "expected": [
+   "EA1955_s60F_1"
+  ],
+  "recorded_gate": 0.13857832596509348,
+  "passes": true,
+  "s": [
+   0.138578,
+   0.003324,
+   0.003312,
+   0.002502,
+   0.002141
+  ],
+  "top5": [
+   "EA1955_s60F_1",
+   "EA1955_s60E_1B",
+   "EA1955_s60F_2",
+   "EA1955_s60F_1A",
+   "TLB1980_r5_1"
+  ],
+  "top1": "EA1955_s60F_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.5774,
+  "max_cos": 0.5774,
+  "dense_top1": "EA1955_s60F_1",
+  "rrf_top1": "EA1955_s60F_1A",
+  "same_section_top5": 2,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60F_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-34",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "My company works 8 hours a day, 6 days a week. To reduce working hours from 48 to 45 hours per week, can the employer change to 5 days and make it 9 hours per day?",
+  "expected": [
+   "EA1955_s60A_1"
+  ],
+  "recorded_gate": 0.36590972416905576,
+  "passes": true,
+  "s": [
+   0.36591,
+   0.302288,
+   0.291283,
+   0.02993,
+   0.01086
+  ],
+  "top5": [
+   "EA1955_s60C_1",
+   "EA1955_s60P_1",
+   "EA1955_s60A_1",
+   "EA1955_s60A_7",
+   "EA1955_s60A_1A"
+  ],
+  "top1": "EA1955_s60C_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6415,
+  "max_cos": 0.6434,
+  "dense_top1": "EA1955_s60A_1",
+  "rrf_top1": "EA1955_s60A_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_1": 3
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-37",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "How is my wages calculated if I did not work the full month?",
+  "expected": [
+   "EA1955_s18A"
+  ],
+  "recorded_gate": 0.9809855660757951,
+  "passes": true,
+  "s": [
+   0.980986,
+   0.121165,
+   0.049131,
+   0.033653,
+   0.019531
+  ],
+  "top5": [
+   "EA1955_s18A",
+   "EA1955_s60I_1C",
+   "EA1955_s60I_1A",
+   "EA1955_s16_1",
+   "EA1955_s60I_1_def_ordinary_rate_of_pay"
+  ],
+  "top1": "EA1955_s18A",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7153,
+  "max_cos": 0.7153,
+  "dense_top1": "EA1955_s18A",
+  "rrf_top1": "EA1955_s18A",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s18A": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-44",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "If a foreign worker runs away or resigns by himself, does the employer still need to report it to the Director General of JTKSM?",
+  "expected": [
+   "EA1955_s60KA_2"
+  ],
+  "recorded_gate": 0.6301160832755441,
+  "passes": true,
+  "s": [
+   0.630116,
+   0.080213,
+   0.057812,
+   0.043285,
+   0.032899
+  ],
+  "top5": [
+   "EA1955_s60KA_2",
+   "EA1955_s57A_1",
+   "EA1955_s60KA_1",
+   "EA1955_s57B_1",
+   "EA1955_s57B_2"
+  ],
+  "top1": "EA1955_s60KA_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 4,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6122,
+  "max_cos": 0.6122,
+  "dense_top1": "EA1955_s60KA_2",
+  "rrf_top1": "EA1955_s60KA_2",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60KA_2": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-64",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "If an employee requests a flexible working arrangement, what must the employer do?",
+  "expected": [
+   "EA1955_s60Q_2",
+   "EA1955_s60Q_3"
+  ],
+  "recorded_gate": 0.9865198970247337,
+  "passes": true,
+  "s": [
+   0.98652,
+   0.975809,
+   0.972467,
+   0.958538,
+   0.519689
+  ],
+  "top5": [
+   "EA1955_s60Q_3",
+   "EA1955_s60Q_2",
+   "EA1955_s60P_1",
+   "EA1955_s60Q_1",
+   "EA1955_s60P_2"
+  ],
+  "top1": "EA1955_s60Q_3",
+  "top1_dense_rank": 34,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 5,
+  "top1_cos": 0.5549,
+  "max_cos": 0.7338,
+  "dense_top1": "EA1955_s60Q_1",
+  "rrf_top1": "EA1955_s60P_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60Q_2": 2,
+   "EA1955_s60Q_3": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-68",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "I attended a job interview but was rejected because I cannot speak Mandarin. Is this discrimination in employment?",
+  "expected": [
+   "EA1955_s69F_1"
+  ],
+  "recorded_gate": 0.411761191551078,
+  "passes": true,
+  "s": [
+   0.411761,
+   0.076822,
+   0.061876,
+   0.00289,
+   0.001416
+  ],
+  "top5": [
+   "EA1955_s69F_1",
+   "EA1955_s69F_2",
+   "EA1955_s60K_1",
+   "EA1955_s2A_3",
+   "EA1955_s1_2"
+  ],
+  "top1": "EA1955_s69F_1",
+  "top1_dense_rank": 48,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.4445,
+  "max_cos": 0.5256,
+  "dense_top1": "EA1955_s81F",
+  "rrf_top1": "EA1955_s69F_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s69F_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-74",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "If there is no written contract, how can I prove that I am an employee?",
+  "expected": [
+   "EA1955_s101C_1"
+  ],
+  "recorded_gate": 0.7507355470665859,
+  "passes": true,
+  "s": [
+   0.750736,
+   0.011869,
+   0.01057,
+   0.00347,
+   0.003286
+  ],
+  "top5": [
+   "EA1955_s101C_1",
+   "EA1955_s2_3",
+   "EA1955_s33A_1A",
+   "EA1955_s10_2",
+   "TLB1980_r5_1"
+  ],
+  "top1": "EA1955_s101C_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 52,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6572,
+  "max_cos": 0.6572,
+  "dense_top1": "EA1955_s101C_1",
+  "rrf_top1": "EA1955_s101C_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s101C_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-002",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "I think I was unfairly dismissed; what can I do?",
+  "expected": [
+   "IRA1967_s20_1"
+  ],
+  "recorded_gate": 0.7399865091308289,
+  "passes": true,
+  "s": [
+   0.739987,
+   0.214198,
+   0.127653,
+   0.030444,
+   0.025035
+  ],
+  "top5": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_4",
+   "IRA1967_s20_1A",
+   "EA1955_s81C",
+   "SBH67_s7S"
+  ],
+  "top1": "IRA1967_s20_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6262,
+  "max_cos": 0.6262,
+  "dense_top1": "IRA1967_s20_1",
+  "rrf_top1": "IRA1967_s20_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "IRA1967_s20_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-003",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "if i file case under s20 IRA 1967 after kena dismiss, can claim compensation also?",
+  "expected": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_3"
+  ],
+  "recorded_gate": 0.4000460018275384,
+  "passes": true,
+  "s": [
+   0.400046,
+   0.015073,
+   0.013849,
+   0.012723,
+   0.003707
+  ],
+  "top5": [
+   "IRA1967_s20_1A",
+   "IRA1967_s30_6B",
+   "IRA1967_s8_1A",
+   "IRA1967_s30_6A",
+   "IRA1967_s9_4"
+  ],
+  "top1": "IRA1967_s20_1A",
+  "top1_dense_rank": 55,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.4294,
+  "max_cos": 0.515,
+  "dense_top1": "IRA1967_s8_1A",
+  "rrf_top1": "IRA1967_s30_6B",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_3": null
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-008",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "What does collective bargaining mean?",
+  "expected": [
+   "IRA1967_s13_1",
+   "IRA1967_s13_4"
+  ],
+  "recorded_gate": 0.9973580531566689,
+  "passes": true,
+  "s": [
+   0.997358,
+   0.262086,
+   0.247078,
+   0.177954,
+   0.075448
+  ],
+  "top5": [
+   "IRA1967_s2_def_collective_bargaining",
+   "IRA1967_s13_5",
+   "IRA1967_s13_1",
+   "IRA1967_s13_2A",
+   "IRA1967_s13_7"
+  ],
+  "top1": "IRA1967_s2_def_collective_bargaining",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.763,
+  "max_cos": 0.763,
+  "dense_top1": "IRA1967_s2_def_collective_bargaining",
+  "rrf_top1": "IRA1967_s2_def_collective_bargaining",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "IRA1967_s13_1": 3,
+   "IRA1967_s13_4": 8
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-005",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "I was dismissed one hour before the end of my work shift, without a warning letter or a termination letter. My employer told me not to come to work, said he will pay one month's wages later, and asked me to give him a resignation letter. What should I do?",
+  "expected": [
+   "EA1955_s12_1",
+   "EA1955_s13_1",
+   "EA1955_s14_1",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_1",
+   "SBH67_s12_1",
+   "SBH67_s13_1",
+   "SWK76_s12_1",
+   "SWK76_s13_1",
+   "SWK76_s14_1"
+  ],
+  "recorded_gate": 0.47726483368050104,
+  "passes": true,
+  "s": [
+   0.477265,
+   0.398875,
+   0.283087,
+   0.109897,
+   0.101056
+  ],
+  "top5": [
+   "TLB1980_r12_3",
+   "EA1955_s14_1",
+   "SBH67_s13_1",
+   "SWK76_s14_1",
+   "EA1955_s21_2"
+  ],
+  "top1": "TLB1980_r12_3",
+  "top1_dense_rank": 9,
+  "top1_bm25_rank": 108,
+  "top1_rrf_rank": 18,
+  "top1_cos": 0.6113,
+  "max_cos": 0.6265,
+  "dense_top1": "EA1955_s14_1",
+  "rrf_top1": "EA1955_s14_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s12_1": null,
+   "EA1955_s13_1": null,
+   "EA1955_s14_1": 2,
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_1A": null,
+   "SBH67_s11_1": null,
+   "SBH67_s12_1": null,
+   "SBH67_s13_1": 3,
+   "SWK76_s12_1": null,
+   "SWK76_s13_1": null,
+   "SWK76_s14_1": 4
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-006",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "My offer letter states that I must give one month's notice. My employer has not paid my wages for three months, so I resigned without notice. Must the company still pay my three months' unpaid wages, or must I pay the company one month's wages as compensation as the offer letter states?",
+  "expected": [
+   "EA1955_s15_1",
+   "EA1955_s13_2",
+   "SBH67_s13A_1",
+   "SBH67_s12_2",
+   "SWK76_s14A_1",
+   "SWK76_s13_2"
+  ],
+  "recorded_gate": 0.31373507023695396,
+  "passes": true,
+  "s": [
+   0.313735,
+   0.241668,
+   0.173708,
+   0.120439,
+   0.111241
+  ],
+  "top5": [
+   "SBH67_s108B_2",
+   "EA1955_s21_2",
+   "SWK76_s109_5",
+   "EA1955_s13_1",
+   "EA1955_s21_1"
+  ],
+  "top1": "SBH67_s108B_2",
+  "top1_dense_rank": 3,
+  "top1_bm25_rank": 127,
+  "top1_rrf_rank": 9,
+  "top1_cos": 0.6805,
+  "max_cos": 0.6975,
+  "dense_top1": "SWK76_s109_5",
+  "rrf_top1": "EA1955_s60E_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s15_1": null,
+   "EA1955_s13_2": null,
+   "SBH67_s13A_1": null,
+   "SBH67_s12_2": null,
+   "SWK76_s14A_1": null,
+   "SWK76_s13_2": null
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-010",
+  "scope": "in_scope",
+  "region": null,
+  "decision": "keep",
+  "query": "normal hours 10am-7pm with 1 hr lunch but boss now make us work 8.45am-10pm with half hour each meal. OT pay x1.5 only for first 40 hrs a month, after that x1 per hour. can sue boss or not?",
+  "expected": [
+   "EA1955_s60A_1",
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s69_1",
+   "SBH67_s104_6",
+   "SWK76_s105_6"
+  ],
+  "recorded_gate": 0.019345103914589518,
+  "passes": false,
+  "s": [
+   0.019345,
+   0.008284,
+   0.007636,
+   0.005888,
+   0.005385
+  ],
+  "top5": [
+   "SBH67_s2_1_def_normal_hours_of_work",
+   "EA1955_s60A_3_def_overtime",
+   "SBH67_s104_6",
+   "EA1955_s60C_1",
+   "SBH67_s104_1"
+  ],
+  "top1": "SBH67_s2_1_def_normal_hours_of_work",
+  "top1_dense_rank": 50,
+  "top1_bm25_rank": 11,
+  "top1_rrf_rank": 19,
+  "top1_cos": 0.5626,
+  "max_cos": 0.6454,
+  "dense_top1": "EA1955_s60A_3_def_overtime",
+  "rrf_top1": "EA1955_s60A_3_def_overtime",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_1": 6,
+   "EA1955_s60A_3_def_overtime": 2,
+   "EA1955_s69_1": null,
+   "SBH67_s104_6": 3,
+   "SWK76_s105_6": 8
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-022",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "When must an employer pay wages?",
+  "expected": [
+   "SBH67_s108_1"
+  ],
+  "recorded_gate": 0.9697281305754024,
+  "passes": true,
+  "s": [
+   0.969728,
+   0.257018,
+   0.251832,
+   0.244183,
+   0.151404
+  ],
+  "top5": [
+   "SBH67_s108_1",
+   "SBH67_s107",
+   "NWCC2011_s43",
+   "SBH67_s110A_1",
+   "NWCC2011_s44_1"
+  ],
+  "top1": "SBH67_s108_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 16,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.7083,
+  "max_cos": 0.7083,
+  "dense_top1": "SBH67_s108_1",
+  "rrf_top1": "SBH67_s130K_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s108_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-026",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "company overpaid my salary the past 5 months, can they deduct it back from my pay?",
+  "expected": [
+   "SBH67_s113_2"
+  ],
+  "recorded_gate": 0.6323892490913283,
+  "passes": true,
+  "s": [
+   0.632389,
+   0.00934,
+   0.006615,
+   0.006513,
+   0.005041
+  ],
+  "top5": [
+   "SBH67_s113_2",
+   "SBH67_s113_8",
+   "SBH67_s113_4",
+   "SBH67_s113_9",
+   "SBH67_s110_2"
+  ],
+  "top1": "SBH67_s113_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 64,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6563,
+  "max_cos": 0.6563,
+  "dense_top1": "SBH67_s113_2",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s113_2": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-027",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "Can the employer make a deduction from wages for a uniform or for room rent?",
+  "expected": [
+   "SBH67_s113_4"
+  ],
+  "recorded_gate": 0.11757213354550881,
+  "passes": true,
+  "s": [
+   0.117572,
+   0.090093,
+   0.036978,
+   0.019234,
+   0.017917
+  ],
+  "top5": [
+   "SBH67_s121AG_2",
+   "SBH67_s121AG_1",
+   "SBH67_s113_4",
+   "SBH67_s113_2",
+   "SBH67_s113_1"
+  ],
+  "top1": "SBH67_s121AG_2",
+  "top1_dense_rank": 15,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 6,
+  "top1_cos": 0.5827,
+  "max_cos": 0.6344,
+  "dense_top1": "SBH67_s121AG_1",
+  "rrf_top1": "SBH67_s115",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s113_4": 3
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-041",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "when can company terminate staff without giving notice",
+  "expected": [
+   "SBH67_s12_2",
+   "SBH67_s13_1"
+  ],
+  "recorded_gate": 0.9527502864985101,
+  "passes": true,
+  "s": [
+   0.95275,
+   0.946101,
+   0.894237,
+   0.842345,
+   0.771499
+  ],
+  "top5": [
+   "SBH67_s13_3",
+   "SBH67_s12_1",
+   "SBH67_s12_2",
+   "SBH67_s13_1",
+   "SBH67_s108B_2"
+  ],
+  "top1": "SBH67_s13_3",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 9,
+  "top1_rrf_rank": 4,
+  "top1_cos": 0.6356,
+  "max_cos": 0.6477,
+  "dense_top1": "SBH67_s13_1",
+  "rrf_top1": "SBH67_s100A",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s12_2": 3,
+   "SBH67_s13_1": 4
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-046",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "When can an employee start maternity leave?",
+  "expected": [
+   "SBH67_s83_3"
+  ],
+  "recorded_gate": 0.9252299570920387,
+  "passes": true,
+  "s": [
+   0.92523,
+   0.727104,
+   0.691497,
+   0.494831,
+   0.449544
+  ],
+  "top5": [
+   "SBH67_s83_3",
+   "SBH67_s83_2",
+   "SBH67_s83_4",
+   "SBH67_s87_2",
+   "SBH67_s83_6"
+  ],
+  "top1": "SBH67_s83_3",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.7805,
+  "max_cos": 0.7805,
+  "dense_top1": "SBH67_s83_3",
+  "rrf_top1": "SBH67_s87_2",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s83_3": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-094",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "Is it an offence for an employer to employ non-resident workers without an employment licence?",
+  "expected": [
+   "SBH67_s118_1",
+   "SBH67_s130L"
+  ],
+  "recorded_gate": 0.9879462204837635,
+  "passes": true,
+  "s": [
+   0.987946,
+   0.948823,
+   0.185209,
+   0.108378,
+   0.102844
+  ],
+  "top5": [
+   "SBH67_s130L",
+   "SBH67_s118_1",
+   "SBH67_s130O_2",
+   "SBH67_s118A_3",
+   "SBH67_s118A_1"
+  ],
+  "top1": "SBH67_s130L",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.663,
+  "max_cos": 0.6919,
+  "dense_top1": "SBH67_s118_1",
+  "rrf_top1": "SBH67_s118_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SBH67_s118_1": 2,
+   "SBH67_s130L": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-023",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "How long must an employer or an employee give notice of termination?",
+  "expected": [
+   "SWK76_s12_2"
+  ],
+  "recorded_gate": 0.9501340950202013,
+  "passes": true,
+  "s": [
+   0.950134,
+   0.603757,
+   0.545952,
+   0.46305,
+   0.334155
+  ],
+  "top5": [
+   "SWK76_s12_2",
+   "SWK76_s14_1",
+   "SWK76_s109_5",
+   "A1754_s31",
+   "SWK76_s92A_1"
+  ],
+  "top1": "SWK76_s12_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 11,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6952,
+  "max_cos": 0.6952,
+  "dense_top1": "SWK76_s12_2",
+  "rrf_top1": "SWK76_s12_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s12_2": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-028",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "how many days paid maternity leave for women workers",
+  "expected": [
+   "SWK76_s84_1",
+   "A1754_s24"
+  ],
+  "recorded_gate": 0.9707987097542187,
+  "passes": true,
+  "s": [
+   0.970799,
+   0.895888,
+   0.860486,
+   0.774583,
+   0.7413
+  ],
+  "top5": [
+   "SWK76_s84_1",
+   "SWK76_s84_4",
+   "SWK76_s84_3",
+   "SWK76_s88_2",
+   "A1754_s24"
+  ],
+  "top1": "SWK76_s84_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6623,
+  "max_cos": 0.6623,
+  "dense_top1": "SWK76_s84_1",
+  "rrf_top1": "SWK76_s84_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s84_1": 1,
+   "A1754_s24": 5
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-040",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "How many days of annual leave am I entitled to?",
+  "expected": [
+   "SWK76_s105D_1"
+  ],
+  "recorded_gate": 0.8947894632969136,
+  "passes": true,
+  "s": [
+   0.894789,
+   0.239705,
+   0.185652,
+   0.14682,
+   0.093017
+  ],
+  "top5": [
+   "SWK76_s105D_1",
+   "SWK76_s105D_8",
+   "SWK76_s105D_4",
+   "SWK76_s105D_6",
+   "SWK76_s105D_2"
+  ],
+  "top1": "SWK76_s105D_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 4,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.7362,
+  "max_cos": 0.7362,
+  "dense_top1": "SWK76_s105D_1",
+  "rrf_top1": "SWK76_s105D_2",
+  "same_section_top5": 4,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s105D_1": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-044",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "If I take sick leave, how long do I have to inform my employer?",
+  "expected": [
+   "SWK76_s105E_3"
+  ],
+  "recorded_gate": 0.766817904687893,
+  "passes": true,
+  "s": [
+   0.766818,
+   0.092033,
+   0.078501,
+   0.062674,
+   0.042404
+  ],
+  "top5": [
+   "SWK76_s105E_3",
+   "SWK76_s105E_4",
+   "SWK76_s105E_1",
+   "SWK76_s88_2",
+   "SWK76_s88_1"
+  ],
+  "top1": "SWK76_s105E_3",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6877,
+  "max_cos": 0.6877,
+  "dense_top1": "SWK76_s105E_3",
+  "rrf_top1": "SWK76_s105E_3",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s105E_3": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-124",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "After the new amendment, can young persons work as domestic servants or in bars and clubs?",
+  "expected": [
+   "SWK76_s73_3",
+   "A1754_s19"
+  ],
+  "recorded_gate": 0.6710395673640173,
+  "passes": true,
+  "s": [
+   0.67104,
+   0.092196,
+   0.008093,
+   0.005843,
+   0.002715
+  ],
+  "top5": [
+   "SWK76_s73_3",
+   "A1754_s19",
+   "A1754_s30",
+   "A1754_s74",
+   "A1754_s2"
+  ],
+  "top1": "SWK76_s73_3",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6683,
+  "max_cos": 0.6683,
+  "dense_top1": "SWK76_s73_3",
+  "rrf_top1": "SWK76_s73_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "SWK76_s73_3": 1,
+   "A1754_s19": 2
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-134",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "Can an employer terminate the employment of a pregnant employee?",
+  "expected": [
+   "A1754_s26"
+  ],
+  "recorded_gate": 0.939359448826736,
+  "passes": true,
+  "s": [
+   0.939359,
+   0.167763,
+   0.008478,
+   0.007403,
+   0.003722
+  ],
+  "top5": [
+   "A1754_s26",
+   "SWK76_s92A_1",
+   "SWK76_s130H",
+   "SWK76_s88_1",
+   "SWK76_s119D"
+  ],
+  "top1": "A1754_s26",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7453,
+  "max_cos": 0.7453,
+  "dense_top1": "A1754_s26",
+  "rrf_top1": "A1754_s26",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s26": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-092",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "If workers agree, can the employer pay basic wages below the minimum wage?",
+  "expected": [
+   "NWCC2011_s24_2"
+  ],
+  "recorded_gate": 0.9248235972391684,
+  "passes": true,
+  "s": [
+   0.924824,
+   0.754192,
+   0.659953,
+   0.553988,
+   0.485638
+  ],
+  "top5": [
+   "NWCC2011_s24_4",
+   "NWCC2011_s24_2",
+   "NWCC2011_s43",
+   "NWCC2011_s24_3",
+   "NWCC2011_s44_1"
+  ],
+  "top1": "NWCC2011_s24_4",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6763,
+  "max_cos": 0.6763,
+  "dense_top1": "NWCC2011_s24_4",
+  "rrf_top1": "NWCC2011_s44_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "NWCC2011_s24_2": 2
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-155",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "What are the requirements for seven days of paid paternity leave for male employees?",
+  "expected": [
+   "A1754_s38"
+  ],
+  "recorded_gate": 0.927099726575378,
+  "passes": true,
+  "s": [
+   0.9271,
+   0.002116,
+   0.000693,
+   0.000511,
+   0.000325
+  ],
+  "top5": [
+   "A1754_s38",
+   "SWK76_s88_3",
+   "SWK76_s109_1",
+   "SWK76_s105D_1",
+   "SWK76_s84_1"
+  ],
+  "top1": "A1754_s38",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.722,
+  "max_cos": 0.722,
+  "dense_top1": "A1754_s38",
+  "rrf_top1": "A1754_s38",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "A1754_s38": 1
+  }
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-012",
+  "scope": "out_of_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "What is judicial review?",
+  "expected": [],
+  "recorded_gate": 0.00039821309061635423,
+  "passes": false,
+  "s": [
+   0.000398,
+   0.000381,
+   0.000361,
+   0.000215,
+   0.000191
+  ],
+  "top5": [
+   "IRA1967_s30_9",
+   "NWCC2011_s41_2",
+   "IRA1967_s29",
+   "NWCC2011_s53_2",
+   "NWCC2011_s2_def_court"
+  ],
+  "top1": "IRA1967_s30_9",
+  "top1_dense_rank": 5,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 8,
+  "top1_cos": 0.3943,
+  "max_cos": 0.4524,
+  "dense_top1": "NWCC2011_s2_def_court",
+  "rrf_top1": "NWCC2011_s25_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-013",
+  "scope": "out_of_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "I am not happy with the Human Resources Minister's decision; what can I do?",
+  "expected": [],
+  "recorded_gate": 0.017176709012318405,
+  "passes": false,
+  "s": [
+   0.017177,
+   0.010408,
+   0.009746,
+   0.009268,
+   0.008611
+  ],
+  "top5": [
+   "EA1955_s60A_1B",
+   "SBH67_s104_3",
+   "SBH67_s3_3",
+   "SWK76_s105_3",
+   "SWK76_s105_8"
+  ],
+  "top1": "EA1955_s60A_1B",
+  "top1_dense_rank": 5,
+  "top1_bm25_rank": 29,
+  "top1_rrf_rank": 12,
+  "top1_cos": 0.6015,
+  "max_cos": 0.6277,
+  "dense_top1": "SBH67_s3_3",
+  "rrf_top1": "EA1955_s2_1_def_minister",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-009",
+  "scope": "out_of_scope",
+  "region": null,
+  "decision": "rewrite",
+  "query": "My employer has not paid my EPF contributions for 6 months and I am leaving. HR says the full and final settlement will be done within 45 days after my last working day. Will the settlement include the unpaid EPF contributions, and should I wait the 45 days or complain to EPF?",
+  "expected": [],
+  "recorded_gate": 0.04977344860541247,
+  "passes": true,
+  "s": [
+   0.049773,
+   0.012772,
+   0.009126,
+   0.003552,
+   0.00343
+  ],
+  "top5": [
+   "TLB1980_r11_1",
+   "SBH67_s104D_1",
+   "EA1955_s60E_1",
+   "SWK76_s105D_1",
+   "SBH67_s108B_2"
+  ],
+  "top1": "TLB1980_r11_1",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": 64,
+  "top1_rrf_rank": 8,
+  "top1_cos": 0.6233,
+  "max_cos": 0.6322,
+  "dense_top1": "SWK76_s109_5",
+  "rrf_top1": "SBH67_s104D_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-007",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "What types of licence are there under the Private Employment Agencies Act 1981 (Act 246)?",
+  "expected": [],
+  "recorded_gate": 0.0006263341581094202,
+  "passes": false,
+  "s": [
+   0.000626,
+   0.000579,
+   0.000323,
+   0.000263,
+   0.000199
+  ],
+  "top5": [
+   "SBH67_s72_2",
+   "SBH67_s132",
+   "SBH67_s73D_2",
+   "SBH67_s73D_1",
+   "SBH67_s118_1"
+  ],
+  "top1": "SBH67_s72_2",
+  "top1_dense_rank": 6,
+  "top1_bm25_rank": 12,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.45,
+  "max_cos": 0.4637,
+  "dense_top1": "IRA1967_s23A_2",
+  "rrf_top1": "SBH67_s73D_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-010",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "how to apply PEA licence",
+  "expected": [],
+  "recorded_gate": 0.002768385516913781,
+  "passes": false,
+  "s": [
+   0.002768,
+   0.001053,
+   0.000605,
+   0.000383,
+   0.000238
+  ],
+  "top5": [
+   "SBH67_s130O_2",
+   "SBH67_s120B_1",
+   "SBH67_s73D_1",
+   "SBH67_s73D_5",
+   "SBH67_s73D_2"
+  ],
+  "top1": "SBH67_s130O_2",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": 18,
+  "top1_rrf_rank": 5,
+  "top1_cos": 0.4177,
+  "max_cos": 0.4313,
+  "dense_top1": "SBH67_s73D_5",
+  "rrf_top1": "SBH67_s73D_5",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-019",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "How much is the licence fee for a private employment agency?",
+  "expected": [],
+  "recorded_gate": 0.00035143826328079184,
+  "passes": false,
+  "s": [
+   0.000351,
+   0.000152,
+   0.000143,
+   9.5e-05,
+   8.3e-05
+  ],
+  "top5": [
+   "SBH67_s130O_2",
+   "MWO2024_p5",
+   "SBH67_s130L",
+   "SBH67_s73D_2",
+   "SBH67_sch1_3"
+  ],
+  "top1": "SBH67_s130O_2",
+  "top1_dense_rank": 11,
+  "top1_bm25_rank": 18,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.4694,
+  "max_cos": 0.5232,
+  "dense_top1": "SBH67_s130L",
+  "rrf_top1": "SBH67_s130L",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-033",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "When a company shuts down, are monthly-paid employees still entitled to their wages?",
+  "expected": [],
+  "recorded_gate": 0.02903564274160161,
+  "passes": false,
+  "s": [
+   0.029036,
+   0.021781,
+   0.006931,
+   0.004298,
+   0.002591
+  ],
+  "top5": [
+   "SBH67_s104D_6",
+   "SBH67_s103_6",
+   "SBH67_s103_5",
+   "SBH67_s110_2",
+   "SBH67_s83_8"
+  ],
+  "top1": "SBH67_s104D_6",
+  "top1_dense_rank": 9,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5653,
+  "max_cos": 0.6102,
+  "dense_top1": "SBH67_s83_8",
+  "rrf_top1": "SBH67_s104D_6",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-103",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "decision": "rewrite",
+  "query": "What is the maximum age for a general worker to apply for a new licence under the AP?",
+  "expected": [],
+  "recorded_gate": 0.0008459375275953215,
+  "passes": false,
+  "s": [
+   0.000846,
+   0.000318,
+   0.000251,
+   0.000234,
+   0.000155
+  ],
+  "top5": [
+   "SBH67_s130O_2",
+   "SBH67_s72_2A",
+   "SBH67_s73D_1",
+   "SBH67_s73D_2",
+   "SBH67_s72_5"
+  ],
+  "top1": "SBH67_s130O_2",
+  "top1_dense_rank": 18,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.447,
+  "max_cos": 0.5171,
+  "dense_top1": "SBH67_s72_2A",
+  "rrf_top1": "SBH67_s73D_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-064",
+  "scope": "out_of_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "How much does it cost to file a complaint at the Labour Court?",
+  "expected": [],
+  "recorded_gate": 0.00014539114412297376,
+  "passes": false,
+  "s": [
+   0.000145,
+   0.000125,
+   9e-05,
+   8.3e-05,
+   8.2e-05
+  ],
+  "top5": [
+   "SWK76_s117A_1",
+   "A1754_s15",
+   "IRA1967_s62",
+   "A1754_s47",
+   "A1754_s53"
+  ],
+  "top1": "SWK76_s117A_1",
+  "top1_dense_rank": 8,
+  "top1_bm25_rank": 139,
+  "top1_rrf_rank": 17,
+  "top1_cos": 0.502,
+  "max_cos": 0.5219,
+  "dense_top1": "IRA1967_s56_1",
+  "rrf_top1": "IRA1967_s56_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-069",
+  "scope": "out_of_scope",
+  "region": "sarawak",
+  "decision": "rewrite",
+  "query": "How do I make a complaint?",
+  "expected": [],
+  "recorded_gate": 0.11576064606269423,
+  "passes": true,
+  "s": [
+   0.115761,
+   0.081813,
+   0.035881,
+   0.012674,
+   0.010777
+  ],
+  "top5": [
+   "IRA1967_s8_1",
+   "IRA1967_s56_1",
+   "SWK76_s105_8",
+   "SWK76_s8F",
+   "IRA1967_s33C_1"
+  ],
+  "top1": "IRA1967_s8_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 5,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.6441,
+  "max_cos": 0.6441,
+  "dense_top1": "IRA1967_s8_1",
+  "rrf_top1": "IRA1967_s8_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-01",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "When does my company have to pay my salary every month?",
+  "expected": [
+   "EA1955_s19_1"
+  ],
+  "recorded_gate": 0.26894,
+  "passes": true,
+  "s": [
+   0.268941,
+   0.015604,
+   0.012871,
+   0.00909,
+   0.005865
+  ],
+  "top5": [
+   "EA1955_s19_1",
+   "EA1955_s18_1",
+   "EA1955_s60E_3",
+   "TLB1980_r11_1",
+   "EA1955_s60E_2"
+  ],
+  "top1": "EA1955_s19_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 15,
+  "top1_rrf_rank": 4,
+  "top1_cos": 0.6681,
+  "max_cos": 0.6681,
+  "dense_top1": "EA1955_s19_1",
+  "rrf_top1": "EA1955_s60E_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s19_1": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-02",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "For the past few months my pay has only come in around the 15th, sometimes later. My contract doesn't say a date. Is my employer allowed to keep doing this?",
+  "expected": [
+   "EA1955_s19_1"
+  ],
+  "recorded_gate": 0.04201,
+  "passes": true,
+  "s": [
+   0.042009,
+   0.022371,
+   0.02041,
+   0.012007,
+   0.008
+  ],
+  "top5": [
+   "EA1955_s18_1",
+   "EA1955_s19_1",
+   "EA1955_s18_2",
+   "TLB1980_r3_1",
+   "EA1955_s15_1"
+  ],
+  "top1": "EA1955_s18_1",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 212,
+  "top1_rrf_rank": 8,
+  "top1_cos": 0.656,
+  "max_cos": 0.6654,
+  "dense_top1": "EA1955_s20",
+  "rrf_top1": "TLB1980_r3_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s19_1": 2
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-03",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I accidentally dropped a company laptop and my boss took RM200 out of my pay for it. Can they do that?",
+  "expected": [
+   "EA1955_s24_1",
+   "EA1955_s24_2"
+  ],
+  "recorded_gate": 0.00032,
+  "passes": false,
+  "s": [
+   0.000318,
+   0.000303,
+   0.000301,
+   0.00028,
+   0.00028
+  ],
+  "top5": [
+   "IRA1967_s59_2",
+   "EA1955_s60K_5",
+   "IRA1967_s59_5",
+   "EA1955_s57A_2",
+   "EA1955_s90B"
+  ],
+  "top1": "IRA1967_s59_2",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 14,
+  "top1_cos": 0.5637,
+  "max_cos": 0.5876,
+  "dense_top1": "EA1955_s57A_2",
+  "rrf_top1": "EA1955_s57A_2",
+  "same_section_top5": 1,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s24_1": null,
+   "EA1955_s24_2": null
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-04",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "The company gives us a hostel and deducts the rent from our wages every month. Is there any limit to how much they can take?",
+  "expected": [
+   "EA1955_s24_4",
+   "EA1955_s24_8"
+  ],
+  "recorded_gate": 0.01537,
+  "passes": false,
+  "s": [
+   0.015365,
+   0.008951,
+   0.001362,
+   0.000712,
+   0.000667
+  ],
+  "top5": [
+   "EA1955_s24_9",
+   "EA1955_s24_8",
+   "EA1955_s22_1",
+   "EA1955_s24_6",
+   "EA1955_s24_1"
+  ],
+  "top1": "EA1955_s24_9",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 30,
+  "top1_rrf_rank": 6,
+  "top1_cos": 0.5939,
+  "max_cos": 0.6197,
+  "dense_top1": "EA1955_s24_8",
+  "rrf_top1": "EA1955_s24_8",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s24_4": null,
+   "EA1955_s24_8": 2
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-05",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+  "expected": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_1"
+  ],
+  "recorded_gate": 0.10393,
+  "passes": true,
+  "s": [
+   0.10393,
+   0.00838,
+   0.0052,
+   0.004503,
+   0.004054
+  ],
+  "top5": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60_3",
+   "EA1955_s60A_6",
+   "EA1955_s19_2",
+   "EA1955_s60C_1"
+  ],
+  "top1": "EA1955_s60A_3_def_overtime",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5885,
+  "max_cos": 0.5885,
+  "dense_top1": "EA1955_s60A_3_def_overtime",
+  "rrf_top1": "EA1955_s60A_3_def_overtime",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_3_def_overtime": 1,
+   "EA1955_s60A_1": 7
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-06",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "How do I work out how much overtime I should be paid?",
+  "expected": [
+   "EA1955_s60A_3_def_overtime"
+  ],
+  "recorded_gate": 0.18272,
+  "passes": true,
+  "s": [
+   0.182717,
+   0.065725,
+   0.04725,
+   0.02199,
+   0.01292
+  ],
+  "top5": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_6",
+   "EA1955_s60D_3",
+   "EA1955_s19_2",
+   "EA1955_s60A_4"
+  ],
+  "top1": "EA1955_s60A_3_def_overtime",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6939,
+  "max_cos": 0.6939,
+  "dense_top1": "EA1955_s60A_3_def_overtime",
+  "rrf_top1": "EA1955_s60A_3_def_overtime",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_3_def_overtime": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-07",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I had to come in for 4 hours on Sunday, which is my day off. I'm on a monthly salary. How much should they pay me for that?",
+  "expected": [
+   "EA1955_s60_3"
+  ],
+  "recorded_gate": 0.02666,
+  "passes": false,
+  "s": [
+   0.026658,
+   0.020606,
+   0.019644,
+   0.017986,
+   0.006745
+  ],
+  "top5": [
+   "EA1955_s60E_3",
+   "EA1955_s60I_1A",
+   "EA1955_s60_3",
+   "EA1955_s60D_3",
+   "EA1955_s60F_3"
+  ],
+  "top1": "EA1955_s60E_3",
+  "top1_dense_rank": 9,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 4,
+  "top1_cos": 0.5701,
+  "max_cos": 0.6124,
+  "dense_top1": "EA1955_s60_3",
+  "rrf_top1": "EA1955_s60_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60_3": 3
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-08",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "We were told to work on the first day of Hari Raya. What are we supposed to get for working on a public holiday?",
+  "expected": [
+   "EA1955_s60D_3"
+  ],
+  "recorded_gate": 0.07491,
+  "passes": true,
+  "s": [
+   0.074905,
+   0.069038,
+   0.041385,
+   0.032467,
+   0.008813
+  ],
+  "top5": [
+   "EA1955_s60D_1",
+   "EA1955_s19_2",
+   "EA1955_s60D_3",
+   "EA1955_s60D_2",
+   "EA1955_s60D_1B"
+  ],
+  "top1": "EA1955_s60D_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6568,
+  "max_cos": 0.6568,
+  "dense_top1": "EA1955_s60D_1",
+  "rrf_top1": "EA1955_s60D_1",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60D_3": 3
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-09",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+  "expected": [
+   "EA1955_s20"
+  ],
+  "recorded_gate": 0.0297,
+  "passes": false,
+  "s": [
+   0.029704,
+   0.019014,
+   0.00236,
+   0.001507,
+   0.001289
+  ],
+  "top5": [
+   "EA1955_s19_1",
+   "EA1955_s19_2",
+   "EA1955_s59_3",
+   "TLB1980_r12_1",
+   "TLB1980_r6_1"
+  ],
+  "top1": "EA1955_s19_1",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6127,
+  "max_cos": 0.6298,
+  "dense_top1": "EA1955_s20",
+  "rrf_top1": "EA1955_s19_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s20": 13
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-10",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+  "expected": [
+   "EA1955_s13_1"
+  ],
+  "recorded_gate": 0.08772,
+  "passes": true,
+  "s": [
+   0.08772,
+   0.020606,
+   0.019681,
+   0.008985,
+   0.005865
+  ],
+  "top5": [
+   "TLB1980_r4_4",
+   "IRA1967_s43_1",
+   "IRA1967_s43_2",
+   "EA1955_s13_1",
+   "EA1955_s15_2"
+  ],
+  "top1": "TLB1980_r4_4",
+  "top1_dense_rank": 9,
+  "top1_bm25_rank": 13,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5971,
+  "max_cos": 0.6256,
+  "dense_top1": "TLB1980_r12_4",
+  "rrf_top1": "TLB1980_r4_4",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s13_1": 4
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-11",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "HR called me in this morning and said today is my last day, and that they'll pay me for my notice period instead. Is that allowed?",
+  "expected": [
+   "EA1955_s13_1"
+  ],
+  "recorded_gate": 0.01983,
+  "passes": false,
+  "s": [
+   0.019833,
+   0.012289,
+   0.004486,
+   0.002521,
+   0.001356
+  ],
+  "top5": [
+   "EA1955_s12_4",
+   "EA1955_s25A_4",
+   "EA1955_s42_2",
+   "EA1955_s12_2",
+   "EA1955_s19_1"
+  ],
+  "top1": "EA1955_s12_4",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6378,
+  "max_cos": 0.6378,
+  "dense_top1": "EA1955_s12_4",
+  "rrf_top1": "EA1955_s12_4",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s13_1": null
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-12",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I've been at this company for six years. How much notice do I have to give if I want to leave?",
+  "expected": [
+   "EA1955_s12_2"
+  ],
+  "recorded_gate": 0.34411,
+  "passes": true,
+  "s": [
+   0.344113,
+   0.07627,
+   0.055618,
+   0.034036,
+   0.020964
+  ],
+  "top5": [
+   "EA1955_s12_2",
+   "TLB1980_r4_4",
+   "NWCC2011_s10_2",
+   "EA1955_s40_2",
+   "NWCC2011_s12_2"
+  ],
+  "top1": "EA1955_s12_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6242,
+  "max_cos": 0.6242,
+  "dense_top1": "EA1955_s12_2",
+  "rrf_top1": "EA1955_s12_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s12_2": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-13",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+  "expected": [
+   "TLB1980_r6_1",
+   "TLB1980_r4_1"
+  ],
+  "recorded_gate": 0.04621,
+  "passes": true,
+  "s": [
+   0.046206,
+   0.018978,
+   0.013428,
+   0.009671,
+   0.009413
+  ],
+  "top5": [
+   "TLB1980_r6_1",
+   "TLB1980_r5_1",
+   "TLB1980_r11_1",
+   "TLB1980_r15_1",
+   "TLB1980_r3_1"
+  ],
+  "top1": "TLB1980_r6_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 7,
+  "top1_rrf_rank": 2,
+  "top1_cos": 0.595,
+  "max_cos": 0.595,
+  "dense_top1": "TLB1980_r6_1",
+  "rrf_top1": "TLB1980_r3_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "TLB1980_r6_1": 1,
+   "TLB1980_r4_1": 9
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-14",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers?",
+  "expected": [
+   "EA1955_s60N"
+  ],
+  "recorded_gate": 0.13029,
+  "passes": true,
+  "s": [
+   0.130285,
+   0.004298,
+   0.002261,
+   0.001147,
+   0.000561
+  ],
+  "top5": [
+   "EA1955_s60N",
+   "EA1955_s60M",
+   "EA1955_s60K_1",
+   "EA1955_s60K_3",
+   "EA1955_s57A_1"
+  ],
+  "top1": "EA1955_s60N",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 24,
+  "top1_rrf_rank": 13,
+  "top1_cos": 0.6451,
+  "max_cos": 0.6451,
+  "dense_top1": "EA1955_s60N",
+  "rrf_top1": "EA1955_s57B_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60N": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-15",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Can my employer fire me on the spot for misconduct without any investigation?",
+  "expected": [
+   "EA1955_s14_1"
+  ],
+  "recorded_gate": 0.64925,
+  "passes": true,
+  "s": [
+   0.649245,
+   0.08617,
+   0.020023,
+   0.010052,
+   0.001965
+  ],
+  "top5": [
+   "EA1955_s14_1",
+   "EA1955_s14_2",
+   "EA1955_s81C",
+   "EA1955_s81E_1",
+   "EA1955_s81B_3"
+  ],
+  "top1": "EA1955_s14_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.68,
+  "max_cos": 0.68,
+  "dense_top1": "EA1955_s14_1",
+  "rrf_top1": "EA1955_s14_1",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s14_1": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-16",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "decision": "keep",
+  "query": "I think I was sacked unfairly. How long do I have to make a claim?",
+  "expected": [
+   "IRA1967_s20_1A"
+  ],
+  "recorded_gate": 0.03691,
+  "passes": true,
+  "s": [
+   0.036908,
+   0.011332,
+   0.008316,
+   0.006539,
+   0.005865
+  ],
+  "top5": [
+   "IRA1967_s33C_1",
+   "IRA1967_s20_1A",
+   "IRA1967_s9_3",
+   "IRA1967_s12",
+   "SWK76_s3_3"
+  ],
+  "top1": "IRA1967_s33C_1",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 14,
+  "top1_cos": 0.5763,
+  "max_cos": 0.6044,
+  "dense_top1": "SWK76_s3_3",
+  "rrf_top1": "IRA1967_s9_3",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "IRA1967_s20_1A": 2
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-17",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "I have been employed for just over a year. How many days of paid sick leave with a medical certificate am I entitled to?",
+  "expected": [
+   "EA1955_s60F_1"
+  ],
+  "recorded_gate": 0.9271,
+  "passes": true,
+  "s": [
+   0.9271,
+   0.169956,
+   0.164382,
+   0.067301,
+   0.060641
+  ],
+  "top5": [
+   "EA1955_s60F_1",
+   "EA1955_s60E_1B",
+   "EA1955_s60E_1",
+   "EA1955_s60F_3",
+   "EA1955_s60F_1A"
+  ],
+  "top1": "EA1955_s60F_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.7482,
+  "max_cos": 0.7482,
+  "dense_top1": "EA1955_s60F_1",
+  "rrf_top1": "EA1955_s60F_1",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60F_1": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-18",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "If I want to stop employing my domestic servant, do I need to give her notice first?",
+  "expected": [
+   "EA1955_s57"
+  ],
+  "recorded_gate": 0.15078,
+  "passes": true,
+  "s": [
+   0.150778,
+   0.003765,
+   0.003636,
+   0.00358,
+   0.00326
+  ],
+  "top5": [
+   "EA1955_s57",
+   "TLB1980_r4_4",
+   "EA1955_s12_1",
+   "EA1955_s42_1",
+   "EA1955_s40_2"
+  ],
+  "top1": "EA1955_s57",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6329,
+  "max_cos": 0.6329,
+  "dense_top1": "EA1955_s57",
+  "rrf_top1": "EA1955_s57",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s57": 1
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-19",
+  "scope": "in_scope",
+  "region": "sabah",
+  "decision": "keep",
+  "query": "I'm pregnant with my first child and I work in Kota Kinabalu. How long can I take off after the baby is born, and will I still be paid?",
+  "expected": [
+   "SBH67_s83_1",
+   "SBH67_s2_1_def_eligible_period",
+   "SBH67_s83_6"
+  ],
+  "recorded_gate": 0.0217,
+  "passes": false,
+  "s": [
+   0.021698,
+   0.016593,
+   0.015189,
+   0.008779,
+   0.003707
+  ],
+  "top5": [
+   "SBH67_s104EA_3",
+   "SBH67_s104EA_1",
+   "SBH67_s83_3",
+   "SBH67_s87_1",
+   "SBH67_s83_6"
+  ],
+  "top1": "SBH67_s104EA_3",
+  "top1_dense_rank": 11,
+  "top1_bm25_rank": 237,
+  "top1_rrf_rank": 20,
+  "top1_cos": 0.5322,
+  "max_cos": 0.6031,
+  "dense_top1": "SBH67_s130O_2",
+  "rrf_top1": "SBH67_s130O_2",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "SBH67_s83_1": null,
+   "SBH67_s2_1_def_eligible_period": null,
+   "SBH67_s83_6": 5
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-20",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I already resigned and my last day is the end of the month. What happens to the annual leave I haven't used?",
+  "expected": [
+   "EA1955_s60E_3A"
+  ],
+  "recorded_gate": 0.04427,
+  "passes": true,
+  "s": [
+   0.044266,
+   0.033526,
+   0.028114,
+   0.025227,
+   0.016403
+  ],
+  "top5": [
+   "EA1955_s60E_2",
+   "EA1955_s60E_1B",
+   "EA1955_s60E_3",
+   "EA1955_s60E_3A",
+   "EA1955_s60E_2A"
+  ],
+  "top1": "EA1955_s60E_2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6731,
+  "max_cos": 0.6731,
+  "dense_top1": "EA1955_s60E_2",
+  "rrf_top1": "EA1955_s60E_2",
+  "same_section_top5": 4,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60E_3A": 4
+  }
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-01",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+  "expected": [],
+  "recorded_gate": 0.0164,
+  "passes": false,
+  "s": [
+   0.016403,
+   0.014227,
+   0.010902,
+   0.008678,
+   0.006145
+  ],
+  "top5": [
+   "EA1955_s24_2",
+   "EA1955_s24_1",
+   "EA1955_s24_8",
+   "EA1955_s24_4",
+   "EA1955_s24_3"
+  ],
+  "top1": "EA1955_s24_2",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": 39,
+  "top1_rrf_rank": 13,
+  "top1_cos": 0.5263,
+  "max_cos": 0.5557,
+  "dense_top1": "EA1955_s24_1",
+  "rrf_top1": "EA1955_s27",
+  "same_section_top5": 4,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-02",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+  "expected": [],
+  "recorded_gate": 0.00489,
+  "passes": false,
+  "s": [
+   0.004886,
+   0.00053,
+   0.000517,
+   0.000276,
+   0.000222
+  ],
+  "top5": [
+   "EA1955_s24_6",
+   "EA1955_s24_8",
+   "EA1955_s24_1",
+   "EA1955_s24_9",
+   "EA1955_s2_4A"
+  ],
+  "top1": "EA1955_s24_6",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 213,
+  "top1_rrf_rank": 8,
+  "top1_cos": 0.5866,
+  "max_cos": 0.5866,
+  "dense_top1": "EA1955_s24_6",
+  "rrf_top1": "EA1955_s60I_1D",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-03",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "Why is so much income tax being deducted from my wages every month?",
+  "expected": [],
+  "recorded_gate": 0.0121,
+  "passes": false,
+  "s": [
+   0.0121,
+   0.001775,
+   0.00132,
+   0.000859,
+   0.000523
+  ],
+  "top5": [
+   "EA1955_s24_8",
+   "EA1955_s24_2",
+   "EA1955_s25_2",
+   "EA1955_s24_1",
+   "EA1955_s24_6"
+  ],
+  "top1": "EA1955_s24_8",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5817,
+  "max_cos": 0.5817,
+  "dense_top1": "EA1955_s24_8",
+  "rrf_top1": "EA1955_s24_8",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-04",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "After I resign, can I withdraw all the money in my Employees Provident Fund (EPF)?",
+  "expected": [],
+  "recorded_gate": 0.00198,
+  "passes": false,
+  "s": [
+   0.00198,
+   0.000726,
+   0.000455,
+   0.000351,
+   0.000289
+  ],
+  "top5": [
+   "EA1955_s24_4",
+   "TLB1980_r15_2",
+   "EA1955_s2_1_def_wages",
+   "EA1955_s73_2",
+   "EA1955_s25_2"
+  ],
+  "top1": "EA1955_s24_4",
+  "top1_dense_rank": 5,
+  "top1_bm25_rank": 3,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5239,
+  "max_cos": 0.545,
+  "dense_top1": "NWCC2011_s58_2",
+  "rrf_top1": "EA1955_s24_4",
+  "same_section_top5": 0,
+  "same_statute_top5": 3,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-05",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+  "expected": [],
+  "recorded_gate": 0.00032,
+  "passes": false,
+  "s": [
+   0.00032,
+   7.8e-05,
+   7.7e-05,
+   7.7e-05,
+   7.7e-05
+  ],
+  "top5": [
+   "IRA1967_s2_def_workman",
+   "EA1955_s31_1",
+   "EA1955_s24_3",
+   "EA1955_s24_4",
+   "TLB1980_r4_3"
+  ],
+  "top1": "IRA1967_s2_def_workman",
+  "top1_dense_rank": 241,
+  "top1_bm25_rank": 2,
+  "top1_rrf_rank": 9,
+  "top1_cos": 0.3998,
+  "max_cos": 0.5213,
+  "dense_top1": "IRA1967_sch2",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 0,
+  "same_statute_top5": 0,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-06",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "What is the usual notice period for terminating a room rental agreement?",
+  "expected": [],
+  "recorded_gate": 0.00304,
+  "passes": false,
+  "s": [
+   0.00304,
+   0.002217,
+   0.001513,
+   0.000691,
+   0.000586
+  ],
+  "top5": [
+   "EA1955_s12_2",
+   "EA1955_s57",
+   "EA1955_s12_4",
+   "EA1955_s25A_4",
+   "EA1955_s42_2"
+  ],
+  "top1": "EA1955_s12_2",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 30,
+  "top1_rrf_rank": 4,
+  "top1_cos": 0.5794,
+  "max_cos": 0.5873,
+  "dense_top1": "EA1955_s57",
+  "rrf_top1": "EA1955_s25A_4",
+  "same_section_top5": 1,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-07",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "I was dismissed last month. Can I claim the job loss benefit from PERKESO?",
+  "expected": [],
+  "recorded_gate": 0.00242,
+  "passes": false,
+  "s": [
+   0.002415,
+   0.001269,
+   0.000555,
+   0.000373,
+   0.000349
+  ],
+  "top5": [
+   "IRA1967_sch2",
+   "IRA1967_s20_1",
+   "IRA1967_s20_4",
+   "IRA1967_s59_1",
+   "IRA1967_s10_2"
+  ],
+  "top1": "IRA1967_sch2",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5202,
+  "max_cos": 0.5202,
+  "dense_top1": "IRA1967_sch2",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-08",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Do I have to pay tax on my overtime pay?",
+  "expected": [],
+  "recorded_gate": 0.01327,
+  "passes": false,
+  "s": [
+   0.013274,
+   0.004592,
+   0.004399,
+   0.004118,
+   0.003286
+  ],
+  "top5": [
+   "EA1955_s100_2",
+   "EA1955_s60D_3",
+   "EA1955_s19_2",
+   "EA1955_s60A_6",
+   "EA1955_s60A_3_def_overtime"
+  ],
+  "top1": "EA1955_s100_2",
+  "top1_dense_rank": 3,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.603,
+  "max_cos": 0.6373,
+  "dense_top1": "EA1955_s60A_3_def_overtime",
+  "rrf_top1": "EA1955_s100_2",
+  "same_section_top5": 0,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-09",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "If I leave my job in June, how is the tax on my final salary worked out?",
+  "expected": [],
+  "recorded_gate": 0.00024,
+  "passes": false,
+  "s": [
+   0.000242,
+   0.000217,
+   0.000188,
+   0.000178,
+   0.000175
+  ],
+  "top5": [
+   "TLB1980_r3_1",
+   "EA1955_s60I_1C",
+   "EA1955_s18A",
+   "TLB1980_r4_2",
+   "EA1955_s60I_1A"
+  ],
+  "top1": "TLB1980_r3_1",
+  "top1_dense_rank": 6,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 12,
+  "top1_cos": 0.5251,
+  "max_cos": 0.5621,
+  "dense_top1": "EA1955_s18A",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "dev30",
+  "id": "GH-OS-10",
+  "scope": "out_of_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "At what age can my company make me retire?",
+  "expected": [],
+  "recorded_gate": 0.00401,
+  "passes": false,
+  "s": [
+   0.004007,
+   0.00149,
+   0.001134,
+   0.0009,
+   0.000363
+  ],
+  "top5": [
+   "TLB1980_r4_1",
+   "EA1955_s60E_1",
+   "EA1955_s60E_2",
+   "TLB1980_r6_1",
+   "EA1955_s60J_2"
+  ],
+  "top1": "TLB1980_r4_1",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 8,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.5955,
+  "max_cos": 0.5955,
+  "dense_top1": "TLB1980_r4_1",
+  "rrf_top1": "TLB1980_r4_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": false,
+  "expected_rerank_ranks": {}
+ },
+ {
+  "set": "five",
+  "id": "F1",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "rewrite",
+  "query": "My employer keeps asking me to work after office hours. Do they have to pay me extra?",
+  "expected": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_1"
+  ],
+  "recorded_gate": 0.0069,
+  "passes": false,
+  "s": [
+   0.006904,
+   0.003594,
+   0.00358,
+   0.002183,
+   0.002166
+  ],
+  "top5": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_7",
+   "EA1955_s60A_2",
+   "EA1955_s60C_2",
+   "EA1955_s60A_1A"
+  ],
+  "top1": "EA1955_s60A_3_def_overtime",
+  "top1_dense_rank": 1,
+  "top1_bm25_rank": 1,
+  "top1_rrf_rank": 1,
+  "top1_cos": 0.6322,
+  "max_cos": 0.6322,
+  "dense_top1": "EA1955_s60A_3_def_overtime",
+  "rrf_top1": "EA1955_s60A_3_def_overtime",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60A_3_def_overtime": 1,
+   "EA1955_s60A_1": 6
+  }
+ },
+ {
+  "set": "five",
+  "id": "F2",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Can my employer deduct money from my salary because I was late for work?",
+  "expected": [
+   "EA1955_s24_1",
+   "EA1955_s24_2",
+   "EA1955_s24_4"
+  ],
+  "recorded_gate": 0.12592,
+  "passes": true,
+  "s": [
+   0.125923,
+   0.030792,
+   0.021533,
+   0.007233,
+   0.002901
+  ],
+  "top5": [
+   "EA1955_s24_2",
+   "EA1955_s19_1",
+   "EA1955_s24_3",
+   "EA1955_s91",
+   "IRA1967_sch2"
+  ],
+  "top1": "EA1955_s24_2",
+  "top1_dense_rank": 2,
+  "top1_bm25_rank": 137,
+  "top1_rrf_rank": 5,
+  "top1_cos": 0.626,
+  "max_cos": 0.636,
+  "dense_top1": "EA1955_s91",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 1,
+  "same_statute_top5": 3,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s24_1": null,
+   "EA1955_s24_2": 1,
+   "EA1955_s24_4": null
+  }
+ },
+ {
+  "set": "five",
+  "id": "F2-fe",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "Can my company just deduct money from my salary because I came late?",
+  "expected": [
+   "EA1955_s24_1",
+   "EA1955_s24_2",
+   "EA1955_s24_4"
+  ],
+  "recorded_gate": 0.02233,
+  "passes": false,
+  "s": [
+   0.022329,
+   0.00562,
+   0.005598,
+   0.004182,
+   0.002261
+  ],
+  "top5": [
+   "EA1955_s24_2",
+   "EA1955_s19_1",
+   "EA1955_s24_4",
+   "EA1955_s24_3",
+   "EA1955_s27"
+  ],
+  "top1": "EA1955_s24_2",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": null,
+  "top1_rrf_rank": 9,
+  "top1_cos": 0.5873,
+  "max_cos": 0.601,
+  "dense_top1": "EA1955_s20",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 2,
+  "same_statute_top5": 4,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s24_1": null,
+   "EA1955_s24_2": 1,
+   "EA1955_s24_4": 3
+  }
+ },
+ {
+  "set": "five",
+  "id": "F3",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I resigned. When must my employer pay my final salary?",
+  "expected": [
+   "EA1955_s20",
+   "EA1955_s21_2",
+   "EA1955_s19_1"
+  ],
+  "recorded_gate": 0.12137,
+  "passes": true,
+  "s": [
+   0.121373,
+   0.057493,
+   0.02494,
+   0.006824,
+   0.006193
+  ],
+  "top5": [
+   "EA1955_s19_1",
+   "TLB1980_r11_1",
+   "TLB1980_r3_1",
+   "EA1955_s20",
+   "EA1955_s21_2"
+  ],
+  "top1": "EA1955_s19_1",
+  "top1_dense_rank": 3,
+  "top1_bm25_rank": 43,
+  "top1_rrf_rank": 6,
+  "top1_cos": 0.6538,
+  "max_cos": 0.6724,
+  "dense_top1": "TLB1980_r11_1",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s20": 4,
+   "EA1955_s21_2": 5,
+   "EA1955_s19_1": 1
+  }
+ },
+ {
+  "set": "five",
+  "id": "F3-fe",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "I resigned last week. When should I receive my final salary?",
+  "expected": [
+   "EA1955_s20",
+   "EA1955_s21_2",
+   "EA1955_s19_1"
+  ],
+  "recorded_gate": 0.02199,
+  "passes": false,
+  "s": [
+   0.02199,
+   0.011158,
+   0.00365,
+   0.001147,
+   0.000951
+  ],
+  "top5": [
+   "EA1955_s19_1",
+   "TLB1980_r11_1",
+   "TLB1980_r6_1",
+   "EA1955_s60E_2",
+   "EA1955_s20"
+  ],
+  "top1": "EA1955_s19_1",
+  "top1_dense_rank": 4,
+  "top1_bm25_rank": 18,
+  "top1_rrf_rank": 3,
+  "top1_cos": 0.6065,
+  "max_cos": 0.6419,
+  "dense_top1": "TLB1980_r11_1",
+  "rrf_top1": "IRA1967_sch2",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s20": 5,
+   "EA1955_s21_2": 7,
+   "EA1955_s19_1": 1
+  }
+ },
+ {
+  "set": "five",
+  "id": "F4",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What happens if I don't serve my notice period?",
+  "expected": [
+   "EA1955_s13_1",
+   "EA1955_s12_2"
+  ],
+  "recorded_gate": 0.00558,
+  "passes": false,
+  "s": [
+   0.005577,
+   0.002406,
+   0.002174,
+   0.002075,
+   0.002075
+  ],
+  "top5": [
+   "EA1955_s63A_3",
+   "IRA1967_s20_1A",
+   "TLB1980_r12_4",
+   "EA1955_s13_1",
+   "EA1955_s40_6"
+  ],
+  "top1": "EA1955_s63A_3",
+  "top1_dense_rank": 7,
+  "top1_bm25_rank": 14,
+  "top1_rrf_rank": 7,
+  "top1_cos": 0.5846,
+  "max_cos": 0.6391,
+  "dense_top1": "TLB1980_r12_4",
+  "rrf_top1": "EA1955_s42_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 2,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s13_1": 4,
+   "EA1955_s12_2": 14
+  }
+ },
+ {
+  "set": "five",
+  "id": "F5",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "What are my rights if my employer retrenches me?",
+  "expected": [
+   "EA1955_s60N",
+   "TLB1980_r4_1",
+   "TLB1980_r6_1",
+   "IRA1967_s20_1",
+   "EA1955_s12_3"
+  ],
+  "recorded_gate": 0.01931,
+  "passes": false,
+  "s": [
+   0.019308,
+   0.005753,
+   0.001531,
+   0.000886,
+   0.000738
+  ],
+  "top5": [
+   "EA1955_s60N",
+   "IRA1967_s4_1",
+   "EA1955_s60E_1",
+   "TLB1980_r4_4",
+   "IRA1967_s12A_6"
+  ],
+  "top1": "EA1955_s60N",
+  "top1_dense_rank": 8,
+  "top1_bm25_rank": 58,
+  "top1_rrf_rank": 16,
+  "top1_cos": 0.5966,
+  "max_cos": 0.6127,
+  "dense_top1": "EA1955_s57",
+  "rrf_top1": "IRA1967_s59_1",
+  "same_section_top5": 0,
+  "same_statute_top5": 1,
+  "top1_expected": true,
+  "expected_rerank_ranks": {
+   "EA1955_s60N": 1,
+   "TLB1980_r4_1": 8,
+   "TLB1980_r6_1": null,
+   "IRA1967_s20_1": null,
+   "EA1955_s12_3": 16
+  }
+ },
+ {
+  "set": "five",
+  "id": "F5-fe",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "decision": "keep",
+  "query": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+  "expected": [
+   "EA1955_s60N",
+   "TLB1980_r4_1",
+   "TLB1980_r6_1",
+   "IRA1967_s20_1",
+   "EA1955_s12_3"
+  ],
+  "recorded_gate": 0.00204,
+  "passes": false,
+  "s": [
+   0.002043,
+   0.002019,
+   0.00124,
+   0.001103,
+   0.001099
+  ],
+  "top5": [
+   "IRA1967_s12A_6",
+   "IRA1967_s4_1",
+   "IRA1967_s12A_4",
+   "IRA1967_s12A_1",
+   "IRA1967_s12A_2"
+  ],
+  "top1": "IRA1967_s12A_6",
+  "top1_dense_rank": 502,
+  "top1_bm25_rank": 6,
+  "top1_rrf_rank": 12,
+  "top1_cos": 0.4137,
+  "max_cos": 0.5856,
+  "dense_top1": "TLB1980_r4_4",
+  "rrf_top1": "EA1955_s78_1",
+  "same_section_top5": 3,
+  "same_statute_top5": 4,
+  "top1_expected": false,
+  "expected_rerank_ranks": {
+   "EA1955_s60N": null,
+   "TLB1980_r4_1": 9,
+   "TLB1980_r6_1": null,
+   "IRA1967_s20_1": 14,
+   "EA1955_s12_3": 13
+  }
+ }
+]

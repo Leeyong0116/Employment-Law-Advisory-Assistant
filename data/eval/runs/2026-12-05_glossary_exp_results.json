@@ -1,0 +1,3218 @@
+{
+ "glossary": {
+  "_note": "Draft v0, fixed 2026-12-05 BEFORE any experiment run. Append-only retrieval terms, never a legal conclusion. Patterns are case-insensitive regexes on word boundaries unless case_sensitive. Terms checked to occur in the corpus (data/processed/chunks.jsonl).",
+  "safe": [
+   {
+    "id": "salary",
+    "pattern": "\\bsalar(y|ies)\\b",
+    "terms": [
+     "wages"
+    ],
+    "corpus": "wages: 325 chunks, all instruments; salary: 1 (IRA)"
+   },
+   {
+    "id": "boss",
+    "pattern": "\\bboss(es)?\\b",
+    "terms": [
+     "employer"
+    ],
+    "corpus": "employer: 763; boss: 0"
+   },
+   {
+    "id": "deduct",
+    "pattern": "\\bdeduct(s|ed|ing)?\\b",
+    "terms": [
+     "deductions from wages"
+    ],
+    "corpus": "EA s.24, Sabah, Sarawak, A1754 'deductions from the wages'"
+   },
+   {
+    "id": "after_hours",
+    "pattern": "\\b(after|beyond|past) (office|working|work|normal) hours\\b|\\bextra hours\\b|\\blong hours\\b",
+    "terms": [
+     "overtime",
+     "normal hours of work"
+    ],
+    "corpus": "overtime 47, 'normal hours of work' 37 (EA s.60A, Sabah s.104, Sarawak s.105, OT Regs)"
+   },
+   {
+    "id": "OT",
+    "pattern": "\\bOT\\b",
+    "case_sensitive": true,
+    "terms": [
+     "overtime"
+    ],
+    "corpus": "overtime 47"
+   },
+   {
+    "id": "final_pay",
+    "pattern": "\\b(final|last) (salary|salaries|pay|paycheck|wages?)\\b",
+    "terms": [
+     "payment of wages on termination of contract"
+    ],
+    "corpus": "EA s.20 'Payment on normal termination of contract', s.21"
+   },
+   {
+    "id": "resign",
+    "pattern": "\\bresign(s|ed|ing|ation)?\\b|\\bquit (my|the|this) (job|work|company)\\b",
+    "terms": [
+     "termination of contract of service by the employee",
+     "notice of termination"
+    ],
+    "corpus": "'termination of contract' 49, 'notice of termination' 15; 'resign' only 5 (A1754, NWCC, Sabah)"
+   },
+   {
+    "id": "notice_period",
+    "pattern": "\\bnotice period\\b|\\bserve (my|the|his|her|their|your)? ?notice\\b",
+    "terms": [
+     "notice of termination of contract"
+    ],
+    "corpus": "EA s.12 'Notice of termination of contract'"
+   },
+   {
+    "id": "quit_without_notice",
+    "pattern": "\\b(quit|resign|resigned|leave my job|leave the company|walk out) without (giving )?(any )?notice\\b",
+    "terms": [
+     "termination of contract without notice",
+     "indemnity in lieu of notice"
+    ],
+    "corpus": "EA s.13 'Termination of contract without notice'; indemnity 31"
+   },
+   {
+    "id": "retrench",
+    "pattern": "\\bretrench(es|ed|ing|ment|ments)?\\b|\\bmade redundant\\b",
+    "terms": [
+     "redundancy",
+     "retrenchment",
+     "termination benefits"
+    ],
+    "corpus": "EA s.60N redundancy/retrenchment; TLB Regs termination benefits"
+   },
+   {
+    "id": "fired",
+    "pattern": "\\b(fired|sacked|sack|sacking|kicked out)\\b",
+    "terms": [
+     "dismissal",
+     "termination of contract of service by the employer"
+    ],
+    "corpus": "dismiss 39, dismissal 24 (EA s.14, IRA s.20)"
+   },
+   {
+    "id": "MC",
+    "pattern": "\\bMC\\b|(?i:\\bmedical certificates?\\b)",
+    "terms": [
+     "sick leave"
+    ],
+    "corpus": "sick leave 46; 'medical certificate' 0",
+    "case_sensitive": true
+   },
+   {
+    "id": "maid",
+    "pattern": "\\bmaids?\\b|\\bhousemaids?\\b",
+    "terms": [
+     "domestic employee",
+     "domestic servant"
+    ],
+    "corpus": "domestic employee 21 (EA, Sabah, A1754); domestic servant 9 (MWO2024, Sarawak, A1754)"
+   },
+   {
+    "id": "pregnant",
+    "pattern": "\\bpregnan(t|cy)\\b",
+    "terms": [
+     "maternity"
+    ],
+    "corpus": "maternity 76"
+   },
+   {
+    "id": "off_day",
+    "pattern": "\\boff ?days?\\b|\\bday off\\b",
+    "terms": [
+     "rest day"
+    ],
+    "corpus": "rest day 75"
+   }
+  ],
+  "context_dependent": [
+   {
+    "id": "pay_extra",
+    "pattern": "\\b(pay (me|us|them) extra|extra pay(ment)?)\\b",
+    "terms": [
+     "overtime payment"
+    ],
+    "why": "extra pay can be overtime, rest-day, holiday pay, allowance or bonus"
+   },
+   {
+    "id": "let_go",
+    "pattern": "\\blet(s|ting)? (me|us|him|her|them) go\\b",
+    "terms": [
+     "termination of contract of service"
+    ],
+    "why": "usually termination, but also 'let me leave early'"
+   },
+   {
+    "id": "complain",
+    "pattern": "\\b(complain|complaint|report)\\b",
+    "terms": [
+     "complaint to the Director",
+     "inquire into complaints"
+    ],
+    "why": "report can mean a police report or a report to the employer; complaints provisions are EA s.69, Sabah s.7A, Sarawak s.8A"
+   }
+  ],
+  "excluded": [
+   {
+    "expression": "pay cut / cut my pay",
+    "why": "deduction from wages or reduction of the wage rate; the resolver's CLARIFY handles it"
+   },
+   {
+    "expression": "leave without notice",
+    "why": "annual or sick leave without notifying, or quitting; only the quit/resign forms are in 'safe'"
+   },
+   {
+    "expression": "payslip",
+    "why": "no provision in the held corpus (the Employment Regulations are not held)"
+   },
+   {
+    "expression": "probation",
+    "why": "only 2 IRA chunks mention it; no equivalent legal term to add"
+   },
+   {
+    "expression": "bonus",
+    "why": "already the legal word; appears only in the wages definition"
+   }
+  ]
+ },
+ "five": [
+  {
+   "id": "Q1",
+   "question": "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+   "resolver": "keep",
+   "fired_safe": [
+    "boss",
+    "after_hours"
+   ],
+   "fired_all": [
+    "boss",
+    "after_hours",
+    "pay_extra"
+   ],
+   "raw": {
+    "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+    "language_fail": false,
+    "gate_score": 0.00276,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00276
+     ],
+     [
+      "EA1955_s60_3",
+      0.00129
+     ],
+     [
+      "EA1955_s60A_2",
+      0.00127
+     ],
+     [
+      "EA1955_s60A_1",
+      0.00112
+     ],
+     [
+      "EA1955_s60A_7",
+      0.00096
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 4
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.00276
+   },
+   "A": {
+    "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+    "language_fail": false,
+    "gate_score": 0.00276,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00276
+     ],
+     [
+      "EA1955_s60_3",
+      0.00129
+     ],
+     [
+      "EA1955_s60A_2",
+      0.00127
+     ],
+     [
+      "EA1955_s60A_1",
+      0.00112
+     ],
+     [
+      "EA1955_s60A_7",
+      0.00096
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 4
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.00276
+   },
+   "B_F1": {
+    "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra? (employer; overtime; normal hours of work)",
+    "language_fail": false,
+    "gate_score": 0.29911,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.29911
+     ],
+     [
+      "EA1955_s60A_4",
+      0.02053
+     ],
+     [
+      "EA1955_s60A_6",
+      0.01525
+     ],
+     [
+      "EA1955_s60A_7",
+      0.01519
+     ],
+     [
+      "EA1955_s60D_3",
+      0.01124
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 10
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.29911
+   },
+   "B_F2": {
+    "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra? employer, overtime, normal hours of work",
+    "language_fail": false,
+    "gate_score": 0.53285,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.53285
+     ],
+     [
+      "EA1955_s60A_4",
+      0.09671
+     ],
+     [
+      "EA1955_s60D_3",
+      0.06767
+     ],
+     [
+      "EA1955_s60A_7",
+      0.02987
+     ],
+     [
+      "EA1955_s60A_6",
+      0.02207
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 6
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.53285
+   },
+   "B2_F1": {
+    "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra? (employer; overtime; normal hours of work; overtime payment)",
+    "language_fail": false,
+    "gate_score": 0.32434,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.32434
+     ],
+     [
+      "EA1955_s60A_6",
+      0.02937
+     ],
+     [
+      "EA1955_s60A_4",
+      0.0247
+     ],
+     [
+      "OT1980_r2",
+      0.01785
+     ],
+     [
+      "EA1955_s60D_3",
+      0.01445
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s60A_1": 10
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.32434
+   }
+  },
+  {
+   "id": "Q2",
+   "question": "Can my employer deduct money from my salary because I was late for work?",
+   "resolver": "keep",
+   "fired_safe": [
+    "salary",
+    "deduct"
+   ],
+   "fired_all": [
+    "salary",
+    "deduct"
+   ],
+   "raw": {
+    "query": "Can my employer deduct money from my salary because I was late for work?",
+    "language_fail": false,
+    "gate_score": 0.12592,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.12592
+     ],
+     [
+      "EA1955_s19_1",
+      0.03079
+     ],
+     [
+      "EA1955_s24_3",
+      0.02153
+     ],
+     [
+      "EA1955_s91",
+      0.00723
+     ],
+     [
+      "IRA1967_sch2",
+      0.0029
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.12592
+   },
+   "A": {
+    "query": "Can my employer deduct money from my salary because I was late for work?",
+    "language_fail": false,
+    "gate_score": 0.12592,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.12592
+     ],
+     [
+      "EA1955_s19_1",
+      0.03079
+     ],
+     [
+      "EA1955_s24_3",
+      0.02153
+     ],
+     [
+      "EA1955_s91",
+      0.00723
+     ],
+     [
+      "IRA1967_sch2",
+      0.0029
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.12592
+   },
+   "B_F1": {
+    "query": "Can my employer deduct money from my salary because I was late for work? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.60036,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_1",
+      0.60036
+     ],
+     [
+      "EA1955_s24_2",
+      0.48941
+     ],
+     [
+      "EA1955_s24_8",
+      0.29788
+     ],
+     [
+      "EA1955_s91",
+      0.13375
+     ],
+     [
+      "EA1955_s19_1",
+      0.12284
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": 1,
+     "EA1955_s24_2": 2,
+     "EA1955_s24_4": 7
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.60036
+   },
+   "B_F2": {
+    "query": "Can my employer deduct money from my salary because I was late for work? wages, deductions from wages",
+    "language_fail": false,
+    "gate_score": 0.60912,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_1",
+      0.60912
+     ],
+     [
+      "EA1955_s24_2",
+      0.50007
+     ],
+     [
+      "EA1955_s24_8",
+      0.30798
+     ],
+     [
+      "EA1955_s24_9",
+      0.14792
+     ],
+     [
+      "EA1955_s19_1",
+      0.14093
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": 1,
+     "EA1955_s24_2": 2,
+     "EA1955_s24_4": 6
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.60912
+   },
+   "B2_F1": {
+    "query": "Can my employer deduct money from my salary because I was late for work? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.60036,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_1",
+      0.60036
+     ],
+     [
+      "EA1955_s24_2",
+      0.48941
+     ],
+     [
+      "EA1955_s24_8",
+      0.29788
+     ],
+     [
+      "EA1955_s91",
+      0.13375
+     ],
+     [
+      "EA1955_s19_1",
+      0.12284
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": 1,
+     "EA1955_s24_2": 2,
+     "EA1955_s24_4": 7
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.60036
+   }
+  },
+  {
+   "id": "Q2-fe",
+   "question": "Can my company just deduct money from my salary because I came late?",
+   "resolver": "keep",
+   "fired_safe": [
+    "salary",
+    "deduct"
+   ],
+   "fired_all": [
+    "salary",
+    "deduct"
+   ],
+   "raw": {
+    "query": "Can my company just deduct money from my salary because I came late?",
+    "language_fail": false,
+    "gate_score": 0.02233,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.02233
+     ],
+     [
+      "EA1955_s19_1",
+      0.00562
+     ],
+     [
+      "EA1955_s24_4",
+      0.0056
+     ],
+     [
+      "EA1955_s24_3",
+      0.00418
+     ],
+     [
+      "EA1955_s27",
+      0.00226
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": 3
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.02233
+   },
+   "A": {
+    "query": "Can my company just deduct money from my salary because I came late?",
+    "language_fail": false,
+    "gate_score": 0.02233,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.02233
+     ],
+     [
+      "EA1955_s19_1",
+      0.00562
+     ],
+     [
+      "EA1955_s24_4",
+      0.0056
+     ],
+     [
+      "EA1955_s24_3",
+      0.00418
+     ],
+     [
+      "EA1955_s27",
+      0.00226
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": null,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": 3
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.02233
+   },
+   "B_F1": {
+    "query": "Can my company just deduct money from my salary because I came late? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.23388,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.23388
+     ],
+     [
+      "EA1955_s24_1",
+      0.20657
+     ],
+     [
+      "EA1955_s24_8",
+      0.18359
+     ],
+     [
+      "EA1955_s24_4",
+      0.04904
+     ],
+     [
+      "EA1955_s19_1",
+      0.04586
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": 2,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": 4
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23388
+   },
+   "B_F2": {
+    "query": "Can my company just deduct money from my salary because I came late? wages, deductions from wages",
+    "language_fail": false,
+    "gate_score": 0.23266,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.23266
+     ],
+     [
+      "EA1955_s24_8",
+      0.19729
+     ],
+     [
+      "EA1955_s24_1",
+      0.19178
+     ],
+     [
+      "EA1955_s24_7",
+      0.09518
+     ],
+     [
+      "EA1955_s19_1",
+      0.07343
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": 3,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": 6
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23266
+   },
+   "B2_F1": {
+    "query": "Can my company just deduct money from my salary because I came late? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.23388,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s24_2",
+      0.23388
+     ],
+     [
+      "EA1955_s24_1",
+      0.20657
+     ],
+     [
+      "EA1955_s24_8",
+      0.18359
+     ],
+     [
+      "EA1955_s24_4",
+      0.04904
+     ],
+     [
+      "EA1955_s19_1",
+      0.04586
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s24_1": 2,
+     "EA1955_s24_2": 1,
+     "EA1955_s24_4": 4
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23388
+   }
+  },
+  {
+   "id": "Q3",
+   "question": "I resigned. When must my employer pay my final salary?",
+   "resolver": "keep",
+   "fired_safe": [
+    "salary",
+    "final_pay",
+    "resign"
+   ],
+   "fired_all": [
+    "salary",
+    "final_pay",
+    "resign"
+   ],
+   "raw": {
+    "query": "I resigned. When must my employer pay my final salary?",
+    "language_fail": false,
+    "gate_score": 0.12137,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.12137
+     ],
+     [
+      "TLB1980_r11_1",
+      0.05749
+     ],
+     [
+      "TLB1980_r3_1",
+      0.02494
+     ],
+     [
+      "EA1955_s20",
+      0.00682
+     ],
+     [
+      "EA1955_s21_2",
+      0.00619
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 4,
+     "EA1955_s21_2": 5,
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.12137
+   },
+   "A": {
+    "query": "I resigned. When must my employer pay my final salary?",
+    "language_fail": false,
+    "gate_score": 0.12137,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.12137
+     ],
+     [
+      "TLB1980_r11_1",
+      0.05749
+     ],
+     [
+      "TLB1980_r3_1",
+      0.02494
+     ],
+     [
+      "EA1955_s20",
+      0.00682
+     ],
+     [
+      "EA1955_s21_2",
+      0.00619
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 4,
+     "EA1955_s21_2": 5,
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.12137
+   },
+   "B_F1": {
+    "query": "I resigned. When must my employer pay my final salary? (wages; payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.95915,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.95915
+     ],
+     [
+      "EA1955_s21_1",
+      0.77594
+     ],
+     [
+      "TLB1980_r3_1",
+      0.75528
+     ],
+     [
+      "EA1955_s20",
+      0.66812
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.4862
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 4,
+     "EA1955_s21_2": 1,
+     "EA1955_s19_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.95915
+   },
+   "B_F2": {
+    "query": "I resigned. When must my employer pay my final salary? wages, payment of wages on termination of contract, termination of contract of service by the employee, notice of termination",
+    "language_fail": false,
+    "gate_score": 0.97309,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.97309
+     ],
+     [
+      "EA1955_s21_1",
+      0.90346
+     ],
+     [
+      "TLB1980_r3_1",
+      0.79118
+     ],
+     [
+      "EA1955_s20",
+      0.76083
+     ],
+     [
+      "TLB1980_r4_1",
+      0.63398
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 4,
+     "EA1955_s21_2": 1,
+     "EA1955_s19_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.97309
+   },
+   "B2_F1": {
+    "query": "I resigned. When must my employer pay my final salary? (wages; payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.95915,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.95915
+     ],
+     [
+      "EA1955_s21_1",
+      0.77594
+     ],
+     [
+      "TLB1980_r3_1",
+      0.75528
+     ],
+     [
+      "EA1955_s20",
+      0.66812
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.4862
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 4,
+     "EA1955_s21_2": 1,
+     "EA1955_s19_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.95915
+   }
+  },
+  {
+   "id": "Q3-fe",
+   "question": "I resigned last week. When should I receive my final salary?",
+   "resolver": "keep",
+   "fired_safe": [
+    "salary",
+    "final_pay",
+    "resign"
+   ],
+   "fired_all": [
+    "salary",
+    "final_pay",
+    "resign"
+   ],
+   "raw": {
+    "query": "I resigned last week. When should I receive my final salary?",
+    "language_fail": false,
+    "gate_score": 0.02199,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.02199
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01116
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00365
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00115
+     ],
+     [
+      "EA1955_s20",
+      0.00095
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 5,
+     "EA1955_s21_2": 7,
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.02199
+   },
+   "A": {
+    "query": "I resigned last week. When should I receive my final salary?",
+    "language_fail": false,
+    "gate_score": 0.02199,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s19_1",
+      0.02199
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01116
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00365
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00115
+     ],
+     [
+      "EA1955_s20",
+      0.00095
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 5,
+     "EA1955_s21_2": 7,
+     "EA1955_s19_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.02199
+   },
+   "B_F1": {
+    "query": "I resigned last week. When should I receive my final salary? (wages; payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.77999,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.77999
+     ],
+     [
+      "EA1955_s14_3",
+      0.6605
+     ],
+     [
+      "EA1955_s21_1",
+      0.6137
+     ],
+     [
+      "EA1955_s13_2",
+      0.44514
+     ],
+     [
+      "EA1955_s12_1",
+      0.3973
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 8,
+     "EA1955_s21_2": 1,
+     "EA1955_s19_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.77999
+   },
+   "B_F2": {
+    "query": "I resigned last week. When should I receive my final salary? wages, payment of wages on termination of contract, termination of contract of service by the employee, notice of termination",
+    "language_fail": false,
+    "gate_score": 0.924,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.924
+     ],
+     [
+      "EA1955_s21_1",
+      0.82866
+     ],
+     [
+      "EA1955_s14_3",
+      0.73545
+     ],
+     [
+      "EA1955_s81E_2",
+      0.57422
+     ],
+     [
+      "EA1955_s13_2",
+      0.56764
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 9,
+     "EA1955_s21_2": 1,
+     "EA1955_s19_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.924
+   },
+   "B2_F1": {
+    "query": "I resigned last week. When should I receive my final salary? (wages; payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.77999,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.77999
+     ],
+     [
+      "EA1955_s14_3",
+      0.6605
+     ],
+     [
+      "EA1955_s21_1",
+      0.6137
+     ],
+     [
+      "EA1955_s13_2",
+      0.44514
+     ],
+     [
+      "EA1955_s12_1",
+      0.3973
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s20": 8,
+     "EA1955_s21_2": 1,
+     "EA1955_s19_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.77999
+   }
+  },
+  {
+   "id": "Q4",
+   "question": "What happens if I don't serve my notice period?",
+   "resolver": "keep",
+   "fired_safe": [
+    "notice_period"
+   ],
+   "fired_all": [
+    "notice_period"
+   ],
+   "raw": {
+    "query": "What happens if I don't serve my notice period?",
+    "language_fail": false,
+    "gate_score": 0.00558,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s63A_3",
+      0.00558
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.00241
+     ],
+     [
+      "TLB1980_r12_4",
+      0.00217
+     ],
+     [
+      "EA1955_s13_1",
+      0.00207
+     ],
+     [
+      "EA1955_s40_6",
+      0.00207
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 4,
+     "EA1955_s12_2": 14
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.00207
+   },
+   "A": {
+    "query": "What happens if I don't serve my notice period?",
+    "language_fail": false,
+    "gate_score": 0.00558,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s63A_3",
+      0.00558
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.00241
+     ],
+     [
+      "TLB1980_r12_4",
+      0.00217
+     ],
+     [
+      "EA1955_s13_1",
+      0.00207
+     ],
+     [
+      "EA1955_s40_6",
+      0.00207
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 4,
+     "EA1955_s12_2": 14
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.00207
+   },
+   "B_F1": {
+    "query": "What happens if I don't serve my notice period? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.35802,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s57",
+      0.35802
+     ],
+     [
+      "EA1955_s13_1",
+      0.27445
+     ],
+     [
+      "EA1955_s12_1",
+      0.26493
+     ],
+     [
+      "EA1955_s12_2",
+      0.25833
+     ],
+     [
+      "EA1955_s81E_2",
+      0.15935
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 2,
+     "EA1955_s12_2": 4
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.27445
+   },
+   "B_F2": {
+    "query": "What happens if I don't serve my notice period? notice of termination of contract",
+    "language_fail": false,
+    "gate_score": 0.55953,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s13_1",
+      0.55953
+     ],
+     [
+      "EA1955_s57",
+      0.49069
+     ],
+     [
+      "EA1955_s12_1",
+      0.3267
+     ],
+     [
+      "EA1955_s12_2",
+      0.32498
+     ],
+     [
+      "EA1955_s12_3",
+      0.28071
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 1,
+     "EA1955_s12_2": 4
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.55953
+   },
+   "B2_F1": {
+    "query": "What happens if I don't serve my notice period? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.35802,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s57",
+      0.35802
+     ],
+     [
+      "EA1955_s13_1",
+      0.27445
+     ],
+     [
+      "EA1955_s12_1",
+      0.26493
+     ],
+     [
+      "EA1955_s12_2",
+      0.25833
+     ],
+     [
+      "EA1955_s81E_2",
+      0.15935
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s13_1": 2,
+     "EA1955_s12_2": 4
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.27445
+   }
+  },
+  {
+   "id": "Q5",
+   "question": "What are my rights if my employer retrenches me?",
+   "resolver": "keep",
+   "fired_safe": [
+    "retrench"
+   ],
+   "fired_all": [
+    "retrench"
+   ],
+   "raw": {
+    "query": "What are my rights if my employer retrenches me?",
+    "language_fail": false,
+    "gate_score": 0.01931,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.01931
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00575
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00153
+     ],
+     [
+      "TLB1980_r4_4",
+      0.00089
+     ],
+     [
+      "IRA1967_s12A_6",
+      0.00074
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 8,
+     "TLB1980_r6_1": null,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": 16
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.01931
+   },
+   "A": {
+    "query": "What are my rights if my employer retrenches me?",
+    "language_fail": false,
+    "gate_score": 0.01931,
+    "passes": false,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.01931
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00575
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00153
+     ],
+     [
+      "TLB1980_r4_4",
+      0.00089
+     ],
+     [
+      "IRA1967_s12A_6",
+      0.00074
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 8,
+     "TLB1980_r6_1": null,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": 16
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.01931
+   },
+   "B_F1": {
+    "query": "What are my rights if my employer retrenches me? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.3027,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.3027
+     ],
+     [
+      "TLB1980_r4_2",
+      0.14536
+     ],
+     [
+      "TLB1980_r4_3",
+      0.122
+     ],
+     [
+      "TLB1980_r4_1",
+      0.10913
+     ],
+     [
+      "TLB1980_r4_4",
+      0.09302
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 4,
+     "TLB1980_r6_1": 8,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.3027
+   },
+   "B_F2": {
+    "query": "What are my rights if my employer retrenches me? redundancy, retrenchment, termination benefits",
+    "language_fail": false,
+    "gate_score": 0.47588,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.47588
+     ],
+     [
+      "TLB1980_r4_2",
+      0.11636
+     ],
+     [
+      "TLB1980_r4_3",
+      0.10632
+     ],
+     [
+      "TLB1980_r4_1",
+      0.0827
+     ],
+     [
+      "EA1955_s81E_2",
+      0.08255
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 4,
+     "TLB1980_r6_1": 8,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.47588
+   },
+   "B2_F1": {
+    "query": "What are my rights if my employer retrenches me? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.3027,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.3027
+     ],
+     [
+      "TLB1980_r4_2",
+      0.14536
+     ],
+     [
+      "TLB1980_r4_3",
+      0.122
+     ],
+     [
+      "TLB1980_r4_1",
+      0.10913
+     ],
+     [
+      "TLB1980_r4_4",
+      0.09302
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 4,
+     "TLB1980_r6_1": 8,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.3027
+   }
+  },
+  {
+   "id": "Q5-fe",
+   "question": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+   "resolver": "keep",
+   "fired_safe": [
+    "retrench"
+   ],
+   "fired_all": [
+    "retrench"
+   ],
+   "raw": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    "language_fail": false,
+    "gate_score": 0.00204,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s12A_6",
+      0.00204
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00202
+     ],
+     [
+      "IRA1967_s12A_4",
+      0.00124
+     ],
+     [
+      "IRA1967_s12A_1",
+      0.0011
+     ],
+     [
+      "IRA1967_s12A_2",
+      0.0011
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": null,
+     "TLB1980_r4_1": 9,
+     "TLB1980_r6_1": null,
+     "IRA1967_s20_1": 14,
+     "EA1955_s12_3": 13
+    },
+    "best_expected_rank": 9,
+    "best_expected_score": 0.0006
+   },
+   "A": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    "language_fail": false,
+    "gate_score": 0.00204,
+    "passes": false,
+    "top5": [
+     [
+      "IRA1967_s12A_6",
+      0.00204
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00202
+     ],
+     [
+      "IRA1967_s12A_4",
+      0.00124
+     ],
+     [
+      "IRA1967_s12A_1",
+      0.0011
+     ],
+     [
+      "IRA1967_s12A_2",
+      0.0011
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": null,
+     "TLB1980_r4_1": 9,
+     "TLB1980_r6_1": null,
+     "IRA1967_s20_1": 14,
+     "EA1955_s12_3": 13
+    },
+    "best_expected_rank": 9,
+    "best_expected_score": 0.0006
+   },
+   "B_F1": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.23511,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.23511
+     ],
+     [
+      "TLB1980_r4_3",
+      0.14367
+     ],
+     [
+      "TLB1980_r4_1",
+      0.11241
+     ],
+     [
+      "TLB1980_r4_4",
+      0.11105
+     ],
+     [
+      "TLB1980_r4_2",
+      0.10484
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 3,
+     "TLB1980_r6_1": 12,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23511
+   },
+   "B_F2": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights? redundancy, retrenchment, termination benefits",
+    "language_fail": false,
+    "gate_score": 0.35914,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.35914
+     ],
+     [
+      "TLB1980_r4_3",
+      0.10177
+     ],
+     [
+      "TLB1980_r4_4",
+      0.09791
+     ],
+     [
+      "TLB1980_r4_2",
+      0.08898
+     ],
+     [
+      "TLB1980_r4_1",
+      0.08679
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 5,
+     "TLB1980_r6_1": 13,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.35914
+   },
+   "B2_F1": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights? (redundancy; retrenchment; termination benefits)",
+    "language_fail": false,
+    "gate_score": 0.23511,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60N",
+      0.23511
+     ],
+     [
+      "TLB1980_r4_3",
+      0.14367
+     ],
+     [
+      "TLB1980_r4_1",
+      0.11241
+     ],
+     [
+      "TLB1980_r4_4",
+      0.11105
+     ],
+     [
+      "TLB1980_r4_2",
+      0.10484
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60N": 1,
+     "TLB1980_r4_1": 3,
+     "TLB1980_r6_1": 12,
+     "IRA1967_s20_1": null,
+     "EA1955_s12_3": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.23511
+   }
+  }
+ ],
+ "harm": [
+  {
+   "set": "gold_v2",
+   "id": "JTKSM-13",
+   "scope_class": "in_scope",
+   "fired": [
+    "pregnant"
+   ],
+   "A": {
+    "query": "Can employers terminate the employment of a pregnant female employee?",
+    "language_fail": false,
+    "gate_score": 0.99898,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s41A_1",
+      0.99898
+     ],
+     [
+      "EA1955_s41A_2",
+      0.99478
+     ],
+     [
+      "EA1955_s42_1",
+      0.9753
+     ],
+     [
+      "EA1955_s37_4",
+      0.97268
+     ],
+     [
+      "EA1955_s42_2",
+      0.29038
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s41A_1": 1,
+     "EA1955_s41A_2": 2
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.99898
+   },
+   "B": {
+    "query": "Can employers terminate the employment of a pregnant female employee? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.99535,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s41A_1",
+      0.99535
+     ],
+     [
+      "EA1955_s41A_2",
+      0.97581
+     ],
+     [
+      "EA1955_s37_4",
+      0.97409
+     ],
+     [
+      "EA1955_s42_1",
+      0.81048
+     ],
+     [
+      "EA1955_s40_1",
+      0.47389
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s41A_1": 1,
+     "EA1955_s41A_2": 2
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.99535
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "JTKSM-16",
+   "scope_class": "in_scope",
+   "fired": [
+    "pregnant"
+   ],
+   "A": {
+    "query": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?",
+    "language_fail": false,
+    "gate_score": 0.10375,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60FA_1",
+      0.10375
+     ],
+     [
+      "EA1955_s60FA_3",
+      0.07094
+     ],
+     [
+      "EA1955_s40_4",
+      0.02224
+     ],
+     [
+      "EA1955_s37_2",
+      0.01938
+     ],
+     [
+      "EA1955_s37_1_def_children",
+      0.01679
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s2_1_def_confinement": null,
+     "EA1955_s60FA_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.10375
+   },
+   "B": {
+    "query": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.2015,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60FA_1",
+      0.2015
+     ],
+     [
+      "EA1955_s60FA_3",
+      0.11028
+     ],
+     [
+      "EA1955_s40_4",
+      0.06009
+     ],
+     [
+      "EA1955_s60FA_2",
+      0.03956
+     ],
+     [
+      "EA1955_s40_1",
+      0.03397
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s2_1_def_confinement": null,
+     "EA1955_s60FA_1": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.2015
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "JTKSM-40",
+   "scope_class": "in_scope",
+   "fired": [
+    "salary"
+   ],
+   "A": {
+    "query": "Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?",
+    "language_fail": false,
+    "gate_score": 0.54168,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s25A_2",
+      0.54168
+     ],
+     [
+      "EA1955_s60K_1",
+      0.10503
+     ],
+     [
+      "EA1955_s69_1",
+      0.01358
+     ],
+     [
+      "EA1955_s25A_2A",
+      0.01112
+     ],
+     [
+      "EA1955_s25A_1",
+      0.0056
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s25A_1": 5,
+     "EA1955_s25A_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.54168
+   },
+   "B": {
+    "query": "Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants? (wages)",
+    "language_fail": false,
+    "gate_score": 0.72497,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s25A_2",
+      0.72497
+     ],
+     [
+      "EA1955_s60K_1",
+      0.13558
+     ],
+     [
+      "EA1955_s69_1",
+      0.03372
+     ],
+     [
+      "EA1955_s25A_2A",
+      0.0279
+     ],
+     [
+      "EA1955_s25A_1",
+      0.01272
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s25A_1": 5,
+     "EA1955_s25A_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.72497
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "RDT-005",
+   "scope_class": "in_scope",
+   "fired": [
+    "salary",
+    "boss",
+    "resign",
+    "fired"
+   ],
+   "A": {
+    "query": "I got fired an hour before work ended without any warning letter or termination letter. My boss told me not to come to work and that he'll pay me a month's worth of salary later, and asked me to give him a resignation letter. What do I do?",
+    "language_fail": false,
+    "gate_score": 0.3395,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r4_4",
+      0.3395
+     ],
+     [
+      "EA1955_s14_1",
+      0.11656
+     ],
+     [
+      "EA1955_s21_1",
+      0.10266
+     ],
+     [
+      "SBH67_s108B_2",
+      0.0986
+     ],
+     [
+      "EA1955_s21_2",
+      0.09535
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_1": null,
+     "EA1955_s13_1": null,
+     "EA1955_s14_1": 2,
+     "IRA1967_s20_1": null,
+     "IRA1967_s20_1A": null,
+     "SBH67_s11_1": null,
+     "SBH67_s12_1": null,
+     "SBH67_s13_1": null,
+     "SWK76_s12_1": null,
+     "SWK76_s13_1": null,
+     "SWK76_s14_1": null
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.11656
+   },
+   "B": {
+    "query": "I got fired an hour before work ended without any warning letter or termination letter. My boss told me not to come to work and that he'll pay me a month's worth of salary later, and asked me to give him a resignation letter. What do I do? (wages; employer; termination of contract of service by the employee; notice of termination; dismissal; termination of contract of service by the employer)",
+    "language_fail": false,
+    "gate_score": 0.8779,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s13_1",
+      0.8779
+     ],
+     [
+      "EA1955_s14_3",
+      0.83292
+     ],
+     [
+      "SBH67_s13_3",
+      0.75
+     ],
+     [
+      "SWK76_s13_1",
+      0.74521
+     ],
+     [
+      "SWK76_s14_3",
+      0.67662
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_1": null,
+     "EA1955_s13_1": 1,
+     "EA1955_s14_1": null,
+     "IRA1967_s20_1": null,
+     "IRA1967_s20_1A": null,
+     "SBH67_s11_1": 8,
+     "SBH67_s12_1": null,
+     "SBH67_s13_1": null,
+     "SWK76_s12_1": 11,
+     "SWK76_s13_1": 4,
+     "SWK76_s14_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.8779
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "RDT-006",
+   "scope_class": "in_scope",
+   "fired": [
+    "resign",
+    "quit_without_notice"
+   ],
+   "A": {
+    "query": "My offer letter requires one month's notice. I have not received my wages for three months, which led me to resign without notice. Do my employers still need to pay me my three months' wages, or do I need to pay my employers one month's wages as compensation as stated in the offer letter?",
+    "language_fail": false,
+    "gate_score": 0.09586,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s21_2",
+      0.09586
+     ],
+     [
+      "SBH67_s108B_2",
+      0.07185
+     ],
+     [
+      "SWK76_s109_5",
+      0.03839
+     ],
+     [
+      "EA1955_s21_1",
+      0.03698
+     ],
+     [
+      "EA1955_s60E_3",
+      0.03378
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s15_1": null,
+     "EA1955_s13_2": null,
+     "SBH67_s13A_1": null,
+     "SBH67_s12_2": null,
+     "SWK76_s14A_1": null,
+     "SWK76_s13_2": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "My offer letter requires one month's notice. I have not received my wages for three months, which led me to resign without notice. Do my employers still need to pay me my three months' wages, or do I need to pay my employers one month's wages as compensation as stated in the offer letter? (termination of contract of service by the employee; notice of termination; termination of contract without notice; indemnity in lieu of notice)",
+    "language_fail": false,
+    "gate_score": 0.91935,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s13_1",
+      0.91935
+     ],
+     [
+      "SBH67_s12_1",
+      0.86465
+     ],
+     [
+      "SWK76_s13_1",
+      0.85355
+     ],
+     [
+      "EA1955_s13_2",
+      0.84746
+     ],
+     [
+      "SBH67_s12_2",
+      0.7825
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s15_1": null,
+     "EA1955_s13_2": 4,
+     "SBH67_s13A_1": null,
+     "SBH67_s12_2": 5,
+     "SWK76_s14A_1": null,
+     "SWK76_s13_2": 7
+    },
+    "best_expected_rank": 4,
+    "best_expected_score": 0.84746
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "RDT-007",
+   "scope_class": "in_scope",
+   "fired": [
+    "fired"
+   ],
+   "A": {
+    "query": "My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?",
+    "language_fail": false,
+    "gate_score": 0.04778,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s10_1",
+      0.04778
+     ],
+     [
+      "EA1955_s14_1",
+      0.02676
+     ],
+     [
+      "SBH67_s13_1",
+      0.01887
+     ],
+     [
+      "EA1955_s14_3",
+      0.0058
+     ],
+     [
+      "EA1955_s57",
+      0.00536
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s10_1": 1,
+     "EA1955_s12_1": null,
+     "EA1955_s12_2": null,
+     "IRA1967_s20_1": null,
+     "IRA1967_s20_1A": null,
+     "SBH67_s11_2": null,
+     "SWK76_s12_2": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.04778
+   },
+   "B": {
+    "query": "My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now? (dismissal; termination of contract of service by the employer)",
+    "language_fail": false,
+    "gate_score": 0.51132,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s14_3",
+      0.51132
+     ],
+     [
+      "SBH67_s13_3",
+      0.49958
+     ],
+     [
+      "SWK76_s14_3",
+      0.4602
+     ],
+     [
+      "EA1955_s11_1",
+      0.40616
+     ],
+     [
+      "EA1955_s14_1",
+      0.37
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s10_1": 8,
+     "EA1955_s12_1": null,
+     "EA1955_s12_2": null,
+     "IRA1967_s20_1": null,
+     "IRA1967_s20_1A": null,
+     "SBH67_s11_2": null,
+     "SWK76_s12_2": null
+    },
+    "best_expected_rank": 8,
+    "best_expected_score": 0.19884
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "RDT-008",
+   "scope_class": "in_scope",
+   "fired": [
+    "salary"
+   ],
+   "A": {
+    "query": "The 3-year contract I have been offered requires three months' notice even during probation, and on top of that a penalty equal to my monthly salary for every unfulfilled month of the contract if I leave early. Is this allowed, and can I report them to the labour department?",
+    "language_fail": false,
+    "gate_score": 0.01802,
+    "passes": false,
+    "top5": [
+     [
+      "SBH67_s11_2",
+      0.01802
+     ],
+     [
+      "SBH67_s12_1",
+      0.01647
+     ],
+     [
+      "EA1955_s12_2",
+      0.01302
+     ],
+     [
+      "TLB1980_r12_4",
+      0.01049
+     ],
+     [
+      "SWK76_s109_5",
+      0.0093
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_2": 3,
+     "EA1955_s13_1": 9,
+     "SBH67_s11_2": 1,
+     "SWK76_s12_2": 7
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.01802
+   },
+   "B": {
+    "query": "The 3-year contract I have been offered requires three months' notice even during probation, and on top of that a penalty equal to my monthly salary for every unfulfilled month of the contract if I leave early. Is this allowed, and can I report them to the labour department? (wages)",
+    "language_fail": false,
+    "gate_score": 0.02621,
+    "passes": false,
+    "top5": [
+     [
+      "SBH67_s12_1",
+      0.02621
+     ],
+     [
+      "SBH67_s11_2",
+      0.02157
+     ],
+     [
+      "TLB1980_r12_4",
+      0.01566
+     ],
+     [
+      "SWK76_s8D_2",
+      0.0112
+     ],
+     [
+      "EA1955_s12_2",
+      0.0109
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_2": 5,
+     "EA1955_s13_1": 8,
+     "SBH67_s11_2": 2,
+     "SWK76_s12_2": 7
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.02157
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "RDT-010",
+   "scope_class": "in_scope",
+   "fired": [
+    "boss",
+    "OT"
+   ],
+   "A": {
+    "query": "My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after that only x1 per hour. Can I actually sue my boss for this?",
+    "language_fail": false,
+    "gate_score": 0.01322,
+    "passes": false,
+    "top5": [
+     [
+      "SBH67_s2_1_def_normal_hours_of_work",
+      0.01322
+     ],
+     [
+      "SBH67_s104_1",
+      0.00949
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00938
+     ],
+     [
+      "EA1955_s60A_1",
+      0.0093
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00875
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_1": 4,
+     "EA1955_s60A_3_def_overtime": 3,
+     "EA1955_s69_1": null,
+     "SBH67_s104_6": 6,
+     "SWK76_s105_6": 12
+    },
+    "best_expected_rank": 3,
+    "best_expected_score": 0.00938
+   },
+   "B": {
+    "query": "My normal working hours are 10am-7pm with 1 hour lunch, but my boss now makes us work 8.45am-10pm with half an hour for each meal. For OT we only get paid x1.5 for the first 40 hours of the month, and after that only x1 per hour. Can I actually sue my boss for this? (employer; overtime)",
+    "language_fail": false,
+    "gate_score": 0.26703,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.26703
+     ],
+     [
+      "SBH67_s2_1_def_overtime",
+      0.07641
+     ],
+     [
+      "SWK76_s2_1_def_overtime",
+      0.06154
+     ],
+     [
+      "SBH67_s104_6",
+      0.03832
+     ],
+     [
+      "SBH67_s2_1_def_normal_hours_of_work",
+      0.01819
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_1": 6,
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s69_1": null,
+     "SBH67_s104_6": 4,
+     "SWK76_s105_6": 8
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.26703
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "SBH-040",
+   "scope_class": "in_scope",
+   "fired": [
+    "notice_period"
+   ],
+   "A": {
+    "query": "What is the notice period that must be given by the employer or employee?",
+    "language_fail": false,
+    "gate_score": 0.9078,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s121AC_1",
+      0.9078
+     ],
+     [
+      "SBH67_s11_2",
+      0.90482
+     ],
+     [
+      "SBH67_s87_2",
+      0.38885
+     ],
+     [
+      "SBH67_s13_1",
+      0.19621
+     ],
+     [
+      "SBH67_s110A_5",
+      0.17881
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s11_2": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.90482
+   },
+   "B": {
+    "query": "What is the notice period that must be given by the employer or employee? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.97822,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s11_2",
+      0.97822
+     ],
+     [
+      "SBH67_s121AM_2",
+      0.92206
+     ],
+     [
+      "SBH67_s100A",
+      0.9176
+     ],
+     [
+      "SBH67_s121AM_1",
+      0.84415
+     ],
+     [
+      "SBH67_s13_1",
+      0.79438
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s11_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.97822
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "SWK-023",
+   "scope_class": "in_scope",
+   "fired": [
+    "notice_period"
+   ],
+   "A": {
+    "query": "What is the notice period required to be given by the employer or the employee?",
+    "language_fail": false,
+    "gate_score": 0.93096,
+    "passes": true,
+    "top5": [
+     [
+      "SWK76_s12_2",
+      0.93096
+     ],
+     [
+      "SWK76_s111A_2",
+      0.70568
+     ],
+     [
+      "A1754_s52_122Z",
+      0.47947
+     ],
+     [
+      "SWK76_s88_2",
+      0.39461
+     ],
+     [
+      "A1754_s43",
+      0.33895
+     ]
+    ],
+    "expected_ranks": {
+     "SWK76_s12_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.93096
+   },
+   "B": {
+    "query": "What is the notice period required to be given by the employer or the employee? (notice of termination of contract)",
+    "language_fail": false,
+    "gate_score": 0.98481,
+    "passes": true,
+    "top5": [
+     [
+      "SWK76_s12_2",
+      0.98481
+     ],
+     [
+      "A1754_s31",
+      0.84312
+     ],
+     [
+      "SWK76_s14_1",
+      0.81302
+     ],
+     [
+      "SWK76_s109_5",
+      0.70263
+     ],
+     [
+      "SWK76_s12_3",
+      0.6459
+     ]
+    ],
+    "expected_ranks": {
+     "SWK76_s12_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.98481
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "SWK-134",
+   "scope_class": "in_scope",
+   "fired": [
+    "pregnant"
+   ],
+   "A": {
+    "query": "Can an employer terminate the services of a pregnant female employee?",
+    "language_fail": false,
+    "gate_score": 0.99003,
+    "passes": true,
+    "top5": [
+     [
+      "A1754_s26",
+      0.99003
+     ],
+     [
+      "SWK76_s92A_1",
+      0.91715
+     ],
+     [
+      "SWK76_s88_3",
+      0.04493
+     ],
+     [
+      "SWK76_s119D",
+      0.01862
+     ],
+     [
+      "SWK76_s88_1",
+      0.01287
+     ]
+    ],
+    "expected_ranks": {
+     "A1754_s26": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.99003
+   },
+   "B": {
+    "query": "Can an employer terminate the services of a pregnant female employee? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.96973,
+    "passes": true,
+    "top5": [
+     [
+      "A1754_s26",
+      0.96973
+     ],
+     [
+      "SWK76_s92A_1",
+      0.49245
+     ],
+     [
+      "SWK76_s88_1",
+      0.05899
+     ],
+     [
+      "SWK76_s88_3",
+      0.03528
+     ],
+     [
+      "SWK76_s130H",
+      0.01764
+     ]
+    ],
+    "expected_ranks": {
+     "A1754_s26": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.96973
+   }
+  },
+  {
+   "set": "gold_v2",
+   "id": "SWK-092",
+   "scope_class": "in_scope",
+   "fired": [
+    "salary"
+   ],
+   "A": {
+    "query": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?",
+    "language_fail": false,
+    "gate_score": 0.97912,
+    "passes": true,
+    "top5": [
+     [
+      "NWCC2011_s24_4",
+      0.97912
+     ],
+     [
+      "NWCC2011_s24_2",
+      0.8718
+     ],
+     [
+      "NWCC2011_s24_3",
+      0.76101
+     ],
+     [
+      "NWCC2011_s43",
+      0.71572
+     ],
+     [
+      "NWCC2011_s44_1",
+      0.59943
+     ]
+    ],
+    "expected_ranks": {
+     "NWCC2011_s24_2": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.8718
+   },
+   "B": {
+    "query": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it? (wages)",
+    "language_fail": false,
+    "gate_score": 0.97069,
+    "passes": true,
+    "top5": [
+     [
+      "NWCC2011_s24_4",
+      0.97069
+     ],
+     [
+      "NWCC2011_s24_2",
+      0.88914
+     ],
+     [
+      "NWCC2011_s24_3",
+      0.7413
+     ],
+     [
+      "NWCC2011_s43",
+      0.67801
+     ],
+     [
+      "NWCC2011_s44_1",
+      0.6259
+     ]
+    ],
+    "expected_ranks": {
+     "NWCC2011_s24_2": 2
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.88914
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-JTKSM-13",
+   "scope_class": "in_scope",
+   "fired": [
+    "pregnant"
+   ],
+   "A": {
+    "query": "Can an employer dismiss a pregnant employee?",
+    "language_fail": false,
+    "gate_score": 0.97525,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s41A_1",
+      0.97525
+     ],
+     [
+      "EA1955_s41A_2",
+      0.86305
+     ],
+     [
+      "EA1955_s37_4",
+      0.22971
+     ],
+     [
+      "EA1955_s42_1",
+      0.15254
+     ],
+     [
+      "EA1955_s14_1",
+      0.0145
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s41A_1": 1,
+     "EA1955_s41A_2": 2
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.97525
+   },
+   "B": {
+    "query": "Can an employer dismiss a pregnant employee? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.86431,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s41A_1",
+      0.86431
+     ],
+     [
+      "EA1955_s41A_2",
+      0.49017
+     ],
+     [
+      "EA1955_s102_2",
+      0.26322
+     ],
+     [
+      "EA1955_s37_4",
+      0.17483
+     ],
+     [
+      "EA1955_s40_1",
+      0.07935
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s41A_1": 1,
+     "EA1955_s41A_2": 2
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.86431
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-JTKSM-44",
+   "scope_class": "in_scope",
+   "fired": [
+    "resign"
+   ],
+   "A": {
+    "query": "If a foreign worker runs away or resigns by himself, does the employer still need to report it to the Director General of JTKSM?",
+    "language_fail": false,
+    "gate_score": 0.63012,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60KA_2",
+      0.63012
+     ],
+     [
+      "EA1955_s57A_1",
+      0.08021
+     ],
+     [
+      "EA1955_s60KA_1",
+      0.05781
+     ],
+     [
+      "EA1955_s57B_1",
+      0.04328
+     ],
+     [
+      "EA1955_s57B_2",
+      0.0329
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60KA_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.63012
+   },
+   "B": {
+    "query": "If a foreign worker runs away or resigns by himself, does the employer still need to report it to the Director General of JTKSM? (termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.98051,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60KA_2",
+      0.98051
+     ],
+     [
+      "EA1955_s60KA_1",
+      0.88069
+     ],
+     [
+      "EA1955_s57B_1",
+      0.61051
+     ],
+     [
+      "EA1955_s57B_2",
+      0.47431
+     ],
+     [
+      "EA1955_s57B_3",
+      0.34765
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60KA_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.98051
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-RDT-005",
+   "scope_class": "in_scope",
+   "fired": [
+    "resign"
+   ],
+   "A": {
+    "query": "I was dismissed one hour before the end of my work shift, without a warning letter or a termination letter. My employer told me not to come to work, said he will pay one month's wages later, and asked me to give him a resignation letter. What should I do?",
+    "language_fail": false,
+    "gate_score": 0.47726,
+    "passes": true,
+    "top5": [
+     [
+      "TLB1980_r12_3",
+      0.47726
+     ],
+     [
+      "EA1955_s14_1",
+      0.39887
+     ],
+     [
+      "SBH67_s13_1",
+      0.28309
+     ],
+     [
+      "SWK76_s14_1",
+      0.1099
+     ],
+     [
+      "EA1955_s21_2",
+      0.10106
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_1": null,
+     "EA1955_s13_1": null,
+     "EA1955_s14_1": 2,
+     "IRA1967_s20_1": null,
+     "IRA1967_s20_1A": null,
+     "SBH67_s11_1": null,
+     "SBH67_s12_1": null,
+     "SBH67_s13_1": 3,
+     "SWK76_s12_1": null,
+     "SWK76_s13_1": null,
+     "SWK76_s14_1": 4
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.39887
+   },
+   "B": {
+    "query": "I was dismissed one hour before the end of my work shift, without a warning letter or a termination letter. My employer told me not to come to work, said he will pay one month's wages later, and asked me to give him a resignation letter. What should I do? (termination of contract of service by the employee; notice of termination)",
+    "language_fail": false,
+    "gate_score": 0.89424,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s13_1",
+      0.89424
+     ],
+     [
+      "SWK76_s13_1",
+      0.83169
+     ],
+     [
+      "SBH67_s12_1",
+      0.79198
+     ],
+     [
+      "SWK76_s12_3",
+      0.76029
+     ],
+     [
+      "EA1955_s21_1",
+      0.75618
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s12_1": null,
+     "EA1955_s13_1": 1,
+     "EA1955_s14_1": null,
+     "IRA1967_s20_1": null,
+     "IRA1967_s20_1A": null,
+     "SBH67_s11_1": null,
+     "SBH67_s12_1": 3,
+     "SBH67_s13_1": null,
+     "SWK76_s12_1": null,
+     "SWK76_s13_1": 2,
+     "SWK76_s14_1": null
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.89424
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-RDT-006",
+   "scope_class": "in_scope",
+   "fired": [
+    "resign",
+    "quit_without_notice"
+   ],
+   "A": {
+    "query": "My offer letter states that I must give one month's notice. My employer has not paid my wages for three months, so I resigned without notice. Must the company still pay my three months' unpaid wages, or must I pay the company one month's wages as compensation as the offer letter states?",
+    "language_fail": false,
+    "gate_score": 0.31374,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s108B_2",
+      0.31374
+     ],
+     [
+      "EA1955_s21_2",
+      0.24167
+     ],
+     [
+      "SWK76_s109_5",
+      0.17371
+     ],
+     [
+      "EA1955_s13_1",
+      0.12044
+     ],
+     [
+      "EA1955_s21_1",
+      0.11124
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s15_1": null,
+     "EA1955_s13_2": null,
+     "SBH67_s13A_1": null,
+     "SBH67_s12_2": null,
+     "SWK76_s14A_1": null,
+     "SWK76_s13_2": null
+    },
+    "best_expected_rank": null,
+    "best_expected_score": null
+   },
+   "B": {
+    "query": "My offer letter states that I must give one month's notice. My employer has not paid my wages for three months, so I resigned without notice. Must the company still pay my three months' unpaid wages, or must I pay the company one month's wages as compensation as the offer letter states? (termination of contract of service by the employee; notice of termination; termination of contract without notice; indemnity in lieu of notice)",
+    "language_fail": false,
+    "gate_score": 0.93404,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s13_1",
+      0.93404
+     ],
+     [
+      "SBH67_s12_1",
+      0.88161
+     ],
+     [
+      "SWK76_s13_1",
+      0.87104
+     ],
+     [
+      "EA1955_s21_1",
+      0.82671
+     ],
+     [
+      "EA1955_s13_2",
+      0.81699
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s15_1": null,
+     "EA1955_s13_2": 5,
+     "SBH67_s13A_1": null,
+     "SBH67_s12_2": 10,
+     "SWK76_s14A_1": null,
+     "SWK76_s13_2": 11
+    },
+    "best_expected_rank": 5,
+    "best_expected_score": 0.81699
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-RDT-010",
+   "scope_class": "in_scope",
+   "fired": [
+    "boss",
+    "OT"
+   ],
+   "A": {
+    "query": "normal hours 10am-7pm with 1 hr lunch but boss now make us work 8.45am-10pm with half hour each meal. OT pay x1.5 only for first 40 hrs a month, after that x1 per hour. can sue boss or not?",
+    "language_fail": false,
+    "gate_score": 0.01935,
+    "passes": false,
+    "top5": [
+     [
+      "SBH67_s2_1_def_normal_hours_of_work",
+      0.01935
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00828
+     ],
+     [
+      "SBH67_s104_6",
+      0.00764
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00589
+     ],
+     [
+      "SBH67_s104_1",
+      0.00538
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_1": 6,
+     "EA1955_s60A_3_def_overtime": 2,
+     "EA1955_s69_1": null,
+     "SBH67_s104_6": 3,
+     "SWK76_s105_6": 8
+    },
+    "best_expected_rank": 2,
+    "best_expected_score": 0.00828
+   },
+   "B": {
+    "query": "normal hours 10am-7pm with 1 hr lunch but boss now make us work 8.45am-10pm with half hour each meal. OT pay x1.5 only for first 40 hrs a month, after that x1 per hour. can sue boss or not? (employer; overtime)",
+    "language_fail": false,
+    "gate_score": 0.05835,
+    "passes": true,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.05835
+     ],
+     [
+      "SBH67_s2_1_def_overtime",
+      0.03514
+     ],
+     [
+      "SBH67_s2_1_def_normal_hours_of_work",
+      0.03162
+     ],
+     [
+      "SWK76_s2_1_def_overtime",
+      0.02489
+     ],
+     [
+      "SBH67_s104_6",
+      0.02447
+     ]
+    ],
+    "expected_ranks": {
+     "EA1955_s60A_1": 11,
+     "EA1955_s60A_3_def_overtime": 1,
+     "EA1955_s69_1": null,
+     "SBH67_s104_6": 5,
+     "SWK76_s105_6": 7
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.05835
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-SBH-026",
+   "scope_class": "in_scope",
+   "fired": [
+    "salary",
+    "deduct"
+   ],
+   "A": {
+    "query": "company overpaid my salary the past 5 months, can they deduct it back from my pay?",
+    "language_fail": false,
+    "gate_score": 0.63239,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s113_2",
+      0.63239
+     ],
+     [
+      "SBH67_s113_8",
+      0.00934
+     ],
+     [
+      "SBH67_s113_4",
+      0.00662
+     ],
+     [
+      "SBH67_s113_9",
+      0.00651
+     ],
+     [
+      "SBH67_s110_2",
+      0.00504
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s113_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.63239
+   },
+   "B": {
+    "query": "company overpaid my salary the past 5 months, can they deduct it back from my pay? (wages; deductions from wages)",
+    "language_fail": false,
+    "gate_score": 0.8067,
+    "passes": true,
+    "top5": [
+     [
+      "SBH67_s113_2",
+      0.8067
+     ],
+     [
+      "SBH67_s113_1",
+      0.08329
+     ],
+     [
+      "SBH67_s113_8",
+      0.06816
+     ],
+     [
+      "SBH67_s113_4",
+      0.05262
+     ],
+     [
+      "SBH67_s113_9",
+      0.05071
+     ]
+    ],
+    "expected_ranks": {
+     "SBH67_s113_2": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.8067
+   }
+  },
+  {
+   "set": "noisy_v1",
+   "id": "NOISY-SWK-134",
+   "scope_class": "in_scope",
+   "fired": [
+    "pregnant"
+   ],
+   "A": {
+    "query": "Can an employer terminate the employment of a pregnant employee?",
+    "language_fail": false,
+    "gate_score": 0.93936,
+    "passes": true,
+    "top5": [
+     [
+      "A1754_s26",
+      0.93936
+     ],
+     [
+      "SWK76_s92A_1",
+      0.16776
+     ],
+     [
+      "SWK76_s130H",
+      0.00848
+     ],
+     [
+      "SWK76_s88_1",
+      0.0074
+     ],
+     [
+      "SWK76_s119D",
+      0.00372
+     ]
+    ],
+    "expected_ranks": {
+     "A1754_s26": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.93936
+   },
+   "B": {
+    "query": "Can an employer terminate the employment of a pregnant employee? (maternity)",
+    "language_fail": false,
+    "gate_score": 0.8067,
+    "passes": true,
+    "top5": [
+     [
+      "A1754_s26",
+      0.8067
+     ],
+     [
+      "SWK76_s88_1",
+      0.02909
+     ],
+     [
+      "SWK76_s92A_1",
+      0.02364
+     ],
+     [
+      "SWK76_s130H",
+      0.00963
+     ],
+     [
+      "SWK76_s84_3",
+      0.00551
+     ]
+    ],
+    "expected_ranks": {
+     "A1754_s26": 1
+    },
+    "best_expected_rank": 1,
+    "best_expected_score": 0.8067
+   }
+  }
+ ]
+}

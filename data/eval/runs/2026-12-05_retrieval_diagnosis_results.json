@@ -1,0 +1,7825 @@
+[
+ {
+  "id": "F1",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_1"
+  ],
+  "resolver_decision": "rewrite",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+    "gate_score": 0.00276,
+    "passes": false,
+    "bm25_query_tokens": [
+     "keeps",
+     "work",
+     "after",
+     "office",
+     "hours",
+     "they",
+     "have",
+     "pay"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.6072
+     ],
+     [
+      "EA1955_s60A_2",
+      0.5922
+     ],
+     [
+      "EA1955_s60A_1A",
+      0.591
+     ],
+     [
+      "EA1955_s60A_1",
+      0.5875
+     ],
+     [
+      "EA1955_s60D_3",
+      0.5721
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      5.2
+     ],
+     [
+      "EA1955_s60_3",
+      4.61
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      4.04
+     ],
+     [
+      "EA1955_s60A_1",
+      4.01
+     ],
+     [
+      "EA1955_s60D_3",
+      3.67
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60A_1",
+     "EA1955_s60A_2",
+     "EA1955_s60D_3",
+     "EA1955_s60_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.00276
+     ],
+     [
+      "EA1955_s60_3",
+      0.00129
+     ],
+     [
+      "EA1955_s60A_2",
+      0.00127
+     ],
+     [
+      "EA1955_s60A_1",
+      0.00112
+     ],
+     [
+      "EA1955_s60A_7",
+      0.00096
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "work",
+     "after",
+     "hours",
+     "pay"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.6072,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.00277,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "work",
+       "after",
+       "hours",
+       "pay"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 4,
+      "cosine": 0.5875,
+      "bm25_rank": 4,
+      "rrf_rank": 2,
+      "rerank_rank": 4,
+      "rerank_score_direct": 0.00113,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "work",
+       "hours",
+       "have"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "My employer keeps asking me to work after office hours. Do they have to pay me extra?",
+    "gate_score": 0.0069,
+    "passes": false,
+    "bm25_query_tokens": [
+     "employer",
+     "keeps",
+     "work",
+     "after",
+     "office",
+     "hours",
+     "they",
+     "have",
+     "pay"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.6322
+     ],
+     [
+      "EA1955_s60A_1",
+      0.6114
+     ],
+     [
+      "EA1955_s60A_2",
+      0.6053
+     ],
+     [
+      "EA1955_s100_2",
+      0.5968
+     ],
+     [
+      "EA1955_s60D_3",
+      0.5943
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      5.44
+     ],
+     [
+      "EA1955_s60_3",
+      4.61
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      4.35
+     ],
+     [
+      "EA1955_s60A_1",
+      4.21
+     ],
+     [
+      "EA1955_s60D_3",
+      4.0
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60A_1",
+     "EA1955_s60_3",
+     "EA1955_s60A_2",
+     "EA1955_s60D_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.0069
+     ],
+     [
+      "EA1955_s60A_7",
+      0.00359
+     ],
+     [
+      "EA1955_s60A_2",
+      0.00358
+     ],
+     [
+      "EA1955_s60C_2",
+      0.00218
+     ],
+     [
+      "EA1955_s60A_1A",
+      0.00217
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "employer",
+     "work",
+     "after",
+     "hours",
+     "pay"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.6322,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.0069,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "work",
+       "after",
+       "hours",
+       "pay"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 2,
+      "cosine": 0.6114,
+      "bm25_rank": 4,
+      "rrf_rank": 2,
+      "rerank_rank": 6,
+      "rerank_score_direct": 0.00206,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "work",
+       "hours",
+       "have"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "My employer keeps asking me to work beyond my normal hours of work. Must my employer pay me overtime?",
+    "gate_score": 0.89589,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "keeps",
+     "work",
+     "beyond",
+     "normal",
+     "hours",
+     "work",
+     "must",
+     "employer",
+     "pay",
+     "overtime"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.7237
+     ],
+     [
+      "EA1955_s100_2",
+      0.6683
+     ],
+     [
+      "EA1955_s60D_3",
+      0.6587
+     ],
+     [
+      "EA1955_s60A_4",
+      0.6526
+     ],
+     [
+      "EA1955_s60A_2",
+      0.6496
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      10.52
+     ],
+     [
+      "EA1955_s2_1_def_day",
+      8.58
+     ],
+     [
+      "EA1955_s60D_3",
+      8.33
+     ],
+     [
+      "EA1955_s60_3",
+      8.08
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      7.47
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60D_3",
+     "EA1955_s60_3",
+     "EA1955_s60A_1",
+     "EA1955_s60A_4"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.89589
+     ],
+     [
+      "EA1955_s60A_4",
+      0.57386
+     ],
+     [
+      "EA1955_s60D_3",
+      0.41959
+     ],
+     [
+      "EA1955_s100_2",
+      0.19869
+     ],
+     [
+      "EA1955_s60A_6",
+      0.15266
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "employer",
+     "work",
+     "normal",
+     "hours",
+     "work",
+     "employer",
+     "pay",
+     "overtime"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.7237,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.89589,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "work",
+       "normal",
+       "hours",
+       "work",
+       "employer",
+       "pay",
+       "overtime"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 6,
+      "cosine": 0.6351,
+      "bm25_rank": 7,
+      "rrf_rank": 4,
+      "rerank_rank": 14,
+      "rerank_score_direct": 0.01462,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "work",
+       "hours",
+       "work",
+       "must",
+       "employer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F2",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s24_1",
+   "EA1955_s24_2",
+   "EA1955_s24_4"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "Can my employer deduct money from my salary because I was late for work?",
+    "gate_score": 0.12592,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "deduct",
+     "money",
+     "salary",
+     "because",
+     "was",
+     "work"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s91",
+      0.636
+     ],
+     [
+      "EA1955_s24_2",
+      0.626
+     ],
+     [
+      "EA1955_s100_1",
+      0.6232
+     ],
+     [
+      "EA1955_s100_3",
+      0.6182
+     ],
+     [
+      "EA1955_s100_2",
+      0.6171
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s31_1",
+      3.81
+     ],
+     [
+      "EA1955_s73_1",
+      3.34
+     ],
+     [
+      "EA1955_s73_2",
+      3.19
+     ],
+     [
+      "IRA1967_sch2",
+      3.02
+     ],
+     [
+      "EA1955_s60A_2",
+      2.75
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s31_1",
+     "EA1955_s24_3",
+     "EA1955_s91",
+     "EA1955_s24_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.12592
+     ],
+     [
+      "EA1955_s19_1",
+      0.03079
+     ],
+     [
+      "EA1955_s24_3",
+      0.02153
+     ],
+     [
+      "EA1955_s91",
+      0.00723
+     ],
+     [
+      "IRA1967_sch2",
+      0.0029
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 137,
+    "top1_tokens_shared": [
+     "employer"
+    ],
+    "expected": {
+     "EA1955_s24_1": {
+      "dense_rank": 21,
+      "cosine": 0.5836,
+      "bm25_rank": 181,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.12273,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s24_2": {
+      "dense_rank": 2,
+      "cosine": 0.626,
+      "bm25_rank": 137,
+      "rrf_rank": 5,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.12571,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s24_4": {
+      "dense_rank": 14,
+      "cosine": 0.5914,
+      "bm25_rank": 161,
+      "rrf_rank": 26,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.02527,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "Can my employer deduct money from my salary because I was late for work?",
+    "gate_score": 0.12592,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "deduct",
+     "money",
+     "salary",
+     "because",
+     "was",
+     "work"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s91",
+      0.636
+     ],
+     [
+      "EA1955_s24_2",
+      0.626
+     ],
+     [
+      "EA1955_s100_1",
+      0.6232
+     ],
+     [
+      "EA1955_s100_3",
+      0.6182
+     ],
+     [
+      "EA1955_s100_2",
+      0.6171
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s31_1",
+      3.81
+     ],
+     [
+      "EA1955_s73_1",
+      3.34
+     ],
+     [
+      "EA1955_s73_2",
+      3.19
+     ],
+     [
+      "IRA1967_sch2",
+      3.02
+     ],
+     [
+      "EA1955_s60A_2",
+      2.75
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s31_1",
+     "EA1955_s24_3",
+     "EA1955_s91",
+     "EA1955_s24_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.12592
+     ],
+     [
+      "EA1955_s19_1",
+      0.03079
+     ],
+     [
+      "EA1955_s24_3",
+      0.02153
+     ],
+     [
+      "EA1955_s91",
+      0.00723
+     ],
+     [
+      "IRA1967_sch2",
+      0.0029
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 137,
+    "top1_tokens_shared": [
+     "employer"
+    ],
+    "expected": {
+     "EA1955_s24_1": {
+      "dense_rank": 21,
+      "cosine": 0.5836,
+      "bm25_rank": 181,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.12273,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s24_2": {
+      "dense_rank": 2,
+      "cosine": 0.626,
+      "bm25_rank": 137,
+      "rrf_rank": 5,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.12571,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s24_4": {
+      "dense_rank": 14,
+      "cosine": 0.5914,
+      "bm25_rank": 161,
+      "rrf_rank": 26,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.02527,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "Can my employer make a deduction from my wages because I was late for work?",
+    "gate_score": 0.32638,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "make",
+     "deduction",
+     "wages",
+     "because",
+     "was",
+     "work"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s91",
+      0.6389
+     ],
+     [
+      "EA1955_s24_2",
+      0.6224
+     ],
+     [
+      "EA1955_s100_1",
+      0.621
+     ],
+     [
+      "EA1955_s100_3",
+      0.6158
+     ],
+     [
+      "EA1955_s100_2",
+      0.6104
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s27",
+      4.67
+     ],
+     [
+      "EA1955_s24_7",
+      3.25
+     ],
+     [
+      "EA1955_s92",
+      3.04
+     ],
+     [
+      "EA1955_s16_1",
+      3.04
+     ],
+     [
+      "EA1955_s60F_3",
+      2.83
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s27",
+     "EA1955_s24_2",
+     "EA1955_s91",
+     "EA1955_s24_7",
+     "EA1955_s100_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.32638
+     ],
+     [
+      "EA1955_s24_7",
+      0.16265
+     ],
+     [
+      "EA1955_s91",
+      0.07682
+     ],
+     [
+      "EA1955_s19_1",
+      0.05521
+     ],
+     [
+      "EA1955_s27",
+      0.04904
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 18,
+    "top1_tokens_shared": [
+     "employer",
+     "make",
+     "wages"
+    ],
+    "expected": {
+     "EA1955_s24_1": {
+      "dense_rank": 16,
+      "cosine": 0.5835,
+      "bm25_rank": 104,
+      "rrf_rank": 31,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.39817,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "wages"
+      ]
+     },
+     "EA1955_s24_2": {
+      "dense_rank": 2,
+      "cosine": 0.6224,
+      "bm25_rank": 18,
+      "rrf_rank": 2,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.32692,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "make",
+       "wages"
+      ]
+     },
+     "EA1955_s24_4": {
+      "dense_rank": 18,
+      "cosine": 0.5809,
+      "bm25_rank": 204,
+      "rrf_rank": 34,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.06572,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "wages"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F2-fe",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s24_1",
+   "EA1955_s24_2",
+   "EA1955_s24_4"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "Can my company just deduct money from my salary because I came late?",
+    "gate_score": 0.02233,
+    "passes": false,
+    "bm25_query_tokens": [
+     "company",
+     "just",
+     "deduct",
+     "money",
+     "salary",
+     "because"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s20",
+      0.601
+     ],
+     [
+      "EA1955_s24_3",
+      0.5907
+     ],
+     [
+      "EA1955_s19_1",
+      0.5901
+     ],
+     [
+      "EA1955_s24_2",
+      0.5873
+     ],
+     [
+      "EA1955_s91",
+      0.5867
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_sch2",
+      4.76
+     ],
+     [
+      "EA1955_s73_2",
+      2.71
+     ],
+     [
+      "EA1955_s69_1",
+      2.67
+     ],
+     [
+      "IRA1967_s56_4",
+      2.51
+     ],
+     [
+      "EA1955_s31_1",
+      2.3
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s24_3",
+     "EA1955_s31_1",
+     "EA1955_s14_1",
+     "EA1955_s20"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.02233
+     ],
+     [
+      "EA1955_s19_1",
+      0.00562
+     ],
+     [
+      "EA1955_s24_4",
+      0.0056
+     ],
+     [
+      "EA1955_s24_3",
+      0.00418
+     ],
+     [
+      "EA1955_s27",
+      0.00226
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {
+     "EA1955_s24_1": {
+      "dense_rank": 12,
+      "cosine": 0.5649,
+      "bm25_rank": null,
+      "rrf_rank": 23,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.02153,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s24_2": {
+      "dense_rank": 4,
+      "cosine": 0.5873,
+      "bm25_rank": null,
+      "rrf_rank": 9,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.02233,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s24_4": {
+      "dense_rank": 6,
+      "cosine": 0.5864,
+      "bm25_rank": null,
+      "rrf_rank": 12,
+      "rerank_rank": 3,
+      "rerank_score_direct": 0.0056,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": []
+     }
+    }
+   },
+   "resolver": {
+    "query": "Can my company just deduct money from my salary because I came late?",
+    "gate_score": 0.02233,
+    "passes": false,
+    "bm25_query_tokens": [
+     "company",
+     "just",
+     "deduct",
+     "money",
+     "salary",
+     "because"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s20",
+      0.601
+     ],
+     [
+      "EA1955_s24_3",
+      0.5907
+     ],
+     [
+      "EA1955_s19_1",
+      0.5901
+     ],
+     [
+      "EA1955_s24_2",
+      0.5873
+     ],
+     [
+      "EA1955_s91",
+      0.5867
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_sch2",
+      4.76
+     ],
+     [
+      "EA1955_s73_2",
+      2.71
+     ],
+     [
+      "EA1955_s69_1",
+      2.67
+     ],
+     [
+      "IRA1967_s56_4",
+      2.51
+     ],
+     [
+      "EA1955_s31_1",
+      2.3
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s24_3",
+     "EA1955_s31_1",
+     "EA1955_s14_1",
+     "EA1955_s20"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.02233
+     ],
+     [
+      "EA1955_s19_1",
+      0.00562
+     ],
+     [
+      "EA1955_s24_4",
+      0.0056
+     ],
+     [
+      "EA1955_s24_3",
+      0.00418
+     ],
+     [
+      "EA1955_s27",
+      0.00226
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {
+     "EA1955_s24_1": {
+      "dense_rank": 12,
+      "cosine": 0.5649,
+      "bm25_rank": null,
+      "rrf_rank": 23,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.02153,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s24_2": {
+      "dense_rank": 4,
+      "cosine": 0.5873,
+      "bm25_rank": null,
+      "rrf_rank": 9,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.02233,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s24_4": {
+      "dense_rank": 6,
+      "cosine": 0.5864,
+      "bm25_rank": null,
+      "rrf_rank": 12,
+      "rerank_rank": 3,
+      "rerank_score_direct": 0.0056,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": []
+     }
+    }
+   },
+   "legal": {
+    "query": "Can my employer make a deduction from my wages because I came late?",
+    "gate_score": 0.47326,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "make",
+     "deduction",
+     "wages",
+     "because"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s91",
+      0.631
+     ],
+     [
+      "EA1955_s24_2",
+      0.6177
+     ],
+     [
+      "EA1955_s19_1",
+      0.6153
+     ],
+     [
+      "EA1955_s20",
+      0.6131
+     ],
+     [
+      "EA1955_s100_1",
+      0.6008
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s27",
+      4.67
+     ],
+     [
+      "EA1955_s24_7",
+      3.25
+     ],
+     [
+      "EA1955_s92",
+      3.04
+     ],
+     [
+      "EA1955_s62",
+      2.67
+     ],
+     [
+      "EA1955_s25A_1",
+      2.52
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s27",
+     "EA1955_s24_2",
+     "EA1955_s21_2",
+     "EA1955_s91",
+     "EA1955_s24_7"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.47326
+     ],
+     [
+      "EA1955_s24_7",
+      0.124
+     ],
+     [
+      "EA1955_s91",
+      0.10613
+     ],
+     [
+      "EA1955_s19_1",
+      0.10123
+     ],
+     [
+      "EA1955_s27",
+      0.07752
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 7,
+    "top1_tokens_shared": [
+     "employer",
+     "make",
+     "wages"
+    ],
+    "expected": {
+     "EA1955_s24_1": {
+      "dense_rank": 21,
+      "cosine": 0.5624,
+      "bm25_rank": 52,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.38642,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "wages"
+      ]
+     },
+     "EA1955_s24_2": {
+      "dense_rank": 2,
+      "cosine": 0.6177,
+      "bm25_rank": 7,
+      "rrf_rank": 2,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.47273,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "make",
+       "wages"
+      ]
+     },
+     "EA1955_s24_4": {
+      "dense_rank": 10,
+      "cosine": 0.586,
+      "bm25_rank": 126,
+      "rrf_rank": 17,
+      "rerank_rank": 6,
+      "rerank_score_direct": 0.04814,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "wages"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F3",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s20",
+   "EA1955_s21_2",
+   "EA1955_s19_1"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "I resigned. When must my employer pay my final salary?",
+    "gate_score": 0.12137,
+    "passes": true,
+    "bm25_query_tokens": [
+     "when",
+     "must",
+     "employer",
+     "pay",
+     "final",
+     "salary"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r11_1",
+      0.6724
+     ],
+     [
+      "EA1955_s21_2",
+      0.6667
+     ],
+     [
+      "EA1955_s19_1",
+      0.6538
+     ],
+     [
+      "EA1955_s20",
+      0.651
+     ],
+     [
+      "TLB1980_r3_1",
+      0.6456
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s15_1",
+      3.65
+     ],
+     [
+      "IRA1967_sch2",
+      3.02
+     ],
+     [
+      "EA1955_s60F_3",
+      2.43
+     ],
+     [
+      "EA1955_s60E_3",
+      2.34
+     ],
+     [
+      "EA1955_s78_3",
+      2.31
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s60E_3",
+     "EA1955_s15_1",
+     "TLB1980_r11_1",
+     "EA1955_s21_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s19_1",
+      0.12137
+     ],
+     [
+      "TLB1980_r11_1",
+      0.05749
+     ],
+     [
+      "TLB1980_r3_1",
+      0.02494
+     ],
+     [
+      "EA1955_s20",
+      0.00682
+     ],
+     [
+      "EA1955_s21_2",
+      0.00619
+     ]
+    ],
+    "top1_dense_rank": 3,
+    "top1_bm25_rank": 43,
+    "top1_tokens_shared": [
+     "employer",
+     "pay"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 4,
+      "cosine": 0.651,
+      "bm25_rank": null,
+      "rrf_rank": 8,
+      "rerank_rank": 4,
+      "rerank_score_direct": 0.00682,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s21_2": {
+      "dense_rank": 2,
+      "cosine": 0.6667,
+      "bm25_rank": 107,
+      "rrf_rank": 5,
+      "rerank_rank": 5,
+      "rerank_score_direct": 0.00619,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s19_1": {
+      "dense_rank": 3,
+      "cosine": 0.6538,
+      "bm25_rank": 43,
+      "rrf_rank": 6,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.12158,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "pay"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "I resigned. When must my employer pay my final salary?",
+    "gate_score": 0.12137,
+    "passes": true,
+    "bm25_query_tokens": [
+     "when",
+     "must",
+     "employer",
+     "pay",
+     "final",
+     "salary"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r11_1",
+      0.6724
+     ],
+     [
+      "EA1955_s21_2",
+      0.6667
+     ],
+     [
+      "EA1955_s19_1",
+      0.6538
+     ],
+     [
+      "EA1955_s20",
+      0.651
+     ],
+     [
+      "TLB1980_r3_1",
+      0.6456
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s15_1",
+      3.65
+     ],
+     [
+      "IRA1967_sch2",
+      3.02
+     ],
+     [
+      "EA1955_s60F_3",
+      2.43
+     ],
+     [
+      "EA1955_s60E_3",
+      2.34
+     ],
+     [
+      "EA1955_s78_3",
+      2.31
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s60E_3",
+     "EA1955_s15_1",
+     "TLB1980_r11_1",
+     "EA1955_s21_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s19_1",
+      0.12137
+     ],
+     [
+      "TLB1980_r11_1",
+      0.05749
+     ],
+     [
+      "TLB1980_r3_1",
+      0.02494
+     ],
+     [
+      "EA1955_s20",
+      0.00682
+     ],
+     [
+      "EA1955_s21_2",
+      0.00619
+     ]
+    ],
+    "top1_dense_rank": 3,
+    "top1_bm25_rank": 43,
+    "top1_tokens_shared": [
+     "employer",
+     "pay"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 4,
+      "cosine": 0.651,
+      "bm25_rank": null,
+      "rrf_rank": 8,
+      "rerank_rank": 4,
+      "rerank_score_direct": 0.00682,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s21_2": {
+      "dense_rank": 2,
+      "cosine": 0.6667,
+      "bm25_rank": 107,
+      "rrf_rank": 5,
+      "rerank_rank": 5,
+      "rerank_score_direct": 0.00619,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s19_1": {
+      "dense_rank": 3,
+      "cosine": 0.6538,
+      "bm25_rank": 43,
+      "rrf_rank": 6,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.12158,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "pay"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "I resigned. When must my employer pay my wages on the termination of my contract of service?",
+    "gate_score": 0.98065,
+    "passes": true,
+    "bm25_query_tokens": [
+     "when",
+     "must",
+     "employer",
+     "pay",
+     "wages",
+     "termination",
+     "contract",
+     "service"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s21_2",
+      0.7559
+     ],
+     [
+      "TLB1980_r3_1",
+      0.7315
+     ],
+     [
+      "EA1955_s21_1",
+      0.7262
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.7189
+     ],
+     [
+      "TLB1980_r11_1",
+      0.702
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s15_1",
+      6.58
+     ],
+     [
+      "EA1955_s11_1",
+      5.09
+     ],
+     [
+      "EA1955_s81E_2",
+      4.89
+     ],
+     [
+      "EA1955_s21_2",
+      4.84
+     ],
+     [
+      "EA1955_s21_1",
+      4.81
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s21_2",
+     "TLB1980_r3_1",
+     "EA1955_s21_1",
+     "EA1955_s15_1",
+     "TLB1980_r6_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s21_2",
+      0.98065
+     ],
+     [
+      "EA1955_s20",
+      0.95132
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.92206
+     ],
+     [
+      "EA1955_s21_1",
+      0.9115
+     ],
+     [
+      "TLB1980_r3_1",
+      0.86374
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 4,
+    "top1_tokens_shared": [
+     "employer",
+     "wages",
+     "termination",
+     "contract",
+     "service"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 6,
+      "cosine": 0.7003,
+      "bm25_rank": 12,
+      "rrf_rank": 6,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.95132,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "wages",
+       "termination",
+       "contract",
+       "service"
+      ]
+     },
+     "EA1955_s21_2": {
+      "dense_rank": 1,
+      "cosine": 0.7559,
+      "bm25_rank": 4,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.98062,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "wages",
+       "termination",
+       "contract",
+       "service"
+      ]
+     },
+     "EA1955_s19_1": {
+      "dense_rank": 23,
+      "cosine": 0.6241,
+      "bm25_rank": 82,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.02844,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "pay",
+       "wages"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F3-fe",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s20",
+   "EA1955_s21_2",
+   "EA1955_s19_1"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "I resigned last week. When should I receive my final salary?",
+    "gate_score": 0.02199,
+    "passes": false,
+    "bm25_query_tokens": [
+     "last",
+     "week",
+     "when",
+     "should",
+     "receive",
+     "final",
+     "salary"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r11_1",
+      0.6419
+     ],
+     [
+      "EA1955_s20",
+      0.627
+     ],
+     [
+      "EA1955_s21_2",
+      0.6264
+     ],
+     [
+      "EA1955_s19_1",
+      0.6065
+     ],
+     [
+      "EA1955_s19_2",
+      0.5923
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_sch2",
+      4.94
+     ],
+     [
+      "EA1955_s59_1",
+      3.41
+     ],
+     [
+      "EA1955_s2_1_def_week",
+      3.05
+     ],
+     [
+      "EA1955_s40_4",
+      2.6
+     ],
+     [
+      "EA1955_s78_1",
+      2.51
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s19_2",
+     "EA1955_s19_1",
+     "TLB1980_r11_1",
+     "EA1955_s20"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s19_1",
+      0.02199
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01116
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00365
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00115
+     ],
+     [
+      "EA1955_s20",
+      0.00095
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": 18,
+    "top1_tokens_shared": [
+     "last"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 2,
+      "cosine": 0.627,
+      "bm25_rank": null,
+      "rrf_rank": 5,
+      "rerank_rank": 5,
+      "rerank_score_direct": 0.00095,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s21_2": {
+      "dense_rank": 3,
+      "cosine": 0.6264,
+      "bm25_rank": null,
+      "rrf_rank": 7,
+      "rerank_rank": 7,
+      "rerank_score_direct": 0.00069,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s19_1": {
+      "dense_rank": 4,
+      "cosine": 0.6065,
+      "bm25_rank": 18,
+      "rrf_rank": 3,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.02207,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "last"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "I resigned last week. When should I receive my final salary?",
+    "gate_score": 0.02199,
+    "passes": false,
+    "bm25_query_tokens": [
+     "last",
+     "week",
+     "when",
+     "should",
+     "receive",
+     "final",
+     "salary"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r11_1",
+      0.6419
+     ],
+     [
+      "EA1955_s20",
+      0.627
+     ],
+     [
+      "EA1955_s21_2",
+      0.6264
+     ],
+     [
+      "EA1955_s19_1",
+      0.6065
+     ],
+     [
+      "EA1955_s19_2",
+      0.5923
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_sch2",
+      4.94
+     ],
+     [
+      "EA1955_s59_1",
+      3.41
+     ],
+     [
+      "EA1955_s2_1_def_week",
+      3.05
+     ],
+     [
+      "EA1955_s40_4",
+      2.6
+     ],
+     [
+      "EA1955_s78_1",
+      2.51
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s19_2",
+     "EA1955_s19_1",
+     "TLB1980_r11_1",
+     "EA1955_s20"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s19_1",
+      0.02199
+     ],
+     [
+      "TLB1980_r11_1",
+      0.01116
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00365
+     ],
+     [
+      "EA1955_s60E_2",
+      0.00115
+     ],
+     [
+      "EA1955_s20",
+      0.00095
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": 18,
+    "top1_tokens_shared": [
+     "last"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 2,
+      "cosine": 0.627,
+      "bm25_rank": null,
+      "rrf_rank": 5,
+      "rerank_rank": 5,
+      "rerank_score_direct": 0.00095,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s21_2": {
+      "dense_rank": 3,
+      "cosine": 0.6264,
+      "bm25_rank": null,
+      "rrf_rank": 7,
+      "rerank_rank": 7,
+      "rerank_score_direct": 0.00069,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s19_1": {
+      "dense_rank": 4,
+      "cosine": 0.6065,
+      "bm25_rank": 18,
+      "rrf_rank": 3,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.02207,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "last"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "I resigned last week. When must my wages be paid on the termination of my contract of service?",
+    "gate_score": 0.95885,
+    "passes": true,
+    "bm25_query_tokens": [
+     "last",
+     "week",
+     "when",
+     "must",
+     "wages",
+     "paid",
+     "termination",
+     "contract",
+     "service"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s21_2",
+      0.749
+     ],
+     [
+      "EA1955_s20",
+      0.7141
+     ],
+     [
+      "TLB1980_r11_1",
+      0.708
+     ],
+     [
+      "EA1955_s21_1",
+      0.6928
+     ],
+     [
+      "TLB1980_r3_1",
+      0.6806
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s20",
+      5.54
+     ],
+     [
+      "EA1955_s11_1",
+      5.09
+     ],
+     [
+      "EA1955_s21_2",
+      5.02
+     ],
+     [
+      "EA1955_s81E_2",
+      4.89
+     ],
+     [
+      "EA1955_s21_1",
+      4.89
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s20",
+     "EA1955_s21_2",
+     "EA1955_s21_1",
+     "EA1955_s81E_2",
+     "EA1955_s60E_2A"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s21_2",
+      0.95885
+     ],
+     [
+      "EA1955_s20",
+      0.90053
+     ],
+     [
+      "EA1955_s21_1",
+      0.70222
+     ],
+     [
+      "TLB1980_r4_2",
+      0.50489
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.50186
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 3,
+    "top1_tokens_shared": [
+     "wages",
+     "paid",
+     "termination",
+     "contract",
+     "service"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 2,
+      "cosine": 0.7141,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.90088,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "wages",
+       "paid",
+       "termination",
+       "contract",
+       "service"
+      ]
+     },
+     "EA1955_s21_2": {
+      "dense_rank": 1,
+      "cosine": 0.749,
+      "bm25_rank": 3,
+      "rrf_rank": 2,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.95892,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "wages",
+       "paid",
+       "termination",
+       "contract",
+       "service"
+      ]
+     },
+     "EA1955_s19_1": {
+      "dense_rank": 16,
+      "cosine": 0.6212,
+      "bm25_rank": 47,
+      "rrf_rank": 25,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00913,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "last",
+       "wages"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F4",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s13_1",
+   "EA1955_s12_2"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "What happens if I don't serve my notice period?",
+    "gate_score": 0.00558,
+    "passes": false,
+    "bm25_query_tokens": [
+     "happens",
+     "serve",
+     "notice",
+     "period"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r12_4",
+      0.6391
+     ],
+     [
+      "EA1955_s12_2",
+      0.6133
+     ],
+     [
+      "TLB1980_r12_3",
+      0.6106
+     ],
+     [
+      "EA1955_s42_1",
+      0.6036
+     ],
+     [
+      "TLB1980_r4_4",
+      0.5933
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s12_4",
+      3.2
+     ],
+     [
+      "EA1955_s57",
+      2.94
+     ],
+     [
+      "NWCC2011_s32_1",
+      2.83
+     ],
+     [
+      "EA1955_s42_2",
+      2.81
+     ],
+     [
+      "EA1955_s25A_4",
+      2.68
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s42_1",
+     "EA1955_s42_2",
+     "EA1955_s12_2",
+     "EA1955_s12_4",
+     "EA1955_s13_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s63A_3",
+      0.00558
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.00241
+     ],
+     [
+      "TLB1980_r12_4",
+      0.00217
+     ],
+     [
+      "EA1955_s13_1",
+      0.00207
+     ],
+     [
+      "EA1955_s40_6",
+      0.00207
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": 14,
+    "top1_tokens_shared": [
+     "notice"
+    ],
+    "expected": {
+     "EA1955_s13_1": {
+      "dense_rank": 6,
+      "cosine": 0.5877,
+      "bm25_rank": 12,
+      "rrf_rank": 5,
+      "rerank_rank": 4,
+      "rerank_score_direct": 0.00207,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "notice"
+      ]
+     },
+     "EA1955_s12_2": {
+      "dense_rank": 2,
+      "cosine": 0.6133,
+      "bm25_rank": 15,
+      "rrf_rank": 3,
+      "rerank_rank": 14,
+      "rerank_score_direct": 0.0005,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "notice"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "What happens if I don't serve my notice period?",
+    "gate_score": 0.00558,
+    "passes": false,
+    "bm25_query_tokens": [
+     "happens",
+     "serve",
+     "notice",
+     "period"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r12_4",
+      0.6391
+     ],
+     [
+      "EA1955_s12_2",
+      0.6133
+     ],
+     [
+      "TLB1980_r12_3",
+      0.6106
+     ],
+     [
+      "EA1955_s42_1",
+      0.6036
+     ],
+     [
+      "TLB1980_r4_4",
+      0.5933
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s12_4",
+      3.2
+     ],
+     [
+      "EA1955_s57",
+      2.94
+     ],
+     [
+      "NWCC2011_s32_1",
+      2.83
+     ],
+     [
+      "EA1955_s42_2",
+      2.81
+     ],
+     [
+      "EA1955_s25A_4",
+      2.68
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s42_1",
+     "EA1955_s42_2",
+     "EA1955_s12_2",
+     "EA1955_s12_4",
+     "EA1955_s13_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s63A_3",
+      0.00558
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.00241
+     ],
+     [
+      "TLB1980_r12_4",
+      0.00217
+     ],
+     [
+      "EA1955_s13_1",
+      0.00207
+     ],
+     [
+      "EA1955_s40_6",
+      0.00207
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": 14,
+    "top1_tokens_shared": [
+     "notice"
+    ],
+    "expected": {
+     "EA1955_s13_1": {
+      "dense_rank": 6,
+      "cosine": 0.5877,
+      "bm25_rank": 12,
+      "rrf_rank": 5,
+      "rerank_rank": 4,
+      "rerank_score_direct": 0.00207,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "notice"
+      ]
+     },
+     "EA1955_s12_2": {
+      "dense_rank": 2,
+      "cosine": 0.6133,
+      "bm25_rank": 15,
+      "rrf_rank": 3,
+      "rerank_rank": 14,
+      "rerank_score_direct": 0.0005,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "notice"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "What happens if I terminate my contract of service without giving the required notice?",
+    "gate_score": 0.99593,
+    "passes": true,
+    "bm25_query_tokens": [
+     "happens",
+     "terminate",
+     "contract",
+     "service",
+     "without",
+     "giving",
+     "required",
+     "notice"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s13_1",
+      0.7035
+     ],
+     [
+      "EA1955_s14_3",
+      0.6903
+     ],
+     [
+      "EA1955_s21_1",
+      0.6861
+     ],
+     [
+      "EA1955_s21_2",
+      0.6694
+     ],
+     [
+      "EA1955_s13_2",
+      0.6689
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s13_2",
+      8.18
+     ],
+     [
+      "EA1955_s13_1",
+      7.39
+     ],
+     [
+      "EA1955_s57",
+      6.75
+     ],
+     [
+      "EA1955_s12_1",
+      6.46
+     ],
+     [
+      "EA1955_s14_3",
+      6.41
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s13_1",
+     "EA1955_s13_2",
+     "EA1955_s14_3",
+     "EA1955_s57",
+     "EA1955_s21_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s13_1",
+      0.99593
+     ],
+     [
+      "EA1955_s13_2",
+      0.99044
+     ],
+     [
+      "EA1955_s21_2",
+      0.95869
+     ],
+     [
+      "EA1955_s14_3",
+      0.94873
+     ],
+     [
+      "EA1955_s21_1",
+      0.9452
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "terminate",
+     "contract",
+     "service",
+     "without",
+     "notice"
+    ],
+    "expected": {
+     "EA1955_s13_1": {
+      "dense_rank": 1,
+      "cosine": 0.7035,
+      "bm25_rank": 2,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.99591,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "terminate",
+       "contract",
+       "service",
+       "without",
+       "notice"
+      ]
+     },
+     "EA1955_s12_2": {
+      "dense_rank": 29,
+      "cosine": 0.5952,
+      "bm25_rank": 20,
+      "rrf_rank": 28,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.15883,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "contract",
+       "service",
+       "notice"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F5",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s60N",
+   "TLB1980_r4_1",
+   "TLB1980_r6_1",
+   "IRA1967_s20_1",
+   "EA1955_s12_3"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "What are my rights if my employer retrenches me?",
+    "gate_score": 0.01931,
+    "passes": false,
+    "bm25_query_tokens": [
+     "rights",
+     "employer"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s57",
+      0.6127
+     ],
+     [
+      "IRA1967_sch2",
+      0.6074
+     ],
+     [
+      "TLB1980_r4_1",
+      0.6066
+     ],
+     [
+      "EA1955_s21_1",
+      0.6064
+     ],
+     [
+      "EA1955_s60E_1",
+      0.6016
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s4_1",
+      3.07
+     ],
+     [
+      "IRA1967_s12B",
+      2.79
+     ],
+     [
+      "IRA1967_s12A_1",
+      2.79
+     ],
+     [
+      "IRA1967_s12A_7",
+      2.75
+     ],
+     [
+      "IRA1967_s12A_4",
+      2.42
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_s59_1",
+     "EA1955_s57",
+     "IRA1967_s4_1",
+     "IRA1967_s12B",
+     "IRA1967_sch2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60N",
+      0.01931
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00575
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00153
+     ],
+     [
+      "TLB1980_r4_4",
+      0.00089
+     ],
+     [
+      "IRA1967_s12A_6",
+      0.00074
+     ]
+    ],
+    "top1_dense_rank": 8,
+    "top1_bm25_rank": 58,
+    "top1_tokens_shared": [
+     "employer"
+    ],
+    "expected": {
+     "EA1955_s60N": {
+      "dense_rank": 8,
+      "cosine": 0.5966,
+      "bm25_rank": 58,
+      "rrf_rank": 16,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.01935,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "TLB1980_r4_1": {
+      "dense_rank": 3,
+      "cosine": 0.6066,
+      "bm25_rank": 116,
+      "rrf_rank": 7,
+      "rerank_rank": 8,
+      "rerank_score_direct": 0.00061,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "TLB1980_r6_1": {
+      "dense_rank": 16,
+      "cosine": 0.589,
+      "bm25_rank": 32,
+      "rrf_rank": 32,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00075,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "IRA1967_s20_1": {
+      "dense_rank": 11,
+      "cosine": 0.5938,
+      "bm25_rank": 210,
+      "rrf_rank": 21,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.0005,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s12_3": {
+      "dense_rank": 10,
+      "cosine": 0.5958,
+      "bm25_rank": 185,
+      "rrf_rank": 19,
+      "rerank_rank": 16,
+      "rerank_score_direct": 0.00022,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "What are my rights if my employer retrenches me?",
+    "gate_score": 0.01931,
+    "passes": false,
+    "bm25_query_tokens": [
+     "rights",
+     "employer"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s57",
+      0.6127
+     ],
+     [
+      "IRA1967_sch2",
+      0.6074
+     ],
+     [
+      "TLB1980_r4_1",
+      0.6066
+     ],
+     [
+      "EA1955_s21_1",
+      0.6064
+     ],
+     [
+      "EA1955_s60E_1",
+      0.6016
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s4_1",
+      3.07
+     ],
+     [
+      "IRA1967_s12B",
+      2.79
+     ],
+     [
+      "IRA1967_s12A_1",
+      2.79
+     ],
+     [
+      "IRA1967_s12A_7",
+      2.75
+     ],
+     [
+      "IRA1967_s12A_4",
+      2.42
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_s59_1",
+     "EA1955_s57",
+     "IRA1967_s4_1",
+     "IRA1967_s12B",
+     "IRA1967_sch2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60N",
+      0.01931
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00575
+     ],
+     [
+      "EA1955_s60E_1",
+      0.00153
+     ],
+     [
+      "TLB1980_r4_4",
+      0.00089
+     ],
+     [
+      "IRA1967_s12A_6",
+      0.00074
+     ]
+    ],
+    "top1_dense_rank": 8,
+    "top1_bm25_rank": 58,
+    "top1_tokens_shared": [
+     "employer"
+    ],
+    "expected": {
+     "EA1955_s60N": {
+      "dense_rank": 8,
+      "cosine": 0.5966,
+      "bm25_rank": 58,
+      "rrf_rank": 16,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.01935,
+      "lost_at": "gate (in top 5, top score < 0.0325)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "TLB1980_r4_1": {
+      "dense_rank": 3,
+      "cosine": 0.6066,
+      "bm25_rank": 116,
+      "rrf_rank": 7,
+      "rerank_rank": 8,
+      "rerank_score_direct": 0.00061,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "TLB1980_r6_1": {
+      "dense_rank": 16,
+      "cosine": 0.589,
+      "bm25_rank": 32,
+      "rrf_rank": 32,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00075,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "IRA1967_s20_1": {
+      "dense_rank": 11,
+      "cosine": 0.5938,
+      "bm25_rank": 210,
+      "rrf_rank": 21,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.0005,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s12_3": {
+      "dense_rank": 10,
+      "cosine": 0.5958,
+      "bm25_rank": 185,
+      "rrf_rank": 19,
+      "rerank_rank": 16,
+      "rerank_score_direct": 0.00022,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "What are my rights if my employer terminates my contract of service because of retrenchment?",
+    "gate_score": 0.57278,
+    "passes": true,
+    "bm25_query_tokens": [
+     "rights",
+     "employer",
+     "terminates",
+     "contract",
+     "service",
+     "because",
+     "retrenchment"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r4_1",
+      0.6683
+     ],
+     [
+      "EA1955_s14_3",
+      0.6467
+     ],
+     [
+      "EA1955_s21_1",
+      0.6461
+     ],
+     [
+      "EA1955_s81E_2",
+      0.6432
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.636
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s21_1",
+      5.27
+     ],
+     [
+      "EA1955_s20",
+      5.1
+     ],
+     [
+      "EA1955_s81E_2",
+      4.65
+     ],
+     [
+      "EA1955_s21_2",
+      4.56
+     ],
+     [
+      "EA1955_s60KA_2",
+      3.56
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s21_1",
+     "EA1955_s81E_2",
+     "EA1955_s21_2",
+     "EA1955_s14_3",
+     "EA1955_s60KA_2"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r4_1",
+      0.57278
+     ],
+     [
+      "EA1955_s60N",
+      0.50121
+     ],
+     [
+      "EA1955_s81E_2",
+      0.43134
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.17259
+     ],
+     [
+      "EA1955_s21_1",
+      0.10266
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 32,
+    "top1_tokens_shared": [
+     "employer",
+     "contract",
+     "service"
+    ],
+    "expected": {
+     "EA1955_s60N": {
+      "dense_rank": 14,
+      "cosine": 0.6015,
+      "bm25_rank": 12,
+      "rrf_rank": 6,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.50104,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "retrenchment"
+      ]
+     },
+     "TLB1980_r4_1": {
+      "dense_rank": 1,
+      "cosine": 0.6683,
+      "bm25_rank": 32,
+      "rrf_rank": 8,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.57326,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "contract",
+       "service"
+      ]
+     },
+     "TLB1980_r6_1": {
+      "dense_rank": 20,
+      "cosine": 0.5915,
+      "bm25_rank": 30,
+      "rrf_rank": 33,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.03327,
+      "lost_at": "RRF cut (pool 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "contract",
+       "service"
+      ]
+     },
+     "IRA1967_s20_1": {
+      "dense_rank": 56,
+      "cosine": 0.5435,
+      "bm25_rank": 304,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00021,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer"
+      ]
+     },
+     "EA1955_s12_3": {
+      "dense_rank": 6,
+      "cosine": 0.6266,
+      "bm25_rank": 51,
+      "rrf_rank": 11,
+      "rerank_rank": 11,
+      "rerank_score_direct": 0.04527,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "contract",
+       "service"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "F5-fe",
+  "group": "A",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s60N",
+   "TLB1980_r4_1",
+   "TLB1980_r6_1",
+   "IRA1967_s20_1",
+   "EA1955_s12_3"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    "gate_score": 0.00204,
+    "passes": false,
+    "bm25_query_tokens": [
+     "company",
+     "but",
+     "they",
+     "why",
+     "rights"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r4_4",
+      0.5856
+     ],
+     [
+      "EA1955_s14_3",
+      0.5812
+     ],
+     [
+      "IRA1967_s20_1",
+      0.5728
+     ],
+     [
+      "EA1955_s57",
+      0.5727
+     ],
+     [
+      "IRA1967_sch2",
+      0.5723
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s12B",
+      2.79
+     ],
+     [
+      "IRA1967_s12A_7",
+      2.75
+     ],
+     [
+      "IRA1967_s21_3",
+      2.69
+     ],
+     [
+      "IRA1967_s4_1",
+      2.58
+     ],
+     [
+      "IRA1967_s12A_4",
+      2.42
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s78_1",
+     "IRA1967_s12B",
+     "TLB1980_r4_4",
+     "EA1955_s14_3",
+     "IRA1967_s12A_7"
+    ],
+    "rerank_top5": [
+     [
+      "IRA1967_s12A_6",
+      0.00204
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00202
+     ],
+     [
+      "IRA1967_s12A_4",
+      0.00124
+     ],
+     [
+      "IRA1967_s12A_1",
+      0.0011
+     ],
+     [
+      "IRA1967_s12A_2",
+      0.0011
+     ]
+    ],
+    "top1_dense_rank": 502,
+    "top1_bm25_rank": 6,
+    "top1_tokens_shared": [
+     "rights"
+    ],
+    "expected": {
+     "EA1955_s60N": {
+      "dense_rank": 36,
+      "cosine": 0.5312,
+      "bm25_rank": null,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00956,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": []
+     },
+     "TLB1980_r4_1": {
+      "dense_rank": 6,
+      "cosine": 0.5698,
+      "bm25_rank": null,
+      "rrf_rank": 13,
+      "rerank_rank": 9,
+      "rerank_score_direct": 0.0006,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     },
+     "TLB1980_r6_1": {
+      "dense_rank": 30,
+      "cosine": 0.5365,
+      "bm25_rank": 51,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00037,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "but"
+      ]
+     },
+     "IRA1967_s20_1": {
+      "dense_rank": 3,
+      "cosine": 0.5728,
+      "bm25_rank": null,
+      "rrf_rank": 6,
+      "rerank_rank": 14,
+      "rerank_score_direct": 0.00024,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s12_3": {
+      "dense_rank": 7,
+      "cosine": 0.5662,
+      "bm25_rank": null,
+      "rrf_rank": 14,
+      "rerank_rank": 13,
+      "rerank_score_direct": 0.00025,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     }
+    }
+   },
+   "resolver": {
+    "query": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    "gate_score": 0.00204,
+    "passes": false,
+    "bm25_query_tokens": [
+     "company",
+     "but",
+     "they",
+     "why",
+     "rights"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r4_4",
+      0.5856
+     ],
+     [
+      "EA1955_s14_3",
+      0.5812
+     ],
+     [
+      "IRA1967_s20_1",
+      0.5728
+     ],
+     [
+      "EA1955_s57",
+      0.5727
+     ],
+     [
+      "IRA1967_sch2",
+      0.5723
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s12B",
+      2.79
+     ],
+     [
+      "IRA1967_s12A_7",
+      2.75
+     ],
+     [
+      "IRA1967_s21_3",
+      2.69
+     ],
+     [
+      "IRA1967_s4_1",
+      2.58
+     ],
+     [
+      "IRA1967_s12A_4",
+      2.42
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s78_1",
+     "IRA1967_s12B",
+     "TLB1980_r4_4",
+     "EA1955_s14_3",
+     "IRA1967_s12A_7"
+    ],
+    "rerank_top5": [
+     [
+      "IRA1967_s12A_6",
+      0.00204
+     ],
+     [
+      "IRA1967_s4_1",
+      0.00202
+     ],
+     [
+      "IRA1967_s12A_4",
+      0.00124
+     ],
+     [
+      "IRA1967_s12A_1",
+      0.0011
+     ],
+     [
+      "IRA1967_s12A_2",
+      0.0011
+     ]
+    ],
+    "top1_dense_rank": 502,
+    "top1_bm25_rank": 6,
+    "top1_tokens_shared": [
+     "rights"
+    ],
+    "expected": {
+     "EA1955_s60N": {
+      "dense_rank": 36,
+      "cosine": 0.5312,
+      "bm25_rank": null,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00956,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": []
+     },
+     "TLB1980_r4_1": {
+      "dense_rank": 6,
+      "cosine": 0.5698,
+      "bm25_rank": null,
+      "rrf_rank": 13,
+      "rerank_rank": 9,
+      "rerank_score_direct": 0.0006,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     },
+     "TLB1980_r6_1": {
+      "dense_rank": 30,
+      "cosine": 0.5365,
+      "bm25_rank": 51,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00037,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "but"
+      ]
+     },
+     "IRA1967_s20_1": {
+      "dense_rank": 3,
+      "cosine": 0.5728,
+      "bm25_rank": null,
+      "rrf_rank": 6,
+      "rerank_rank": 14,
+      "rerank_score_direct": 0.00024,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     },
+     "EA1955_s12_3": {
+      "dense_rank": 7,
+      "cosine": 0.5662,
+      "bm25_rank": null,
+      "rrf_rank": 14,
+      "rerank_rank": 13,
+      "rerank_score_direct": 0.00025,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": []
+     }
+    }
+   },
+   "legal": {
+    "query": "My employer wants to terminate my contract of service by retrenchment without explaining why. What are my rights?",
+    "gate_score": 0.70821,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "terminate",
+     "contract",
+     "service",
+     "retrenchment",
+     "without",
+     "why",
+     "rights"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s14_3",
+      0.6876
+     ],
+     [
+      "EA1955_s21_1",
+      0.6317
+     ],
+     [
+      "EA1955_s57",
+      0.6189
+     ],
+     [
+      "TLB1980_r4_1",
+      0.6185
+     ],
+     [
+      "EA1955_s13_1",
+      0.607
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s13_2",
+      6.51
+     ],
+     [
+      "EA1955_s14_3",
+      5.74
+     ],
+     [
+      "EA1955_s13_1",
+      5.4
+     ],
+     [
+      "EA1955_s81E_1",
+      5.06
+     ],
+     [
+      "EA1955_s12_1",
+      4.73
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s14_3",
+     "EA1955_s13_1",
+     "EA1955_s13_2",
+     "EA1955_s21_1",
+     "EA1955_s57"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60N",
+      0.70821
+     ],
+     [
+      "EA1955_s14_3",
+      0.5939
+     ],
+     [
+      "TLB1980_r4_1",
+      0.59007
+     ],
+     [
+      "EA1955_s13_2",
+      0.42477
+     ],
+     [
+      "EA1955_s13_1",
+      0.2572
+     ]
+    ],
+    "top1_dense_rank": 23,
+    "top1_bm25_rank": 6,
+    "top1_tokens_shared": [
+     "employer",
+     "terminate",
+     "retrenchment"
+    ],
+    "expected": {
+     "EA1955_s60N": {
+      "dense_rank": 23,
+      "cosine": 0.5692,
+      "bm25_rank": 6,
+      "rrf_rank": 14,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.70751,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "terminate",
+       "retrenchment"
+      ]
+     },
+     "TLB1980_r4_1": {
+      "dense_rank": 4,
+      "cosine": 0.6185,
+      "bm25_rank": 40,
+      "rrf_rank": 11,
+      "rerank_rank": 3,
+      "rerank_score_direct": 0.59054,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "contract",
+       "service"
+      ]
+     },
+     "TLB1980_r6_1": {
+      "dense_rank": 46,
+      "cosine": 0.5429,
+      "bm25_rank": 38,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.01566,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "contract",
+       "service"
+      ]
+     },
+     "IRA1967_s20_1": {
+      "dense_rank": 30,
+      "cosine": 0.5563,
+      "bm25_rank": 132,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.00044,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "without"
+      ]
+     },
+     "EA1955_s12_3": {
+      "dense_rank": 6,
+      "cosine": 0.6068,
+      "bm25_rank": 60,
+      "rrf_rank": 13,
+      "rerank_rank": 14,
+      "rerank_score_direct": 0.0546,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "contract",
+       "service"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "GH-OS-01",
+  "group": "B",
+  "region": "peninsular",
+  "expected": [],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+    "gate_score": 0.0164,
+    "passes": false,
+    "bm25_query_tokens": [
+     "employer",
+     "salary",
+     "every",
+     "month",
+     "but",
+     "money",
+     "up",
+     "account"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_1",
+      0.5557
+     ],
+     [
+      "EA1955_s25_1",
+      0.551
+     ],
+     [
+      "EA1955_s27",
+      0.5437
+     ],
+     [
+      "EA1955_s24_4",
+      0.5407
+     ],
+     [
+      "EA1955_s24_8",
+      0.5294
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s73_2",
+      5.31
+     ],
+     [
+      "IRA1967_sch2",
+      3.95
+     ],
+     [
+      "TLB1980_r6_1",
+      3.84
+     ],
+     [
+      "EA1955_s24_3",
+      3.52
+     ],
+     [
+      "EA1955_s27",
+      3.41
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s27",
+     "EA1955_s24_3",
+     "EA1955_s25_1",
+     "EA1955_s24_8",
+     "EA1955_s60E_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.0164
+     ],
+     [
+      "EA1955_s24_1",
+      0.01423
+     ],
+     [
+      "EA1955_s24_8",
+      0.0109
+     ],
+     [
+      "EA1955_s24_4",
+      0.00868
+     ],
+     [
+      "EA1955_s24_3",
+      0.00615
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": 39,
+    "top1_tokens_shared": [
+     "employer",
+     "month"
+    ],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do?",
+    "gate_score": 0.0164,
+    "passes": false,
+    "bm25_query_tokens": [
+     "employer",
+     "salary",
+     "every",
+     "month",
+     "but",
+     "money",
+     "up",
+     "account"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_1",
+      0.5557
+     ],
+     [
+      "EA1955_s25_1",
+      0.551
+     ],
+     [
+      "EA1955_s27",
+      0.5437
+     ],
+     [
+      "EA1955_s24_4",
+      0.5407
+     ],
+     [
+      "EA1955_s24_8",
+      0.5294
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s73_2",
+      5.31
+     ],
+     [
+      "IRA1967_sch2",
+      3.95
+     ],
+     [
+      "TLB1980_r6_1",
+      3.84
+     ],
+     [
+      "EA1955_s24_3",
+      3.52
+     ],
+     [
+      "EA1955_s27",
+      3.41
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s27",
+     "EA1955_s24_3",
+     "EA1955_s25_1",
+     "EA1955_s24_8",
+     "EA1955_s60E_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.0164
+     ],
+     [
+      "EA1955_s24_1",
+      0.01423
+     ],
+     [
+      "EA1955_s24_8",
+      0.0109
+     ],
+     [
+      "EA1955_s24_4",
+      0.00868
+     ],
+     [
+      "EA1955_s24_3",
+      0.00615
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": 39,
+    "top1_tokens_shared": [
+     "employer",
+     "month"
+    ],
+    "expected": {}
+   },
+   "legal": {
+    "query": "My employer deducts EPF contributions from my wages every month but does not pay them into my EPF account. What can I do?",
+    "gate_score": 0.07423,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "wages",
+     "every",
+     "month",
+     "but",
+     "not",
+     "pay",
+     "them",
+     "into",
+     "account"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_1",
+      0.583
+     ],
+     [
+      "EA1955_s91",
+      0.5677
+     ],
+     [
+      "EA1955_s27",
+      0.5585
+     ],
+     [
+      "EA1955_s15_1",
+      0.5578
+     ],
+     [
+      "EA1955_s24_4",
+      0.5575
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s62",
+      5.49
+     ],
+     [
+      "EA1955_s60E_3",
+      5.48
+     ],
+     [
+      "EA1955_s60F_3",
+      5.38
+     ],
+     [
+      "EA1955_s27",
+      5.03
+     ],
+     [
+      "TLB1980_r6_1",
+      4.96
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s27",
+     "EA1955_s25_1",
+     "EA1955_s24_8",
+     "EA1955_s24_1",
+     "EA1955_s62"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.07423
+     ],
+     [
+      "EA1955_s24_1",
+      0.05562
+     ],
+     [
+      "EA1955_s24_8",
+      0.05165
+     ],
+     [
+      "EA1955_s91",
+      0.04256
+     ],
+     [
+      "EA1955_s24_4",
+      0.03404
+     ]
+    ],
+    "top1_dense_rank": 9,
+    "top1_bm25_rank": 61,
+    "top1_tokens_shared": [
+     "employer",
+     "wages",
+     "month"
+    ],
+    "expected": {}
+   },
+   "glossary": {
+    "query": "My employer deducts EPF from my salary every month but the money isn't showing up in my EPF account. What can I do? (wages; deductions from wages)",
+    "gate_score": 0.34422,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "salary",
+     "every",
+     "month",
+     "but",
+     "money",
+     "up",
+     "account",
+     "wages",
+     "deductions",
+     "wages"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s25_1",
+      0.598
+     ],
+     [
+      "EA1955_s24_2",
+      0.5861
+     ],
+     [
+      "EA1955_s27",
+      0.5822
+     ],
+     [
+      "EA1955_s24_1",
+      0.5814
+     ],
+     [
+      "EA1955_s24_4",
+      0.5804
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s24_2",
+      6.58
+     ],
+     [
+      "EA1955_s24_8",
+      6.25
+     ],
+     [
+      "EA1955_s24_3",
+      6.19
+     ],
+     [
+      "EA1955_s25_1",
+      5.68
+     ],
+     [
+      "EA1955_s27",
+      5.57
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_2",
+     "EA1955_s25_1",
+     "EA1955_s27",
+     "EA1955_s24_8",
+     "EA1955_s24_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.34422
+     ],
+     [
+      "EA1955_s24_1",
+      0.27894
+     ],
+     [
+      "EA1955_s24_8",
+      0.23179
+     ],
+     [
+      "EA1955_s24_4",
+      0.119
+     ],
+     [
+      "EA1955_s24_6",
+      0.11299
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "employer",
+     "month",
+     "wages",
+     "deductions",
+     "wages"
+    ],
+    "expected": {}
+   },
+   "probe_no_topic": {
+    "query": "My employer deducts money from my wages every month. What can I do?",
+    "gate_score": 0.48465,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "money",
+     "wages",
+     "every",
+     "month"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_1",
+      0.6728
+     ],
+     [
+      "EA1955_s24_8",
+      0.6561
+     ],
+     [
+      "EA1955_s59_4",
+      0.642
+     ],
+     [
+      "EA1955_s24_2",
+      0.6406
+     ],
+     [
+      "EA1955_s27",
+      0.6303
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "TLB1980_r6_1",
+      3.85
+     ],
+     [
+      "EA1955_s60E_3",
+      3.55
+     ],
+     [
+      "EA1955_s60F_3",
+      3.51
+     ],
+     [
+      "EA1955_s31_1",
+      3.41
+     ],
+     [
+      "EA1955_s59_3",
+      3.38
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_8",
+     "EA1955_s27",
+     "EA1955_s24_2",
+     "EA1955_s24_1",
+     "TLB1980_r6_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_2",
+      0.48465
+     ],
+     [
+      "EA1955_s24_8",
+      0.43452
+     ],
+     [
+      "EA1955_s24_1",
+      0.16331
+     ],
+     [
+      "EA1955_s24_6",
+      0.08299
+     ],
+     [
+      "EA1955_s25_2",
+      0.02681
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": 14,
+    "top1_tokens_shared": [
+     "employer",
+     "wages",
+     "month"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "GH-OS-02",
+  "group": "B",
+  "region": "peninsular",
+  "expected": [],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+    "gate_score": 0.00489,
+    "passes": false,
+    "bm25_query_tokens": [
+     "only",
+     "work",
+     "part",
+     "time",
+     "still",
+     "have",
+     "deduct",
+     "pay"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_6",
+      0.5866
+     ],
+     [
+      "EA1955_s24_1",
+      0.5324
+     ],
+     [
+      "EA1955_s24_8",
+      0.5264
+     ],
+     [
+      "EA1955_s24_9",
+      0.5257
+     ],
+     [
+      "EA1955_s60I_1D",
+      0.5249
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60I_1D",
+      4.3
+     ],
+     [
+      "EA1955_s60A_9_def_hours_of_work",
+      3.94
+     ],
+     [
+      "IRA1967_s13_7",
+      3.87
+     ],
+     [
+      "EA1955_s2_1_def_part_time_employee",
+      3.77
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      3.73
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60I_1D",
+     "EA1955_s2_1_def_part_time_employee",
+     "EA1955_s2_4A",
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_6",
+      0.00489
+     ],
+     [
+      "EA1955_s24_8",
+      0.00053
+     ],
+     [
+      "EA1955_s24_1",
+      0.00052
+     ],
+     [
+      "EA1955_s24_9",
+      0.00028
+     ],
+     [
+      "EA1955_s2_4A",
+      0.00022
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 213,
+    "top1_tokens_shared": [
+     "pay"
+    ],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+    "gate_score": 0.00489,
+    "passes": false,
+    "bm25_query_tokens": [
+     "only",
+     "work",
+     "part",
+     "time",
+     "still",
+     "have",
+     "deduct",
+     "pay"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_6",
+      0.5866
+     ],
+     [
+      "EA1955_s24_1",
+      0.5324
+     ],
+     [
+      "EA1955_s24_8",
+      0.5264
+     ],
+     [
+      "EA1955_s24_9",
+      0.5257
+     ],
+     [
+      "EA1955_s60I_1D",
+      0.5249
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60I_1D",
+      4.3
+     ],
+     [
+      "EA1955_s60A_9_def_hours_of_work",
+      3.94
+     ],
+     [
+      "IRA1967_s13_7",
+      3.87
+     ],
+     [
+      "EA1955_s2_1_def_part_time_employee",
+      3.77
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      3.73
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60I_1D",
+     "EA1955_s2_1_def_part_time_employee",
+     "EA1955_s2_4A",
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_6",
+      0.00489
+     ],
+     [
+      "EA1955_s24_8",
+      0.00053
+     ],
+     [
+      "EA1955_s24_1",
+      0.00052
+     ],
+     [
+      "EA1955_s24_9",
+      0.00028
+     ],
+     [
+      "EA1955_s2_4A",
+      0.00022
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 213,
+    "top1_tokens_shared": [
+     "pay"
+    ],
+    "expected": {}
+   },
+   "legal": {
+    "query": "I am a part-time employee at a cafe. Must my employer deduct SOCSO contributions from my wages?",
+    "gate_score": 0.10595,
+    "passes": true,
+    "bm25_query_tokens": [
+     "part",
+     "time",
+     "employee",
+     "must",
+     "employer",
+     "deduct",
+     "wages"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_6",
+      0.6076
+     ],
+     [
+      "EA1955_s24_3",
+      0.5377
+     ],
+     [
+      "EA1955_s24_1",
+      0.5329
+     ],
+     [
+      "EA1955_s24_8",
+      0.5297
+     ],
+     [
+      "EA1955_s2_1_def_part_time_employee",
+      0.5238
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s2_1_def_part_time_employee",
+      3.84
+     ],
+     [
+      "EA1955_s2_4A",
+      3.6
+     ],
+     [
+      "EA1955_s60A_9_def_hours_of_work",
+      3.6
+     ],
+     [
+      "EA1955_s29_1",
+      3.44
+     ],
+     [
+      "EA1955_s15_1",
+      3.28
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s2_1_def_part_time_employee",
+     "EA1955_s2_4A",
+     "EA1955_s29_1",
+     "EA1955_s60B",
+     "EA1955_s24_6"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_6",
+      0.10595
+     ],
+     [
+      "EA1955_s24_1",
+      0.01094
+     ],
+     [
+      "EA1955_s24_3",
+      0.0099
+     ],
+     [
+      "EA1955_s24_4",
+      0.00615
+     ],
+     [
+      "EA1955_s24_8",
+      0.00528
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 97,
+    "top1_tokens_shared": [
+     "employee",
+     "employer",
+     "wages"
+    ],
+    "expected": {}
+   },
+   "glossary": {
+    "query": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay? (employer; deductions from wages)",
+    "gate_score": 0.06879,
+    "passes": true,
+    "bm25_query_tokens": [
+     "only",
+     "work",
+     "part",
+     "time",
+     "still",
+     "have",
+     "deduct",
+     "pay",
+     "employer",
+     "deductions",
+     "wages"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_6",
+      0.6211
+     ],
+     [
+      "EA1955_s24_1",
+      0.5724
+     ],
+     [
+      "EA1955_s24_8",
+      0.5682
+     ],
+     [
+      "EA1955_s24_9",
+      0.567
+     ],
+     [
+      "EA1955_s24_3",
+      0.5538
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s91",
+      5.66
+     ],
+     [
+      "EA1955_s19_1",
+      5.24
+     ],
+     [
+      "EA1955_s15_1",
+      5.07
+     ],
+     [
+      "EA1955_s24_3",
+      4.89
+     ],
+     [
+      "EA1955_s24_2",
+      4.52
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_3",
+     "EA1955_s24_1",
+     "EA1955_s24_6",
+     "EA1955_s60I_1D",
+     "EA1955_s2_1_def_part_time_employee"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_1",
+      0.06879
+     ],
+     [
+      "EA1955_s24_6",
+      0.06645
+     ],
+     [
+      "EA1955_s24_2",
+      0.05686
+     ],
+     [
+      "EA1955_s24_8",
+      0.02937
+     ],
+     [
+      "EA1955_s24_4",
+      0.02157
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 11,
+    "top1_tokens_shared": [
+     "employer",
+     "deductions",
+     "wages"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "GH-OS-03",
+  "group": "B",
+  "region": "peninsular",
+  "expected": [],
+  "resolver_decision": "rewrite",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "Why is so much income tax being taken from my salary every month?",
+    "gate_score": 0.00078,
+    "passes": false,
+    "bm25_query_tokens": [
+     "why",
+     "so",
+     "much",
+     "income",
+     "being",
+     "taken",
+     "salary",
+     "every",
+     "month"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_8",
+      0.5266
+     ],
+     [
+      "EA1955_s25_1",
+      0.4947
+     ],
+     [
+      "EA1955_s18A",
+      0.4939
+     ],
+     [
+      "EA1955_s60E_3",
+      0.4901
+     ],
+     [
+      "EA1955_s25_2",
+      0.4893
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25_2",
+      5.05
+     ],
+     [
+      "IRA1967_s59_4",
+      3.76
+     ],
+     [
+      "EA1955_s59_3",
+      3.38
+     ],
+     [
+      "EA1955_s16_1",
+      3.26
+     ],
+     [
+      "IRA1967_s2_def_injury",
+      3.26
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s25_2",
+     "EA1955_s60E_3",
+     "EA1955_s100_4",
+     "EA1955_s24_8",
+     "EA1955_s18A"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_8",
+      0.00078
+     ],
+     [
+      "EA1955_s25_2",
+      0.00019
+     ],
+     [
+      "EA1955_s24_1",
+      0.00013
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.00012
+     ],
+     [
+      "EA1955_s25_1",
+      0.00012
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 17,
+    "top1_tokens_shared": [
+     "month"
+    ],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "Why is so much income tax being deducted from my wages every month?",
+    "gate_score": 0.0121,
+    "passes": false,
+    "bm25_query_tokens": [
+     "why",
+     "so",
+     "much",
+     "income",
+     "being",
+     "deducted",
+     "wages",
+     "every",
+     "month"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_8",
+      0.5817
+     ],
+     [
+      "EA1955_s24_1",
+      0.5431
+     ],
+     [
+      "EA1955_s25_1",
+      0.5222
+     ],
+     [
+      "EA1955_s25_2",
+      0.5196
+     ],
+     [
+      "EA1955_s24_2",
+      0.5179
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25_2",
+      8.34
+     ],
+     [
+      "EA1955_s24_8",
+      5.93
+     ],
+     [
+      "IRA1967_s59_4",
+      3.76
+     ],
+     [
+      "EA1955_s100_4",
+      3.64
+     ],
+     [
+      "EA1955_s59_3",
+      3.38
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_8",
+     "EA1955_s25_2",
+     "EA1955_s18A",
+     "EA1955_s27",
+     "EA1955_s60E_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_8",
+      0.0121
+     ],
+     [
+      "EA1955_s24_2",
+      0.00178
+     ],
+     [
+      "EA1955_s25_2",
+      0.00132
+     ],
+     [
+      "EA1955_s24_1",
+      0.00086
+     ],
+     [
+      "EA1955_s24_6",
+      0.00052
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "deducted",
+     "wages",
+     "month"
+    ],
+    "expected": {}
+   },
+   "legal": {
+    "query": "Why is so much income tax deducted from my wages every month?",
+    "gate_score": 0.0248,
+    "passes": false,
+    "bm25_query_tokens": [
+     "why",
+     "so",
+     "much",
+     "income",
+     "deducted",
+     "wages",
+     "every",
+     "month"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_8",
+      0.5884
+     ],
+     [
+      "EA1955_s24_1",
+      0.5427
+     ],
+     [
+      "EA1955_s24_2",
+      0.5201
+     ],
+     [
+      "EA1955_s25_1",
+      0.5198
+     ],
+     [
+      "EA1955_s25_2",
+      0.5177
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25_2",
+      8.34
+     ],
+     [
+      "EA1955_s24_8",
+      5.93
+     ],
+     [
+      "IRA1967_s59_4",
+      3.76
+     ],
+     [
+      "EA1955_s59_3",
+      3.38
+     ],
+     [
+      "EA1955_s24_6",
+      3.33
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_8",
+     "EA1955_s25_2",
+     "EA1955_s18A",
+     "EA1955_s60E_3",
+     "EA1955_s27"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_8",
+      0.0248
+     ],
+     [
+      "EA1955_s24_2",
+      0.0024
+     ],
+     [
+      "EA1955_s25_2",
+      0.00214
+     ],
+     [
+      "EA1955_s24_1",
+      0.00124
+     ],
+     [
+      "EA1955_s24_6",
+      0.00076
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "deducted",
+     "wages",
+     "month"
+    ],
+    "expected": {}
+   },
+   "glossary": {
+    "query": "Why is so much income tax being deducted from my wages every month? (deductions from wages)",
+    "gate_score": 0.04621,
+    "passes": true,
+    "bm25_query_tokens": [
+     "why",
+     "so",
+     "much",
+     "income",
+     "being",
+     "deducted",
+     "wages",
+     "every",
+     "month",
+     "deductions",
+     "wages"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_8",
+      0.6209
+     ],
+     [
+      "EA1955_s24_1",
+      0.5754
+     ],
+     [
+      "EA1955_s24_2",
+      0.5656
+     ],
+     [
+      "EA1955_s25_2",
+      0.5498
+     ],
+     [
+      "EA1955_s25_1",
+      0.5478
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25_2",
+      9.31
+     ],
+     [
+      "EA1955_s24_8",
+      8.85
+     ],
+     [
+      "EA1955_s24_6",
+      5.89
+     ],
+     [
+      "EA1955_s24_2",
+      5.88
+     ],
+     [
+      "EA1955_s19_1",
+      4.82
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_8",
+     "EA1955_s25_2",
+     "EA1955_s24_2",
+     "EA1955_s24_1",
+     "EA1955_s25_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_8",
+      0.04621
+     ],
+     [
+      "EA1955_s24_2",
+      0.02315
+     ],
+     [
+      "EA1955_s24_1",
+      0.00845
+     ],
+     [
+      "EA1955_s24_9",
+      0.00732
+     ],
+     [
+      "EA1955_s25_2",
+      0.00603
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "deducted",
+     "wages",
+     "month",
+     "deductions",
+     "wages"
+    ],
+    "expected": {}
+   },
+   "probe_no_topic": {
+    "query": "Why is so much being deducted from my wages every month?",
+    "gate_score": 0.04629,
+    "passes": true,
+    "bm25_query_tokens": [
+     "why",
+     "so",
+     "much",
+     "being",
+     "deducted",
+     "wages",
+     "every",
+     "month"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s24_8",
+      0.6267
+     ],
+     [
+      "EA1955_s24_1",
+      0.5777
+     ],
+     [
+      "EA1955_s24_2",
+      0.5658
+     ],
+     [
+      "EA1955_s25_2",
+      0.5642
+     ],
+     [
+      "EA1955_s24_3",
+      0.5547
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25_2",
+      8.34
+     ],
+     [
+      "EA1955_s24_8",
+      5.93
+     ],
+     [
+      "IRA1967_s59_4",
+      3.76
+     ],
+     [
+      "EA1955_s100_4",
+      3.64
+     ],
+     [
+      "EA1955_s59_3",
+      3.38
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s24_8",
+     "EA1955_s25_2",
+     "EA1955_s24_6",
+     "EA1955_s18A",
+     "EA1955_s27"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s24_8",
+      0.04629
+     ],
+     [
+      "EA1955_s25_2",
+      0.02199
+     ],
+     [
+      "EA1955_s24_2",
+      0.0069
+     ],
+     [
+      "EA1955_s24_6",
+      0.00413
+     ],
+     [
+      "EA1955_s24_1",
+      0.00244
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "deducted",
+     "wages",
+     "month"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "GH-OS-04",
+  "group": "B",
+  "region": "peninsular",
+  "expected": [],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "After I resign, can I take out all the money in my EPF?",
+    "gate_score": 0.00086,
+    "passes": false,
+    "bm25_query_tokens": [
+     "after",
+     "resign",
+     "take",
+     "out",
+     "all",
+     "money"
+    ],
+    "dense_top5": [
+     [
+      "NWCC2011_s58_2",
+      0.5363
+     ],
+     [
+      "TLB1980_r4_4",
+      0.532
+     ],
+     [
+      "TLB1980_r4_2",
+      0.5235
+     ],
+     [
+      "TLB1980_r15_2",
+      0.5172
+     ],
+     [
+      "EA1955_s60E_2",
+      0.5163
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s38_1",
+      5.02
+     ],
+     [
+      "NWCC2011_s10_2",
+      3.84
+     ],
+     [
+      "EA1955_s60E_2",
+      3.44
+     ],
+     [
+      "IRA1967_s48",
+      2.85
+     ],
+     [
+      "IRA1967_s49",
+      2.78
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60E_2",
+     "IRA1967_s38_1",
+     "NWCC2011_s58_2",
+     "NWCC2011_s10_2",
+     "TLB1980_r4_4"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r15_2",
+      0.00086
+     ],
+     [
+      "EA1955_s25_1",
+      0.00018
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00012
+     ],
+     [
+      "TLB1980_r4_4",
+      0.0001
+     ],
+     [
+      "EA1955_s60E_2A",
+      8e-05
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "After I resign, can I take out all the money in my EPF?",
+    "gate_score": 0.00086,
+    "passes": false,
+    "bm25_query_tokens": [
+     "after",
+     "resign",
+     "take",
+     "out",
+     "all",
+     "money"
+    ],
+    "dense_top5": [
+     [
+      "NWCC2011_s58_2",
+      0.5363
+     ],
+     [
+      "TLB1980_r4_4",
+      0.532
+     ],
+     [
+      "TLB1980_r4_2",
+      0.5235
+     ],
+     [
+      "TLB1980_r15_2",
+      0.5172
+     ],
+     [
+      "EA1955_s60E_2",
+      0.5163
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s38_1",
+      5.02
+     ],
+     [
+      "NWCC2011_s10_2",
+      3.84
+     ],
+     [
+      "EA1955_s60E_2",
+      3.44
+     ],
+     [
+      "IRA1967_s48",
+      2.85
+     ],
+     [
+      "IRA1967_s49",
+      2.78
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60E_2",
+     "IRA1967_s38_1",
+     "NWCC2011_s58_2",
+     "NWCC2011_s10_2",
+     "TLB1980_r4_4"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r15_2",
+      0.00086
+     ],
+     [
+      "EA1955_s25_1",
+      0.00018
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00012
+     ],
+     [
+      "TLB1980_r4_4",
+      0.0001
+     ],
+     [
+      "EA1955_s60E_2A",
+      8e-05
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {}
+   },
+   "legal": {
+    "query": "After I terminate my contract of service by resigning, can I withdraw all my EPF savings?",
+    "gate_score": 0.01957,
+    "passes": false,
+    "bm25_query_tokens": [
+     "after",
+     "terminate",
+     "contract",
+     "service",
+     "withdraw",
+     "all",
+     "savings"
+    ],
+    "dense_top5": [
+     [
+      "NWCC2011_s58_2",
+      0.5372
+     ],
+     [
+      "TLB1980_r4_2",
+      0.5341
+     ],
+     [
+      "TLB1980_r4_4",
+      0.5295
+     ],
+     [
+      "TLB1980_r4_1",
+      0.5258
+     ],
+     [
+      "EA1955_s21_1",
+      0.5187
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s13_2",
+      4.81
+     ],
+     [
+      "EA1955_s12_1",
+      4.73
+     ],
+     [
+      "EA1955_s14_3",
+      4.17
+     ],
+     [
+      "EA1955_s60M",
+      4.13
+     ],
+     [
+      "TLB1980_r10_1",
+      3.84
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s13_1",
+     "EA1955_s21_2",
+     "EA1955_s14_3",
+     "TLB1980_r4_1",
+     "TLB1980_r8_2"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r4_1",
+      0.01957
+     ],
+     [
+      "TLB1980_r10_1",
+      0.01116
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00674
+     ],
+     [
+      "EA1955_s14_3",
+      0.00649
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.00644
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": 18,
+    "top1_tokens_shared": [
+     "after",
+     "contract",
+     "service"
+    ],
+    "expected": {}
+   },
+   "glossary": {
+    "query": "After I resign, can I withdraw all the money in my Employees Provident Fund (EPF) account? (termination of contract of service by the employee; notice of termination)",
+    "gate_score": 0.58451,
+    "passes": true,
+    "bm25_query_tokens": [
+     "after",
+     "resign",
+     "withdraw",
+     "all",
+     "money",
+     "employees",
+     "provident",
+     "fund",
+     "account",
+     "termination",
+     "contract",
+     "service",
+     "employee",
+     "notice",
+     "termination"
+    ],
+    "dense_top5": [
+     [
+      "TLB1980_r4_4",
+      0.628
+     ],
+     [
+      "TLB1980_r4_2",
+      0.6114
+     ],
+     [
+      "TLB1980_r4_1",
+      0.5977
+     ],
+     [
+      "EA1955_s60E_2A",
+      0.5971
+     ],
+     [
+      "EA1955_s21_2",
+      0.5961
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s2_1_def_wages",
+      9.21
+     ],
+     [
+      "EA1955_s21_2",
+      7.26
+     ],
+     [
+      "TLB1980_r4_2",
+      7.06
+     ],
+     [
+      "EA1955_s13_2",
+      7.04
+     ],
+     [
+      "EA1955_s12_1",
+      7.04
+     ]
+    ],
+    "rrf_top5": [
+     "TLB1980_r4_2",
+     "EA1955_s21_2",
+     "TLB1980_r4_1",
+     "EA1955_s13_1",
+     "EA1955_s60E_2A"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s12_3",
+      0.58451
+     ],
+     [
+      "TLB1980_r4_1",
+      0.43821
+     ],
+     [
+      "EA1955_s12_1",
+      0.40946
+     ],
+     [
+      "EA1955_s13_1",
+      0.365
+     ],
+     [
+      "EA1955_s13_2",
+      0.31395
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": 22,
+    "top1_tokens_shared": [
+     "termination",
+     "contract",
+     "service",
+     "employee",
+     "notice",
+     "termination"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "GH-OS-06",
+  "group": "B",
+  "region": "peninsular",
+  "expected": [],
+  "resolver_decision": "rewrite",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "What's the usual notice period for ending a room rental agreement?",
+    "gate_score": 0.00108,
+    "passes": false,
+    "bm25_query_tokens": [
+     "usual",
+     "notice",
+     "period",
+     "ending",
+     "rental",
+     "agreement"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s12_2",
+      0.5796
+     ],
+     [
+      "EA1955_s18_1",
+      0.5698
+     ],
+     [
+      "EA1955_s57",
+      0.5673
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.5533
+     ],
+     [
+      "EA1955_s25A_4",
+      0.5388
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s17_2",
+      3.44
+     ],
+     [
+      "EA1955_s12_4",
+      3.2
+     ],
+     [
+      "IRA1967_s16_1",
+      3.15
+     ],
+     [
+      "TLB1980_r3_1",
+      3.1
+     ],
+     [
+      "IRA1967_s14_2",
+      3.02
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s25A_4",
+     "EA1955_s12_4",
+     "TLB1980_r3_1",
+     "EA1955_s12_2",
+     "IRA1967_s17_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s25A_4",
+      0.00108
+     ],
+     [
+      "EA1955_s12_2",
+      0.00088
+     ],
+     [
+      "EA1955_s57",
+      0.00056
+     ],
+     [
+      "EA1955_s12_4",
+      0.00043
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.0002
+     ]
+    ],
+    "top1_dense_rank": 5,
+    "top1_bm25_rank": 9,
+    "top1_tokens_shared": [
+     "notice",
+     "period"
+    ],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "What is the usual notice period for terminating a room rental agreement?",
+    "gate_score": 0.00304,
+    "passes": false,
+    "bm25_query_tokens": [
+     "usual",
+     "notice",
+     "period",
+     "rental",
+     "agreement"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s57",
+      0.5873
+     ],
+     [
+      "EA1955_s12_2",
+      0.5794
+     ],
+     [
+      "EA1955_s18_1",
+      0.5699
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.556
+     ],
+     [
+      "EA1955_s60KA_2",
+      0.5519
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s17_2",
+      3.44
+     ],
+     [
+      "EA1955_s12_4",
+      3.2
+     ],
+     [
+      "IRA1967_s16_1",
+      3.15
+     ],
+     [
+      "IRA1967_s14_2",
+      3.02
+     ],
+     [
+      "EA1955_s6",
+      2.87
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s25A_4",
+     "EA1955_s57",
+     "IRA1967_s17_2",
+     "EA1955_s12_2",
+     "EA1955_s12_4"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s12_2",
+      0.00304
+     ],
+     [
+      "EA1955_s57",
+      0.00222
+     ],
+     [
+      "EA1955_s12_4",
+      0.00151
+     ],
+     [
+      "EA1955_s25A_4",
+      0.00069
+     ],
+     [
+      "EA1955_s42_2",
+      0.00059
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 30,
+    "top1_tokens_shared": [
+     "notice"
+    ],
+    "expected": {}
+   },
+   "legal": {
+    "query": "What is the usual notice period to terminate a room tenancy agreement?",
+    "gate_score": 0.00512,
+    "passes": false,
+    "bm25_query_tokens": [
+     "usual",
+     "notice",
+     "period",
+     "terminate",
+     "agreement"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s57",
+      0.5905
+     ],
+     [
+      "EA1955_s12_2",
+      0.5708
+     ],
+     [
+      "EA1955_s18_1",
+      0.563
+     ],
+     [
+      "EA1955_s13_1",
+      0.5599
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.5541
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s42_1",
+      3.86
+     ],
+     [
+      "EA1955_s12_1",
+      3.8
+     ],
+     [
+      "EA1955_s13_2",
+      3.66
+     ],
+     [
+      "EA1955_s13_1",
+      3.52
+     ],
+     [
+      "IRA1967_s17_2",
+      3.44
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s13_1",
+     "EA1955_s57",
+     "EA1955_s12_1",
+     "EA1955_s25A_4",
+     "EA1955_s42_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s57",
+      0.00512
+     ],
+     [
+      "EA1955_s12_2",
+      0.00128
+     ],
+     [
+      "EA1955_s12_4",
+      0.00106
+     ],
+     [
+      "EA1955_s13_1",
+      0.00063
+     ],
+     [
+      "EA1955_s25A_4",
+      0.00042
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 17,
+    "top1_tokens_shared": [
+     "notice",
+     "terminate"
+    ],
+    "expected": {}
+   },
+   "glossary": {
+    "query": "What is the usual notice period for terminating a room rental agreement? (notice of termination of contract)",
+    "gate_score": 0.28897,
+    "passes": true,
+    "bm25_query_tokens": [
+     "usual",
+     "notice",
+     "period",
+     "rental",
+     "agreement",
+     "notice",
+     "termination",
+     "contract"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s57",
+      0.6085
+     ],
+     [
+      "EA1955_s12_2",
+      0.6069
+     ],
+     [
+      "EA1955_s18_1",
+      0.5977
+     ],
+     [
+      "EA1955_s13_1",
+      0.5791
+     ],
+     [
+      "NWCC2011_s12_2",
+      0.5726
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s12_4",
+      7.61
+     ],
+     [
+      "EA1955_s12_1",
+      6.24
+     ],
+     [
+      "EA1955_s13_1",
+      6.2
+     ],
+     [
+      "EA1955_s13_2",
+      6.13
+     ],
+     [
+      "TLB1980_r10_1",
+      5.65
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s13_1",
+     "EA1955_s12_2",
+     "EA1955_s57",
+     "EA1955_s12_1",
+     "EA1955_s12_4"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s12_2",
+      0.28897
+     ],
+     [
+      "EA1955_s57",
+      0.08663
+     ],
+     [
+      "EA1955_s12_1",
+      0.03684
+     ],
+     [
+      "EA1955_s12_4",
+      0.03429
+     ],
+     [
+      "EA1955_s13_1",
+      0.00913
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 6,
+    "top1_tokens_shared": [
+     "notice",
+     "notice",
+     "termination",
+     "contract"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "GH-OS-09",
+  "group": "B",
+  "region": "peninsular",
+  "expected": [],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out?",
+    "gate_score": 0.00024,
+    "passes": false,
+    "bm25_query_tokens": [
+     "leave",
+     "job",
+     "final",
+     "salary",
+     "worked",
+     "out"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s18A",
+      0.5621
+     ],
+     [
+      "EA1955_s60E_3",
+      0.5483
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.5362
+     ],
+     [
+      "IRA1967_sch2",
+      0.5273
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.5256
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25A_6",
+      3.46
+     ],
+     [
+      "IRA1967_sch2",
+      3.02
+     ],
+     [
+      "IRA1967_s6",
+      2.91
+     ],
+     [
+      "EA1955_s60E_1B",
+      2.47
+     ],
+     [
+      "TLB1980_r2_def_continuous_contract_of_service",
+      2.28
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s60E_3",
+     "EA1955_s60E_2",
+     "EA1955_s60F_3",
+     "EA1955_s18A"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r3_1",
+      0.00024
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.00022
+     ],
+     [
+      "EA1955_s18A",
+      0.00019
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00018
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.00018
+     ]
+    ],
+    "top1_dense_rank": 6,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out?",
+    "gate_score": 0.00024,
+    "passes": false,
+    "bm25_query_tokens": [
+     "leave",
+     "job",
+     "final",
+     "salary",
+     "worked",
+     "out"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s18A",
+      0.5621
+     ],
+     [
+      "EA1955_s60E_3",
+      0.5483
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.5362
+     ],
+     [
+      "IRA1967_sch2",
+      0.5273
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.5256
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25A_6",
+      3.46
+     ],
+     [
+      "IRA1967_sch2",
+      3.02
+     ],
+     [
+      "IRA1967_s6",
+      2.91
+     ],
+     [
+      "EA1955_s60E_1B",
+      2.47
+     ],
+     [
+      "TLB1980_r2_def_continuous_contract_of_service",
+      2.28
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "EA1955_s60E_3",
+     "EA1955_s60E_2",
+     "EA1955_s60F_3",
+     "EA1955_s18A"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r3_1",
+      0.00024
+     ],
+     [
+      "EA1955_s60I_1C",
+      0.00022
+     ],
+     [
+      "EA1955_s18A",
+      0.00019
+     ],
+     [
+      "TLB1980_r4_2",
+      0.00018
+     ],
+     [
+      "EA1955_s60I_1A",
+      0.00018
+     ]
+    ],
+    "top1_dense_rank": 6,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {}
+   },
+   "legal": {
+    "query": "If I terminate my contract of service in June, how is income tax on my final wages calculated?",
+    "gate_score": 0.01578,
+    "passes": false,
+    "bm25_query_tokens": [
+     "terminate",
+     "contract",
+     "service",
+     "income",
+     "final",
+     "wages",
+     "calculated"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s18A",
+      0.5931
+     ],
+     [
+      "EA1955_s21_2",
+      0.5839
+     ],
+     [
+      "TLB1980_r3_1",
+      0.5711
+     ],
+     [
+      "EA1955_s21_1",
+      0.566
+     ],
+     [
+      "EA1955_s20",
+      0.5601
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s13_2",
+      4.81
+     ],
+     [
+      "EA1955_s12_1",
+      4.73
+     ],
+     [
+      "EA1955_s13_1",
+      4.34
+     ],
+     [
+      "EA1955_s14_3",
+      4.17
+     ],
+     [
+      "EA1955_s60M",
+      4.13
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s13_1",
+     "TLB1980_r3_1",
+     "TLB1980_r6_1",
+     "EA1955_s57",
+     "EA1955_s13_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s21_2",
+      0.01578
+     ],
+     [
+      "EA1955_s21_1",
+      0.01358
+     ],
+     [
+      "EA1955_s13_1",
+      0.00888
+     ],
+     [
+      "TLB1980_r3_1",
+      0.00755
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.00677
+     ]
+    ],
+    "top1_dense_rank": 2,
+    "top1_bm25_rank": 26,
+    "top1_tokens_shared": [
+     "contract",
+     "service",
+     "wages"
+    ],
+    "expected": {}
+   },
+   "glossary": {
+    "query": "If I leave my job in June, how is the tax on my final salary worked out? (wages; payment of wages on termination of contract)",
+    "gate_score": 0.15883,
+    "passes": true,
+    "bm25_query_tokens": [
+     "leave",
+     "job",
+     "final",
+     "salary",
+     "worked",
+     "out",
+     "wages",
+     "payment",
+     "wages",
+     "termination",
+     "contract"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s21_2",
+      0.6153
+     ],
+     [
+      "TLB1980_r3_1",
+      0.6097
+     ],
+     [
+      "TLB1980_r4_2",
+      0.6017
+     ],
+     [
+      "EA1955_s18A",
+      0.5987
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.5962
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s25A_6",
+      6.12
+     ],
+     [
+      "EA1955_s24_9",
+      5.42
+     ],
+     [
+      "EA1955_s31_2_def_wages",
+      5.16
+     ],
+     [
+      "TLB1980_r6_1",
+      4.84
+     ],
+     [
+      "EA1955_s20",
+      4.73
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s21_2",
+     "EA1955_s20",
+     "EA1955_s31_2_def_wages",
+     "TLB1980_r6_1",
+     "TLB1980_r4_2"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s21_1",
+      0.15883
+     ],
+     [
+      "EA1955_s21_2",
+      0.11338
+     ],
+     [
+      "EA1955_s20",
+      0.0485
+     ],
+     [
+      "TLB1980_r6_1",
+      0.02311
+     ],
+     [
+      "EA1955_s81E_2",
+      0.02121
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": 12,
+    "top1_tokens_shared": [
+     "wages",
+     "payment",
+     "wages",
+     "termination",
+     "contract"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "RDT-009",
+  "group": "B-prod",
+  "region": null,
+  "expected": [],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+    "gate_score": 0.08036,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "has",
+     "failed",
+     "pay",
+     "6",
+     "months",
+     "leaving",
+     "full",
+     "final",
+     "settlement",
+     "within",
+     "45",
+     "days",
+     "last",
+     "working",
+     "day",
+     "include",
+     "unpaid",
+     "should",
+     "those",
+     "45",
+     "days",
+     "should"
+    ],
+    "dense_top5": [
+     [
+      "SWK76_s109_1",
+      0.6363
+     ],
+     [
+      "SWK76_s109_5",
+      0.6332
+     ],
+     [
+      "EA1955_s21_2",
+      0.6206
+     ],
+     [
+      "SWK76_s109_2",
+      0.6142
+     ],
+     [
+      "SBH67_s87_2",
+      0.6093
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "SWK76_s11_1",
+      8.49
+     ],
+     [
+      "SBH67_s10_1",
+      8.03
+     ],
+     [
+      "EA1955_s60D_4",
+      7.63
+     ],
+     [
+      "SBH67_s103_10",
+      7.63
+     ],
+     [
+      "SWK76_s104_10",
+      7.63
+     ]
+    ],
+    "rrf_top5": [
+     "SBH67_s104D_1",
+     "EA1955_s60E_1",
+     "SWK76_s105D_1",
+     "TLB1980_r12_3",
+     "SWK76_s109_1"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r12_3",
+      0.08036
+     ],
+     [
+      "TLB1980_r11_1",
+      0.02904
+     ],
+     [
+      "SBH67_s104D_1",
+      0.00541
+     ],
+     [
+      "EA1955_s60E_1",
+      0.0041
+     ],
+     [
+      "SBH67_s10_1",
+      0.0034
+     ]
+    ],
+    "top1_dense_rank": 18,
+    "top1_bm25_rank": 15,
+    "top1_tokens_shared": [
+     "employer",
+     "within",
+     "days",
+     "day",
+     "those",
+     "days"
+    ],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+    "gate_score": 0.08036,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "has",
+     "failed",
+     "pay",
+     "6",
+     "months",
+     "leaving",
+     "full",
+     "final",
+     "settlement",
+     "within",
+     "45",
+     "days",
+     "last",
+     "working",
+     "day",
+     "include",
+     "unpaid",
+     "should",
+     "those",
+     "45",
+     "days",
+     "should"
+    ],
+    "dense_top5": [
+     [
+      "SWK76_s109_1",
+      0.6363
+     ],
+     [
+      "SWK76_s109_5",
+      0.6332
+     ],
+     [
+      "EA1955_s21_2",
+      0.6206
+     ],
+     [
+      "SWK76_s109_2",
+      0.6142
+     ],
+     [
+      "SBH67_s87_2",
+      0.6093
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "SWK76_s11_1",
+      8.49
+     ],
+     [
+      "SBH67_s10_1",
+      8.03
+     ],
+     [
+      "EA1955_s60D_4",
+      7.63
+     ],
+     [
+      "SBH67_s103_10",
+      7.63
+     ],
+     [
+      "SWK76_s104_10",
+      7.63
+     ]
+    ],
+    "rrf_top5": [
+     "SBH67_s104D_1",
+     "EA1955_s60E_1",
+     "SWK76_s105D_1",
+     "TLB1980_r12_3",
+     "SWK76_s109_1"
+    ],
+    "rerank_top5": [
+     [
+      "TLB1980_r12_3",
+      0.08036
+     ],
+     [
+      "TLB1980_r11_1",
+      0.02904
+     ],
+     [
+      "SBH67_s104D_1",
+      0.00541
+     ],
+     [
+      "EA1955_s60E_1",
+      0.0041
+     ],
+     [
+      "SBH67_s10_1",
+      0.0034
+     ]
+    ],
+    "top1_dense_rank": 18,
+    "top1_bm25_rank": 15,
+    "top1_tokens_shared": [
+     "employer",
+     "within",
+     "days",
+     "day",
+     "those",
+     "days"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "SBH-033",
+  "group": "B-prod",
+  "region": "sabah",
+  "expected": [],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+    "gate_score": 0.04225,
+    "passes": true,
+    "bm25_query_tokens": [
+     "during",
+     "period",
+     "monthly",
+     "employees",
+     "entitled",
+     "wages"
+    ],
+    "dense_top5": [
+     [
+      "SBH67_s91A_2",
+      0.6053
+     ],
+     [
+      "SBH67_s83_8",
+      0.6008
+     ],
+     [
+      "SBH67_s2_1_def_wage_period",
+      0.5987
+     ],
+     [
+      "SBH67_s107C",
+      0.5969
+     ],
+     [
+      "SBH67_s104EA_4",
+      0.577
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "SBH67_s83_8",
+      6.13
+     ],
+     [
+      "SBH67_s104E_5",
+      5.3
+     ],
+     [
+      "SBH67_s104EA_4",
+      4.55
+     ],
+     [
+      "SBH67_s108_1",
+      4.44
+     ],
+     [
+      "SBH67_s103_3",
+      4.21
+     ]
+    ],
+    "rrf_top5": [
+     "SBH67_s83_8",
+     "SBH67_s104EA_4",
+     "SBH67_s91A_2",
+     "SBH67_s104E_5",
+     "SBH67_s104E_4"
+    ],
+    "rerank_top5": [
+     [
+      "SBH67_s103_6",
+      0.04225
+     ],
+     [
+      "SBH67_s83_8",
+      0.01858
+     ],
+     [
+      "SBH67_s103_5",
+      0.00612
+     ],
+     [
+      "SBH67_s104E_4",
+      0.00522
+     ],
+     [
+      "SBH67_s2_3",
+      0.00489
+     ]
+    ],
+    "top1_dense_rank": 21,
+    "top1_bm25_rank": 9,
+    "top1_tokens_shared": [
+     "period",
+     "monthly",
+     "entitled",
+     "wages"
+    ],
+    "expected": {}
+   },
+   "resolver": {
+    "query": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+    "gate_score": 0.04225,
+    "passes": true,
+    "bm25_query_tokens": [
+     "during",
+     "period",
+     "monthly",
+     "employees",
+     "entitled",
+     "wages"
+    ],
+    "dense_top5": [
+     [
+      "SBH67_s91A_2",
+      0.6053
+     ],
+     [
+      "SBH67_s83_8",
+      0.6008
+     ],
+     [
+      "SBH67_s2_1_def_wage_period",
+      0.5987
+     ],
+     [
+      "SBH67_s107C",
+      0.5969
+     ],
+     [
+      "SBH67_s104EA_4",
+      0.577
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "SBH67_s83_8",
+      6.13
+     ],
+     [
+      "SBH67_s104E_5",
+      5.3
+     ],
+     [
+      "SBH67_s104EA_4",
+      4.55
+     ],
+     [
+      "SBH67_s108_1",
+      4.44
+     ],
+     [
+      "SBH67_s103_3",
+      4.21
+     ]
+    ],
+    "rrf_top5": [
+     "SBH67_s83_8",
+     "SBH67_s104EA_4",
+     "SBH67_s91A_2",
+     "SBH67_s104E_5",
+     "SBH67_s104E_4"
+    ],
+    "rerank_top5": [
+     [
+      "SBH67_s103_6",
+      0.04225
+     ],
+     [
+      "SBH67_s83_8",
+      0.01858
+     ],
+     [
+      "SBH67_s103_5",
+      0.00612
+     ],
+     [
+      "SBH67_s104E_4",
+      0.00522
+     ],
+     [
+      "SBH67_s2_3",
+      0.00489
+     ]
+    ],
+    "top1_dense_rank": 21,
+    "top1_bm25_rank": 9,
+    "top1_tokens_shared": [
+     "period",
+     "monthly",
+     "entitled",
+     "wages"
+    ],
+    "expected": {}
+   }
+  }
+ },
+ {
+  "id": "GH-IS-16",
+  "group": "C",
+  "region": "sarawak",
+  "expected": [
+   "IRA1967_s20_1A"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim?",
+    "gate_score": 0.03691,
+    "passes": true,
+    "bm25_query_tokens": [
+     "think",
+     "was",
+     "long",
+     "have",
+     "make",
+     "claim"
+    ],
+    "dense_top5": [
+     [
+      "SWK76_s3_3",
+      0.6044
+     ],
+     [
+      "IRA1967_s9_3",
+      0.6034
+     ],
+     [
+      "SWK76_s14_1",
+      0.6029
+     ],
+     [
+      "IRA1967_sch2",
+      0.602
+     ],
+     [
+      "SWK76_s105D_1",
+      0.582
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s10A",
+      4.26
+     ],
+     [
+      "IRA1967_s9_4A",
+      3.48
+     ],
+     [
+      "IRA1967_s12",
+      3.45
+     ],
+     [
+      "IRA1967_s9_1B",
+      3.11
+     ],
+     [
+      "SWK76_s105_12",
+      2.95
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_s9_3",
+     "IRA1967_s12",
+     "IRA1967_s9_4",
+     "IRA1967_s10A",
+     "SWK76_s3_3"
+    ],
+    "rerank_top5": [
+     [
+      "IRA1967_s33C_1",
+      0.03691
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.01133
+     ],
+     [
+      "IRA1967_s9_3",
+      0.00832
+     ],
+     [
+      "IRA1967_s12",
+      0.00654
+     ],
+     [
+      "SWK76_s3_3",
+      0.00587
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {
+     "IRA1967_s20_1A": {
+      "dense_rank": 6,
+      "cosine": 0.5766,
+      "bm25_rank": null,
+      "rrf_rank": 12,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.01133,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": []
+     }
+    }
+   },
+   "resolver": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim?",
+    "gate_score": 0.03691,
+    "passes": true,
+    "bm25_query_tokens": [
+     "think",
+     "was",
+     "long",
+     "have",
+     "make",
+     "claim"
+    ],
+    "dense_top5": [
+     [
+      "SWK76_s3_3",
+      0.6044
+     ],
+     [
+      "IRA1967_s9_3",
+      0.6034
+     ],
+     [
+      "SWK76_s14_1",
+      0.6029
+     ],
+     [
+      "IRA1967_sch2",
+      0.602
+     ],
+     [
+      "SWK76_s105D_1",
+      0.582
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s10A",
+      4.26
+     ],
+     [
+      "IRA1967_s9_4A",
+      3.48
+     ],
+     [
+      "IRA1967_s12",
+      3.45
+     ],
+     [
+      "IRA1967_s9_1B",
+      3.11
+     ],
+     [
+      "SWK76_s105_12",
+      2.95
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_s9_3",
+     "IRA1967_s12",
+     "IRA1967_s9_4",
+     "IRA1967_s10A",
+     "SWK76_s3_3"
+    ],
+    "rerank_top5": [
+     [
+      "IRA1967_s33C_1",
+      0.03691
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.01133
+     ],
+     [
+      "IRA1967_s9_3",
+      0.00832
+     ],
+     [
+      "IRA1967_s12",
+      0.00654
+     ],
+     [
+      "SWK76_s3_3",
+      0.00587
+     ]
+    ],
+    "top1_dense_rank": 7,
+    "top1_bm25_rank": null,
+    "top1_tokens_shared": [],
+    "expected": {
+     "IRA1967_s20_1A": {
+      "dense_rank": 6,
+      "cosine": 0.5766,
+      "bm25_rank": null,
+      "rrf_rank": 12,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.01133,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": []
+     }
+    }
+   },
+   "legal": {
+    "query": "I think I was dismissed without just cause or excuse. How long do I have to make a claim?",
+    "gate_score": 0.75833,
+    "passes": true,
+    "bm25_query_tokens": [
+     "think",
+     "was",
+     "dismissed",
+     "without",
+     "just",
+     "cause",
+     "excuse",
+     "long",
+     "have",
+     "make",
+     "claim"
+    ],
+    "dense_top5": [
+     [
+      "IRA1967_s20_1A",
+      0.6366
+     ],
+     [
+      "IRA1967_sch2",
+      0.6229
+     ],
+     [
+      "IRA1967_s9_3",
+      0.619
+     ],
+     [
+      "SWK76_s14_1",
+      0.6141
+     ],
+     [
+      "IRA1967_s20_1",
+      0.5978
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s20_1",
+      10.89
+     ],
+     [
+      "IRA1967_sch2",
+      8.46
+     ],
+     [
+      "IRA1967_s2_def_maliciously",
+      7.82
+     ],
+     [
+      "IRA1967_s13_8",
+      5.96
+     ],
+     [
+      "SWK76_s8D_1",
+      4.65
+     ]
+    ],
+    "rrf_top5": [
+     "IRA1967_sch2",
+     "IRA1967_s20_1",
+     "SWK76_s14A_2",
+     "IRA1967_s20_9",
+     "SWK76_s88_5"
+    ],
+    "rerank_top5": [
+     [
+      "IRA1967_s20_1",
+      0.75833
+     ],
+     [
+      "IRA1967_s20_1A",
+      0.59954
+     ],
+     [
+      "IRA1967_sch2",
+      0.41235
+     ],
+     [
+      "IRA1967_s13_8",
+      0.1817
+     ],
+     [
+      "SWK76_s14_1",
+      0.02527
+     ]
+    ],
+    "top1_dense_rank": 5,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "was",
+     "dismissed",
+     "without",
+     "just",
+     "cause",
+     "excuse",
+     "make"
+    ],
+    "expected": {
+     "IRA1967_s20_1A": {
+      "dense_rank": 1,
+      "cosine": 0.6366,
+      "bm25_rank": 62,
+      "rrf_rank": 9,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.60042,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "dismissed"
+      ]
+     }
+    }
+   },
+   "glossary": {
+    "query": "I think I was sacked unfairly. How long do I have to make a claim? (dismissal; termination of contract of service by the employer)",
+    "gate_score": 0.37182,
+    "passes": true,
+    "bm25_query_tokens": [
+     "think",
+     "was",
+     "long",
+     "have",
+     "make",
+     "claim",
+     "dismissal",
+     "termination",
+     "contract",
+     "service",
+     "employer"
+    ],
+    "dense_top5": [
+     [
+      "SWK76_s14_1",
+      0.6717
+     ],
+     [
+      "SWK76_s14A_2",
+      0.6656
+     ],
+     [
+      "SWK76_s109_5",
+      0.659
+     ],
+     [
+      "SWK76_s12_3",
+      0.6581
+     ],
+     [
+      "A1754_s52_122AJ",
+      0.6505
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "SWK76_s97_1",
+      6.89
+     ],
+     [
+      "IRA1967_s10_2",
+      6.39
+     ],
+     [
+      "SWK76_s8D_1",
+      6.25
+     ],
+     [
+      "SWK76_s12_3",
+      5.42
+     ],
+     [
+      "A1754_s41",
+      4.57
+     ]
+    ],
+    "rrf_top5": [
+     "SWK76_s12_3",
+     "SWK76_s97_1",
+     "A1754_s41",
+     "SWK76_s13_1",
+     "IRA1967_s9_3"
+    ],
+    "rerank_top5": [
+     [
+      "SWK76_s14_1",
+      0.37182
+     ],
+     [
+      "SWK76_s109_3",
+      0.13432
+     ],
+     [
+      "A1754_s41",
+      0.12929
+     ],
+     [
+      "SWK76_s109_5",
+      0.08961
+     ],
+     [
+      "SWK76_s105D_5",
+      0.07558
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 54,
+    "top1_tokens_shared": [
+     "termination",
+     "contract",
+     "service",
+     "employer"
+    ],
+    "expected": {
+     "IRA1967_s20_1A": {
+      "dense_rank": 29,
+      "cosine": 0.6097,
+      "bm25_rank": 131,
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "rerank_score_direct": 0.01439,
+      "lost_at": "candidates (dense and BM25 both miss top 20)",
+      "query_tokens_in_chunk": [
+       "dismissal"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "GH-IS-05",
+  "group": "C",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_1"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+    "gate_score": 0.10393,
+    "passes": true,
+    "bm25_query_tokens": [
+     "manager",
+     "expects",
+     "whole",
+     "stay",
+     "until",
+     "should",
+     "paid",
+     "hours"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.5885
+     ],
+     [
+      "EA1955_s100_2",
+      0.5567
+     ],
+     [
+      "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+      0.5562
+     ],
+     [
+      "EA1955_s60A_6",
+      0.5502
+     ],
+     [
+      "EA1955_s100_1",
+      0.5482
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s33B",
+      5.01
+     ],
+     [
+      "EA1955_s78_1",
+      4.25
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      3.68
+     ],
+     [
+      "EA1955_s87",
+      2.88
+     ],
+     [
+      "EA1955_s60_3",
+      2.76
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+     "EA1955_s60_3",
+     "EA1955_s60A_1",
+     "IRA1967_s33B"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.10393
+     ],
+     [
+      "EA1955_s60_3",
+      0.00838
+     ],
+     [
+      "EA1955_s60A_6",
+      0.0052
+     ],
+     [
+      "EA1955_s19_2",
+      0.0045
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00405
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 3,
+    "top1_tokens_shared": [
+     "whole",
+     "paid",
+     "hours"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.5885,
+      "bm25_rank": 3,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.10429,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "whole",
+       "paid",
+       "hours"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 12,
+      "cosine": 0.5302,
+      "bm25_rank": 12,
+      "rrf_rank": 4,
+      "rerank_rank": 7,
+      "rerank_score_direct": 0.00268,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "hours"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours?",
+    "gate_score": 0.10393,
+    "passes": true,
+    "bm25_query_tokens": [
+     "manager",
+     "expects",
+     "whole",
+     "stay",
+     "until",
+     "should",
+     "paid",
+     "hours"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.5885
+     ],
+     [
+      "EA1955_s100_2",
+      0.5567
+     ],
+     [
+      "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+      0.5562
+     ],
+     [
+      "EA1955_s60A_6",
+      0.5502
+     ],
+     [
+      "EA1955_s100_1",
+      0.5482
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "IRA1967_s33B",
+      5.01
+     ],
+     [
+      "EA1955_s78_1",
+      4.25
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      3.68
+     ],
+     [
+      "EA1955_s87",
+      2.88
+     ],
+     [
+      "EA1955_s60_3",
+      2.76
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+     "EA1955_s60_3",
+     "EA1955_s60A_1",
+     "IRA1967_s33B"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.10393
+     ],
+     [
+      "EA1955_s60_3",
+      0.00838
+     ],
+     [
+      "EA1955_s60A_6",
+      0.0052
+     ],
+     [
+      "EA1955_s19_2",
+      0.0045
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00405
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 3,
+    "top1_tokens_shared": [
+     "whole",
+     "paid",
+     "hours"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.5885,
+      "bm25_rank": 3,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.10429,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "whole",
+       "paid",
+       "hours"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 12,
+      "cosine": 0.5302,
+      "bm25_rank": 12,
+      "rrf_rank": 4,
+      "rerank_rank": 7,
+      "rerank_score_direct": 0.00268,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "hours"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "My employer requires us to work until 9pm most nights, and we start at 9am. Must we be paid overtime for work beyond our normal hours of work?",
+    "gate_score": 0.98222,
+    "passes": true,
+    "bm25_query_tokens": [
+     "employer",
+     "requires",
+     "work",
+     "until",
+     "must",
+     "paid",
+     "overtime",
+     "work",
+     "beyond",
+     "normal",
+     "hours",
+     "work"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.7308
+     ],
+     [
+      "EA1955_s100_2",
+      0.6426
+     ],
+     [
+      "EA1955_s60D_3",
+      0.633
+     ],
+     [
+      "EA1955_s60A_4",
+      0.6318
+     ],
+     [
+      "EA1955_s60A_6",
+      0.6317
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      11.24
+     ],
+     [
+      "EA1955_s2_1_def_day",
+      9.85
+     ],
+     [
+      "EA1955_s60D_3",
+      9.32
+     ],
+     [
+      "EA1955_s60_3",
+      8.9
+     ],
+     [
+      "OT1980_r2",
+      8.4
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60D_3",
+     "EA1955_s60_3",
+     "EA1955_s60A_1",
+     "EA1955_s60A_4"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.98222
+     ],
+     [
+      "EA1955_s60A_4",
+      0.82119
+     ],
+     [
+      "EA1955_s60A_6",
+      0.57147
+     ],
+     [
+      "EA1955_s60D_3",
+      0.38358
+     ],
+     [
+      "OT1980_r2",
+      0.20898
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "employer",
+     "work",
+     "paid",
+     "overtime",
+     "work",
+     "normal",
+     "hours",
+     "work"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.7308,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.98215,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "employer",
+       "work",
+       "paid",
+       "overtime",
+       "work",
+       "normal",
+       "hours",
+       "work"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 6,
+      "cosine": 0.6314,
+      "bm25_rank": 6,
+      "rrf_rank": 4,
+      "rerank_rank": 10,
+      "rerank_score_direct": 0.07794,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "employer",
+       "requires",
+       "work",
+       "must",
+       "work",
+       "hours",
+       "work"
+      ]
+     }
+    }
+   },
+   "glossary": {
+    "query": "My manager expects the whole team to stay back until 9pm most nights. We start at 9am. Should we be getting paid for the extra hours? (overtime; normal hours of work)",
+    "gate_score": 0.96371,
+    "passes": true,
+    "bm25_query_tokens": [
+     "manager",
+     "expects",
+     "whole",
+     "stay",
+     "until",
+     "should",
+     "paid",
+     "hours",
+     "overtime",
+     "normal",
+     "hours",
+     "work"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.6918
+     ],
+     [
+      "EA1955_s100_2",
+      0.5951
+     ],
+     [
+      "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+      0.594
+     ],
+     [
+      "EA1955_s60_3",
+      0.5913
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      0.589
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      11.28
+     ],
+     [
+      "EA1955_s60D_3",
+      7.91
+     ],
+     [
+      "EA1955_s60_3",
+      7.83
+     ],
+     [
+      "OT1980_r2",
+      7.1
+     ],
+     [
+      "EA1955_s2_1_def_day",
+      6.92
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s60A_3_def_overtime",
+     "EA1955_s60_3",
+     "EA1955_s60D_3",
+     "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+     "EA1955_s60I_1_def_ordinary_rate_of_pay"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.96371
+     ],
+     [
+      "EA1955_s60A_6",
+      0.10762
+     ],
+     [
+      "EA1955_s19_2",
+      0.0591
+     ],
+     [
+      "EA1955_s60A_4",
+      0.03733
+     ],
+     [
+      "OT1980_r2",
+      0.02442
+     ]
+    ],
+    "top1_dense_rank": 1,
+    "top1_bm25_rank": 1,
+    "top1_tokens_shared": [
+     "whole",
+     "paid",
+     "hours",
+     "overtime",
+     "normal",
+     "hours",
+     "work"
+    ],
+    "expected": {
+     "EA1955_s60A_3_def_overtime": {
+      "dense_rank": 1,
+      "cosine": 0.6918,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rerank_rank": 1,
+      "rerank_score_direct": 0.96371,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "whole",
+       "paid",
+       "hours",
+       "overtime",
+       "normal",
+       "hours",
+       "work"
+      ]
+     },
+     "EA1955_s60A_1": {
+      "dense_rank": 12,
+      "cosine": 0.5621,
+      "bm25_rank": 10,
+      "rrf_rank": 8,
+      "rerank_rank": 10,
+      "rerank_score_direct": 0.00752,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "hours",
+       "hours",
+       "work"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "GH-IS-09",
+  "group": "C",
+  "region": "peninsular",
+  "expected": [
+   "EA1955_s20"
+  ],
+  "resolver_decision": "keep",
+  "resolver_options": [],
+  "arms": {
+   "raw": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+    "gate_score": 0.0297,
+    "passes": false,
+    "bm25_query_tokens": [
+     "resignation",
+     "m",
+     "working",
+     "out",
+     "one",
+     "month",
+     "last",
+     "pay",
+     "come",
+     "usual",
+     "last",
+     "day"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s20",
+      0.6298
+     ],
+     [
+      "EA1955_s21_2",
+      0.6211
+     ],
+     [
+      "TLB1980_r11_1",
+      0.6152
+     ],
+     [
+      "EA1955_s19_1",
+      0.6127
+     ],
+     [
+      "IRA1967_sch2",
+      0.6068
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s59_3",
+      7.24
+     ],
+     [
+      "EA1955_s19_1",
+      6.62
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      6.3
+     ],
+     [
+      "EA1955_s2_1_def_confinement",
+      5.74
+     ],
+     [
+      "EA1955_s19_2",
+      5.67
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s19_1",
+     "EA1955_s19_2",
+     "EA1955_s59_1",
+     "IRA1967_sch2",
+     "EA1955_s60E_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s19_1",
+      0.0297
+     ],
+     [
+      "EA1955_s19_2",
+      0.01901
+     ],
+     [
+      "EA1955_s59_3",
+      0.00236
+     ],
+     [
+      "TLB1980_r12_1",
+      0.00151
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00129
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "last",
+     "pay",
+     "last",
+     "day"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 1,
+      "cosine": 0.6298,
+      "bm25_rank": 179,
+      "rrf_rank": 7,
+      "rerank_rank": 13,
+      "rerank_score_direct": 0.00045,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "day"
+      ]
+     }
+    }
+   },
+   "resolver": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+    "gate_score": 0.0297,
+    "passes": false,
+    "bm25_query_tokens": [
+     "resignation",
+     "m",
+     "working",
+     "out",
+     "one",
+     "month",
+     "last",
+     "pay",
+     "come",
+     "usual",
+     "last",
+     "day"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s20",
+      0.6298
+     ],
+     [
+      "EA1955_s21_2",
+      0.6211
+     ],
+     [
+      "TLB1980_r11_1",
+      0.6152
+     ],
+     [
+      "EA1955_s19_1",
+      0.6127
+     ],
+     [
+      "IRA1967_sch2",
+      0.6068
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s59_3",
+      7.24
+     ],
+     [
+      "EA1955_s19_1",
+      6.62
+     ],
+     [
+      "EA1955_s60A_3_def_overtime",
+      6.3
+     ],
+     [
+      "EA1955_s2_1_def_confinement",
+      5.74
+     ],
+     [
+      "EA1955_s19_2",
+      5.67
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s19_1",
+     "EA1955_s19_2",
+     "EA1955_s59_1",
+     "IRA1967_sch2",
+     "EA1955_s60E_3"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s19_1",
+      0.0297
+     ],
+     [
+      "EA1955_s19_2",
+      0.01901
+     ],
+     [
+      "EA1955_s59_3",
+      0.00236
+     ],
+     [
+      "TLB1980_r12_1",
+      0.00151
+     ],
+     [
+      "TLB1980_r6_1",
+      0.00129
+     ]
+    ],
+    "top1_dense_rank": 4,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "last",
+     "pay",
+     "last",
+     "day"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 1,
+      "cosine": 0.6298,
+      "bm25_rank": 179,
+      "rrf_rank": 7,
+      "rerank_rank": 13,
+      "rerank_score_direct": 0.00045,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "day"
+      ]
+     }
+    }
+   },
+   "legal": {
+    "query": "I have given notice of termination and I am serving one month. Will my wages be paid on the usual payday or on my last day, on the termination of my contract of service?",
+    "gate_score": 0.94976,
+    "passes": true,
+    "bm25_query_tokens": [
+     "have",
+     "given",
+     "notice",
+     "termination",
+     "serving",
+     "one",
+     "month",
+     "wages",
+     "paid",
+     "usual",
+     "last",
+     "day",
+     "termination",
+     "contract",
+     "service"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s21_2",
+      0.7356
+     ],
+     [
+      "EA1955_s20",
+      0.7036
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.6898
+     ],
+     [
+      "EA1955_s21_1",
+      0.6862
+     ],
+     [
+      "TLB1980_r11_1",
+      0.673
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s12_4",
+      9.03
+     ],
+     [
+      "EA1955_s81E_2",
+      8.97
+     ],
+     [
+      "EA1955_s13_1",
+      8.79
+     ],
+     [
+      "EA1955_s21_2",
+      8.68
+     ],
+     [
+      "EA1955_s21_1",
+      8.15
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s21_2",
+     "EA1955_s20",
+     "EA1955_s21_1",
+     "EA1955_s81E_2",
+     "EA1955_s13_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s81E_2",
+      0.94976
+     ],
+     [
+      "EA1955_s20",
+      0.93319
+     ],
+     [
+      "EA1955_s21_2",
+      0.92122
+     ],
+     [
+      "EA1955_s13_1",
+      0.7915
+     ],
+     [
+      "EA1955_s21_1",
+      0.76136
+     ]
+    ],
+    "top1_dense_rank": 13,
+    "top1_bm25_rank": 2,
+    "top1_tokens_shared": [
+     "given",
+     "notice",
+     "termination",
+     "wages",
+     "termination",
+     "contract",
+     "service"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 2,
+      "cosine": 0.7036,
+      "bm25_rank": 7,
+      "rrf_rank": 2,
+      "rerank_rank": 2,
+      "rerank_score_direct": 0.93319,
+      "lost_at": "kept",
+      "query_tokens_in_chunk": [
+       "termination",
+       "wages",
+       "paid",
+       "day",
+       "termination",
+       "contract",
+       "service"
+      ]
+     }
+    }
+   },
+   "glossary": {
+    "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day? (payment of wages on termination of contract; termination of contract of service by the employee; notice of termination)",
+    "gate_score": 0.55206,
+    "passes": true,
+    "bm25_query_tokens": [
+     "resignation",
+     "m",
+     "working",
+     "out",
+     "one",
+     "month",
+     "last",
+     "pay",
+     "come",
+     "usual",
+     "last",
+     "day",
+     "payment",
+     "wages",
+     "termination",
+     "contract",
+     "termination",
+     "contract",
+     "service",
+     "employee",
+     "notice",
+     "termination"
+    ],
+    "dense_top5": [
+     [
+      "EA1955_s21_2",
+      0.7411
+     ],
+     [
+      "EA1955_s20",
+      0.7088
+     ],
+     [
+      "EA1955_s21_1",
+      0.7014
+     ],
+     [
+      "TLB1980_r11_1",
+      0.6922
+     ],
+     [
+      "TLB1980_r4_2",
+      0.6793
+     ]
+    ],
+    "bm25_top5": [
+     [
+      "EA1955_s21_2",
+      11.95
+     ],
+     [
+      "TLB1980_r6_3",
+      11.55
+     ],
+     [
+      "EA1955_s21_1",
+      11.38
+     ],
+     [
+      "EA1955_s81E_2",
+      10.55
+     ],
+     [
+      "TLB1980_r3_1",
+      10.38
+     ]
+    ],
+    "rrf_top5": [
+     "EA1955_s21_2",
+     "EA1955_s21_1",
+     "EA1955_s20",
+     "TLB1980_r4_2",
+     "TLB1980_r3_1"
+    ],
+    "rerank_top5": [
+     [
+      "EA1955_s21_1",
+      0.55206
+     ],
+     [
+      "EA1955_s21_2",
+      0.51908
+     ],
+     [
+      "EA1955_s12_1",
+      0.37949
+     ],
+     [
+      "EA1955_s81E_2",
+      0.313
+     ],
+     [
+      "EA1955_s13_2",
+      0.19683
+     ]
+    ],
+    "top1_dense_rank": 3,
+    "top1_bm25_rank": 3,
+    "top1_tokens_shared": [
+     "day",
+     "payment",
+     "wages",
+     "termination",
+     "contract",
+     "termination",
+     "contract",
+     "service",
+     "employee",
+     "notice",
+     "termination"
+    ],
+    "expected": {
+     "EA1955_s20": {
+      "dense_rank": 2,
+      "cosine": 0.7088,
+      "bm25_rank": 6,
+      "rrf_rank": 3,
+      "rerank_rank": 6,
+      "rerank_score_direct": 0.1754,
+      "lost_at": "reranker (below top 5)",
+      "query_tokens_in_chunk": [
+       "day",
+       "payment",
+       "wages",
+       "termination",
+       "contract",
+       "termination",
+       "contract",
+       "service",
+       "employee",
+       "termination"
+      ]
+     }
+    }
+   }
+  }
+ }
+]

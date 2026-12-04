@@ -1,0 +1,2490 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "rules": "You rewrite a user's question so that a search over Malaysian employment legislation can find the most relevant provisions. You do not answer the question.\n\nWrite exactly one rewritten question that:\n1. Keeps the user's meaning, facts, numbers, timing and any uncertainty or doubt exactly as stated. Do not add facts, assumptions, reasons or conclusions.\n2. Uses clear, standard English: correct the spelling, expand abbreviations and slang, and replace informal words with their plain equivalent where the meaning is clear.\n3. Uses the term the law uses for a matter only when the user's own words clearly describe that matter. Do not add legal concepts, rights or remedies the question does not clearly imply, and do not force the question into employment-law terms.\n4. Never mentions an Act, a section, a regulation or a legal conclusion.\n5. Keeps the user's actual topic. A question about EPF, SOCSO, income tax, immigration, loans, rent or any other matter stays a question about that matter; never recast it as a question about employment law.\n6. If the question is already clear, returns it with minimal changes.\n\nReply with the rewritten question only, on one line, with no explanation.",
+ "runs": {
+  "1": {
+   "gold_v2|JPPM-002": {
+    "text": "What can an employee do if they believe they have been unfairly dismissed?",
+    "ms": 9541,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-003": {
+    "text": "Can a dismissed employee claim for compensation or other related claims when filing an unfair dismissal case?",
+    "ms": 9108,
+    "input_tokens": 287,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-005": {
+    "text": "What are the requirements for filing a representation for reinstatement?",
+    "ms": 8634,
+    "input_tokens": 269,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-008": {
+    "text": "What is meant by collective bargaining?",
+    "ms": 3683,
+    "input_tokens": 266,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-009": {
+    "text": "How to obtain cognizance for a Collective Agreement?",
+    "ms": 4110,
+    "input_tokens": 268,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-011": {
+    "text": "What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?",
+    "ms": 3845,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-05": {
+    "text": "Does this amendment apply throughout Malaysia?",
+    "ms": 3294,
+    "input_tokens": 265,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-07": {
+    "text": "Are high-salaried employees also eligible for overtime pay?",
+    "ms": 3221,
+    "input_tokens": 274,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-10": {
+    "text": "With the repeal of section 44A of this act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?",
+    "ms": 3927,
+    "input_tokens": 290,
+    "output_tokens": 32,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-11": {
+    "text": "Does the law allow employers to instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?",
+    "ms": 4004,
+    "input_tokens": 322,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-13": {
+    "text": "Can employers terminate the employment of a pregnant female employee?",
+    "ms": 2969,
+    "input_tokens": 269,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-15": {
+    "text": "What are the requirements for a male employee to qualify for 7 days of paid paternity leave?",
+    "ms": 3811,
+    "input_tokens": 278,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-16": {
+    "text": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?",
+    "ms": 3609,
+    "input_tokens": 292,
+    "output_tokens": 34,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-19": {
+    "text": "When does paternity leave start, and can it be taken intermittently?",
+    "ms": 2881,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-26": {
+    "text": "What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023?",
+    "ms": 4031,
+    "input_tokens": 282,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-34": {
+    "text": "Can a company with an 8-hour workday and 6 working days per week reduce the total working hours from 48 hours per week to 45 hours per week by reducing the working days to 5 days per week and extending the daily working hours to 9 hours?",
+    "ms": 4109,
+    "input_tokens": 321,
+    "output_tokens": 58,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-35": {
+    "text": "If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay and Hourly Rate of Pay for overtime payment purposes be affected?",
+    "ms": 30605,
+    "input_tokens": 325,
+    "output_tokens": 59,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-37": {
+    "text": "What is the formula for calculating the salary for an incomplete working month as stipulated by this amendment?",
+    "ms": 11787,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-40": {
+    "text": "Does this amendment require prior approval from the Director General of the Department of Labour Peninsular Malaysia for salary payments by check or cash to employees other than domestic servants?",
+    "ms": 42763,
+    "input_tokens": 286,
+    "output_tokens": 32,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-44": {
+    "text": "Is the employer also responsible for reporting to the Director General of the Department of Labour Peninsular Malaysia when a foreign worker terminates their own service or absconds from their place of employment?",
+    "ms": 3803,
+    "input_tokens": 291,
+    "output_tokens": 37,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-45": {
+    "text": "Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of the Department of Labour Peninsular Malaysia if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?",
+    "ms": 4219,
+    "input_tokens": 336,
+    "output_tokens": 82,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-64": {
+    "text": "What is the employer's responsibility upon receiving a request for Flexible Work Arrangements from an employee?",
+    "ms": 12161,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-68": {
+    "text": "Does not being selected for a job vacancy because I could not speak Mandarin fall under workplace discrimination?",
+    "ms": 3288,
+    "input_tokens": 288,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-71": {
+    "text": "What is defined as forced labour under this amendment?",
+    "ms": 3749,
+    "input_tokens": 268,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-74": {
+    "text": "What factors can prove that someone is an employee when there is no written employment contract?",
+    "ms": 9252,
+    "input_tokens": 276,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-005": {
+    "text": "I was dismissed an hour before work ended without any warning letter or termination letter, told not to come to work with a promise of a month's worth of salary later, and asked to give a resignation letter; what do I do?",
+    "ms": 3797,
+    "input_tokens": 314,
+    "output_tokens": 48,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-006": {
+    "text": "Do my employers still need to pay me my 3 months of unpaid salary, or do I need to pay my employers a month of salary as compensation stated in the offer letter for quitting without notice after not receiving my salary for 3 months?",
+    "ms": 3353,
+    "input_tokens": 325,
+    "output_tokens": 49,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-007": {
+    "text": "My supervisor said I am going to be sacked and this month is my last month due to poor performance, but there is no written contract between me and my workplace, which is a minimart, and my only proof of employment was some WhatsApp messages that I lost, so what should I do now?",
+    "ms": 4531,
+    "input_tokens": 314,
+    "output_tokens": 60,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-008": {
+    "text": "Is a three-year employment contract that requires three months' notice during probation and a penalty equal to one month's salary for every unfulfilled month if I leave early allowed, and can I report them to the labour department?",
+    "ms": 3159,
+    "input_tokens": 316,
+    "output_tokens": 46,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-010": {
+    "text": "My normal working hours are 10am to 7pm with 1 hour lunch, but my boss now makes us work 8.45am to 10pm with half an hour for each meal, and for overtime we only get paid 1.5 times for the first 40 hours of the month, and after that only 1 time per hour, so can I actually sue my boss for this?",
+    "ms": 3769,
+    "input_tokens": 340,
+    "output_tokens": 88,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-022": {
+    "text": "What is the latest date by which wages must be paid?",
+    "ms": 3667,
+    "input_tokens": 266,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-026": {
+    "text": "Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?",
+    "ms": 4000,
+    "input_tokens": 282,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-027": {
+    "text": "Can deductions be made from wages for the purpose of paying for uniforms or accommodation rent?",
+    "ms": 3198,
+    "input_tokens": 273,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-038": {
+    "text": "Do terms and conditions that are less favorable to the employee apply?",
+    "ms": 7697,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-040": {
+    "text": "What is the notice period that must be given by the employer or employee?",
+    "ms": 4021,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-041": {
+    "text": "Under what circumstances can an employer terminate an employee’s contract without notice?",
+    "ms": 3427,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-043": {
+    "text": "How many days of paid maternity leave is a female employee entitled to receive?",
+    "ms": 3051,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-046": {
+    "text": "When can maternity leave be taken?",
+    "ms": 8861,
+    "input_tokens": 265,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-051": {
+    "text": "How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?",
+    "ms": 3202,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-078": {
+    "text": "What is the penalty or punishment if an employer is late in paying wages?",
+    "ms": 3151,
+    "input_tokens": 271,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-094": {
+    "text": "Is it an offence for someone to employ non-resident workers without an employment licence?",
+    "ms": 3070,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-008": {
+    "text": "When is the last period of wage payment?",
+    "ms": 7654,
+    "input_tokens": 267,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-023": {
+    "text": "What is the notice period required to be given by the employer or the employee?",
+    "ms": 3608,
+    "input_tokens": 274,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-028": {
+    "text": "How many days of paid maternity leave are female employees eligible to receive?",
+    "ms": 3315,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-040": {
+    "text": "How many days of annual leave is an employee entitled to?",
+    "ms": 51186,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-044": {
+    "text": "What is the time frame for an employee to notify the employer about their sick leave?",
+    "ms": 4044,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-106": {
+    "text": "If the Director determines that sexual harassment has occurred, may the employee terminate the contract of service without notice and claim compensation in lieu of notice and termination benefits from the employer?",
+    "ms": 4240,
+    "input_tokens": 297,
+    "output_tokens": 34,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-124": {
+    "text": "Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?",
+    "ms": 39029,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-134": {
+    "text": "Can an employer terminate the services of a pregnant female employee?",
+    "ms": 3736,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-145": {
+    "text": "To implement the reduction of working hours from 48 hours to 45 hours per week, may the employer reduce the number of working days from six to five days per week and increase daily working hours from 8 hours to 9 hours?",
+    "ms": 6338,
+    "input_tokens": 308,
+    "output_tokens": 50,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-152": {
+    "text": "What is the new entitlement for sick leave and hospitalisation leave effective from 1 May 2025?",
+    "ms": 6789,
+    "input_tokens": 281,
+    "output_tokens": 23,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-155": {
+    "text": "What are the requirements for a male employee to receive 7 days of paid paternity leave?",
+    "ms": 3757,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-165": {
+    "text": "After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?",
+    "ms": 4571,
+    "input_tokens": 294,
+    "output_tokens": 36,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-184": {
+    "text": "Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?",
+    "ms": 3115,
+    "input_tokens": 287,
+    "output_tokens": 29,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-49": {
+    "text": "Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to contractors for labor other than those in the agricultural sector, still applicable?",
+    "ms": 4884,
+    "input_tokens": 298,
+    "output_tokens": 40,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-073": {
+    "text": "What is the rate of termination layoff pay?",
+    "ms": 5687,
+    "input_tokens": 266,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-033": {
+    "text": "What is the limit for overtime work?",
+    "ms": 3822,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-012": {
+    "text": "What is a judicial review?",
+    "ms": 3888,
+    "input_tokens": 264,
+    "output_tokens": 6,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-013": {
+    "text": "What can be done by a party aggrieved by the decision of the Minister of Human Resources",
+    "ms": 6757,
+    "input_tokens": 276,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-009": {
+    "text": "My employer has failed to pay my Employees Provident Fund for 6 months and I am leaving. Human Resources says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid Employees Provident Fund, should I wait for those 45 days, or should I complain to the Employees Provident Fund?",
+    "ms": 7199,
+    "input_tokens": 323,
+    "output_tokens": 70,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-007": {
+    "text": "What are the categories of private employment agency licenses?",
+    "ms": 4012,
+    "input_tokens": 289,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-008": {
+    "text": "What are the requirements for applying for a Private Employment Agency license?",
+    "ms": 6906,
+    "input_tokens": 275,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-010": {
+    "text": "How to apply for a private employment agency license?",
+    "ms": 3644,
+    "input_tokens": 272,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-011": {
+    "text": "What actions can be taken against individuals or agencies operating without a license?",
+    "ms": 3949,
+    "input_tokens": 273,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-014": {
+    "text": "Can a private employment agency open a branch?",
+    "ms": 3027,
+    "input_tokens": 271,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-019": {
+    "text": "What is the amount of the private employment agency licence fee?",
+    "ms": 2813,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-020": {
+    "text": "What is the security deposit for a private employment agency licence?",
+    "ms": 3288,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-033": {
+    "text": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+    "ms": 3463,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-103": {
+    "text": "What is the maximum age limit for the position of General Worker for a new license application under AP?",
+    "ms": 3720,
+    "input_tokens": 278,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-064": {
+    "text": "How much does it cost to file a complaint in the Labour Court?",
+    "ms": 6504,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-069": {
+    "text": "How to file a complaint?",
+    "ms": 3598,
+    "input_tokens": 264,
+    "output_tokens": 6,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-086": {
+    "text": "What is the definition of minimum wage?",
+    "ms": 4120,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-088": {
+    "text": "What is the minimum wage rate set under the Minimum Wage Order 2024?",
+    "ms": 3142,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-089": {
+    "text": "Who is eligible to receive the minimum wage?",
+    "ms": 3986,
+    "input_tokens": 267,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-091": {
+    "text": "What are the legal implications when the Minimum Wage Order 2024 is gazetted?",
+    "ms": 5459,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-092": {
+    "text": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?",
+    "ms": 6572,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-093": {
+    "text": "What are the penalties for employers who do not pay the minimum wage?",
+    "ms": 3561,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-13": {
+    "text": "can an employer terminate a pregnant employee",
+    "ms": 3439,
+    "input_tokens": 266,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-15": {
+    "text": "What does a male staff member need to qualify for 7 days of paid paternity leave?",
+    "ms": 3279,
+    "input_tokens": 272,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-19": {
+    "text": "When does paternity leave start and can it be taken in separate days?",
+    "ms": 4130,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-26": {
+    "text": "how many days of paid sick leave and hospitalisation leave do I get now after the 1 January 2023 changes",
+    "ms": 3804,
+    "input_tokens": 279,
+    "output_tokens": 26,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-34": {
+    "text": "Can my company change my work schedule from 8 hours a day, 6 days a week, to 9 hours a day, 5 days a week, to reduce the total weekly hours from 48 to 45?",
+    "ms": 44476,
+    "input_tokens": 300,
+    "output_tokens": 48,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-37": {
+    "text": "How to calculate my salary if I did not work the full month",
+    "ms": 44258,
+    "input_tokens": 270,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-44": {
+    "text": "If a foreign worker runs away or quits by himself, does the boss still need to report to the Director General of the Department of Labour Peninsular Malaysia?",
+    "ms": 3402,
+    "input_tokens": 278,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-64": {
+    "text": "What must the employer do when a staff member asks for a flexible working arrangement?",
+    "ms": 7541,
+    "input_tokens": 271,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-68": {
+    "text": "Went for a job interview but was rejected because I cannot speak Mandarin. Is this discrimination at work?",
+    "ms": 3030,
+    "input_tokens": 277,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-74": {
+    "text": "Without a written contract, how can I prove that I am an employee?",
+    "ms": 6136,
+    "input_tokens": 269,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-002": {
+    "text": "I think I was unfairly dismissed, what can I do",
+    "ms": 3626,
+    "input_tokens": 269,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-003": {
+    "text": "If I file a case for dismissal under the Industrial Relations Act 1967, can I also claim compensation?",
+    "ms": 3473,
+    "input_tokens": 281,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-008": {
+    "text": "What is the meaning of collective bargaining",
+    "ms": 6632,
+    "input_tokens": 262,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-005": {
+    "text": "dismissed one hour before work ended without a warning letter or a termination letter, told not to come to work with a promise of one month's salary later, and asked to give a resignation letter, what should I do?",
+    "ms": 3216,
+    "input_tokens": 302,
+    "output_tokens": 46,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-006": {
+    "text": "My offer letter says I must give one month notice, but I have not been paid for three months, so I quit without notice. Must the company still pay my three months of salary, or must I pay them one month of salary as compensation as the offer letter states?",
+    "ms": 3239,
+    "input_tokens": 307,
+    "output_tokens": 55,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-010": {
+    "text": "normal working hours are from 10:00 am to 7:00 pm with a 1 hour lunch, but the boss now makes us work from 8:45 am to 10:00 pm with half an hour for each meal, and overtime pay is 1.5 times only for the first 40 hours a month, and after that 1 time per hour, can we take legal action against the boss or not",
+    "ms": 5137,
+    "input_tokens": 323,
+    "output_tokens": 95,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-022": {
+    "text": "What is the latest date by which an employer must pay salary?",
+    "ms": 3085,
+    "input_tokens": 265,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-026": {
+    "text": "Can a company deduct money from my pay to recover a salary overpayment made over the past 5 months?",
+    "ms": 5865,
+    "input_tokens": 278,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-027": {
+    "text": "Can an employer deduct salary for uniform or room rent?",
+    "ms": 4030,
+    "input_tokens": 268,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-041": {
+    "text": "When can an employer terminate an employee without giving notice under Malaysian employment law?",
+    "ms": 33122,
+    "input_tokens": 266,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-046": {
+    "text": "When can I start maternity leave?",
+    "ms": 30631,
+    "input_tokens": 264,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-094": {
+    "text": "Is it an offence to employ non-resident workers without an employment licence?",
+    "ms": 4202,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-023": {
+    "text": "What is the required notice period that an employer or employee must give?",
+    "ms": 3178,
+    "input_tokens": 267,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-028": {
+    "text": "How many days of paid maternity leave are provided for women workers?",
+    "ms": 5772,
+    "input_tokens": 267,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-040": {
+    "text": "What is the annual leave entitlement in days?",
+    "ms": 4010,
+    "input_tokens": 265,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-044": {
+    "text": "Within how many hours or days do I have to inform my employer if I take medical leave?",
+    "ms": 2897,
+    "input_tokens": 271,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-124": {
+    "text": "After the recent amendment, can young persons work as a domestic servant or in bars and clubs?",
+    "ms": 5176,
+    "input_tokens": 274,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-134": {
+    "text": "Can an employer terminate a pregnant employee?",
+    "ms": 5201,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-092": {
+    "text": "If employees agree, can an employer pay a basic salary below the minimum wage?",
+    "ms": 4901,
+    "input_tokens": 271,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-155": {
+    "text": "What are the requirements for 7 days of paid paternity leave for men?",
+    "ms": 3954,
+    "input_tokens": 270,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-012": {
+    "text": "What is judicial review",
+    "ms": 3802,
+    "input_tokens": 262,
+    "output_tokens": 4,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-013": {
+    "text": "What can I do if I am not happy with the decision of the Human Resources Minister?",
+    "ms": 6901,
+    "input_tokens": 269,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-009": {
+    "text": "My employer has not paid my Employees Provident Fund contributions for 6 months and I am leaving. Human Resources says my full and final settlement will be done within 45 days after my last working day. Will it include the unpaid Employees Provident Fund, and should I wait the 45 days or complain to the Employees Provident Fund?",
+    "ms": 7848,
+    "input_tokens": 313,
+    "output_tokens": 67,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-007": {
+    "text": "what types of private employment agency licence exist under the Private Employment Agencies Act 1981",
+    "ms": 6504,
+    "input_tokens": 281,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-010": {
+    "text": "How to apply for a Valuer, Appraiser, Estate Agent and Property Manager licence",
+    "ms": 3633,
+    "input_tokens": 264,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-019": {
+    "text": "What is the licence fee for a private employment agency?",
+    "ms": 26627,
+    "input_tokens": 265,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-033": {
+    "text": "If a company shuts down, do monthly salary staff still get paid?",
+    "ms": 24263,
+    "input_tokens": 268,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-103": {
+    "text": "What is the maximum age for a general worker new licence application under AP?",
+    "ms": 3647,
+    "input_tokens": 269,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-064": {
+    "text": "How much does it cost to file a complaint at the labour court",
+    "ms": 3781,
+    "input_tokens": 266,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-069": {
+    "text": "How do I make a complaint",
+    "ms": 3341,
+    "input_tokens": 262,
+    "output_tokens": 6,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-01": {
+    "text": "When is the monthly deadline for my company to pay my salary?",
+    "ms": 3428,
+    "input_tokens": 270,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-02": {
+    "text": "For the past few months my pay has only come in around the 15th, sometimes later. My contract does not say a date. Is my employer allowed to keep doing this?",
+    "ms": 3529,
+    "input_tokens": 297,
+    "output_tokens": 38,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-03": {
+    "text": "Can an employer deduct RM200 from an employee's salary for accidentally dropping and damaging a company laptop?",
+    "ms": 3213,
+    "input_tokens": 284,
+    "output_tokens": 23,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-04": {
+    "text": "Are there any limits on the amount an employer can deduct from monthly wages for providing a hostel?",
+    "ms": 3763,
+    "input_tokens": 286,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-05": {
+    "text": "My manager expects the whole team to stay back until 9pm most nights, starting work at 9am. Should we be getting paid for the extra hours?",
+    "ms": 4993,
+    "input_tokens": 291,
+    "output_tokens": 33,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-06": {
+    "text": "How do I calculate how much overtime pay I should receive?",
+    "ms": 3092,
+    "input_tokens": 271,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-07": {
+    "text": "How much should I be paid for working 4 hours on a Sunday, which is my day off, when I am on a monthly salary?",
+    "ms": 5696,
+    "input_tokens": 293,
+    "output_tokens": 29,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-08": {
+    "text": "What are employees supposed to receive for working on the first day of Hari Raya, which is a public holiday?",
+    "ms": 3852,
+    "input_tokens": 284,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-09": {
+    "text": "When I hand in my resignation and work out my one month notice period, will my last pay come on the usual payday or on my last day?",
+    "ms": 7330,
+    "input_tokens": 290,
+    "output_tokens": 30,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-10": {
+    "text": "If I just walk out tomorrow without giving notice, do I owe my employer anything?",
+    "ms": 3002,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-11": {
+    "text": "Human resources called me in this morning and said today is my last day, and that they will pay me for my notice period instead. Is that allowed?",
+    "ms": 3605,
+    "input_tokens": 289,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-12": {
+    "text": "I have been employed at this company for six years, and how much notice do I have to give if I want to resign?",
+    "ms": 3896,
+    "input_tokens": 283,
+    "output_tokens": 26,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-13": {
+    "text": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+    "ms": 31304,
+    "input_tokens": 283,
+    "output_tokens": 25,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-14": {
+    "text": "Our factory is cutting staff. Can the company retrench us locals but keep the foreign workers?",
+    "ms": 27779,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-15": {
+    "text": "Can my employer terminate my employment immediately for misconduct without conducting any investigation?",
+    "ms": 3706,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-16": {
+    "text": "I think I was sacked unfairly. How long do I have to make a claim?",
+    "ms": 3595,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-17": {
+    "text": "I have been working here just over a year. How many days of paid medical leave can I take?",
+    "ms": 3542,
+    "input_tokens": 279,
+    "output_tokens": 21,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-18": {
+    "text": "If I want to stop employing my maid, do I need to give her notice first?",
+    "ms": 6198,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-19": {
+    "text": "How long can I take off work after my baby is born, and will I still be paid?",
+    "ms": 3920,
+    "input_tokens": 294,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-20": {
+    "text": "What happens to the annual leave I haven't used after I have resigned and my last day is the end of the month?",
+    "ms": 3007,
+    "input_tokens": 284,
+    "output_tokens": 26,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-01": {
+    "text": "My employer deducts Employees Provident Fund from my salary every month but the money is not showing up in my Employees Provident Fund account. What can I do?",
+    "ms": 3857,
+    "input_tokens": 288,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-02": {
+    "text": "Does a boss still have to deduct SOCSO from the pay of someone who only works part-time at a cafe?",
+    "ms": 3019,
+    "input_tokens": 281,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-03": {
+    "text": "Why is so much income tax being taken from my salary every month?",
+    "ms": 2878,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-04": {
+    "text": "After I resign, can I withdraw all the money in my Employees Provident Fund?",
+    "ms": 3658,
+    "input_tokens": 274,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-05": {
+    "text": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+    "ms": 2907,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-06": {
+    "text": "What is the usual notice period for ending a room rental agreement?",
+    "ms": 3831,
+    "input_tokens": 272,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-07": {
+    "text": "I was dismissed from my employment last month. Can I claim the job loss benefit from the Social Security Organisation?",
+    "ms": 5793,
+    "input_tokens": 276,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-08": {
+    "text": "Is overtime pay subject to income tax?",
+    "ms": 37907,
+    "input_tokens": 269,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-09": {
+    "text": "If I leave my job in June, how is the tax on my final salary worked out?",
+    "ms": 37038,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-10": {
+    "text": "At what age can my company make me retire?",
+    "ms": 3828,
+    "input_tokens": 268,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F1": {
+    "text": "My employer keeps asking me to work after office hours. Do they have to pay me extra?",
+    "ms": 3708,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F2": {
+    "text": "Can my employer deduct money from my salary because I was late for work?",
+    "ms": 3132,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F2-fe": {
+    "text": "Can my company deduct money from my salary because I came late?",
+    "ms": 3067,
+    "input_tokens": 272,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F3": {
+    "text": "When must an employer pay the final salary of an employee who resigned?",
+    "ms": 4109,
+    "input_tokens": 270,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F3-fe": {
+    "text": "When must an employee receive their final salary after resigning last week?",
+    "ms": 3775,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F4": {
+    "text": "What happens if I do not serve my notice period?",
+    "ms": 4048,
+    "input_tokens": 270,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F5": {
+    "text": "What are my rights if my employer retrenches me?",
+    "ms": 3194,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F5-fe": {
+    "text": "My company wants to retrench me, but they have not explained why, and what are my rights?",
+    "ms": 3177,
+    "input_tokens": 279,
+    "output_tokens": 21,
+    "thought_tokens": 0,
+    "attempts": 1
+   }
+  },
+  "2": {
+   "gold_v2|JPPM-002": {
+    "text": "What can an employee do if they believe they have been unfairly dismissed?",
+    "ms": 3700,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-003": {
+    "text": "What compensation or other related claims can a dismissed employee claim when filing a case for dismissal without just cause or excuse?",
+    "ms": 3118,
+    "input_tokens": 287,
+    "output_tokens": 23,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-005": {
+    "text": "What are the requirements for filing a representation for reinstatement?",
+    "ms": 2995,
+    "input_tokens": 269,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-008": {
+    "text": "What is the meaning of collective bargaining?",
+    "ms": 3677,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-009": {
+    "text": "How to obtain cognizance for a Collective Agreement?",
+    "ms": 33921,
+    "input_tokens": 268,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-011": {
+    "text": "What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?",
+    "ms": 3207,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-05": {
+    "text": "Does this amendment apply throughout Malaysia?",
+    "ms": 30476,
+    "input_tokens": 265,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-07": {
+    "text": "Are employees with high salaries also eligible to receive overtime pay?",
+    "ms": 2587,
+    "input_tokens": 274,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-10": {
+    "text": "With the repeal of section 44A of this act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?",
+    "ms": 2977,
+    "input_tokens": 290,
+    "output_tokens": 32,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-11": {
+    "text": "Does the law allow employers to instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?",
+    "ms": 6855,
+    "input_tokens": 322,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-13": {
+    "text": "Can employers terminate the employment of a pregnant female employee?",
+    "ms": 4033,
+    "input_tokens": 269,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-15": {
+    "text": "What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?",
+    "ms": 6881,
+    "input_tokens": 278,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-16": {
+    "text": "If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?",
+    "ms": 3822,
+    "input_tokens": 292,
+    "output_tokens": 34,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-19": {
+    "text": "When does paternity leave start, and can it be taken intermittently?",
+    "ms": 3467,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-26": {
+    "text": "What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023?",
+    "ms": 6791,
+    "input_tokens": 282,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-34": {
+    "text": "Can Company A reduce the working days from 6 days per week to 5 days per week and extend the daily working hours to 9 hours to implement the reduction of working hours from 48 hours per week to 45 hours per week, while practicing an 8-hour workday with 6 working days per week?",
+    "ms": 4338,
+    "input_tokens": 321,
+    "output_tokens": 67,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-35": {
+    "text": "If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay and Hourly Rate of Pay for overtime payment purposes be affected?",
+    "ms": 3965,
+    "input_tokens": 325,
+    "output_tokens": 59,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-37": {
+    "text": "What is the formula for calculating the salary for an incomplete working month as stipulated by this amendment?",
+    "ms": 5722,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-40": {
+    "text": "Does this amendment require prior approval from the Director General of the Department of Labour Peninsular Malaysia for salary payments by check or cash to employees other than domestic servants?",
+    "ms": 4061,
+    "input_tokens": 286,
+    "output_tokens": 32,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-44": {
+    "text": "Is the employer also responsible for reporting to the Director General of the Department of Labour Peninsular Malaysia when a foreign worker terminates their own service or absconds from their place of employment?",
+    "ms": 3197,
+    "input_tokens": 291,
+    "output_tokens": 37,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-45": {
+    "text": "Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of the Department of Labour Peninsular Malaysia if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?",
+    "ms": 2636,
+    "input_tokens": 336,
+    "output_tokens": 82,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-64": {
+    "text": "What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?",
+    "ms": 6148,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-68": {
+    "text": "Does not being hired after a job interview because I could not speak Mandarin fall under workplace discrimination?",
+    "ms": 28740,
+    "input_tokens": 288,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-71": {
+    "text": "What is defined as forced labour under this amendment?",
+    "ms": 26597,
+    "input_tokens": 268,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-74": {
+    "text": "What elements can prove that someone is an employee in the absence of a written employment contract?",
+    "ms": 3804,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-005": {
+    "text": "I was dismissed an hour before work ended without any warning letter or termination letter, told not to come to work with a promise of a month's worth of salary later, and asked to give a resignation letter, so what do I do?",
+    "ms": 3869,
+    "input_tokens": 314,
+    "output_tokens": 49,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-006": {
+    "text": "In my offer letter I need to give 1 month notice, but I have not gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?",
+    "ms": 4313,
+    "input_tokens": 325,
+    "output_tokens": 66,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-007": {
+    "text": "My supervisor said I am going to be sacked and this month is my last month due to poor performance, but there is no written contract between me and my workplace, which is a minimart, and my only proof of employment was some WhatsApp messages that I lost, so what should I do now?",
+    "ms": 6236,
+    "input_tokens": 314,
+    "output_tokens": 60,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-008": {
+    "text": "Is a three-month notice period during probation and a penalty equal to the monthly salary for every unfulfilled month of a three-year contract allowed, and can the employer be reported to the labour department?",
+    "ms": 3325,
+    "input_tokens": 316,
+    "output_tokens": 41,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-010": {
+    "text": "My normal working hours are 10am to 7pm with 1 hour lunch, but my boss now makes us work 8.45am to 10pm with half an hour for each meal. For overtime we only get paid 1.5 times for the first 40 hours of the month, and after that only 1 time per hour. Can I actually sue my boss for this?",
+    "ms": 3773,
+    "input_tokens": 340,
+    "output_tokens": 86,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-022": {
+    "text": "When is the deadline for wage payment?",
+    "ms": 3714,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-026": {
+    "text": "Can wage deductions be made if the employer overpaid the employee's wages in the past five (5) months?",
+    "ms": 3784,
+    "input_tokens": 282,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-027": {
+    "text": "Can deductions be made from wages for the purpose of paying for uniforms or accommodation rent?",
+    "ms": 3687,
+    "input_tokens": 273,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-038": {
+    "text": "Do terms and conditions that are less favorable to the employee apply?",
+    "ms": 3736,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-040": {
+    "text": "What is the notice period that must be given by the employer or employee?",
+    "ms": 3300,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-041": {
+    "text": "Under what circumstances can an employer terminate an employee’s contract without notice?",
+    "ms": 3257,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-043": {
+    "text": "How many days of paid maternity leave is a female employee entitled to receive?",
+    "ms": 2870,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-046": {
+    "text": "When can maternity leave be taken?",
+    "ms": 2670,
+    "input_tokens": 265,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-051": {
+    "text": "How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?",
+    "ms": 3018,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-078": {
+    "text": "What is the penalty if an employer is late in paying wages?",
+    "ms": 2760,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-094": {
+    "text": "Is it an offence for someone to employ non-resident workers without an employment licence?",
+    "ms": 33596,
+    "input_tokens": 275,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-008": {
+    "text": "When is the last period of wage payment?",
+    "ms": 29036,
+    "input_tokens": 267,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-023": {
+    "text": "What is the notice period required to be given by the employer or the employee?",
+    "ms": 4007,
+    "input_tokens": 274,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-028": {
+    "text": "How many days of paid maternity leave are female employees eligible to receive?",
+    "ms": 3641,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-040": {
+    "text": "How many days of annual leave is an employee entitled to?",
+    "ms": 4033,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-044": {
+    "text": "What is the required time period for an employee to notify the employer about their sick leave?",
+    "ms": 3596,
+    "input_tokens": 275,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-106": {
+    "text": "If the Director determines under Section 9D that sexual harassment has occurred, may the employee terminate the contract of service without notice and claim compensation in lieu of notice and termination benefits from the employer?",
+    "ms": 36050,
+    "input_tokens": 297,
+    "output_tokens": 39,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-124": {
+    "text": "Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?",
+    "ms": 4171,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-134": {
+    "text": "Can an employer terminate the services of a pregnant female employee?",
+    "ms": 3314,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-145": {
+    "text": "To implement the reduction of working hours from 48 hours to 45 hours per week, may the employer reduce the number of working days from six to five days per week and increase daily working hours from 8 hours to 9 hours?",
+    "ms": 3832,
+    "input_tokens": 308,
+    "output_tokens": 50,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-152": {
+    "text": "What is the new entitlement for sick leave and hospitalisation leave effective from 1 May 2025?",
+    "ms": 3275,
+    "input_tokens": 281,
+    "output_tokens": 23,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-155": {
+    "text": "What are the requirements for a male employee to receive 7 days of paid paternity leave?",
+    "ms": 3849,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-165": {
+    "text": "After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?",
+    "ms": 3186,
+    "input_tokens": 294,
+    "output_tokens": 36,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-184": {
+    "text": "Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?",
+    "ms": 4189,
+    "input_tokens": 287,
+    "output_tokens": 29,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JTKSM-49": {
+    "text": "Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?",
+    "ms": 5227,
+    "input_tokens": 298,
+    "output_tokens": 40,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-073": {
+    "text": "What is the rate of termination lay-off benefits?",
+    "ms": 13873,
+    "input_tokens": 266,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-033": {
+    "text": "What is the limit for overtime work?",
+    "ms": 4144,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-012": {
+    "text": "What is a Judicial Review?",
+    "ms": 4212,
+    "input_tokens": 264,
+    "output_tokens": 6,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|JPPM-013": {
+    "text": "What can be done by a party aggrieved by the decision of the Minister of Human Resources",
+    "ms": 3745,
+    "input_tokens": 276,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|RDT-009": {
+    "text": "Will the full and final settlement include the unpaid Employees Provident Fund contributions for 6 months, should I wait for the 45 days, or should I complain to the Employees Provident Fund?",
+    "ms": 6835,
+    "input_tokens": 323,
+    "output_tokens": 38,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-007": {
+    "text": "What are the categories of private employment agency licenses?",
+    "ms": 3952,
+    "input_tokens": 289,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-008": {
+    "text": "What are the requirements for applying for a Private Employment Agency license?",
+    "ms": 2764,
+    "input_tokens": 275,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-010": {
+    "text": "How to apply for a private employment agency license?",
+    "ms": 3643,
+    "input_tokens": 272,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-011": {
+    "text": "What actions can be taken against individuals or agencies operating without a license?",
+    "ms": 4082,
+    "input_tokens": 273,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-014": {
+    "text": "Can a private employment agency open a branch?",
+    "ms": 3783,
+    "input_tokens": 271,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-019": {
+    "text": "What is the amount of the private employment agency licence fee?",
+    "ms": 7329,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-020": {
+    "text": "What is the security deposit for a private employment agency licence?",
+    "ms": 3436,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-033": {
+    "text": "During the shutdown period, are monthly-salaried employees entitled to wages?",
+    "ms": 4196,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SBH-103": {
+    "text": "What is the maximum age limit for the position of General Worker for a new license application under AP?",
+    "ms": 7801,
+    "input_tokens": 278,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-064": {
+    "text": "How much does it cost to file a complaint in the Labour Court?",
+    "ms": 4004,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-069": {
+    "text": "How to file a complaint?",
+    "ms": 4292,
+    "input_tokens": 264,
+    "output_tokens": 6,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-086": {
+    "text": "What is the definition of minimum wage?",
+    "ms": 37538,
+    "input_tokens": 266,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-088": {
+    "text": "What is the minimum wage rate set under the Minimum Wage Order 2024?",
+    "ms": 37114,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-089": {
+    "text": "Who is eligible to receive the minimum wage?",
+    "ms": 5921,
+    "input_tokens": 267,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-091": {
+    "text": "What are the legal implications when the Minimum Wage Order 2024 is gazetted?",
+    "ms": 6092,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-092": {
+    "text": "Can employers pay a basic salary lower than the minimum wage if their employees agree to it?",
+    "ms": 5993,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "gold_v2|SWK-093": {
+    "text": "What are the penalties for employers who do not pay the minimum wage?",
+    "ms": 3722,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-13": {
+    "text": "can an employer terminate a pregnant employee",
+    "ms": 5484,
+    "input_tokens": 266,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-15": {
+    "text": "What does a male staff member need to qualify for seven days of paid paternity leave?",
+    "ms": 3123,
+    "input_tokens": 272,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-19": {
+    "text": "When does paternity leave start and can it be taken in separate days?",
+    "ms": 3587,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-26": {
+    "text": "How many days of paid sick leave and hospitalisation leave do I get after the 1 January 2023 changes?",
+    "ms": 3053,
+    "input_tokens": 279,
+    "output_tokens": 26,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-34": {
+    "text": "If my company currently works 8 hours a day, 6 days a week for a total of 48 hours per week, can they change the schedule to 5 days a week and make it 9 hours per day to reduce the total to 45 hours per week?",
+    "ms": 4537,
+    "input_tokens": 300,
+    "output_tokens": 58,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-37": {
+    "text": "How is salary calculated for a partial month of work in Malaysia?",
+    "ms": 4248,
+    "input_tokens": 270,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-44": {
+    "text": "If a foreign worker runs away or quits by himself, does the boss still need to report to the Director General of the Department of Labour Peninsular Malaysia?",
+    "ms": 3981,
+    "input_tokens": 278,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-64": {
+    "text": "What must the boss do when staff ask for a flexible working arrangement?",
+    "ms": 3668,
+    "input_tokens": 271,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-68": {
+    "text": "went for job interview but got rejected because I cannot speak Mandarin. Is this discrimination at work?",
+    "ms": 32814,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JTKSM-74": {
+    "text": "How to prove I am an employee if there is no written contract?",
+    "ms": 3780,
+    "input_tokens": 269,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-002": {
+    "text": "I think I got unfairly sacked, what can I do",
+    "ms": 27399,
+    "input_tokens": 269,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-003": {
+    "text": "If I file a case after being dismissed, can I claim compensation as well?",
+    "ms": 3142,
+    "input_tokens": 281,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-008": {
+    "text": "What does collective bargaining mean",
+    "ms": 4283,
+    "input_tokens": 262,
+    "output_tokens": 5,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-005": {
+    "text": "dismissed one hour before work ended without a warning letter or a termination letter, told by the boss not to come to work, promised one month's salary later, and asked to submit a resignation letter, what should I do?",
+    "ms": 3986,
+    "input_tokens": 302,
+    "output_tokens": 47,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-006": {
+    "text": "The offer letter says I must give one month notice, but I have not been paid salary for three months so I quit without notice. Must the company still pay my three months salary, or must I pay them one month salary as compensation like the offer letter says?",
+    "ms": 3781,
+    "input_tokens": 307,
+    "output_tokens": 53,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-010": {
+    "text": "normal hours 10am to 7pm with 1 hour lunch, but boss now makes us work 8.45am to 10pm with half hour each meal, and overtime pay is 1.5 times only for the first 40 hours a month, after that 1 time per hour, can take legal action against boss or not",
+    "ms": 3935,
+    "input_tokens": 323,
+    "output_tokens": 75,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-022": {
+    "text": "What is the latest date by which an employer must pay salary?",
+    "ms": 3614,
+    "input_tokens": 265,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-026": {
+    "text": "Can a company deduct money from my pay to recover a salary overpayment made over the past 5 months?",
+    "ms": 3497,
+    "input_tokens": 278,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-027": {
+    "text": "Can an employer deduct salary for uniform or room rent?",
+    "ms": 2923,
+    "input_tokens": 268,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-041": {
+    "text": "Under what circumstances can a company terminate staff without giving notice",
+    "ms": 3689,
+    "input_tokens": 266,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-046": {
+    "text": "When can I start maternity leave?",
+    "ms": 6858,
+    "input_tokens": 264,
+    "output_tokens": 7,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-094": {
+    "text": "Is it an offence to employ non-resident workers without an employment licence?",
+    "ms": 6658,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-023": {
+    "text": "What length of notice must an employer or employee give?",
+    "ms": 4495,
+    "input_tokens": 267,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-028": {
+    "text": "How many days of paid maternity leave are there for female employees?",
+    "ms": 5141,
+    "input_tokens": 267,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-040": {
+    "text": "What is the entitlement for annual leave in days?",
+    "ms": 3034,
+    "input_tokens": 265,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-044": {
+    "text": "If I take medical leave how long do I have to inform my boss?",
+    "ms": 30797,
+    "input_tokens": 271,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-124": {
+    "text": "After the new amendment, can young persons work as a domestic servant or in bars or clubs?",
+    "ms": 2962,
+    "input_tokens": 274,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-134": {
+    "text": "Can an employer terminate a pregnant staff member?",
+    "ms": 4130,
+    "input_tokens": 266,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-092": {
+    "text": "If workers agree, can an employer pay a basic salary below the minimum wage?",
+    "ms": 26604,
+    "input_tokens": 271,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-155": {
+    "text": "What are the requirements for 7 days of paid paternity leave for men?",
+    "ms": 3002,
+    "input_tokens": 270,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-012": {
+    "text": "What is judicial review",
+    "ms": 5419,
+    "input_tokens": 262,
+    "output_tokens": 4,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-JPPM-013": {
+    "text": "What can be done if not happy with the Human Resources Minister decision?",
+    "ms": 3915,
+    "input_tokens": 269,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-RDT-009": {
+    "text": "My employer has not paid my Employees Provident Fund contributions for 6 months and I am leaving. Human Resources says the full and final settlement will be done within 45 days after my last working day. Will it include the unpaid Employees Provident Fund contributions, should I wait the 45 days or complain to the Employees Provident Fund?",
+    "ms": 3133,
+    "input_tokens": 313,
+    "output_tokens": 67,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-007": {
+    "text": "What types of private employment agency licence exist under the Private Employment Agencies Act 1981?",
+    "ms": 3779,
+    "input_tokens": 281,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-010": {
+    "text": "How to apply for a PEA licence",
+    "ms": 2841,
+    "input_tokens": 264,
+    "output_tokens": 8,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-019": {
+    "text": "How much is the private employment agency licence fee",
+    "ms": 3408,
+    "input_tokens": 265,
+    "output_tokens": 9,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-033": {
+    "text": "If a company shuts down, do monthly salaried employees still get paid?",
+    "ms": 5969,
+    "input_tokens": 268,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SBH-103": {
+    "text": "What is the maximum age for a general worker new licence application under AP?",
+    "ms": 3663,
+    "input_tokens": 269,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-064": {
+    "text": "What is the cost to file a complaint at the labour court?",
+    "ms": 3294,
+    "input_tokens": 266,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "noisy_v1|NOISY-SWK-069": {
+    "text": "How do I make a complaint",
+    "ms": 5410,
+    "input_tokens": 262,
+    "output_tokens": 6,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-01": {
+    "text": "When is the latest date each month that my company is required to pay my salary?",
+    "ms": 4382,
+    "input_tokens": 270,
+    "output_tokens": 17,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-02": {
+    "text": "For the past few months my pay has only come in around the 15th, sometimes later. My contract does not say a date. Is my employer allowed to keep doing this?",
+    "ms": 3264,
+    "input_tokens": 297,
+    "output_tokens": 38,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-03": {
+    "text": "Can my employer deduct RM200 from my salary because I accidentally dropped a company laptop?",
+    "ms": 3740,
+    "input_tokens": 284,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-04": {
+    "text": "Is there any limit to how much an employer can deduct from monthly wages for providing a hostel?",
+    "ms": 31977,
+    "input_tokens": 286,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-05": {
+    "text": "My manager expects the whole team to stay back until 9pm most nights starting from 9am, and I want to know if we should be getting paid for the extra hours.",
+    "ms": 2991,
+    "input_tokens": 291,
+    "output_tokens": 37,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-06": {
+    "text": "How do I calculate the amount of overtime pay I should receive?",
+    "ms": 3504,
+    "input_tokens": 271,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-07": {
+    "text": "How much should I be paid for working for 4 hours on a Sunday, which is my day off, when I am on a monthly salary?",
+    "ms": 3051,
+    "input_tokens": 293,
+    "output_tokens": 30,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-08": {
+    "text": "What am I supposed to get for working on a public holiday when we were told to work on the first day of Hari Raya?",
+    "ms": 2948,
+    "input_tokens": 284,
+    "output_tokens": 26,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-09": {
+    "text": "When an employee hands in their resignation and works out a one-month notice period, does their final salary get paid on the usual payday or on their last day?",
+    "ms": 4376,
+    "input_tokens": 290,
+    "output_tokens": 33,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-10": {
+    "text": "If I walk out tomorrow without giving notice, do I owe my employer anything?",
+    "ms": 3139,
+    "input_tokens": 275,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-11": {
+    "text": "Human Resources called me in this morning and said today is my last day, and that they will pay me for my notice period instead. Is that allowed?",
+    "ms": 4582,
+    "input_tokens": 289,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-12": {
+    "text": "How much notice do I have to give if I want to leave a company after working there for six years?",
+    "ms": 6105,
+    "input_tokens": 283,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-13": {
+    "text": "I was laid off last week after 4 years because the company is downsizing. How much compensation am I supposed to get?",
+    "ms": 4257,
+    "input_tokens": 283,
+    "output_tokens": 25,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-14": {
+    "text": "Our factory is cutting staff. Can the company retrench us local employees but keep the foreign workers?",
+    "ms": 3542,
+    "input_tokens": 277,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-15": {
+    "text": "Can my employer terminate my employment immediately for misconduct without any investigation?",
+    "ms": 5858,
+    "input_tokens": 272,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-16": {
+    "text": "What is the time limit to make a claim for unfair dismissal?",
+    "ms": 5638,
+    "input_tokens": 275,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-17": {
+    "text": "I have been working here just over a year. How many days of paid medical leave can I take?",
+    "ms": 6593,
+    "input_tokens": 279,
+    "output_tokens": 21,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-18": {
+    "text": "If I want to stop employing my domestic worker, do I need to give her notice first?",
+    "ms": 7466,
+    "input_tokens": 276,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-19": {
+    "text": "I am pregnant with my first child and I work in Kota Kinabalu; how long can I take off after the baby is born, and will I still be paid?",
+    "ms": 3836,
+    "input_tokens": 294,
+    "output_tokens": 35,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-IS-20": {
+    "text": "What happens to the annual leave I haven't used after I have resigned and my last day is the end of the month?",
+    "ms": 3812,
+    "input_tokens": 284,
+    "output_tokens": 26,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-01": {
+    "text": "My employer deducts Employees Provident Fund from my salary every month but the money is not showing up in my Employees Provident Fund account. What can I do?",
+    "ms": 2572,
+    "input_tokens": 288,
+    "output_tokens": 31,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-02": {
+    "text": "I only work part-time at a cafe. Does my boss still have to deduct SOCSO from my pay?",
+    "ms": 42030,
+    "input_tokens": 281,
+    "output_tokens": 23,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-03": {
+    "text": "Why is so much income tax being deducted from my salary every month?",
+    "ms": 36549,
+    "input_tokens": 272,
+    "output_tokens": 14,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-04": {
+    "text": "After I resign, can I withdraw all the money in my Employees Provident Fund?",
+    "ms": 3124,
+    "input_tokens": 274,
+    "output_tokens": 16,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-05": {
+    "text": "I just got retrenched. Can I ask my bank to postpone my car loan repayments?",
+    "ms": 3258,
+    "input_tokens": 276,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-06": {
+    "text": "What is the usual notice period for ending a room rental agreement?",
+    "ms": 3080,
+    "input_tokens": 272,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-07": {
+    "text": "I was dismissed from my employment last month. Can I claim the job loss benefit from the Social Security Organisation?",
+    "ms": 3906,
+    "input_tokens": 276,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-08": {
+    "text": "Do I have to pay income tax on my overtime pay?",
+    "ms": 6334,
+    "input_tokens": 269,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-09": {
+    "text": "If I leave my job in June, how is the tax on my final salary worked out?",
+    "ms": 2820,
+    "input_tokens": 277,
+    "output_tokens": 19,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "dev30|GH-OS-10": {
+    "text": "At what age can my company make me retire?",
+    "ms": 3912,
+    "input_tokens": 268,
+    "output_tokens": 10,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F1": {
+    "text": "Does my employer have to pay me extra when they require me to work after office hours?",
+    "ms": 4121,
+    "input_tokens": 277,
+    "output_tokens": 18,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F2": {
+    "text": "Can my employer deduct money from my salary because I was late for work?",
+    "ms": 3194,
+    "input_tokens": 273,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F2-fe": {
+    "text": "Can my company deduct money from my salary because I came late?",
+    "ms": 4676,
+    "input_tokens": 272,
+    "output_tokens": 13,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F3": {
+    "text": "When an employee resigns, when must the employer pay the final salary?",
+    "ms": 3760,
+    "input_tokens": 270,
+    "output_tokens": 15,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F3-fe": {
+    "text": "When should I receive my final salary after resigning last week?",
+    "ms": 3400,
+    "input_tokens": 271,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F4": {
+    "text": "What happens if I do not serve my notice period?",
+    "ms": 3160,
+    "input_tokens": 270,
+    "output_tokens": 11,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F5": {
+    "text": "What are my rights if my employer retrenches me?",
+    "ms": 4236,
+    "input_tokens": 270,
+    "output_tokens": 12,
+    "thought_tokens": 0,
+    "attempts": 1
+   },
+   "five|F5-fe": {
+    "text": "My company wants to retrench me, but they have not explained why. What are my rights?",
+    "ms": 5249,
+    "input_tokens": 279,
+    "output_tokens": 20,
+    "thought_tokens": 0,
+    "attempts": 1
+   }
+  }
+ }
+}

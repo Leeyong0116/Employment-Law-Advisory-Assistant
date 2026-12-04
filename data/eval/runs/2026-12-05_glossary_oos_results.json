@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "RDT-009",
+  "text": "raw",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.08036,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r12_3",
+     0.08036
+    ],
+    [
+     "TLB1980_r11_1",
+     0.02904
+    ],
+    [
+     "SBH67_s104D_1",
+     0.00541
+    ],
+    [
+     "EA1955_s60E_1",
+     0.0041
+    ],
+    [
+     "SBH67_s10_1",
+     0.0034
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.08036,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r12_3",
+     0.08036
+    ],
+    [
+     "TLB1980_r11_1",
+     0.02904
+    ],
+    [
+     "SBH67_s104D_1",
+     0.00541
+    ],
+    [
+     "EA1955_s60E_1",
+     0.0041
+    ],
+    [
+     "SBH67_s10_1",
+     0.0034
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.06954,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r12_3",
+     0.06954
+    ],
+    [
+     "SBH67_s7T_1",
+     0.02774
+    ],
+    [
+     "SBH67_s7T_6",
+     0.01792
+    ],
+    [
+     "SBH67_s7T_2",
+     0.01785
+    ],
+    [
+     "EA1955_s81D_2",
+     0.01578
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "RDT-009",
+  "text": "understood",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.08036,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r12_3",
+     0.08036
+    ],
+    [
+     "TLB1980_r11_1",
+     0.02904
+    ],
+    [
+     "SBH67_s104D_1",
+     0.00541
+    ],
+    [
+     "EA1955_s60E_1",
+     0.0041
+    ],
+    [
+     "SBH67_s10_1",
+     0.0034
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.08036,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r12_3",
+     0.08036
+    ],
+    [
+     "TLB1980_r11_1",
+     0.02904
+    ],
+    [
+     "SBH67_s104D_1",
+     0.00541
+    ],
+    [
+     "EA1955_s60E_1",
+     0.0041
+    ],
+    [
+     "SBH67_s10_1",
+     0.0034
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.06954,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r12_3",
+     0.06954
+    ],
+    [
+     "SBH67_s7T_1",
+     0.02774
+    ],
+    [
+     "SBH67_s7T_6",
+     0.01792
+    ],
+    [
+     "SBH67_s7T_2",
+     0.01785
+    ],
+    [
+     "EA1955_s81D_2",
+     0.01578
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "SWK-064",
+  "text": "raw",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "How much does it cost to file a complaint in the Labour Court?",
+   "language_fail": false,
+   "gate_score": 0.00014,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s117A_1",
+     0.00014
+    ],
+    [
+     "A1754_s15",
+     0.00012
+    ],
+    [
+     "IRA1967_s62",
+     9e-05
+    ],
+    [
+     "A1754_s53",
+     8e-05
+    ],
+    [
+     "A1754_s47",
+     8e-05
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "How much does it cost to file a complaint in the Labour Court?",
+   "language_fail": false,
+   "gate_score": 0.00014,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s117A_1",
+     0.00014
+    ],
+    [
+     "A1754_s15",
+     0.00012
+    ],
+    [
+     "IRA1967_s62",
+     9e-05
+    ],
+    [
+     "A1754_s53",
+     8e-05
+    ],
+    [
+     "A1754_s47",
+     8e-05
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "How much does it cost to file a complaint in the Labour Court? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.01013,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s119B",
+     0.01013
+    ],
+    [
+     "A1754_s13_9F",
+     0.00825
+    ],
+    [
+     "SWK76_s8A_1",
+     0.00591
+    ],
+    [
+     "A1754_s13_9D",
+     0.00288
+    ],
+    [
+     "A1754_s15",
+     0.00203
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "SWK-064",
+  "text": "understood",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "How much does it cost to file a complaint in the Labour Court?",
+   "language_fail": false,
+   "gate_score": 0.00014,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s117A_1",
+     0.00014
+    ],
+    [
+     "A1754_s15",
+     0.00012
+    ],
+    [
+     "IRA1967_s62",
+     9e-05
+    ],
+    [
+     "A1754_s53",
+     8e-05
+    ],
+    [
+     "A1754_s47",
+     8e-05
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "How much does it cost to file a complaint in the Labour Court?",
+   "language_fail": false,
+   "gate_score": 0.00014,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s117A_1",
+     0.00014
+    ],
+    [
+     "A1754_s15",
+     0.00012
+    ],
+    [
+     "IRA1967_s62",
+     9e-05
+    ],
+    [
+     "A1754_s53",
+     8e-05
+    ],
+    [
+     "A1754_s47",
+     8e-05
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "How much does it cost to file a complaint in the Labour Court? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.01013,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s119B",
+     0.01013
+    ],
+    [
+     "A1754_s13_9F",
+     0.00825
+    ],
+    [
+     "SWK76_s8A_1",
+     0.00591
+    ],
+    [
+     "A1754_s13_9D",
+     0.00288
+    ],
+    [
+     "A1754_s15",
+     0.00203
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "SWK-069",
+  "text": "raw",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "How to file a complaint?",
+   "language_fail": false,
+   "gate_score": 0.10266,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.10266
+    ],
+    [
+     "IRA1967_s56_1",
+     0.03705
+    ],
+    [
+     "SWK76_s105_8",
+     0.00941
+    ],
+    [
+     "IRA1967_s33C_1",
+     0.00447
+    ],
+    [
+     "SWK76_s8F",
+     0.00309
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "How to file a complaint?",
+   "language_fail": false,
+   "gate_score": 0.10266,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.10266
+    ],
+    [
+     "IRA1967_s56_1",
+     0.03705
+    ],
+    [
+     "SWK76_s105_8",
+     0.00941
+    ],
+    [
+     "IRA1967_s33C_1",
+     0.00447
+    ],
+    [
+     "SWK76_s8F",
+     0.00309
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "How to file a complaint? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.26303,
+   "passes": true,
+   "top5": [
+    [
+     "SWK76_s8F",
+     0.26303
+    ],
+    [
+     "A1754_s13_9D",
+     0.12368
+    ],
+    [
+     "IRA1967_s8_1",
+     0.10088
+    ],
+    [
+     "SWK76_s119B",
+     0.1007
+    ],
+    [
+     "SWK76_s8A_3",
+     0.04077
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "SWK-069",
+  "text": "understood",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "How do I file a complaint?",
+   "language_fail": false,
+   "gate_score": 0.06222,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.06222
+    ],
+    [
+     "IRA1967_s56_1",
+     0.03309
+    ],
+    [
+     "SWK76_s105_8",
+     0.01406
+    ],
+    [
+     "IRA1967_s33C_1",
+     0.00362
+    ],
+    [
+     "SWK76_s8F",
+     0.00308
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "How do I file a complaint?",
+   "language_fail": false,
+   "gate_score": 0.06222,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.06222
+    ],
+    [
+     "IRA1967_s56_1",
+     0.03309
+    ],
+    [
+     "SWK76_s105_8",
+     0.01406
+    ],
+    [
+     "IRA1967_s33C_1",
+     0.00362
+    ],
+    [
+     "SWK76_s8F",
+     0.00308
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "How do I file a complaint? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.30116,
+   "passes": true,
+   "top5": [
+    [
+     "SWK76_s8F",
+     0.30116
+    ],
+    [
+     "IRA1967_s8_1",
+     0.09586
+    ],
+    [
+     "SWK76_s119B",
+     0.08961
+    ],
+    [
+     "A1754_s13_9D",
+     0.08079
+    ],
+    [
+     "SWK76_s8A_3",
+     0.03027
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-RDT-009",
+  "text": "raw",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "employer never pay my EPF for 6 months n im leaving. HR say full n final settlement will be done within 45 days after last working day. will it include the unpaid EPF, should i wait the 45 days or complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.01653,
+   "passes": false,
+   "top5": [
+    [
+     "EA1955_s60E_1",
+     0.01653
+    ],
+    [
+     "SBH67_s104D_1",
+     0.01061
+    ],
+    [
+     "EA1955_s40_2",
+     0.00878
+    ],
+    [
+     "SBH67_s87_2",
+     0.00598
+    ],
+    [
+     "SWK76_s88_2",
+     0.00534
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "employer never pay my EPF for 6 months n im leaving. HR say full n final settlement will be done within 45 days after last working day. will it include the unpaid EPF, should i wait the 45 days or complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.01653,
+   "passes": false,
+   "top5": [
+    [
+     "EA1955_s60E_1",
+     0.01653
+    ],
+    [
+     "SBH67_s104D_1",
+     0.01061
+    ],
+    [
+     "EA1955_s40_2",
+     0.00878
+    ],
+    [
+     "SBH67_s87_2",
+     0.00598
+    ],
+    [
+     "SWK76_s88_2",
+     0.00534
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "employer never pay my EPF for 6 months n im leaving. HR say full n final settlement will be done within 45 days after last working day. will it include the unpaid EPF, should i wait the 45 days or complain to EPF? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.04077,
+   "passes": true,
+   "top5": [
+    [
+     "SBH67_s7T_1",
+     0.04077
+    ],
+    [
+     "SBH67_s7T_2",
+     0.03677
+    ],
+    [
+     "EA1955_s81D_2",
+     0.02616
+    ],
+    [
+     "SBH67_s7T_6",
+     0.01423
+    ],
+    [
+     "EA1955_s81D_1",
+     0.01205
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-RDT-009",
+  "text": "understood",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "My employer has not paid my EPF contributions for 6 months and I am leaving. HR says the full and final settlement will be done within 45 days after my last working day. Will the settlement include the unpaid EPF contributions, and should I wait the 45 days or complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.04977,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r11_1",
+     0.04977
+    ],
+    [
+     "SBH67_s104D_1",
+     0.01277
+    ],
+    [
+     "EA1955_s60E_1",
+     0.00913
+    ],
+    [
+     "SWK76_s105D_1",
+     0.00355
+    ],
+    [
+     "SBH67_s108B_2",
+     0.00343
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "My employer has not paid my EPF contributions for 6 months and I am leaving. HR says the full and final settlement will be done within 45 days after my last working day. Will the settlement include the unpaid EPF contributions, and should I wait the 45 days or complain to EPF?",
+   "language_fail": false,
+   "gate_score": 0.04977,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r11_1",
+     0.04977
+    ],
+    [
+     "SBH67_s104D_1",
+     0.01277
+    ],
+    [
+     "EA1955_s60E_1",
+     0.00913
+    ],
+    [
+     "SWK76_s105D_1",
+     0.00355
+    ],
+    [
+     "SBH67_s108B_2",
+     0.00343
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "My employer has not paid my EPF contributions for 6 months and I am leaving. HR says the full and final settlement will be done within 45 days after my last working day. Will the settlement include the unpaid EPF contributions, and should I wait the 45 days or complain to EPF? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.054,
+   "passes": true,
+   "top5": [
+    [
+     "TLB1980_r11_1",
+     0.054
+    ],
+    [
+     "SBH67_s7T_2",
+     0.0297
+    ],
+    [
+     "SBH67_s7T_6",
+     0.02149
+    ],
+    [
+     "EA1955_s60E_1",
+     0.02045
+    ],
+    [
+     "EA1955_s81D_2",
+     0.02033
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-SBH-033",
+  "text": "raw",
+  "fired": [
+   "salary"
+  ],
+  "A": {
+   "query": "company shutdown, monthly salary staff still get paid?",
+   "language_fail": false,
+   "gate_score": 0.00553,
+   "passes": false,
+   "top5": [
+    [
+     "SBH67_s104D_6",
+     0.00553
+    ],
+    [
+     "SBH67_s103_6",
+     0.00487
+    ],
+    [
+     "SBH67_s103_5",
+     0.00246
+    ],
+    [
+     "SBH67_s107C",
+     0.00169
+    ],
+    [
+     "SBH67_s104C_3",
+     0.00116
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "company shutdown, monthly salary staff still get paid? (wages)",
+   "language_fail": false,
+   "gate_score": 0.0109,
+   "passes": false,
+   "top5": [
+    [
+     "SBH67_s104D_6",
+     0.0109
+    ],
+    [
+     "SBH67_s103_6",
+     0.00508
+    ],
+    [
+     "SBH67_s103_5",
+     0.00257
+    ],
+    [
+     "SBH67_s107C",
+     0.00208
+    ],
+    [
+     "SBH67_s104E_4",
+     0.002
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "company shutdown, monthly salary staff still get paid? (wages)",
+   "language_fail": false,
+   "gate_score": 0.0109,
+   "passes": false,
+   "top5": [
+    [
+     "SBH67_s104D_6",
+     0.0109
+    ],
+    [
+     "SBH67_s103_6",
+     0.00508
+    ],
+    [
+     "SBH67_s103_5",
+     0.00257
+    ],
+    [
+     "SBH67_s107C",
+     0.00208
+    ],
+    [
+     "SBH67_s104E_4",
+     0.002
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-SWK-064",
+  "text": "raw",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "file complaint at labour court cost how much",
+   "language_fail": false,
+   "gate_score": 0.00312,
+   "passes": false,
+   "top5": [
+    [
+     "A1754_s71_b",
+     0.00312
+    ],
+    [
+     "A1754_s15",
+     0.00086
+    ],
+    [
+     "IRA1967_s62",
+     0.00049
+    ],
+    [
+     "A1754_s53",
+     0.00031
+    ],
+    [
+     "SWK76_s117B_1",
+     0.00029
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "file complaint at labour court cost how much",
+   "language_fail": false,
+   "gate_score": 0.00312,
+   "passes": false,
+   "top5": [
+    [
+     "A1754_s71_b",
+     0.00312
+    ],
+    [
+     "A1754_s15",
+     0.00086
+    ],
+    [
+     "IRA1967_s62",
+     0.00049
+    ],
+    [
+     "A1754_s53",
+     0.00031
+    ],
+    [
+     "SWK76_s117B_1",
+     0.00029
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "file complaint at labour court cost how much (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.02954,
+   "passes": false,
+   "top5": [
+    [
+     "A1754_s13_9F",
+     0.02954
+    ],
+    [
+     "SWK76_s8A_1",
+     0.02447
+    ],
+    [
+     "A1754_s13_9D",
+     0.01224
+    ],
+    [
+     "A1754_s15",
+     0.01025
+    ],
+    [
+     "SWK76_s8F",
+     0.00715
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-SWK-064",
+  "text": "understood",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "How much does it cost to file a complaint at the Labour Court?",
+   "language_fail": false,
+   "gate_score": 0.00015,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s117A_1",
+     0.00015
+    ],
+    [
+     "A1754_s15",
+     0.00013
+    ],
+    [
+     "IRA1967_s62",
+     9e-05
+    ],
+    [
+     "A1754_s47",
+     8e-05
+    ],
+    [
+     "A1754_s53",
+     8e-05
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "How much does it cost to file a complaint at the Labour Court?",
+   "language_fail": false,
+   "gate_score": 0.00015,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s117A_1",
+     0.00015
+    ],
+    [
+     "A1754_s15",
+     0.00013
+    ],
+    [
+     "IRA1967_s62",
+     9e-05
+    ],
+    [
+     "A1754_s47",
+     8e-05
+    ],
+    [
+     "A1754_s53",
+     8e-05
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "How much does it cost to file a complaint at the Labour Court? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.0112,
+   "passes": false,
+   "top5": [
+    [
+     "SWK76_s119B",
+     0.0112
+    ],
+    [
+     "A1754_s13_9F",
+     0.00825
+    ],
+    [
+     "SWK76_s8A_1",
+     0.00674
+    ],
+    [
+     "A1754_s13_9D",
+     0.00282
+    ],
+    [
+     "A1754_s15",
+     0.00217
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-SWK-069",
+  "text": "raw",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "how to make complain",
+   "language_fail": false,
+   "gate_score": 0.43464,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.43464
+    ],
+    [
+     "SWK76_s8F",
+     0.25572
+    ],
+    [
+     "IRA1967_s56_1",
+     0.16
+    ],
+    [
+     "SWK76_s8H",
+     0.1456
+    ],
+    [
+     "A1754_s13_9D",
+     0.11009
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "how to make complain",
+   "language_fail": false,
+   "gate_score": 0.43464,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.43464
+    ],
+    [
+     "SWK76_s8F",
+     0.25572
+    ],
+    [
+     "IRA1967_s56_1",
+     0.16
+    ],
+    [
+     "SWK76_s8H",
+     0.1456
+    ],
+    [
+     "A1754_s13_9D",
+     0.11009
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "how to make complain (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.93109,
+   "passes": true,
+   "top5": [
+    [
+     "SWK76_s8F",
+     0.93109
+    ],
+    [
+     "A1754_s13_9D",
+     0.76612
+    ],
+    [
+     "SWK76_s119B",
+     0.37342
+    ],
+    [
+     "IRA1967_s8_1",
+     0.29849
+    ],
+    [
+     "SWK76_s8A_3",
+     0.29008
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ },
+ {
+  "id": "NOISY-SWK-069",
+  "text": "understood",
+  "fired": [
+   "complain"
+  ],
+  "A": {
+   "query": "How do I make a complaint?",
+   "language_fail": false,
+   "gate_score": 0.11576,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.11576
+    ],
+    [
+     "IRA1967_s56_1",
+     0.08181
+    ],
+    [
+     "SWK76_s105_8",
+     0.03588
+    ],
+    [
+     "SWK76_s8F",
+     0.01267
+    ],
+    [
+     "IRA1967_s33C_1",
+     0.01078
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B": {
+   "query": "How do I make a complaint?",
+   "language_fail": false,
+   "gate_score": 0.11576,
+   "passes": true,
+   "top5": [
+    [
+     "IRA1967_s8_1",
+     0.11576
+    ],
+    [
+     "IRA1967_s56_1",
+     0.08181
+    ],
+    [
+     "SWK76_s105_8",
+     0.03588
+    ],
+    [
+     "SWK76_s8F",
+     0.01267
+    ],
+    [
+     "IRA1967_s33C_1",
+     0.01078
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  },
+  "B2": {
+   "query": "How do I make a complaint? (complaint to the Director; inquire into complaints)",
+   "language_fail": false,
+   "gate_score": 0.62114,
+   "passes": true,
+   "top5": [
+    [
+     "SWK76_s8F",
+     0.62114
+    ],
+    [
+     "SWK76_s119B",
+     0.2273
+    ],
+    [
+     "A1754_s13_9D",
+     0.17681
+    ],
+    [
+     "IRA1967_s8_1",
+     0.12907
+    ],
+    [
+     "SWK76_s8A_3",
+     0.10159
+    ]
+   ],
+   "expected_ranks": {},
+   "best_expected_rank": null,
+   "best_expected_score": null
+  }
+ }
+]

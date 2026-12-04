@@ -1,0 +1,3991 @@
+[
+ {
+  "id": "RQ-01",
+  "question": "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+  "region": "peninsular",
+  "logged": "rewrite t0 abstained",
+  "exact": {
+   "query": "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+   "abstained": true,
+   "gate_score": 0.00276,
+   "top5": [
+    [
+     "EA1955_s60A_3_def_overtime",
+     0.00276
+    ],
+    [
+     "EA1955_s60_3",
+     0.00129
+    ],
+    [
+     "EA1955_s60A_2",
+     0.00127
+    ],
+    [
+     "EA1955_s60A_1",
+     0.00112
+    ],
+    [
+     "EA1955_s60A_7",
+     0.00096
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s60A_3_def_overtime",
+     0.00276
+    ],
+    [
+     "EA1955_s60_3",
+     0.00129
+    ],
+    [
+     "EA1955_s60A_2",
+     0.00127
+    ],
+    [
+     "EA1955_s60A_1",
+     0.00112
+    ],
+    [
+     "EA1955_s60A_7",
+     0.00096
+    ],
+    [
+     "EA1955_s60A_1A",
+     0.00095
+    ],
+    [
+     "EA1955_s60D_3",
+     0.00061
+    ],
+    [
+     "EA1955_s60A_5",
+     0.00059
+    ],
+    [
+     "EA1955_s60C_1",
+     0.00048
+    ],
+    [
+     "EA1955_s100_2",
+     0.00034
+    ],
+    [
+     "EA1955_s60A_6",
+     0.00032
+    ],
+    [
+     "EA1955_s60I_1_def_ordinary_rate_of_pay",
+     0.00022
+    ],
+    [
+     "EA1955_s60A_9_def_hours_of_work",
+     0.00022
+    ],
+    [
+     "EA1955_s60P_1",
+     0.00021
+    ],
+    [
+     "EA1955_s60_1",
+     0.00019
+    ],
+    [
+     "EA1955_s60A_8",
+     0.00014
+    ],
+    [
+     "EA1955_s60C_2A",
+     0.00013
+    ],
+    [
+     "EA1955_s2_1_def_day",
+     8e-05
+    ],
+    [
+     "EA1955_s2_1_def_spread_over_period_of_ten_hours",
+     8e-05
+    ],
+    [
+     "NWCC2011_s11_2",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s60A_3_def_overtime": {
+     "rank": 1,
+     "score": 0.00276,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s60A_1": {
+     "rank": 4,
+     "score": 0.00112,
+     "dense": true,
+     "bm25": true
+    }
+   },
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "rewrite",
+    "My employer keeps asking me to work after office hours. Do they have to pay me extra?",
+    []
+   ],
+   [
+    "rewrite",
+    "My employer keeps asking me to work after office hours. Do they have to pay me extra?",
+    []
+   ],
+   [
+    "keep",
+    "My boss keeps asking me to work after office hours. Do they have to pay me extra?",
+    []
+   ]
+  ],
+  "rewrites": [
+   {
+    "query": "My employer keeps asking me to work after office hours. Do they have to pay me extra?",
+    "abstained": true,
+    "gate_score": 0.0069,
+    "top5": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.0069
+     ],
+     [
+      "EA1955_s60A_7",
+      0.00359
+     ],
+     [
+      "EA1955_s60A_2",
+      0.00358
+     ],
+     [
+      "EA1955_s60C_2",
+      0.00218
+     ],
+     [
+      "EA1955_s60A_1A",
+      0.00217
+     ]
+    ],
+    "pool": [
+     [
+      "EA1955_s60A_3_def_overtime",
+      0.0069
+     ],
+     [
+      "EA1955_s60A_7",
+      0.00359
+     ],
+     [
+      "EA1955_s60A_2",
+      0.00358
+     ],
+     [
+      "EA1955_s60C_2",
+      0.00218
+     ],
+     [
+      "EA1955_s60A_1A",
+      0.00217
+     ],
+     [
+      "EA1955_s60A_1",
+      0.00205
+     ],
+     [
+      "EA1955_s60D_3",
+      0.0019
+     ],
+     [
+      "EA1955_s60_3",
+      0.00188
+     ],
+     [
+      "EA1955_s60C_1",
+      0.00137
+     ],
+     [
+      "EA1955_s60E_3",
+      0.0009
+     ],
+     [
+      "EA1955_s100_2",
+      0.00072
+     ],
+     [
+      "EA1955_s100_1",
+      0.00059
+     ],
+     [
+      "EA1955_s60A_6",
+      0.00055
+     ],
+     [
+      "EA1955_s60P_1",
+      0.00051
+     ],
+     [
+      "EA1955_s60A_9_def_hours_of_work",
+      0.00045
+     ],
+     [
+      "EA1955_s60I_1_def_ordinary_rate_of_pay",
+      0.0004
+     ],
+     [
+      "EA1955_s60A_8",
+      0.00026
+     ],
+     [
+      "EA1955_s60F_3",
+      0.00023
+     ],
+     [
+      "EA1955_s2_1_def_day",
+      9e-05
+     ],
+     [
+      "EA1955_s39",
+      9e-05
+     ]
+    ],
+    "expected_at": {
+     "EA1955_s60A_3_def_overtime": {
+      "rank": 1,
+      "score": 0.0069,
+      "dense": true,
+      "bm25": true
+     },
+     "EA1955_s60A_1": {
+      "rank": 6,
+      "score": 0.00205,
+      "dense": true,
+      "bm25": true
+     }
+    },
+    "context": []
+   }
+  ],
+  "probe": {
+   "query": "Is my employer required to pay me for overtime work beyond my normal hours of work?",
+   "abstained": false,
+   "gate_score": 0.98276,
+   "top5": [
+    [
+     "EA1955_s60A_3_def_overtime",
+     0.98276
+    ],
+    [
+     "EA1955_s60D_3",
+     0.91444
+    ],
+    [
+     "EA1955_s60A_4",
+     0.88837
+    ],
+    [
+     "EA1955_s60C_2",
+     0.3059
+    ],
+    [
+     "EA1955_s60_3",
+     0.30146
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s60A_3_def_overtime",
+     0.98276
+    ],
+    [
+     "EA1955_s60D_3",
+     0.91444
+    ],
+    [
+     "EA1955_s60A_4",
+     0.88837
+    ],
+    [
+     "EA1955_s60C_2",
+     0.3059
+    ],
+    [
+     "EA1955_s60_3",
+     0.30146
+    ],
+    [
+     "EA1955_s100_2",
+     0.21469
+    ],
+    [
+     "EA1955_s60A_7",
+     0.18639
+    ],
+    [
+     "EA1955_s60C_1",
+     0.17259
+    ],
+    [
+     "OT1980_r2",
+     0.12625
+    ],
+    [
+     "EA1955_s60A_2",
+     0.12475
+    ],
+    [
+     "EA1955_s60A_6",
+     0.10321
+    ],
+    [
+     "EA1955_s60A_1A",
+     0.09269
+    ],
+    [
+     "EA1955_s60A_1",
+     0.08079
+    ],
+    [
+     "EA1955_s100_1",
+     0.04296
+    ],
+    [
+     "EA1955_s2_1_def_day",
+     0.02461
+    ],
+    [
+     "OT1980_r1",
+     0.02129
+    ],
+    [
+     "EA1955_s60I_1_def_ordinary_rate_of_pay",
+     0.0139
+    ],
+    [
+     "EA1955_s2_1_def_part_time_employee",
+     0.00646
+    ],
+    [
+     "EA1955_s60A_9_def_hours_of_work",
+     0.00342
+    ],
+    [
+     "EA1955_s60I_1C",
+     0.00228
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s60A_3_def_overtime": {
+     "rank": 1,
+     "score": 0.98276,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s60A_1": {
+     "rank": 13,
+     "score": 0.08079,
+     "dense": true,
+     "bm25": true
+    }
+   },
+   "context": [
+    "EA1955_s60A_3_def_overtime",
+    "EA1955_s60D_3",
+    "EA1955_s60A_4",
+    "EA1955_s60C_2",
+    "EA1955_s60_3",
+    "EA1955_s60A_9_def_hours_of_work"
+   ]
+  }
+ },
+ {
+  "id": "RQ-02",
+  "question": "Can my company just deduct money from my salary because I came late?",
+  "region": "peninsular",
+  "logged": "keep t1 abstained",
+  "exact": {
+   "query": "Can my company just deduct money from my salary because I came late?",
+   "abstained": true,
+   "gate_score": 0.02233,
+   "top5": [
+    [
+     "EA1955_s24_2",
+     0.02233
+    ],
+    [
+     "EA1955_s19_1",
+     0.00562
+    ],
+    [
+     "EA1955_s24_4",
+     0.0056
+    ],
+    [
+     "EA1955_s24_3",
+     0.00418
+    ],
+    [
+     "EA1955_s27",
+     0.00226
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s24_2",
+     0.02233
+    ],
+    [
+     "EA1955_s19_1",
+     0.00562
+    ],
+    [
+     "EA1955_s24_4",
+     0.0056
+    ],
+    [
+     "EA1955_s24_3",
+     0.00418
+    ],
+    [
+     "EA1955_s27",
+     0.00226
+    ],
+    [
+     "EA1955_s91",
+     0.00187
+    ],
+    [
+     "IRA1967_sch2",
+     0.00151
+    ],
+    [
+     "EA1955_s20",
+     0.00079
+    ],
+    [
+     "EA1955_s69_1",
+     0.00068
+    ],
+    [
+     "EA1955_s31_1",
+     0.00038
+    ],
+    [
+     "EA1955_s21_2",
+     0.00033
+    ],
+    [
+     "EA1955_s73_2",
+     0.00029
+    ],
+    [
+     "EA1955_s100_1",
+     0.00022
+    ],
+    [
+     "EA1955_s29_4",
+     0.00019
+    ],
+    [
+     "EA1955_s14_1",
+     0.00019
+    ],
+    [
+     "IRA1967_s56_4",
+     9e-05
+    ],
+    [
+     "EA1955_s60A_1C",
+     8e-05
+    ],
+    [
+     "IRA1967_s2_def_maliciously",
+     8e-05
+    ],
+    [
+     "IRA1967_s38_1",
+     8e-05
+    ],
+    [
+     "EA1955_s2_1_def_constructional_contractor",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s24_1": {
+     "rank": null,
+     "score": null,
+     "dense": true,
+     "bm25": false
+    },
+    "EA1955_s24_2": {
+     "rank": 1,
+     "score": 0.02233,
+     "dense": true,
+     "bm25": false
+    },
+    "EA1955_s24_4": {
+     "rank": 3,
+     "score": 0.0056,
+     "dense": true,
+     "bm25": false
+    }
+   },
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "Can my company just deduct money from my salary because I came late?",
+    []
+   ],
+   [
+    "keep",
+    "Can my company just deduct money from my salary because I came late?",
+    []
+   ],
+   [
+    "keep",
+    "Can my company just deduct money from my salary because I came late?",
+    []
+   ]
+  ],
+  "resolver_with_history": [
+   [
+    "keep",
+    "Can my company just deduct money from my salary because I came late?",
+    []
+   ],
+   [
+    "keep",
+    "Can my company just deduct money from my salary because I came late?",
+    []
+   ],
+   [
+    "keep",
+    "Can my company just deduct money from my salary because I came late?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "probe": {
+   "query": "Can my employer make a deduction from my wages because I was late for work?",
+   "abstained": false,
+   "gate_score": 0.32638,
+   "top5": [
+    [
+     "EA1955_s24_2",
+     0.32638
+    ],
+    [
+     "EA1955_s24_7",
+     0.16265
+    ],
+    [
+     "EA1955_s91",
+     0.07682
+    ],
+    [
+     "EA1955_s19_1",
+     0.05521
+    ],
+    [
+     "EA1955_s27",
+     0.04904
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s24_2",
+     0.32638
+    ],
+    [
+     "EA1955_s24_7",
+     0.16265
+    ],
+    [
+     "EA1955_s91",
+     0.07682
+    ],
+    [
+     "EA1955_s19_1",
+     0.05521
+    ],
+    [
+     "EA1955_s27",
+     0.04904
+    ],
+    [
+     "EA1955_s21_2",
+     0.00888
+    ],
+    [
+     "EA1955_s20",
+     0.00547
+    ],
+    [
+     "EA1955_s92",
+     0.00404
+    ],
+    [
+     "EA1955_s14_2",
+     0.00304
+    ],
+    [
+     "EA1955_s60F_3",
+     0.00143
+    ],
+    [
+     "EA1955_s100_2",
+     0.00088
+    ],
+    [
+     "EA1955_s60A_2",
+     0.00071
+    ],
+    [
+     "EA1955_s100_1",
+     0.00067
+    ],
+    [
+     "EA1955_s100_3",
+     0.00047
+    ],
+    [
+     "EA1955_s73_1",
+     0.00046
+    ],
+    [
+     "EA1955_s16_1",
+     0.0004
+    ],
+    [
+     "EA1955_s62",
+     0.00036
+    ],
+    [
+     "EA1955_s15_1",
+     0.00026
+    ],
+    [
+     "EA1955_s60C_2A",
+     0.00017
+    ],
+    [
+     "EA1955_s12_3",
+     0.00011
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s24_1": {
+     "rank": null,
+     "score": null,
+     "dense": true,
+     "bm25": false
+    },
+    "EA1955_s24_2": {
+     "rank": 1,
+     "score": 0.32638,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s24_4": {
+     "rank": null,
+     "score": null,
+     "dense": true,
+     "bm25": false
+    }
+   },
+   "context": [
+    "EA1955_s24_2",
+    "EA1955_s24_7",
+    "EA1955_s91",
+    "EA1955_s19_1",
+    "EA1955_s27"
+   ]
+  }
+ },
+ {
+  "id": "RQ-03",
+  "question": "I got fired without any warning. Can my employer do that?",
+  "region": "peninsular",
+  "logged": "rewrite t2 answered",
+  "exact": {
+   "query": "I got fired without any warning. Can my employer do that?",
+   "abstained": false,
+   "gate_score": 0.46011,
+   "top5": [
+    [
+     "EA1955_s14_1",
+     0.46011
+    ],
+    [
+     "EA1955_s14_3",
+     0.36863
+    ],
+    [
+     "EA1955_s13_2",
+     0.1
+    ],
+    [
+     "EA1955_s21_2",
+     0.08617
+    ],
+    [
+     "EA1955_s81E_1",
+     0.08344
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s14_1",
+     0.46011
+    ],
+    [
+     "EA1955_s14_3",
+     0.36863
+    ],
+    [
+     "EA1955_s13_2",
+     0.1
+    ],
+    [
+     "EA1955_s21_2",
+     0.08617
+    ],
+    [
+     "EA1955_s81E_1",
+     0.08344
+    ],
+    [
+     "TLB1980_r4_4",
+     0.07518
+    ],
+    [
+     "EA1955_s81C",
+     0.0538
+    ],
+    [
+     "EA1955_s21_1",
+     0.03277
+    ],
+    [
+     "EA1955_s13_1",
+     0.03033
+    ],
+    [
+     "TLB1980_r12_3",
+     0.02795
+    ],
+    [
+     "TLB1980_r12_4",
+     0.00878
+    ],
+    [
+     "EA1955_s69_3",
+     0.0072
+    ],
+    [
+     "EA1955_s15_2",
+     0.00619
+    ],
+    [
+     "TLB1980_r10_2",
+     0.00571
+    ],
+    [
+     "EA1955_s57",
+     0.0044
+    ],
+    [
+     "EA1955_s60F_2",
+     0.00208
+    ],
+    [
+     "TLB1980_r11_2",
+     0.002
+    ],
+    [
+     "EA1955_s60E_3B",
+     0.00117
+    ],
+    [
+     "EA1955_s40_2",
+     0.00051
+    ],
+    [
+     "EA1955_s60D_2A",
+     0.0002
+    ]
+   ],
+   "expected_at": {},
+   "context": [
+    "EA1955_s14_1",
+    "EA1955_s14_3",
+    "EA1955_s13_2",
+    "EA1955_s21_2",
+    "EA1955_s81E_1",
+    "ICA2025_1874_p122"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "rewrite",
+    "I was dismissed without any warning. Can my employer do that?",
+    []
+   ],
+   [
+    "rewrite",
+    "I was dismissed without any warning. Can my employer do that?",
+    []
+   ],
+   [
+    "rewrite",
+    "I was dismissed without any warning. Can my employer do that?",
+    []
+   ]
+  ],
+  "rewrites": [
+   {
+    "query": "I was dismissed without any warning. Can my employer do that?",
+    "abstained": false,
+    "gate_score": 0.87429,
+    "top5": [
+     [
+      "IRA1967_s20_1",
+      0.87429
+     ],
+     [
+      "EA1955_s14_1",
+      0.86293
+     ],
+     [
+      "EA1955_s81C",
+      0.49055
+     ],
+     [
+      "EA1955_s14_3",
+      0.30632
+     ],
+     [
+      "IRA1967_sch2",
+      0.07921
+     ]
+    ],
+    "pool": [
+     [
+      "IRA1967_s20_1",
+      0.87429
+     ],
+     [
+      "EA1955_s14_1",
+      0.86293
+     ],
+     [
+      "EA1955_s81C",
+      0.49055
+     ],
+     [
+      "EA1955_s14_3",
+      0.30632
+     ],
+     [
+      "IRA1967_sch2",
+      0.07921
+     ],
+     [
+      "EA1955_s81E_1",
+      0.05987
+     ],
+     [
+      "EA1955_s60E_3A",
+      0.04427
+     ],
+     [
+      "TLB1980_r4_4",
+      0.04394
+     ],
+     [
+      "IRA1967_s59_1",
+      0.02581
+     ],
+     [
+      "TLB1980_r12_3",
+      0.02351
+     ],
+     [
+      "EA1955_s21_1",
+      0.01751
+     ],
+     [
+      "EA1955_s60F_2",
+      0.00555
+     ],
+     [
+      "TLB1980_r12_4",
+      0.00555
+     ],
+     [
+      "IRA1967_s2_def_workman",
+      0.00504
+     ],
+     [
+      "EA1955_s12_3",
+      0.00417
+     ],
+     [
+      "NWCC2011_s48_2",
+      0.00229
+     ],
+     [
+      "TLB1980_r11_2",
+      0.00099
+     ],
+     [
+      "EA1955_s60F_3",
+      0.00088
+     ],
+     [
+      "TLB1980_r9_1",
+      0.00049
+     ],
+     [
+      "NWCC2011_s34",
+      0.00027
+     ]
+    ],
+    "expected_at": {},
+    "context": [
+     "IRA1967_s20_1",
+     "EA1955_s14_1",
+     "EA1955_s81C",
+     "EA1955_s14_3",
+     "IRA1967_sch2",
+     "ICA2025_1900_p17",
+     "ICA2025_1874_p51"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RQ-04",
+  "question": "My boss says I must use my annual leave when the office closes for a public holiday. Is that allowed?",
+  "region": "peninsular",
+  "logged": "keep t2 answered",
+  "exact": {
+   "query": "My boss says I must use my annual leave when the office closes for a public holiday. Is that allowed?",
+   "abstained": false,
+   "gate_score": 0.15935,
+   "top5": [
+    [
+     "EA1955_s60D_1B",
+     0.15935
+    ],
+    [
+     "EA1955_s60E_2",
+     0.02722
+    ],
+    [
+     "EA1955_s60E_1",
+     0.02485
+    ],
+    [
+     "EA1955_s60D_2",
+     0.0248
+    ],
+    [
+     "TLB1980_r5_1",
+     0.02061
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s60D_1B",
+     0.15935
+    ],
+    [
+     "EA1955_s60E_2",
+     0.02722
+    ],
+    [
+     "EA1955_s60E_1",
+     0.02485
+    ],
+    [
+     "EA1955_s60D_2",
+     0.0248
+    ],
+    [
+     "TLB1980_r5_1",
+     0.02061
+    ],
+    [
+     "EA1955_s60E_1A",
+     0.01855
+    ],
+    [
+     "EA1955_s60E_1B",
+     0.01615
+    ],
+    [
+     "EA1955_s60D_1A",
+     0.00858
+    ],
+    [
+     "EA1955_s60D_1",
+     0.00803
+    ],
+    [
+     "EA1955_s60E_3",
+     0.00693
+    ],
+    [
+     "EA1955_s60D_3",
+     0.00651
+    ],
+    [
+     "EA1955_s60E_4",
+     0.00591
+    ],
+    [
+     "EA1955_s60E_3A",
+     0.00564
+    ],
+    [
+     "EA1955_s100_4",
+     0.00371
+    ],
+    [
+     "EA1955_s31_2_def_wages",
+     0.00182
+    ],
+    [
+     "EA1955_s100_3",
+     0.00154
+    ],
+    [
+     "EA1955_s59_1",
+     0.00079
+    ],
+    [
+     "EA1955_s60I_1C",
+     0.00051
+    ],
+    [
+     "EA1955_s60A_2",
+     0.00034
+    ],
+    [
+     "EA1955_s82_2",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s60D_1": {
+     "rank": 9,
+     "score": 0.00803,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s60E_1": {
+     "rank": 3,
+     "score": 0.02485,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s60E_2": {
+     "rank": 2,
+     "score": 0.02722,
+     "dense": true,
+     "bm25": true
+    }
+   },
+   "context": [
+    "EA1955_s60D_1B",
+    "EA1955_s60E_2",
+    "EA1955_s60E_1",
+    "EA1955_s60D_2",
+    "TLB1980_r5_1"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "My boss says I must use my annual leave when the office closes for a public holiday. Is that allowed?",
+    []
+   ],
+   [
+    "keep",
+    "My boss says I must use my annual leave when the office closes for a public holiday. Is that allowed?",
+    []
+   ],
+   [
+    "keep",
+    "My boss says I must use my annual leave when the office closes for a public holiday. Is that allowed?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "answers": [
+   {
+    "query": "My boss says I must use my annual leave when the office closes for a public holiday. Is that allowed?",
+    "region": "peninsular",
+    "status": "answered",
+    "answer": "GetRight did not find a provision on whether your employer may require you to take annual leave on a day the office closes for a public holiday. What the sources do say is that a public holiday falling within a period of your annual leave is not lost: your employer must grant you **another day as a paid holiday in substitution** [1].\n\n## If the holiday falls inside your annual leave\n- Where a public holiday (or a day substituted for it) falls within a period during which you are on annual leave to which you are entitled under the Act, your employer must grant another day as a paid holiday in substitution [1].\n- The same substitution rule applies where the holiday falls within sick leave, or a period of temporary disablement under the workmen's compensation or social security legislation [1].\n\n## Timing of your annual leave\n- Annual leave must be granted and taken **not later than twelve months after the end of every twelve months of continuous service**; if you fail to take it by then, you cease to be entitled to it [2].\n- You are entitled to payment in lieu of annual leave only if, **at your employer's request, you agree in writing** not to take any or all of it [2].",
+    "citations": [
+     {
+      "number": 1,
+      "chunk_id": "EA1955_s60D_1B",
+      "citation": "Employment Act 1955, s. 60D(1B)",
+      "statute": "Employment Act 1955",
+      "act_number": "Act 265",
+      "section": "60D",
+      "subsection": "(1B)",
+      "section_title": "Holidays",
+      "jurisdiction": "Peninsular Malaysia and Labuan",
+      "status": "in_force",
+      "source_page": 61,
+      "source_url": "https://lom.agc.gov.my/",
+      "source_version": "as at 1 January 2023",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 2,
+      "chunk_id": "EA1955_s60E_2",
+      "citation": "Employment Act 1955, s. 60E(2)",
+      "statute": "Employment Act 1955",
+      "act_number": "Act 265",
+      "section": "60E",
+      "subsection": "(2)",
+      "section_title": "Annual leave",
+      "jurisdiction": "Peninsular Malaysia and Labuan",
+      "status": "in_force",
+      "source_page": 64,
+      "source_url": "https://lom.agc.gov.my/",
+      "source_version": "as at 1 January 2023",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     }
+    ],
+    "abstention": null,
+    "notes": [],
+    "external_dependencies": [
+     "Employees Social Security Act 1969",
+     "Workmen’s Compensation Act 1952"
+    ],
+    "checks": {
+     "invalid_markers": [],
+     "uncited_sentences": 2,
+     "provision_mentions": [],
+     "non_current_citations": [],
+     "truncated": false,
+     "award_rule_sentences": 0
+    },
+    "generator": {
+     "model": "deepseek-flash",
+     "temperature": 0.0,
+     "seed": 0,
+     "prompt_version": "m4-v6-layout",
+     "finish_reason": "stop",
+     "prompt_tokens": 1744,
+     "completion_tokens": 801,
+     "reasoning_tokens": 492,
+     "extra_body": {
+      "thinking": {
+       "type": "enabled"
+      }
+     },
+     "latency_ms": 4290
+    },
+    "context_chunk_ids": [
+     "EA1955_s60D_1B",
+     "EA1955_s60E_2",
+     "EA1955_s60E_1",
+     "EA1955_s60D_2",
+     "TLB1980_r5_1"
+    ],
+    "index_version": "043b2e106d76",
+    "limits": "Did your employer ask you in writing to give up annual leave, or is the leave simply being fixed on days the office is closed?",
+    "interpreted_as": null,
+    "follow_up_questions": [
+     "Can your employer decide when you take your annual leave?",
+     "Can unused annual leave be carried into the next year?"
+    ],
+    "disclaimer": "GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation."
+   }
+  ]
+ },
+ {
+  "id": "RQ-05",
+  "question": "I resigned last week. When should I receive my final salary?",
+  "region": "peninsular",
+  "logged": "keep t2 abstained",
+  "exact": {
+   "query": "I resigned last week. When should I receive my final salary?",
+   "abstained": true,
+   "gate_score": 0.02199,
+   "top5": [
+    [
+     "EA1955_s19_1",
+     0.02199
+    ],
+    [
+     "TLB1980_r11_1",
+     0.01116
+    ],
+    [
+     "TLB1980_r6_1",
+     0.00365
+    ],
+    [
+     "EA1955_s60E_2",
+     0.00115
+    ],
+    [
+     "EA1955_s20",
+     0.00095
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s19_1",
+     0.02199
+    ],
+    [
+     "TLB1980_r11_1",
+     0.01116
+    ],
+    [
+     "TLB1980_r6_1",
+     0.00365
+    ],
+    [
+     "EA1955_s60E_2",
+     0.00115
+    ],
+    [
+     "EA1955_s20",
+     0.00095
+    ],
+    [
+     "EA1955_s19_2",
+     0.0009
+    ],
+    [
+     "EA1955_s21_2",
+     0.00069
+    ],
+    [
+     "IRA1967_sch2",
+     0.00034
+    ],
+    [
+     "EA1955_s25A_6",
+     0.00029
+    ],
+    [
+     "EA1955_s21_1",
+     0.00026
+    ],
+    [
+     "EA1955_s59_1",
+     0.00024
+    ],
+    [
+     "EA1955_s29_4",
+     0.00018
+    ],
+    [
+     "EA1955_s60I_1_def_ordinary_rate_of_pay",
+     0.00016
+    ],
+    [
+     "EA1955_s2_1_def_week",
+     0.00016
+    ],
+    [
+     "TLB1980_r2_def_termination_or_lay_off_benefits_payment",
+     0.00015
+    ],
+    [
+     "EA1955_s37_2",
+     0.00012
+    ],
+    [
+     "EA1955_s78_1",
+     8e-05
+    ],
+    [
+     "EA1955_s2_1_def_part_time_employee",
+     8e-05
+    ],
+    [
+     "EA1955_s81B_5",
+     8e-05
+    ],
+    [
+     "EA1955_s40_4",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s19_1": {
+     "rank": 1,
+     "score": 0.02199,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s20": {
+     "rank": 5,
+     "score": 0.00095,
+     "dense": true,
+     "bm25": false
+    },
+    "EA1955_s21_2": {
+     "rank": 7,
+     "score": 0.00069,
+     "dense": true,
+     "bm25": false
+    }
+   },
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "I resigned last week. When should I receive my final salary?",
+    []
+   ],
+   [
+    "keep",
+    "I resigned last week. When should I receive my final salary?",
+    []
+   ],
+   [
+    "keep",
+    "I resigned last week. When should I receive my final salary?",
+    []
+   ]
+  ],
+  "resolver_with_history": [
+   [
+    "keep",
+    "I resigned last week. When should I receive my final salary?",
+    []
+   ],
+   [
+    "keep",
+    "I resigned last week. When should I receive my final salary?",
+    []
+   ],
+   [
+    "keep",
+    "I resigned last week. When should I receive my final salary?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "probe": {
+   "query": "I resigned. When must my employer pay the wages due to me on termination of my contract of service?",
+   "abstained": false,
+   "gate_score": 0.97943,
+   "top5": [
+    [
+     "EA1955_s21_2",
+     0.97943
+    ],
+    [
+     "EA1955_s20",
+     0.92918
+    ],
+    [
+     "EA1955_s21_1",
+     0.87737
+    ],
+    [
+     "TLB1980_r3_1",
+     0.83775
+    ],
+    [
+     "EA1955_s60E_3A",
+     0.82262
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s21_2",
+     0.97943
+    ],
+    [
+     "EA1955_s20",
+     0.92918
+    ],
+    [
+     "EA1955_s21_1",
+     0.87737
+    ],
+    [
+     "TLB1980_r3_1",
+     0.83775
+    ],
+    [
+     "EA1955_s60E_3A",
+     0.82262
+    ],
+    [
+     "EA1955_s60E_2A",
+     0.74651
+    ],
+    [
+     "TLB1980_r4_2",
+     0.72788
+    ],
+    [
+     "TLB1980_r4_1",
+     0.67373
+    ],
+    [
+     "TLB1980_r6_1",
+     0.63838
+    ],
+    [
+     "EA1955_s13_1",
+     0.4445
+    ],
+    [
+     "EA1955_s81E_2",
+     0.42572
+    ],
+    [
+     "EA1955_s11_1",
+     0.32584
+    ],
+    [
+     "TLB1980_r4_4",
+     0.27202
+    ],
+    [
+     "EA1955_s14_1",
+     0.18462
+    ],
+    [
+     "TLB1980_r11_1",
+     0.13661
+    ],
+    [
+     "EA1955_s24_9",
+     0.12305
+    ],
+    [
+     "EA1955_s15_1",
+     0.12106
+    ],
+    [
+     "EA1955_s57",
+     0.0469
+    ],
+    [
+     "TLB1980_r2_def_continuous_contract_of_service",
+     0.01243
+    ],
+    [
+     "EA1955_s31_1",
+     0.00262
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s19_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s20": {
+     "rank": 2,
+     "score": 0.92918,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s21_2": {
+     "rank": 1,
+     "score": 0.97943,
+     "dense": true,
+     "bm25": true
+    }
+   },
+   "context": [
+    "EA1955_s21_2",
+    "EA1955_s20",
+    "EA1955_s21_1",
+    "TLB1980_r3_1",
+    "EA1955_s60E_3A"
+   ]
+  }
+ },
+ {
+  "id": "RQ-06",
+  "question": "Can they cut my pay?",
+  "region": "peninsular",
+  "logged": "clarify t0",
+  "exact": {
+   "query": "Can they cut my pay?",
+   "abstained": true,
+   "gate_score": 0.01317,
+   "top5": [
+    [
+     "EA1955_s24_8",
+     0.01317
+    ],
+    [
+     "EA1955_s24_2",
+     0.00489
+    ],
+    [
+     "EA1955_s14_2",
+     0.00211
+    ],
+    [
+     "EA1955_s25_2",
+     0.00193
+    ],
+    [
+     "TLB1980_r6_1",
+     0.0019
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s24_8",
+     0.01317
+    ],
+    [
+     "EA1955_s24_2",
+     0.00489
+    ],
+    [
+     "EA1955_s14_2",
+     0.00211
+    ],
+    [
+     "EA1955_s25_2",
+     0.00193
+    ],
+    [
+     "TLB1980_r6_1",
+     0.0019
+    ],
+    [
+     "EA1955_s24_9",
+     0.00184
+    ],
+    [
+     "EA1955_s14_1",
+     0.00164
+    ],
+    [
+     "EA1955_s60D_3",
+     0.00087
+    ],
+    [
+     "EA1955_s60_3",
+     0.00087
+    ],
+    [
+     "EA1955_s16_2",
+     0.0008
+    ],
+    [
+     "EA1955_s60E_3",
+     0.00068
+    ],
+    [
+     "EA1955_s15_1",
+     0.00056
+    ],
+    [
+     "EA1955_s60I_1A",
+     0.0003
+    ],
+    [
+     "EA1955_s57",
+     0.0002
+    ],
+    [
+     "EA1955_s60I_1B",
+     0.0002
+    ],
+    [
+     "EA1955_s60I_1D",
+     0.0002
+    ],
+    [
+     "EA1955_s60F_3",
+     0.00018
+    ],
+    [
+     "EA1955_s31_2_def_wages",
+     0.00016
+    ],
+    [
+     "EA1955_s100_5",
+     0.00015
+    ],
+    [
+     "IRA1967_s21_3",
+     8e-05
+    ]
+   ],
+   "expected_at": {},
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "clarify",
+    "Can they cut my pay?",
+    [
+     "Can my employer make a deduction from my wages?",
+     "Can my employer reduce my wage rate?"
+    ]
+   ],
+   [
+    "clarify",
+    "Can they cut my pay?",
+    [
+     "Can my employer make a deduction from my wages?",
+     "Can my employer reduce my wage rate?"
+    ]
+   ],
+   [
+    "clarify",
+    "Can they cut my pay?",
+    [
+     "Can my employer make a deduction from my wages?",
+     "Can my employer reduce my wage rate?"
+    ]
+   ]
+  ],
+  "rewrites": []
+ },
+ {
+  "id": "RQ-06-FU",
+  "question": "How do you report a deduction you think is unlawful?",
+  "region": "peninsular",
+  "logged": "keep t2 gate passed, insufficient_context",
+  "exact": {
+   "query": "How do you report a deduction you think is unlawful?",
+   "abstained": false,
+   "gate_score": 0.08389,
+   "top5": [
+    [
+     "EA1955_s24_3",
+     0.08389
+    ],
+    [
+     "EA1955_s24_2",
+     0.06621
+    ],
+    [
+     "EA1955_s24_1",
+     0.0542
+    ],
+    [
+     "EA1955_s24_4",
+     0.05024
+    ],
+    [
+     "EA1955_s24_6",
+     0.04502
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s24_3",
+     0.08389
+    ],
+    [
+     "EA1955_s24_2",
+     0.06621
+    ],
+    [
+     "EA1955_s24_1",
+     0.0542
+    ],
+    [
+     "EA1955_s24_4",
+     0.05024
+    ],
+    [
+     "EA1955_s24_6",
+     0.04502
+    ],
+    [
+     "EA1955_s24_7",
+     0.03247
+    ],
+    [
+     "EA1955_s24_5",
+     0.02999
+    ],
+    [
+     "EA1955_s24_8",
+     0.0188
+    ],
+    [
+     "EA1955_s25_2",
+     0.01187
+    ],
+    [
+     "EA1955_s92",
+     0.00106
+    ],
+    [
+     "EA1955_s27",
+     0.00104
+    ],
+    [
+     "IRA1967_s37_1",
+     0.0008
+    ],
+    [
+     "IRA1967_s40_1",
+     0.0008
+    ],
+    [
+     "IRA1967_s35_2",
+     0.00059
+    ],
+    [
+     "IRA1967_s8_1",
+     0.00043
+    ],
+    [
+     "NWCC2011_s42_2",
+     0.00041
+    ],
+    [
+     "IRA1967_s56_1",
+     0.00023
+    ],
+    [
+     "NWCC2011_s28_7",
+     0.00013
+    ],
+    [
+     "IRA1967_s42_4",
+     0.00012
+    ],
+    [
+     "IRA1967_s37_3",
+     9e-05
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s69_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s69_3": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s79_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    }
+   },
+   "context": [
+    "EA1955_s24_3",
+    "EA1955_s24_2",
+    "EA1955_s24_1",
+    "EA1955_s24_4",
+    "EA1955_s24_6"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "How do you report a deduction you think is unlawful?",
+    []
+   ],
+   [
+    "keep",
+    "How do you report a deduction you think is unlawful?",
+    []
+   ],
+   [
+    "keep",
+    "How do you report a deduction you think is unlawful?",
+    []
+   ]
+  ],
+  "resolver_with_history": [
+   [
+    "keep",
+    "How do you report a deduction you think is unlawful?",
+    []
+   ],
+   [
+    "keep",
+    "How do you report a deduction you think is unlawful?",
+    []
+   ],
+   [
+    "keep",
+    "How do you report a deduction you think is unlawful?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "probe": {
+   "query": "How can an employee complain to the Director General about an unlawful deduction from wages?",
+   "abstained": false,
+   "gate_score": 0.3807,
+   "top5": [
+    [
+     "EA1955_s24_7",
+     0.3807
+    ],
+    [
+     "EA1955_s24_5",
+     0.30229
+    ],
+    [
+     "EA1955_s69_1",
+     0.14928
+    ],
+    [
+     "EA1955_s69_3",
+     0.08756
+    ],
+    [
+     "IRA1967_s8_1",
+     0.06098
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s24_7",
+     0.3807
+    ],
+    [
+     "EA1955_s24_5",
+     0.30229
+    ],
+    [
+     "EA1955_s69_1",
+     0.14928
+    ],
+    [
+     "EA1955_s69_3",
+     0.08756
+    ],
+    [
+     "IRA1967_s8_1",
+     0.06098
+    ],
+    [
+     "EA1955_s32_1",
+     0.01057
+    ],
+    [
+     "EA1955_s81D_1",
+     0.00875
+    ],
+    [
+     "EA1955_s81B_4",
+     0.00709
+    ],
+    [
+     "EA1955_s78_5",
+     0.00343
+    ],
+    [
+     "EA1955_s25A_2",
+     0.0024
+    ],
+    [
+     "IRA1967_s20_1",
+     0.00224
+    ],
+    [
+     "EA1955_s73_1",
+     0.00221
+    ],
+    [
+     "EA1955_s63_2",
+     0.00197
+    ],
+    [
+     "EA1955_s81",
+     0.00126
+    ],
+    [
+     "IRA1967_s18_2",
+     0.00101
+    ],
+    [
+     "EA1955_s99",
+     0.00077
+    ],
+    [
+     "EA1955_s78_1",
+     0.00074
+    ],
+    [
+     "EA1955_s27",
+     0.00068
+    ],
+    [
+     "EA1955_s60K_3",
+     0.00068
+    ],
+    [
+     "NWCC2011_s27_1",
+     0.00021
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s69_1": {
+     "rank": 3,
+     "score": 0.14928,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s69_3": {
+     "rank": 4,
+     "score": 0.08756,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s79_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    }
+   },
+   "context": [
+    "EA1955_s24_7",
+    "EA1955_s24_5",
+    "EA1955_s69_1",
+    "EA1955_s69_3",
+    "IRA1967_s8_1"
+   ]
+  },
+  "answers": [
+   {
+    "query": "How do you report a deduction you think is unlawful?",
+    "region": "peninsular",
+    "status": "insufficient_context",
+    "answer": null,
+    "citations": [],
+    "abstention": null,
+    "notes": [],
+    "external_dependencies": [],
+    "checks": {
+     "invalid_markers": [],
+     "uncited_sentences": 0,
+     "provision_mentions": [],
+     "non_current_citations": [],
+     "truncated": false,
+     "award_rule_sentences": 0
+    },
+    "generator": {
+     "model": "deepseek-flash",
+     "temperature": 0.0,
+     "seed": 0,
+     "prompt_version": "m4-v6-layout",
+     "finish_reason": "stop",
+     "prompt_tokens": 1540,
+     "completion_tokens": 161,
+     "reasoning_tokens": 153,
+     "extra_body": {
+      "thinking": {
+       "type": "enabled"
+      }
+     },
+     "latency_ms": 1188
+    },
+    "context_chunk_ids": [
+     "EA1955_s24_3",
+     "EA1955_s24_2",
+     "EA1955_s24_1",
+     "EA1955_s24_4",
+     "EA1955_s24_6"
+    ],
+    "index_version": "043b2e106d76",
+    "limits": null,
+    "interpreted_as": null,
+    "follow_up_questions": [],
+    "disclaimer": "GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation."
+   },
+   {
+    "query": "How do you report a deduction you think is unlawful?",
+    "region": "peninsular",
+    "status": "insufficient_context",
+    "answer": null,
+    "citations": [],
+    "abstention": null,
+    "notes": [],
+    "external_dependencies": [],
+    "checks": {
+     "invalid_markers": [],
+     "uncited_sentences": 0,
+     "provision_mentions": [],
+     "non_current_citations": [],
+     "truncated": false,
+     "award_rule_sentences": 0
+    },
+    "generator": {
+     "model": "deepseek-flash",
+     "temperature": 0.0,
+     "seed": 0,
+     "prompt_version": "m4-v6-layout",
+     "finish_reason": "stop",
+     "prompt_tokens": 1540,
+     "completion_tokens": 358,
+     "reasoning_tokens": 350,
+     "extra_body": {
+      "thinking": {
+       "type": "enabled"
+      }
+     },
+     "latency_ms": 1747
+    },
+    "context_chunk_ids": [
+     "EA1955_s24_3",
+     "EA1955_s24_2",
+     "EA1955_s24_1",
+     "EA1955_s24_4",
+     "EA1955_s24_6"
+    ],
+    "index_version": "043b2e106d76",
+    "limits": null,
+    "interpreted_as": null,
+    "follow_up_questions": [],
+    "disclaimer": "GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation."
+   }
+  ]
+ },
+ {
+  "id": "RQ-07",
+  "question": "How much notice do I need to give?",
+  "region": "peninsular",
+  "logged": "keep t0 answered",
+  "exact": {
+   "query": "How much notice do I need to give?",
+   "abstained": false,
+   "gate_score": 0.36897,
+   "top5": [
+    [
+     "NWCC2011_s12_2",
+     0.36897
+    ],
+    [
+     "EA1955_s63A_2",
+     0.34998
+    ],
+    [
+     "EA1955_s63A_1",
+     0.22661
+    ],
+    [
+     "IRA1967_s43_1",
+     0.16251
+    ],
+    [
+     "EA1955_s12_2",
+     0.1456
+    ]
+   ],
+   "pool": [
+    [
+     "NWCC2011_s12_2",
+     0.36897
+    ],
+    [
+     "EA1955_s63A_2",
+     0.34998
+    ],
+    [
+     "EA1955_s63A_1",
+     0.22661
+    ],
+    [
+     "IRA1967_s43_1",
+     0.16251
+    ],
+    [
+     "EA1955_s12_2",
+     0.1456
+    ],
+    [
+     "TLB1980_r12_3",
+     0.10669
+    ],
+    [
+     "EA1955_s25A_4",
+     0.05223
+    ],
+    [
+     "EA1955_s40_2",
+     0.01802
+    ],
+    [
+     "EA1955_s12_4",
+     0.01302
+    ],
+    [
+     "EA1955_s81H",
+     0.00878
+    ],
+    [
+     "EA1955_s63A_3",
+     0.00644
+    ],
+    [
+     "EA1955_s12_1",
+     0.00593
+    ],
+    [
+     "EA1955_s41A_1",
+     0.00332
+    ],
+    [
+     "EA1955_s40_6",
+     0.00277
+    ],
+    [
+     "EA1955_s33A_1",
+     0.00185
+    ],
+    [
+     "EA1955_s63A_1A",
+     0.00173
+    ],
+    [
+     "EA1955_s40_1",
+     0.00109
+    ],
+    [
+     "IRA1967_s9_3",
+     0.00022
+    ],
+    [
+     "EA1955_s25_2",
+     8e-05
+    ],
+    [
+     "IRA1967_s59_4",
+     8e-05
+    ]
+   ],
+   "expected_at": {},
+   "context": [
+    "NWCC2011_s12_2",
+    "EA1955_s63A_2",
+    "EA1955_s63A_1",
+    "IRA1967_s43_1",
+    "EA1955_s12_2"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "How much notice do I need to give?",
+    []
+   ],
+   [
+    "keep",
+    "How much notice do I need to give?",
+    []
+   ],
+   [
+    "keep",
+    "How much notice do I need to give?",
+    []
+   ]
+  ],
+  "rewrites": []
+ },
+ {
+  "id": "RQ-08",
+  "question": "Am I entitled to leave if I'm sick?",
+  "region": "peninsular",
+  "logged": "keep t0 answered",
+  "exact": {
+   "query": "Am I entitled to leave if I'm sick?",
+   "abstained": false,
+   "gate_score": 0.93021,
+   "top5": [
+    [
+     "EA1955_s60F_4",
+     0.93021
+    ],
+    [
+     "EA1955_s60E_1B",
+     0.91671
+    ],
+    [
+     "EA1955_s60F_1A",
+     0.85428
+    ],
+    [
+     "EA1955_s60F_1",
+     0.70233
+    ],
+    [
+     "EA1955_s60F_3",
+     0.59096
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s60F_4",
+     0.93021
+    ],
+    [
+     "EA1955_s60E_1B",
+     0.91671
+    ],
+    [
+     "EA1955_s60F_1A",
+     0.85428
+    ],
+    [
+     "EA1955_s60F_1",
+     0.70233
+    ],
+    [
+     "EA1955_s60F_3",
+     0.59096
+    ],
+    [
+     "EA1955_s60D_1B",
+     0.29452
+    ],
+    [
+     "EA1955_s60F_2",
+     0.16425
+    ],
+    [
+     "TLB1980_r5_1",
+     0.06537
+    ],
+    [
+     "EA1955_s59_1",
+     0.0318
+    ],
+    [
+     "EA1955_s100_5",
+     0.02942
+    ],
+    [
+     "EA1955_s60E_1",
+     0.01647
+    ],
+    [
+     "EA1955_s37_1_def_children",
+     0.0109
+    ],
+    [
+     "EA1955_s60E_2",
+     0.00782
+    ],
+    [
+     "EA1955_s31_2_def_wages",
+     0.00712
+    ],
+    [
+     "EA1955_s60D_2",
+     0.0056
+    ],
+    [
+     "EA1955_s60E_1A",
+     0.0056
+    ],
+    [
+     "EA1955_s60FA_1",
+     0.00381
+    ],
+    [
+     "EA1955_s42_1",
+     0.00368
+    ],
+    [
+     "EA1955_s60FA_3",
+     0.00298
+    ],
+    [
+     "IRA1967_s6",
+     0.00198
+    ]
+   ],
+   "expected_at": {},
+   "context": [
+    "EA1955_s60F_4",
+    "EA1955_s60E_1B",
+    "EA1955_s60F_1A",
+    "EA1955_s60F_1",
+    "EA1955_s60F_3"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "Am I entitled to leave if I'm sick?",
+    []
+   ],
+   [
+    "keep",
+    "Am I entitled to leave if I'm sick?",
+    []
+   ],
+   [
+    "keep",
+    "Am I entitled to leave if I'm sick?",
+    []
+   ]
+  ],
+  "rewrites": []
+ },
+ {
+  "id": "RQ-09",
+  "question": "What happens if I don't serve my notice period?",
+  "region": "peninsular",
+  "logged": "keep t0 abstained",
+  "exact": {
+   "query": "What happens if I don't serve my notice period?",
+   "abstained": true,
+   "gate_score": 0.00558,
+   "top5": [
+    [
+     "EA1955_s63A_3",
+     0.00558
+    ],
+    [
+     "IRA1967_s20_1A",
+     0.00241
+    ],
+    [
+     "TLB1980_r12_4",
+     0.00217
+    ],
+    [
+     "EA1955_s13_1",
+     0.00207
+    ],
+    [
+     "EA1955_s40_6",
+     0.00207
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s63A_3",
+     0.00558
+    ],
+    [
+     "IRA1967_s20_1A",
+     0.00241
+    ],
+    [
+     "TLB1980_r12_4",
+     0.00217
+    ],
+    [
+     "EA1955_s13_1",
+     0.00207
+    ],
+    [
+     "EA1955_s40_6",
+     0.00207
+    ],
+    [
+     "EA1955_s25A_4",
+     0.00142
+    ],
+    [
+     "EA1955_s57",
+     0.00138
+    ],
+    [
+     "EA1955_s40_2",
+     0.00125
+    ],
+    [
+     "TLB1980_r12_3",
+     0.00097
+    ],
+    [
+     "EA1955_s42_2",
+     0.00064
+    ],
+    [
+     "TLB1980_r4_4",
+     0.00057
+    ],
+    [
+     "EA1955_s12_4",
+     0.00056
+    ],
+    [
+     "EA1955_s42_1",
+     0.00055
+    ],
+    [
+     "EA1955_s12_2",
+     0.0005
+    ],
+    [
+     "EA1955_s14_1",
+     0.0004
+    ],
+    [
+     "NWCC2011_s32_1",
+     0.00013
+    ],
+    [
+     "IRA1967_s9_3",
+     8e-05
+    ],
+    [
+     "EA1955_s2_1_def_contract_of_service",
+     8e-05
+    ],
+    [
+     "IRA1967_s2_def_contract_of_employment",
+     8e-05
+    ],
+    [
+     "IRA1967_s9_2",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s13_1": {
+     "rank": 4,
+     "score": 0.00207,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s12_2": {
+     "rank": 14,
+     "score": 0.0005,
+     "dense": true,
+     "bm25": true
+    }
+   },
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "What happens if I don't serve my notice period?",
+    []
+   ],
+   [
+    "keep",
+    "What happens if I don't serve my notice period?",
+    []
+   ],
+   [
+    "keep",
+    "What happens if I don't serve my notice period?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "probe": {
+   "query": "What happens if an employee terminates the contract of service without giving the required notice?",
+   "abstained": false,
+   "gate_score": 0.99551,
+   "top5": [
+    [
+     "EA1955_s13_1",
+     0.99551
+    ],
+    [
+     "EA1955_s21_2",
+     0.98742
+    ],
+    [
+     "EA1955_s21_1",
+     0.98738
+    ],
+    [
+     "EA1955_s14_3",
+     0.98341
+    ],
+    [
+     "EA1955_s13_2",
+     0.98127
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s13_1",
+     0.99551
+    ],
+    [
+     "EA1955_s21_2",
+     0.98742
+    ],
+    [
+     "EA1955_s21_1",
+     0.98738
+    ],
+    [
+     "EA1955_s14_3",
+     0.98341
+    ],
+    [
+     "EA1955_s13_2",
+     0.98127
+    ],
+    [
+     "EA1955_s81E_2",
+     0.94144
+    ],
+    [
+     "TLB1980_r10_1",
+     0.92318
+    ],
+    [
+     "TLB1980_r4_4",
+     0.72096
+    ],
+    [
+     "EA1955_s14_1",
+     0.71173
+    ],
+    [
+     "EA1955_s12_3",
+     0.6691
+    ],
+    [
+     "EA1955_s81E_1",
+     0.59737
+    ],
+    [
+     "EA1955_s57",
+     0.56901
+    ],
+    [
+     "TLB1980_r8_2",
+     0.56506
+    ],
+    [
+     "EA1955_s15_2",
+     0.50808
+    ],
+    [
+     "EA1955_s12_1",
+     0.45121
+    ],
+    [
+     "EA1955_s60KA_2",
+     0.45087
+    ],
+    [
+     "EA1955_s15_1",
+     0.19714
+    ],
+    [
+     "EA1955_s20",
+     0.17343
+    ],
+    [
+     "IRA1967_s43_1",
+     0.00828
+    ],
+    [
+     "IRA1967_s43_2",
+     0.00732
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s13_1": {
+     "rank": 1,
+     "score": 0.99551,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s12_2": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": true
+    }
+   },
+   "context": [
+    "EA1955_s13_1",
+    "EA1955_s21_2",
+    "EA1955_s21_1",
+    "EA1955_s14_3",
+    "EA1955_s13_2"
+   ]
+  }
+ },
+ {
+  "id": "RQ-10",
+  "question": "Can my employer change my working hours without asking me?",
+  "region": "peninsular",
+  "logged": "keep t0 answered",
+  "exact": {
+   "query": "Can my employer change my working hours without asking me?",
+   "abstained": false,
+   "gate_score": 0.5083,
+   "top5": [
+    [
+     "EA1955_s60P_1",
+     0.5083
+    ],
+    [
+     "EA1955_s60C_2",
+     0.01434
+    ],
+    [
+     "EA1955_s60C_1",
+     0.01133
+    ],
+    [
+     "EA1955_s60A_1",
+     0.00682
+    ],
+    [
+     "EA1955_s60A_7",
+     0.00672
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s60P_1",
+     0.5083
+    ],
+    [
+     "EA1955_s60C_2",
+     0.01434
+    ],
+    [
+     "EA1955_s60C_1",
+     0.01133
+    ],
+    [
+     "EA1955_s60A_1",
+     0.00682
+    ],
+    [
+     "EA1955_s60A_7",
+     0.00672
+    ],
+    [
+     "EA1955_s60A_4",
+     0.00644
+    ],
+    [
+     "EA1955_s60A_1A",
+     0.00591
+    ],
+    [
+     "EA1955_s60D_2",
+     0.00338
+    ],
+    [
+     "EA1955_s60A_2",
+     0.00331
+    ],
+    [
+     "EA1955_s60A_5",
+     0.00295
+    ],
+    [
+     "TLB1980_r8_3",
+     0.00119
+    ],
+    [
+     "EA1955_s60A_8",
+     0.00113
+    ],
+    [
+     "EA1955_s60F_2",
+     0.00099
+    ],
+    [
+     "EA1955_s60A_9_def_hours_of_work",
+     0.00091
+    ],
+    [
+     "EA1955_s60A_6",
+     0.00081
+    ],
+    [
+     "EA1955_s60C_2A",
+     0.00056
+    ],
+    [
+     "EA1955_s60_1",
+     0.00051
+    ],
+    [
+     "TLB1980_r8_1",
+     0.00024
+    ],
+    [
+     "EA1955_s14_1",
+     0.0002
+    ],
+    [
+     "TLB1980_r8_2",
+     0.0001
+    ]
+   ],
+   "expected_at": {},
+   "context": [
+    "EA1955_s60P_1",
+    "EA1955_s60C_2",
+    "EA1955_s60C_1",
+    "EA1955_s60A_1",
+    "EA1955_s60A_7",
+    "EA1955_s60A_3_def_overtime",
+    "EA1955_s60A_9_def_hours_of_work"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "Can my employer change my working hours without asking me?",
+    []
+   ],
+   [
+    "keep",
+    "Can my employer change my working hours without asking me?",
+    []
+   ],
+   [
+    "keep",
+    "Can my employer change my working hours without asking me?",
+    []
+   ]
+  ],
+  "rewrites": []
+ },
+ {
+  "id": "RQ-11",
+  "question": "I've been working for the same company for two years, but they never gave me a written contract. Do I still have employment rights?",
+  "region": "peninsular",
+  "logged": "keep t0 answered",
+  "exact": {
+   "query": "I've been working for the same company for two years, but they never gave me a written contract. Do I still have employment rights?",
+   "abstained": false,
+   "gate_score": 0.26114,
+   "top5": [
+    [
+     "EA1955_s12_2",
+     0.26114
+    ],
+    [
+     "EA1955_s60E_1",
+     0.03956
+    ],
+    [
+     "TLB1980_r6_1",
+     0.03588
+    ],
+    [
+     "TLB1980_r4_2",
+     0.0208
+    ],
+    [
+     "TLB1980_r5_1",
+     0.01423
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s12_2",
+     0.26114
+    ],
+    [
+     "EA1955_s60E_1",
+     0.03956
+    ],
+    [
+     "TLB1980_r6_1",
+     0.03588
+    ],
+    [
+     "TLB1980_r4_2",
+     0.0208
+    ],
+    [
+     "TLB1980_r5_1",
+     0.01423
+    ],
+    [
+     "EA1955_s86",
+     0.01253
+    ],
+    [
+     "TLB1980_r4_3",
+     0.01057
+    ],
+    [
+     "EA1955_s6",
+     0.01045
+    ],
+    [
+     "TLB1980_r12_1",
+     0.00868
+    ],
+    [
+     "EA1955_s15_2",
+     0.00803
+    ],
+    [
+     "EA1955_s18_1",
+     0.00627
+    ],
+    [
+     "EA1955_s12_3",
+     0.00526
+    ],
+    [
+     "EA1955_s11_2",
+     0.00454
+    ],
+    [
+     "IRA1967_s12A_1",
+     0.00354
+    ],
+    [
+     "TLB1980_r2_def_continuous_contract_of_service",
+     0.00206
+    ],
+    [
+     "EA1955_s2_1_def_apprenticeship_contract",
+     0.00171
+    ],
+    [
+     "IRA1967_s12B",
+     0.00153
+    ],
+    [
+     "IRA1967_s13_7",
+     0.00099
+    ],
+    [
+     "IRA1967_s19_1",
+     0.0006
+    ],
+    [
+     "EA1955_s60F_1",
+     0.00051
+    ]
+   ],
+   "expected_at": {
+    "EA1955_s10_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s2_1_def_contract_of_service": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s12_2": {
+     "rank": 1,
+     "score": 0.26114,
+     "dense": true,
+     "bm25": true
+    },
+    "EA1955_s60E_1": {
+     "rank": 2,
+     "score": 0.03956,
+     "dense": true,
+     "bm25": true
+    }
+   },
+   "context": [
+    "EA1955_s12_2",
+    "EA1955_s60E_1",
+    "TLB1980_r6_1",
+    "TLB1980_r4_2",
+    "TLB1980_r5_1"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "I've been working for the same company for two years, but they never gave me a written contract. Do I still have employment rights?",
+    []
+   ],
+   [
+    "keep",
+    "I've been working for the same company for two years, but they never gave me a written contract. Do I still have employment rights?",
+    []
+   ],
+   [
+    "keep",
+    "I've been working for the same company for two years, but they never gave me a written contract. Do I still have employment rights?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "answers": [
+   {
+    "query": "I've been working for the same company for two years, but they never gave me a written contract. Do I still have employment rights?",
+    "region": "peninsular",
+    "status": "answered",
+    "answer": "The sources set out entitlements by length of continuous service, including at two years, and they state no written-contract condition for those entitlements [1][2][3]. GetRight did not find a provision on whether a written contract is required generally.\n\n## Notice\n- If there is no written notice provision, notice must be at least **six weeks** where you have been employed **two years or more but less than five years** [1].\n- The same notice length applies to both employer and employee, and either party can waive the right to notice [1].\n\n## Annual leave\n- For **two years or more but less than five years** of continuous service, you are entitled to **12 days** paid annual leave for every 12 months of continuous service [2].\n- If you have not completed 12 months of continuous service in the year your contract ends, your annual leave entitlement is proportional to completed months, with fractions of a day treated as stated in the source [2].\n\n## Termination or lay-off benefits\n- If termination or lay-off benefits are payable, the minimum is **15 days’ wages for every year** of employment under a continuous contract for **two years or more but less than five years**, pro-rata for an incomplete year to the nearest month [3].\n- You are not entitled to termination benefits if your contract is renewed, or you are re-engaged by the same employer under new terms not less favourable, and this takes effect immediately on the ending of the previous contract; the earlier period still counts for calculating the amount [4].",
+    "citations": [
+     {
+      "number": 1,
+      "chunk_id": "EA1955_s12_2",
+      "citation": "Employment Act 1955, s. 12(2)",
+      "statute": "Employment Act 1955",
+      "act_number": "Act 265",
+      "section": "12",
+      "subsection": "(2)",
+      "section_title": "Notice of termination of contract",
+      "jurisdiction": "Peninsular Malaysia and Labuan",
+      "status": "in_force",
+      "source_page": 25,
+      "source_url": "https://lom.agc.gov.my/",
+      "source_version": "as at 1 January 2023",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 2,
+      "chunk_id": "EA1955_s60E_1",
+      "citation": "Employment Act 1955, s. 60E(1)",
+      "statute": "Employment Act 1955",
+      "act_number": "Act 265",
+      "section": "60E",
+      "subsection": "(1)",
+      "section_title": "Annual leave",
+      "jurisdiction": "Peninsular Malaysia and Labuan",
+      "status": "in_force",
+      "source_page": 63,
+      "source_url": "https://lom.agc.gov.my/",
+      "source_version": "as at 1 January 2023",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 3,
+      "chunk_id": "TLB1980_r6_1",
+      "citation": "Employment (Termination and Lay-Off Benefits) Regulations 1980, reg. 6(1)",
+      "statute": "Employment (Termination and Lay-Off Benefits) Regulations 1980",
+      "act_number": "P.U. (A) 338/1983",
+      "section": "6",
+      "subsection": "(1)",
+      "section_title": "Amount of termination or lay-off benefits payment",
+      "jurisdiction": "Peninsular Malaysia and Labuan",
+      "status": "in_force",
+      "source_page": 4,
+      "source_url": "https://jtksm.mohr.gov.my/sites/default/files/2023-03/8.%20EMPLOYMENT%20%28TERMINATION%20%26%20LAY%20OFF%20BENEFITS%29%20REGULATIONS%201980.pdf",
+      "source_version": "revised edition P.U. (A) 338/1983, amendments to 31 December 1999 (JTKSM copy)",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 4,
+      "chunk_id": "TLB1980_r4_2",
+      "citation": "Employment (Termination and Lay-Off Benefits) Regulations 1980, reg. 4(2)",
+      "statute": "Employment (Termination and Lay-Off Benefits) Regulations 1980",
+      "act_number": "P.U. (A) 338/1983",
+      "section": "4",
+      "subsection": "(2)",
+      "section_title": "Termination",
+      "jurisdiction": "Peninsular Malaysia and Labuan",
+      "status": "in_force",
+      "source_page": 3,
+      "source_url": "https://jtksm.mohr.gov.my/sites/default/files/2023-03/8.%20EMPLOYMENT%20%28TERMINATION%20%26%20LAY%20OFF%20BENEFITS%29%20REGULATIONS%201980.pdf",
+      "source_version": "revised edition P.U. (A) 338/1983, amendments to 31 December 1999 (JTKSM copy)",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     }
+    ],
+    "abstention": null,
+    "notes": [
+     "The footnote lists amendments to P.U. (A) 520/99 (31 December 1999). The LIST OF AMENDMENTS also names P.U. (A) 92/11, in force 1 April 2011, and the text does not say whether it is incorporated. Not yet checked against the 2011 instrument."
+    ],
+    "external_dependencies": [],
+    "checks": {
+     "invalid_markers": [],
+     "uncited_sentences": 1,
+     "provision_mentions": [],
+     "non_current_citations": [],
+     "truncated": false,
+     "award_rule_sentences": 0
+    },
+    "generator": {
+     "model": "deepseek-flash",
+     "temperature": 0.0,
+     "seed": 0,
+     "prompt_version": "m4-v6-layout",
+     "finish_reason": "stop",
+     "prompt_tokens": 1935,
+     "completion_tokens": 3453,
+     "reasoning_tokens": 3113,
+     "extra_body": {
+      "thinking": {
+       "type": "enabled"
+      }
+     },
+     "latency_ms": 17148
+    },
+    "context_chunk_ids": [
+     "EA1955_s12_2",
+     "EA1955_s60E_1",
+     "TLB1980_r6_1",
+     "TLB1980_r4_2",
+     "TLB1980_r5_1"
+    ],
+    "index_version": "043b2e106d76",
+    "limits": null,
+    "interpreted_as": null,
+    "follow_up_questions": [
+     "What can you do if your employer does not give these entitlements?"
+    ],
+    "disclaimer": "GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation."
+   }
+  ]
+ },
+ {
+  "id": "RQ-12",
+  "question": "My employer hasn't paid my wages for the past two weeks. What can I do?",
+  "region": "sabah",
+  "logged": "keep t0 answered (sabah)",
+  "exact": {
+   "query": "My employer hasn't paid my wages for the past two weeks. What can I do?",
+   "abstained": false,
+   "gate_score": 0.46448,
+   "top5": [
+    [
+     "SBH67_s13_2",
+     0.46448
+    ],
+    [
+     "SBH67_s130K_2",
+     0.25386
+    ],
+    [
+     "SBH67_s130K_3",
+     0.244
+    ],
+    [
+     "SBH67_s13A_1",
+     0.17483
+    ],
+    [
+     "SBH67_s130K_1",
+     0.16735
+    ]
+   ],
+   "pool": [
+    [
+     "SBH67_s13_2",
+     0.46448
+    ],
+    [
+     "SBH67_s130K_2",
+     0.25386
+    ],
+    [
+     "SBH67_s130K_3",
+     0.244
+    ],
+    [
+     "SBH67_s13A_1",
+     0.17483
+    ],
+    [
+     "SBH67_s130K_1",
+     0.16735
+    ],
+    [
+     "NWCC2011_s43",
+     0.15727
+    ],
+    [
+     "SBH67_s13_1",
+     0.0854
+    ],
+    [
+     "SBH67_s116C_2",
+     0.06098
+    ],
+    [
+     "SBH67_s10_1",
+     0.06042
+    ],
+    [
+     "SBH67_s7N_1",
+     0.05511
+    ],
+    [
+     "SBH67_s103_6",
+     0.01968
+    ],
+    [
+     "SBH67_s107",
+     0.01961
+    ],
+    [
+     "SBH67_s11_2",
+     0.01724
+    ],
+    [
+     "SBH67_s7S",
+     0.01017
+    ],
+    [
+     "SBH67_s13A_2",
+     0.00377
+    ],
+    [
+     "SBH67_s104C_2",
+     0.00271
+    ],
+    [
+     "SBH67_s112",
+     0.00126
+    ],
+    [
+     "SBH67_s87_2",
+     0.00091
+    ],
+    [
+     "NWCC2011_s25_1",
+     0.00039
+    ],
+    [
+     "SBH67_s2_1_def_confinement",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "SBH67_s7A_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "SBH67_s108_1": {
+     "rank": null,
+     "score": null,
+     "dense": true,
+     "bm25": false
+    }
+   },
+   "context": [
+    "SBH67_s13_2",
+    "SBH67_s130K_2",
+    "SBH67_s130K_3",
+    "SBH67_s13A_1",
+    "SBH67_s130K_1",
+    "SBH67_s13_4_def_dependants"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "My employer hasn't paid my wages for the past two weeks. What can I do?",
+    []
+   ],
+   [
+    "keep",
+    "My employer hasn't paid my wages for the past two weeks. What can I do?",
+    []
+   ],
+   [
+    "keep",
+    "My employer hasn't paid my wages for the past two weeks. What can I do?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "answers": [
+   {
+    "query": "My employer hasn't paid my wages for the past two weeks. What can I do?",
+    "region": "sabah",
+    "status": "answered",
+    "answer": "In Sabah, if your employer fails to pay wages in accordance with the applicable labour rules, your employer is deemed to have broken the contract of service [1]. GetRight did not find a provision on the specific complaint or claim steps for ordinary unpaid wages.\n\n## If the unpaid wages are for overtime, holiday work or rest-day work\n- Failure to pay overtime wages is an offence, and on conviction the court must order your employer to pay the overtime wages due [2].\n- Failure to pay wages for work on a holiday at the required rate is an offence, and on conviction the court must order your employer to pay the holiday wages due [3].\n- Failure to pay rest-day wages at the required rate is an offence, and on conviction the court must order your employer to pay the rest-day wages due [4].\n\n## If you have been suspended pending a misconduct inquiry\n- If your employer suspends you from work for an inquiry into alleged misconduct, the suspension cannot exceed **two weeks**, and your employer must pay you at least **half your wages** for that period [5].\n- If the inquiry does not find misconduct, your employer must restore the full amount of wages withheld [5].",
+    "citations": [
+     {
+      "number": 1,
+      "chunk_id": "SBH67_s13A_1",
+      "citation": "Labour Ordinance (Sabah), s. 13A(1)",
+      "statute": "Labour Ordinance (Sabah)",
+      "act_number": "Sabah Cap. 67",
+      "section": "13A",
+      "subsection": "(1)",
+      "section_title": "When contract is deemed to be broken by employer and employee",
+      "jurisdiction": "Sabah",
+      "status": "in_force",
+      "source_page": 47,
+      "source_url": null,
+      "source_version": "for reference only, June 2026",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 2,
+      "chunk_id": "SBH67_s130K_2",
+      "citation": "Labour Ordinance (Sabah), s. 130K(2)",
+      "statute": "Labour Ordinance (Sabah)",
+      "act_number": "Sabah Cap. 67",
+      "section": "130K",
+      "subsection": "(2)",
+      "section_title": "Penalties for failure or noncompliance in relation to rest days, overtime, holidays, annual leave and sick leave",
+      "jurisdiction": "Sabah",
+      "status": "in_force",
+      "source_page": 139,
+      "source_url": null,
+      "source_version": "for reference only, June 2026",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 3,
+      "chunk_id": "SBH67_s130K_3",
+      "citation": "Labour Ordinance (Sabah), s. 130K(3)",
+      "statute": "Labour Ordinance (Sabah)",
+      "act_number": "Sabah Cap. 67",
+      "section": "130K",
+      "subsection": "(3)",
+      "section_title": "Penalties for failure or noncompliance in relation to rest days, overtime, holidays, annual leave and sick leave",
+      "jurisdiction": "Sabah",
+      "status": "in_force",
+      "source_page": 139,
+      "source_url": null,
+      "source_version": "for reference only, June 2026",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 4,
+      "chunk_id": "SBH67_s130K_1",
+      "citation": "Labour Ordinance (Sabah), s. 130K(1)",
+      "statute": "Labour Ordinance (Sabah)",
+      "act_number": "Sabah Cap. 67",
+      "section": "130K",
+      "subsection": "(1)",
+      "section_title": "Penalties for failure or noncompliance in relation to rest days, overtime, holidays, annual leave and sick leave",
+      "jurisdiction": "Sabah",
+      "status": "in_force",
+      "source_page": 139,
+      "source_url": null,
+      "source_version": "for reference only, June 2026",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     },
+     {
+      "number": 5,
+      "chunk_id": "SBH67_s13_2",
+      "citation": "Labour Ordinance (Sabah), s. 13(2)",
+      "statute": "Labour Ordinance (Sabah)",
+      "act_number": "Sabah Cap. 67",
+      "section": "13",
+      "subsection": "(2)",
+      "section_title": "Termination of contract for special reasons",
+      "jurisdiction": "Sabah",
+      "status": "in_force",
+      "source_page": 46,
+      "source_url": null,
+      "source_version": "for reference only, June 2026",
+      "doc_type": "statute",
+      "case_name": null,
+      "award_number": null,
+      "award_date": null,
+      "paragraph": null
+     }
+    ],
+    "abstention": null,
+    "notes": [],
+    "external_dependencies": [],
+    "checks": {
+     "invalid_markers": [],
+     "uncited_sentences": 3,
+     "provision_mentions": [],
+     "non_current_citations": [],
+     "truncated": false,
+     "award_rule_sentences": 0
+    },
+    "generator": {
+     "model": "deepseek-flash",
+     "temperature": 0.0,
+     "seed": 0,
+     "prompt_version": "m4-v6-layout",
+     "finish_reason": "stop",
+     "prompt_tokens": 1548,
+     "completion_tokens": 2816,
+     "reasoning_tokens": 2547,
+     "extra_body": {
+      "thinking": {
+       "type": "enabled"
+      }
+     },
+     "latency_ms": 13114
+    },
+    "context_chunk_ids": [
+     "SBH67_s13_2",
+     "SBH67_s130K_2",
+     "SBH67_s130K_3",
+     "SBH67_s13A_1",
+     "SBH67_s130K_1",
+     "SBH67_s13_4_def_dependants"
+    ],
+    "index_version": "043b2e106d76",
+    "limits": null,
+    "interpreted_as": null,
+    "follow_up_questions": [
+     "How do you make a claim for unpaid ordinary wages?",
+     "What time limit applies to such a claim?"
+    ],
+    "disclaimer": "GetRight gives legal information, not legal advice. Check the cited provisions, and contact the Department of Labour or a lawyer about your own situation."
+   }
+  ]
+ },
+ {
+  "id": "RQ-13",
+  "question": "I was told to work on my rest day, but my employer says there is no extra payment. Is that correct?",
+  "region": "sarawak",
+  "logged": "keep t0 answered (sarawak)",
+  "exact": {
+   "query": "I was told to work on my rest day, but my employer says there is no extra payment. Is that correct?",
+   "abstained": false,
+   "gate_score": 0.06098,
+   "top5": [
+    [
+     "SWK76_s105C_1",
+     0.06098
+    ],
+    [
+     "SWK76_s105C_2",
+     0.05792
+    ],
+    [
+     "SWK76_s105C_3",
+     0.0485
+    ],
+    [
+     "SWK76_s105C_5",
+     0.04699
+    ],
+    [
+     "SWK76_s105C_4",
+     0.03315
+    ]
+   ],
+   "pool": [
+    [
+     "SWK76_s105C_1",
+     0.06098
+    ],
+    [
+     "SWK76_s105C_2",
+     0.05792
+    ],
+    [
+     "SWK76_s105C_3",
+     0.0485
+    ],
+    [
+     "SWK76_s105C_5",
+     0.04699
+    ],
+    [
+     "SWK76_s105C_4",
+     0.03315
+    ],
+    [
+     "SWK76_s108",
+     0.01812
+    ],
+    [
+     "SWK76_s2_1_def_ordinary_rate_of_pay",
+     0.01025
+    ],
+    [
+     "SWK76_s130K_1",
+     0.00845
+    ],
+    [
+     "SWK76_s105B_3",
+     0.0043
+    ],
+    [
+     "SWK76_s105B_1",
+     0.00382
+    ],
+    [
+     "SWK76_s104_9",
+     0.00361
+    ],
+    [
+     "SWK76_s105B_4",
+     0.0035
+    ],
+    [
+     "SWK76_s104_4",
+     0.00223
+    ],
+    [
+     "SWK76_s109_3",
+     0.00211
+    ],
+    [
+     "SWK76_s2_3",
+     0.00197
+    ],
+    [
+     "SWK76_s11_1",
+     0.00168
+    ],
+    [
+     "SWK76_s105B_2",
+     0.00124
+    ],
+    [
+     "SWK76_s105B_5",
+     0.00026
+    ],
+    [
+     "SWK76_s105D_6",
+     0.00023
+    ],
+    [
+     "SWK76_s87",
+     9e-05
+    ]
+   ],
+   "expected_at": {},
+   "context": [
+    "SWK76_s105C_1",
+    "SWK76_s105C_2",
+    "SWK76_s105C_3",
+    "SWK76_s105C_5",
+    "SWK76_s105C_4",
+    "A1754_s36"
+   ]
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "I was told to work on my rest day, but my employer says there is no extra payment. Is that correct?",
+    []
+   ],
+   [
+    "keep",
+    "I was told to work on my rest day, but my employer says there is no extra payment. Is that correct?",
+    []
+   ],
+   [
+    "keep",
+    "I was told to work on my rest day, but my employer says there is no extra payment. Is that correct?",
+    []
+   ]
+  ],
+  "rewrites": []
+ },
+ {
+  "id": "RQ-14",
+  "question": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+  "region": "peninsular",
+  "logged": "keep t0 abstained",
+  "exact": {
+   "query": "My company wants to retrench me, but they haven't explained why. What are my rights?",
+   "abstained": true,
+   "gate_score": 0.00204,
+   "top5": [
+    [
+     "IRA1967_s12A_6",
+     0.00204
+    ],
+    [
+     "IRA1967_s4_1",
+     0.00202
+    ],
+    [
+     "IRA1967_s12A_4",
+     0.00124
+    ],
+    [
+     "IRA1967_s12A_1",
+     0.0011
+    ],
+    [
+     "IRA1967_s12A_2",
+     0.0011
+    ]
+   ],
+   "pool": [
+    [
+     "IRA1967_s12A_6",
+     0.00204
+    ],
+    [
+     "IRA1967_s4_1",
+     0.00202
+    ],
+    [
+     "IRA1967_s12A_4",
+     0.00124
+    ],
+    [
+     "IRA1967_s12A_1",
+     0.0011
+    ],
+    [
+     "IRA1967_s12A_2",
+     0.0011
+    ],
+    [
+     "IRA1967_s12A_3",
+     0.00109
+    ],
+    [
+     "TLB1980_r4_3",
+     0.00062
+    ],
+    [
+     "IRA1967_s12B",
+     0.00062
+    ],
+    [
+     "TLB1980_r4_1",
+     0.0006
+    ],
+    [
+     "IRA1967_s12A_7",
+     0.00058
+    ],
+    [
+     "TLB1980_r4_4",
+     0.00054
+    ],
+    [
+     "EA1955_s78_1",
+     0.00026
+    ],
+    [
+     "EA1955_s12_3",
+     0.00025
+    ],
+    [
+     "IRA1967_s20_1",
+     0.00023
+    ],
+    [
+     "EA1955_s57",
+     0.00015
+    ],
+    [
+     "EA1955_s21_1",
+     0.00015
+    ],
+    [
+     "EA1955_s14_3",
+     0.00014
+    ],
+    [
+     "IRA1967_s21_3",
+     0.0001
+    ],
+    [
+     "IRA1967_sch2",
+     9e-05
+    ],
+    [
+     "EA1955_s2_1_def_constructional_contractor",
+     8e-05
+    ]
+   ],
+   "expected_at": {
+    "TLB1980_r4_1": {
+     "rank": 9,
+     "score": 0.0006,
+     "dense": true,
+     "bm25": false
+    },
+    "TLB1980_r6_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s60J_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    },
+    "EA1955_s12_3": {
+     "rank": 13,
+     "score": 0.00025,
+     "dense": true,
+     "bm25": false
+    },
+    "IRA1967_s20_1": {
+     "rank": 14,
+     "score": 0.00023,
+     "dense": true,
+     "bm25": false
+    }
+   },
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    []
+   ],
+   [
+    "keep",
+    "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    []
+   ],
+   [
+    "keep",
+    "My company wants to retrench me, but they haven't explained why. What are my rights?",
+    []
+   ]
+  ],
+  "rewrites": [],
+  "probe": {
+   "query": "What are my rights when my employer terminates my employment because of redundancy?",
+   "abstained": false,
+   "gate_score": 0.79582,
+   "top5": [
+    [
+     "EA1955_s60N",
+     0.79582
+    ],
+    [
+     "TLB1980_r4_1",
+     0.03027
+    ],
+    [
+     "EA1955_s60KA_2",
+     0.01622
+    ],
+    [
+     "TLB1980_r3_1",
+     0.01338
+    ],
+    [
+     "EA1955_s81E_2",
+     0.01116
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s60N",
+     0.79582
+    ],
+    [
+     "TLB1980_r4_1",
+     0.03027
+    ],
+    [
+     "EA1955_s60KA_2",
+     0.01622
+    ],
+    [
+     "TLB1980_r3_1",
+     0.01338
+    ],
+    [
+     "EA1955_s81E_2",
+     0.01116
+    ],
+    [
+     "EA1955_s14_3",
+     0.00374
+    ],
+    [
+     "EA1955_s12_3",
+     0.00372
+    ],
+    [
+     "EA1955_s14_1",
+     0.00342
+    ],
+    [
+     "EA1955_s21_1",
+     0.00339
+    ],
+    [
+     "EA1955_s21_2",
+     0.00334
+    ],
+    [
+     "IRA1967_s4_1",
+     0.00176
+    ],
+    [
+     "EA1955_s37_4",
+     0.00142
+    ],
+    [
+     "EA1955_s57",
+     0.00125
+    ],
+    [
+     "EA1955_s20",
+     0.00114
+    ],
+    [
+     "EA1955_s41A_1",
+     0.00087
+    ],
+    [
+     "IRA1967_s12A_7",
+     0.00065
+    ],
+    [
+     "EA1955_s78_3",
+     0.0005
+    ],
+    [
+     "IRA1967_s12A_1",
+     0.0005
+    ],
+    [
+     "IRA1967_s12B",
+     0.00035
+    ],
+    [
+     "EA1955_s15_1",
+     0.00034
+    ]
+   ],
+   "expected_at": {
+    "TLB1980_r4_1": {
+     "rank": 2,
+     "score": 0.03027,
+     "dense": true,
+     "bm25": false
+    },
+    "TLB1980_r6_1": {
+     "rank": null,
+     "score": null,
+     "dense": true,
+     "bm25": false
+    },
+    "EA1955_s60J_1": {
+     "rank": null,
+     "score": null,
+     "dense": true,
+     "bm25": false
+    },
+    "EA1955_s12_3": {
+     "rank": 7,
+     "score": 0.00372,
+     "dense": true,
+     "bm25": false
+    },
+    "IRA1967_s20_1": {
+     "rank": null,
+     "score": null,
+     "dense": false,
+     "bm25": false
+    }
+   },
+   "context": [
+    "EA1955_s60N",
+    "TLB1980_r4_1",
+    "EA1955_s60KA_2",
+    "TLB1980_r3_1",
+    "EA1955_s81E_2",
+    "ICA2025_1942_p52",
+    "ICA2025_1910_p70"
+   ]
+  }
+ },
+ {
+  "id": "RQ-15",
+  "question": "I worked overtime almost every day last month, but my payslip doesn't show any overtime payment. What should I check?",
+  "region": "peninsular",
+  "logged": "keep t0 answered",
+  "exact": {
+   "query": "I worked overtime almost every day last month, but my payslip doesn't show any overtime payment. What should I check?",
+   "abstained": true,
+   "gate_score": 0.02203,
+   "top5": [
+    [
+     "EA1955_s19_2",
+     0.02203
+    ],
+    [
+     "EA1955_s60A_3_def_overtime",
+     0.0192
+    ],
+    [
+     "OT1980_r2",
+     0.01812
+    ],
+    [
+     "EA1955_s60A_6",
+     0.0145
+    ],
+    [
+     "EA1955_sch1_3",
+     0.00916
+    ]
+   ],
+   "pool": [
+    [
+     "EA1955_s19_2",
+     0.02203
+    ],
+    [
+     "EA1955_s60A_3_def_overtime",
+     0.0192
+    ],
+    [
+     "OT1980_r2",
+     0.01812
+    ],
+    [
+     "EA1955_s60A_6",
+     0.0145
+    ],
+    [
+     "EA1955_sch1_3",
+     0.00916
+    ],
+    [
+     "EA1955_s60A_4",
+     0.00669
+    ],
+    [
+     "EA1955_s100_2",
+     0.00262
+    ],
+    [
+     "EA1955_s60D_3",
+     0.00262
+    ],
+    [
+     "OT1980_r1",
+     0.00105
+    ],
+    [
+     "EA1955_s100_1",
+     0.00092
+    ],
+    [
+     "EA1955_s60I_1C",
+     0.00077
+    ],
+    [
+     "EA1955_s100_4",
+     0.0006
+    ],
+    [
+     "EA1955_s19_1",
+     0.00052
+    ],
+    [
+     "EA1955_s60_3",
+     0.00042
+    ],
+    [
+     "EA1955_s18_1",
+     0.00027
+    ],
+    [
+     "EA1955_s60I_1_def_ordinary_rate_of_pay",
+     0.00024
+    ],
+    [
+     "EA1955_s60E_3B",
+     0.00019
+    ],
+    [
+     "EA1955_s18A",
+     0.00019
+    ],
+    [
+     "EA1955_s59_3",
+     0.00019
+    ],
+    [
+     "IRA1967_sch2",
+     0.00011
+    ]
+   ],
+   "expected_at": {},
+   "context": []
+  },
+  "resolver_no_history": [
+   [
+    "keep",
+    "I worked overtime almost every day last month, but my payslip doesn't show any overtime payment. What should I check?",
+    []
+   ],
+   [
+    "keep",
+    "I worked overtime almost every day last month, but my payslip doesn't show any overtime payment. What should I check?",
+    []
+   ],
+   [
+    "keep",
+    "I worked overtime almost every day last month, but my payslip doesn't show any overtime payment. What should I check?",
+    []
+   ]
+  ],
+  "rewrites": []
+ }
+]

@@ -187,7 +187,7 @@ Full milestone history: `docs/status-history.md`. How everything works, every nu
   - **Next phase (author, 2026-12-02):** final RAGAS evaluation (judge model to choose), manual legal answer review, usability testing, demo preparation, then the report. See `docs/HANDOVER.md`. The two-signal gate is not in scope.
   - demo laptop (16 GB RAM, no NVIDIA GPU): `docker-compose.yml` reserves an NVIDIA GPU for `ml`, so a CPU-only run needs an override file; CPU speed not measured.
   - After the s.2 change, re-run gold v1 answers once (covers the Sarawak fix too).
-- **Not adopted (kept as evidence):** two-signal gate, query rewrite (author's preference: "original first, else rewrite"), `context_min_ratio` (off). Limits for the report: `docs/system-guide.md` Section 9.
+- **Not adopted (kept as evidence):** two-signal gate, query rewrite (author's preference: "original first, else rewrite"), `context_min_ratio` (off), Gemini query rewrite (`gemini-3.5-flash-lite`, 2026-12-05, exploratory on previously seen sets, closed by the author: devlog `docs/devlog/2026-12-05_gemini-query-rewrite.md`). Limits for the report: `docs/system-guide.md` Section 9.
 - **Open data issues:**
   - `cross_references_external` lists every other statute a provision names, held or not (chunk metadata unchanged). **Fixed at answer time 2026-11-30:** `answer.py` drops a reference that exactly matches a registry `short_name` (optionally with its "[act_number]"), so held statutes no longer get "which GetRight does not hold";
   - EA s.37(1) citation label names the whole subsection after a mid-sentence definition;

@@ -1,0 +1,3193 @@
+[
+ {
+  "set": "gold_v2",
+  "id": "JPPM-002",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.77184,
+  "expected": [
+   "IRA1967_s20_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s20_1",
+   "EA1955_s60E_3A",
+   "SBH67_s104D_7",
+   "SWK76_s105D_7",
+   "EA1955_s14_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-003",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.70609,
+  "expected": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_3"
+  ],
+  "missing": [
+   "IRA1967_s20_3"
+  ],
+  "missing_rank": {
+   "IRA1967_s20_3": null
+  },
+  "sib_missing": [
+   "IRA1967_s20_3"
+  ],
+  "top5": [
+   "IRA1967_s20_1A",
+   "IRA1967_sch2",
+   "IRA1967_s20_1",
+   "IRA1967_s8_1A",
+   "IRA1967_s30_6A"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-005",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.4078,
+  "expected": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s20_1",
+   "IRA1967_s33B",
+   "IRA1967_s20_1A",
+   "IRA1967_s30_6B",
+   "IRA1967_s20_6"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-008",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.99425,
+  "expected": [
+   "IRA1967_s13_1",
+   "IRA1967_s13_4"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s2_def_collective_bargaining",
+   "IRA1967_s13_1",
+   "IRA1967_s13_5",
+   "IRA1967_s13_2A",
+   "IRA1967_s13_4"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-009",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.9708,
+  "expected": [
+   "IRA1967_s16_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s16_1",
+   "IRA1967_s16_2",
+   "IRA1967_s56_1",
+   "IRA1967_s17_1",
+   "IRA1967_s33_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-011",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.99194,
+  "expected": [
+   "IRA1967_s17_1",
+   "IRA1967_s17_2"
+  ],
+  "missing": [
+   "IRA1967_s17_2"
+  ],
+  "missing_rank": {
+   "IRA1967_s17_2": 7
+  },
+  "sib_missing": [
+   "IRA1967_s17_2"
+  ],
+  "top5": [
+   "IRA1967_s17_1",
+   "EA1955_s58A",
+   "IRA1967_s56_1",
+   "IRA1967_s33_1",
+   "IRA1967_s16_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-10",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.24472,
+  "expected": [
+   "EA1955_s44A",
+   "EA1955_sch1_1"
+  ],
+  "missing": [
+   "EA1955_sch1_1"
+  ],
+  "missing_rank": {
+   "EA1955_sch1_1": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s44A",
+   "EA1955_s37_1_def_children",
+   "EA1955_s94",
+   "EA1955_s37_2",
+   "EA1955_s37_4"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-11",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.94133,
+  "expected": [
+   "EA1955_s37_1_def_children"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s37_1_def_children",
+   "EA1955_s37_4",
+   "EA1955_s94",
+   "EA1955_s40_2",
+   "EA1955_s102_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-13",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.99898,
+  "expected": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2",
+   "EA1955_s42_1",
+   "EA1955_s37_4",
+   "EA1955_s42_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-15",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.98544,
+  "expected": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_2",
+   "EA1955_s60FA_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s60FA_2",
+   "EA1955_s40_4",
+   "EA1955_s59_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-16",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.10375,
+  "expected": [
+   "EA1955_s2_1_def_confinement",
+   "EA1955_s60FA_1"
+  ],
+  "missing": [
+   "EA1955_s2_1_def_confinement"
+  ],
+  "missing_rank": {
+   "EA1955_s2_1_def_confinement": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s40_4",
+   "EA1955_s37_2",
+   "EA1955_s37_1_def_children"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "insufficient_context"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-19",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.19087,
+  "expected": [
+   "EA1955_s60FA_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s60FA_2",
+   "TLB1980_r5_1",
+   "EA1955_s37_1_def_children"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-34",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.03372,
+  "expected": [
+   "EA1955_s60A_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60P_1",
+   "EA1955_s60A_1",
+   "EA1955_s60C_1",
+   "EA1955_s60A_7",
+   "EA1955_s60C_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-35",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.11576,
+  "expected": [
+   "EA1955_s60I_1A",
+   "EA1955_s60I_1_def_ordinary_rate_of_pay"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60A_6",
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60I_1B",
+   "EA1955_s60I_1C",
+   "EA1955_s60I_1A"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-37",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.9714,
+  "expected": [
+   "EA1955_s18A"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s18A",
+   "EA1955_s60I_1A",
+   "EA1955_s60I_1B",
+   "EA1955_s60I_2",
+   "TLB1980_r6_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-40",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.54168,
+  "expected": [
+   "EA1955_s25A_1",
+   "EA1955_s25A_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s25A_2",
+   "EA1955_s60K_1",
+   "EA1955_s69_1",
+   "EA1955_s25A_2A",
+   "EA1955_s25A_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-44",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.99643,
+  "expected": [
+   "EA1955_s60KA_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60KA_2",
+   "EA1955_s57B_2",
+   "EA1955_s57B_1",
+   "EA1955_s60KA_1",
+   "EA1955_s57B_3"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-64",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.90053,
+  "expected": [
+   "EA1955_s60Q_2",
+   "EA1955_s60Q_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60Q_3",
+   "EA1955_s60Q_2",
+   "EA1955_s60P_1",
+   "EA1955_s60Q_1",
+   "EA1955_s25A_2"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-68",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.28418,
+  "expected": [
+   "EA1955_s69F_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s69F_1",
+   "EA1955_s69F_2",
+   "EA1955_s60K_1",
+   "IRA1967_s23_5",
+   "IRA1967_s22_3"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-71",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.57601,
+  "expected": [
+   "EA1955_s90B"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s90B",
+   "EA1955_s60K_4",
+   "EA1955_sch1_2",
+   "EA1955_s101C_1",
+   "EA1955_s31_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JTKSM-74",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.98124,
+  "expected": [
+   "EA1955_s101C_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s101C_1",
+   "EA1955_s15_2",
+   "EA1955_s67",
+   "EA1955_s2_3",
+   "TLB1980_r5_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-005",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.3395,
+  "expected": [
+   "EA1955_s12_1",
+   "EA1955_s13_1",
+   "EA1955_s14_1",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_1",
+   "SBH67_s12_1",
+   "SBH67_s13_1",
+   "SWK76_s12_1",
+   "SWK76_s13_1",
+   "SWK76_s14_1"
+  ],
+  "missing": [
+   "EA1955_s12_1",
+   "EA1955_s13_1",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_1",
+   "SBH67_s12_1",
+   "SBH67_s13_1",
+   "SWK76_s12_1",
+   "SWK76_s13_1",
+   "SWK76_s14_1"
+  ],
+  "missing_rank": {
+   "EA1955_s12_1": null,
+   "EA1955_s13_1": null,
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_1A": null,
+   "SBH67_s11_1": null,
+   "SBH67_s12_1": null,
+   "SBH67_s13_1": null,
+   "SWK76_s12_1": null,
+   "SWK76_s13_1": null,
+   "SWK76_s14_1": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r4_4",
+   "EA1955_s14_1",
+   "EA1955_s21_1",
+   "SBH67_s108B_2",
+   "EA1955_s21_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-006",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.317,
+  "expected": [
+   "EA1955_s15_1",
+   "EA1955_s13_2",
+   "SBH67_s13A_1",
+   "SBH67_s12_2",
+   "SWK76_s14A_1",
+   "SWK76_s13_2"
+  ],
+  "missing": [
+   "EA1955_s15_1",
+   "EA1955_s13_2",
+   "SBH67_s13A_1",
+   "SBH67_s12_2",
+   "SWK76_s14A_1",
+   "SWK76_s13_2"
+  ],
+  "missing_rank": {
+   "EA1955_s15_1": null,
+   "EA1955_s13_2": null,
+   "SBH67_s13A_1": null,
+   "SBH67_s12_2": null,
+   "SWK76_s14A_1": null,
+   "SWK76_s13_2": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s21_2",
+   "SBH67_s108B_2",
+   "EA1955_s21_1",
+   "SWK76_s109_5",
+   "SBH67_s108B_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-007",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.04778,
+  "expected": [
+   "EA1955_s10_1",
+   "EA1955_s12_1",
+   "EA1955_s12_2",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_2",
+   "SWK76_s12_2"
+  ],
+  "missing": [
+   "EA1955_s12_1",
+   "EA1955_s12_2",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_2",
+   "SWK76_s12_2"
+  ],
+  "missing_rank": {
+   "EA1955_s12_1": null,
+   "EA1955_s12_2": null,
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_1A": null,
+   "SBH67_s11_2": null,
+   "SWK76_s12_2": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s10_1",
+   "EA1955_s14_1",
+   "SBH67_s13_1",
+   "EA1955_s14_3",
+   "EA1955_s57"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-022",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.65025,
+  "expected": [
+   "SBH67_s108_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s108_1",
+   "SBH67_s108_2",
+   "SBH67_s108A",
+   "SBH67_s107A_1",
+   "SBH67_s108B_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-026",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.97135,
+  "expected": [
+   "SBH67_s113_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s113_2",
+   "SBH67_s113_8",
+   "SBH67_s113_1",
+   "SBH67_s113_4",
+   "SBH67_s108_1"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-027",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.31944,
+  "expected": [
+   "SBH67_s113_4"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s113_4",
+   "SBH67_s121AG_2",
+   "SBH67_s121AG_1",
+   "SBH67_s113_5",
+   "SBH67_s113_3"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-038",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.83278,
+  "expected": [
+   "SBH67_s9"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s9",
+   "IRA1967_s14_3",
+   "SBH67_s9A",
+   "SBH67_s13_1",
+   "SBH67_s120A_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-040",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.9078,
+  "expected": [
+   "SBH67_s11_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s121AC_1",
+   "SBH67_s11_2",
+   "SBH67_s87_2",
+   "SBH67_s13_1",
+   "SBH67_s110A_5"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-041",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.99856,
+  "expected": [
+   "SBH67_s12_2",
+   "SBH67_s13_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s13_3",
+   "SBH67_s13_1",
+   "SBH67_s12_1",
+   "SBH67_s108B_1",
+   "SBH67_s12_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-043",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.97863,
+  "expected": [
+   "SBH67_s83_1",
+   "SBH67_s2_1_def_eligible_period"
+  ],
+  "missing": [
+   "SBH67_s83_1",
+   "SBH67_s2_1_def_eligible_period"
+  ],
+  "missing_rank": {
+   "SBH67_s83_1": 8,
+   "SBH67_s2_1_def_eligible_period": 14
+  },
+  "sib_missing": [
+   "SBH67_s83_1"
+  ],
+  "top5": [
+   "SBH67_s83_6",
+   "SBH67_s83_4",
+   "SBH67_s83_7",
+   "SBH67_s83_3",
+   "SBH67_s87_2"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-046",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.37045,
+  "expected": [
+   "SBH67_s83_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s83_3",
+   "SBH67_s83_4",
+   "SBH67_s2_1_def_eligible_period",
+   "SBH67_s104D_3",
+   "SBH67_s83_2"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-051",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.94035,
+  "expected": [
+   "SBH67_s104EA_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s104EA_1",
+   "SBH67_s104EA_3",
+   "SBH67_s104EA_4",
+   "SBH67_s104EA_2",
+   "SBH67_s130O_2"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-078",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.89534,
+  "expected": [
+   "SBH67_s130J"
+  ],
+  "missing": [
+   "SBH67_s130J"
+  ],
+  "missing_rank": {
+   "SBH67_s130J": 6
+  },
+  "sib_missing": [],
+  "top5": [
+   "NWCC2011_s43",
+   "SBH67_s13A_1",
+   "SBH67_s130K_1",
+   "SBH67_s130K_3",
+   "SBH67_s130K_2"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "insufficient_context",
+   "answered",
+   "insufficient_context",
+   "answered"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-094",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.98256,
+  "expected": [
+   "SBH67_s118_1",
+   "SBH67_s130L"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s130L",
+   "SBH67_s118_1",
+   "SBH67_s130O_2",
+   "SBH67_s96_4",
+   "SBH67_s118_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-008",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.30394,
+  "expected": [
+   "A1754_s40"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s109_1",
+   "SWK76_s108A_1",
+   "SWK76_s108A_2",
+   "A1754_s40",
+   "SWK76_s109_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-023",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.93096,
+  "expected": [
+   "SWK76_s12_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s12_2",
+   "SWK76_s111A_2",
+   "A1754_s52_122Z",
+   "SWK76_s88_2",
+   "A1754_s43"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-028",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.98906,
+  "expected": [
+   "SWK76_s84_1",
+   "A1754_s24"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s84_1",
+   "SWK76_s84_6",
+   "SWK76_s84_4",
+   "SWK76_s84_7",
+   "A1754_s24"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-040",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.96886,
+  "expected": [
+   "SWK76_s105D_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s105D_1",
+   "SWK76_s105D_8",
+   "SWK76_s105D_4",
+   "SWK76_s105D_6",
+   "SWK76_s105D_2"
+  ],
+  "same_section_in_top5": 5,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-044",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.62567,
+  "expected": [
+   "SWK76_s105E_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s88_2",
+   "SWK76_s105E_3",
+   "SWK76_s88_1",
+   "SWK76_s105E_1",
+   "SWK76_s12_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-106",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.99987,
+  "expected": [
+   "A1754_s13_9E"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s13_9E",
+   "A1754_s13_9D",
+   "SWK76_s14_3",
+   "SWK76_s109_5",
+   "A1754_s41"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-124",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.67875,
+  "expected": [
+   "SWK76_s73_3",
+   "A1754_s19"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s73_3",
+   "A1754_s19",
+   "A1754_s74",
+   "A1754_s30",
+   "A1754_s29"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-134",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.99003,
+  "expected": [
+   "A1754_s26"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s26",
+   "SWK76_s92A_1",
+   "SWK76_s88_3",
+   "SWK76_s119D",
+   "SWK76_s88_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-152",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.04185,
+  "expected": [
+   "SWK76_s105E_1",
+   "A1754_s37"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s105E_1",
+   "SWK76_s105E_2",
+   "SWK76_s105E_5",
+   "SWK76_s105D_3",
+   "SWK76_s104_3"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-155",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.98631,
+  "expected": [
+   "A1754_s38"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s38",
+   "SWK76_s88_3",
+   "SWK76_s84_6",
+   "SWK76_s105D_1",
+   "SWK76_s88_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-165",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.99341,
+  "expected": [
+   "A1754_s40"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s40",
+   "SWK76_s104_7",
+   "SWK76_s109_1",
+   "SWK76_s105C_3",
+   "SWK76_s130K_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-184",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.99438,
+  "expected": [
+   "A1754_s52_122J"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s52_122J",
+   "A1754_s52_122I",
+   "A1754_s71_c",
+   "A1754_s52_122A",
+   "A1754_s52_122T"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-033",
+  "scope": "external",
+  "region": "sarawak",
+  "gate": 0.09982,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s105_6",
+   "SWK76_s104_8",
+   "SWK76_s104_7",
+   "SWK76_s105A_1",
+   "SWK76_s2_1_def_overtime"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "insufficient_context",
+   "insufficient_context",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "JPPM-013",
+  "scope": "out_of_scope",
+  "region": null,
+  "gate": 0.31595,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r15_3",
+   "SBH67_s121AS_1",
+   "SBH67_s73D_4",
+   "SWK76_s74D_4",
+   "EA1955_s2_1_def_minister"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "RDT-009",
+  "scope": "out_of_scope",
+  "region": null,
+  "gate": 0.08036,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r12_3",
+   "TLB1980_r11_1",
+   "SBH67_s104D_1",
+   "EA1955_s60E_1",
+   "SBH67_s10_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SBH-033",
+  "scope": "out_of_scope",
+  "region": "sabah",
+  "gate": 0.04225,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s103_6",
+   "SBH67_s83_8",
+   "SBH67_s103_5",
+   "SBH67_s104E_4",
+   "SBH67_s2_3"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context",
+   "insufficient_context"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-069",
+  "scope": "out_of_scope",
+  "region": "sarawak",
+  "gate": 0.06222,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s8_1",
+   "IRA1967_s56_1",
+   "SWK76_s105_8",
+   "IRA1967_s33C_1",
+   "SWK76_s8F"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-086",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.98738,
+  "expected": [
+   "NWCC2011_s2_def_minimum_wages"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "NWCC2011_s2_def_minimum_wages",
+   "SWK76_sch_1",
+   "NWCC2011_s2_def_minimum_wages_order",
+   "SWK76_s2_1_def_wages",
+   "MWO2024_p5"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-088",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.93755,
+  "expected": [
+   "MWO2024_p3",
+   "MWO2024_p5"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "MWO2024_p4",
+   "MWO2024_p5",
+   "MWO2024_p3",
+   "MWO2024_p1",
+   "MWO2024_p6"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-091",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.19254,
+  "expected": [
+   "MWO2024_p6",
+   "NWCC2011_s24_2",
+   "NWCC2011_s24_1_def_contract_of_service"
+  ],
+  "missing": [
+   "NWCC2011_s24_2",
+   "NWCC2011_s24_1_def_contract_of_service"
+  ],
+  "missing_rank": {
+   "NWCC2011_s24_2": 9,
+   "NWCC2011_s24_1_def_contract_of_service": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "MWO2024_p1",
+   "MWO2024_p5",
+   "MWO2024_p6",
+   "MWO2024_p2",
+   "NWCC2011_s23_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-092",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.97912,
+  "expected": [
+   "NWCC2011_s24_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "NWCC2011_s24_4",
+   "NWCC2011_s24_2",
+   "NWCC2011_s24_3",
+   "NWCC2011_s43",
+   "NWCC2011_s44_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "gold_v2",
+  "id": "SWK-093",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.98583,
+  "expected": [
+   "NWCC2011_s43",
+   "NWCC2011_s44_1",
+   "NWCC2011_s45",
+   "NWCC2011_s46",
+   "NWCC2011_s47"
+  ],
+  "missing": [
+   "NWCC2011_s44_1",
+   "NWCC2011_s45",
+   "NWCC2011_s46",
+   "NWCC2011_s47"
+  ],
+  "missing_rank": {
+   "NWCC2011_s44_1": 6,
+   "NWCC2011_s45": null,
+   "NWCC2011_s46": null,
+   "NWCC2011_s47": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "NWCC2011_s43",
+   "SWK76_s130K_1",
+   "SWK76_s130K_3",
+   "SWK76_s130K_2",
+   "SWK76_s14A_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [
+   "answered",
+   "answered",
+   "answered",
+   "answered"
+  ],
+  "cited_expected": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-13",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.97525,
+  "expected": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s41A_1",
+   "EA1955_s41A_2",
+   "EA1955_s37_4",
+   "EA1955_s42_1",
+   "EA1955_s14_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-15",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.99534,
+  "expected": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_2",
+   "EA1955_s60FA_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s40_4",
+   "EA1955_s60FA_2",
+   "EA1955_s59_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-19",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.25202,
+  "expected": [
+   "EA1955_s60FA_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60FA_1",
+   "EA1955_s60FA_3",
+   "EA1955_s60FA_2",
+   "EA1955_s37_1_def_children",
+   "TLB1980_r5_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-26",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.13858,
+  "expected": [
+   "EA1955_s60F_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60F_1",
+   "EA1955_s60E_1B",
+   "EA1955_s60F_2",
+   "EA1955_s60F_1A",
+   "TLB1980_r5_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-34",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.36591,
+  "expected": [
+   "EA1955_s60A_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60C_1",
+   "EA1955_s60P_1",
+   "EA1955_s60A_1",
+   "EA1955_s60A_7",
+   "EA1955_s60A_1A"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-37",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.98099,
+  "expected": [
+   "EA1955_s18A"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s18A",
+   "EA1955_s60I_1C",
+   "EA1955_s60I_1A",
+   "EA1955_s16_1",
+   "EA1955_s60I_1_def_ordinary_rate_of_pay"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-44",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.63012,
+  "expected": [
+   "EA1955_s60KA_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60KA_2",
+   "EA1955_s57A_1",
+   "EA1955_s60KA_1",
+   "EA1955_s57B_1",
+   "EA1955_s57B_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-64",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.98652,
+  "expected": [
+   "EA1955_s60Q_2",
+   "EA1955_s60Q_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60Q_3",
+   "EA1955_s60Q_2",
+   "EA1955_s60P_1",
+   "EA1955_s60Q_1",
+   "EA1955_s60P_2"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-68",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.41176,
+  "expected": [
+   "EA1955_s69F_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s69F_1",
+   "EA1955_s69F_2",
+   "EA1955_s60K_1",
+   "EA1955_s2A_3",
+   "EA1955_s1_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JTKSM-74",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.75074,
+  "expected": [
+   "EA1955_s101C_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s101C_1",
+   "EA1955_s2_3",
+   "EA1955_s33A_1A",
+   "EA1955_s10_2",
+   "TLB1980_r5_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-002",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.73999,
+  "expected": [
+   "IRA1967_s20_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_4",
+   "IRA1967_s20_1A",
+   "EA1955_s81C",
+   "SBH67_s7S"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-003",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.40005,
+  "expected": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_3"
+  ],
+  "missing": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_3"
+  ],
+  "missing_rank": {
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_3": null
+  },
+  "sib_missing": [
+   "IRA1967_s20_1",
+   "IRA1967_s20_3"
+  ],
+  "top5": [
+   "IRA1967_s20_1A",
+   "IRA1967_s30_6B",
+   "IRA1967_s8_1A",
+   "IRA1967_s30_6A",
+   "IRA1967_s9_4"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-JPPM-008",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.99736,
+  "expected": [
+   "IRA1967_s13_1",
+   "IRA1967_s13_4"
+  ],
+  "missing": [
+   "IRA1967_s13_4"
+  ],
+  "missing_rank": {
+   "IRA1967_s13_4": 8
+  },
+  "sib_missing": [
+   "IRA1967_s13_4"
+  ],
+  "top5": [
+   "IRA1967_s2_def_collective_bargaining",
+   "IRA1967_s13_5",
+   "IRA1967_s13_1",
+   "IRA1967_s13_2A",
+   "IRA1967_s13_7"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-005",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.47726,
+  "expected": [
+   "EA1955_s12_1",
+   "EA1955_s13_1",
+   "EA1955_s14_1",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_1",
+   "SBH67_s12_1",
+   "SBH67_s13_1",
+   "SWK76_s12_1",
+   "SWK76_s13_1",
+   "SWK76_s14_1"
+  ],
+  "missing": [
+   "EA1955_s12_1",
+   "EA1955_s13_1",
+   "IRA1967_s20_1",
+   "IRA1967_s20_1A",
+   "SBH67_s11_1",
+   "SBH67_s12_1",
+   "SWK76_s12_1",
+   "SWK76_s13_1"
+  ],
+  "missing_rank": {
+   "EA1955_s12_1": null,
+   "EA1955_s13_1": null,
+   "IRA1967_s20_1": null,
+   "IRA1967_s20_1A": null,
+   "SBH67_s11_1": null,
+   "SBH67_s12_1": null,
+   "SWK76_s12_1": null,
+   "SWK76_s13_1": null
+  },
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r12_3",
+   "EA1955_s14_1",
+   "SBH67_s13_1",
+   "SWK76_s14_1",
+   "EA1955_s21_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-006",
+  "scope": "in_scope",
+  "region": null,
+  "gate": 0.31374,
+  "expected": [
+   "EA1955_s15_1",
+   "EA1955_s13_2",
+   "SBH67_s13A_1",
+   "SBH67_s12_2",
+   "SWK76_s14A_1",
+   "SWK76_s13_2"
+  ],
+  "missing": [
+   "EA1955_s15_1",
+   "EA1955_s13_2",
+   "SBH67_s13A_1",
+   "SBH67_s12_2",
+   "SWK76_s14A_1",
+   "SWK76_s13_2"
+  ],
+  "missing_rank": {
+   "EA1955_s15_1": null,
+   "EA1955_s13_2": null,
+   "SBH67_s13A_1": null,
+   "SBH67_s12_2": null,
+   "SWK76_s14A_1": null,
+   "SWK76_s13_2": null
+  },
+  "sib_missing": [
+   "EA1955_s13_2"
+  ],
+  "top5": [
+   "SBH67_s108B_2",
+   "EA1955_s21_2",
+   "SWK76_s109_5",
+   "EA1955_s13_1",
+   "EA1955_s21_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-022",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.96973,
+  "expected": [
+   "SBH67_s108_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s108_1",
+   "SBH67_s107",
+   "NWCC2011_s43",
+   "SBH67_s110A_1",
+   "NWCC2011_s44_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-026",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.63239,
+  "expected": [
+   "SBH67_s113_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s113_2",
+   "SBH67_s113_8",
+   "SBH67_s113_4",
+   "SBH67_s113_9",
+   "SBH67_s110_2"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-027",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.11757,
+  "expected": [
+   "SBH67_s113_4"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s121AG_2",
+   "SBH67_s121AG_1",
+   "SBH67_s113_4",
+   "SBH67_s113_2",
+   "SBH67_s113_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-041",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.95275,
+  "expected": [
+   "SBH67_s12_2",
+   "SBH67_s13_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s13_3",
+   "SBH67_s12_1",
+   "SBH67_s12_2",
+   "SBH67_s13_1",
+   "SBH67_s108B_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-046",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.92523,
+  "expected": [
+   "SBH67_s83_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s83_3",
+   "SBH67_s83_2",
+   "SBH67_s83_4",
+   "SBH67_s87_2",
+   "SBH67_s83_6"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SBH-094",
+  "scope": "in_scope",
+  "region": "sabah",
+  "gate": 0.98795,
+  "expected": [
+   "SBH67_s118_1",
+   "SBH67_s130L"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SBH67_s130L",
+   "SBH67_s118_1",
+   "SBH67_s130O_2",
+   "SBH67_s118A_3",
+   "SBH67_s118A_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-023",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.95013,
+  "expected": [
+   "SWK76_s12_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s12_2",
+   "SWK76_s14_1",
+   "SWK76_s109_5",
+   "A1754_s31",
+   "SWK76_s92A_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-028",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.9708,
+  "expected": [
+   "SWK76_s84_1",
+   "A1754_s24"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s84_1",
+   "SWK76_s84_4",
+   "SWK76_s84_3",
+   "SWK76_s88_2",
+   "A1754_s24"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-040",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.89479,
+  "expected": [
+   "SWK76_s105D_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s105D_1",
+   "SWK76_s105D_8",
+   "SWK76_s105D_4",
+   "SWK76_s105D_6",
+   "SWK76_s105D_2"
+  ],
+  "same_section_in_top5": 5,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-044",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.76682,
+  "expected": [
+   "SWK76_s105E_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s105E_3",
+   "SWK76_s105E_4",
+   "SWK76_s105E_1",
+   "SWK76_s88_2",
+   "SWK76_s88_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-124",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.67104,
+  "expected": [
+   "SWK76_s73_3",
+   "A1754_s19"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "SWK76_s73_3",
+   "A1754_s19",
+   "A1754_s30",
+   "A1754_s74",
+   "A1754_s2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-134",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.93936,
+  "expected": [
+   "A1754_s26"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s26",
+   "SWK76_s92A_1",
+   "SWK76_s130H",
+   "SWK76_s88_1",
+   "SWK76_s119D"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-092",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.92482,
+  "expected": [
+   "NWCC2011_s24_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "NWCC2011_s24_4",
+   "NWCC2011_s24_2",
+   "NWCC2011_s43",
+   "NWCC2011_s24_3",
+   "NWCC2011_s44_1"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-155",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.9271,
+  "expected": [
+   "A1754_s38"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "A1754_s38",
+   "SWK76_s88_3",
+   "SWK76_s109_1",
+   "SWK76_s105D_1",
+   "SWK76_s84_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-RDT-009",
+  "scope": "out_of_scope",
+  "region": null,
+  "gate": 0.04977,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r11_1",
+   "SBH67_s104D_1",
+   "EA1955_s60E_1",
+   "SWK76_s105D_1",
+   "SBH67_s108B_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "noisy_v1",
+  "id": "NOISY-SWK-069",
+  "scope": "out_of_scope",
+  "region": "sarawak",
+  "gate": 0.11576,
+  "expected": [],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s8_1",
+   "IRA1967_s56_1",
+   "SWK76_s105_8",
+   "SWK76_s8F",
+   "IRA1967_s33C_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-01",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.26894,
+  "expected": [
+   "EA1955_s19_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s19_1",
+   "EA1955_s18_1",
+   "EA1955_s60E_3",
+   "TLB1980_r11_1",
+   "EA1955_s60E_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-02",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.04201,
+  "expected": [
+   "EA1955_s19_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s18_1",
+   "EA1955_s19_1",
+   "EA1955_s18_2",
+   "TLB1980_r3_1",
+   "EA1955_s15_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-05",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.10393,
+  "expected": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_1"
+  ],
+  "missing": [
+   "EA1955_s60A_1"
+  ],
+  "missing_rank": {
+   "EA1955_s60A_1": 7
+  },
+  "sib_missing": [
+   "EA1955_s60A_1"
+  ],
+  "top5": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60_3",
+   "EA1955_s60A_6",
+   "EA1955_s19_2",
+   "EA1955_s60C_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-06",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.18272,
+  "expected": [
+   "EA1955_s60A_3_def_overtime"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60A_3_def_overtime",
+   "EA1955_s60A_6",
+   "EA1955_s60D_3",
+   "EA1955_s19_2",
+   "EA1955_s60A_4"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-08",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.07491,
+  "expected": [
+   "EA1955_s60D_3"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60D_1",
+   "EA1955_s19_2",
+   "EA1955_s60D_3",
+   "EA1955_s60D_2",
+   "EA1955_s60D_1B"
+  ],
+  "same_section_in_top5": 4,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-10",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.08772,
+  "expected": [
+   "EA1955_s13_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r4_4",
+   "IRA1967_s43_1",
+   "IRA1967_s43_2",
+   "EA1955_s13_1",
+   "EA1955_s15_2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-12",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.34411,
+  "expected": [
+   "EA1955_s12_2"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s12_2",
+   "TLB1980_r4_4",
+   "NWCC2011_s10_2",
+   "EA1955_s40_2",
+   "NWCC2011_s12_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-13",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.04621,
+  "expected": [
+   "TLB1980_r6_1",
+   "TLB1980_r4_1"
+  ],
+  "missing": [
+   "TLB1980_r4_1"
+  ],
+  "missing_rank": {
+   "TLB1980_r4_1": 9
+  },
+  "sib_missing": [],
+  "top5": [
+   "TLB1980_r6_1",
+   "TLB1980_r5_1",
+   "TLB1980_r11_1",
+   "TLB1980_r15_1",
+   "TLB1980_r3_1"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-14",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.13029,
+  "expected": [
+   "EA1955_s60N"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60N",
+   "EA1955_s60M",
+   "EA1955_s60K_1",
+   "EA1955_s60K_3",
+   "EA1955_s57A_1"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-15",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.64925,
+  "expected": [
+   "EA1955_s14_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s14_1",
+   "EA1955_s14_2",
+   "EA1955_s81C",
+   "EA1955_s81E_1",
+   "EA1955_s81B_3"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-16",
+  "scope": "in_scope",
+  "region": "sarawak",
+  "gate": 0.03691,
+  "expected": [
+   "IRA1967_s20_1A"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "IRA1967_s33C_1",
+   "IRA1967_s20_1A",
+   "IRA1967_s9_3",
+   "IRA1967_s12",
+   "SWK76_s3_3"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-17",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.9271,
+  "expected": [
+   "EA1955_s60F_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60F_1",
+   "EA1955_s60E_1B",
+   "EA1955_s60E_1",
+   "EA1955_s60F_3",
+   "EA1955_s60F_1A"
+  ],
+  "same_section_in_top5": 3,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-18",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.15078,
+  "expected": [
+   "EA1955_s57"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s57",
+   "TLB1980_r4_4",
+   "EA1955_s12_1",
+   "EA1955_s42_1",
+   "EA1955_s40_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "dev30",
+  "id": "GH-IS-20",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.04427,
+  "expected": [
+   "EA1955_s60E_3A"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s60E_2",
+   "EA1955_s60E_1B",
+   "EA1955_s60E_3",
+   "EA1955_s60E_3A",
+   "EA1955_s60E_2A"
+  ],
+  "same_section_in_top5": 5,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "five",
+  "id": "F2",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.12592,
+  "expected": [
+   "EA1955_s24_1",
+   "EA1955_s24_2",
+   "EA1955_s24_4"
+  ],
+  "missing": [
+   "EA1955_s24_1",
+   "EA1955_s24_4"
+  ],
+  "missing_rank": {
+   "EA1955_s24_1": null,
+   "EA1955_s24_4": null
+  },
+  "sib_missing": [
+   "EA1955_s24_1",
+   "EA1955_s24_4"
+  ],
+  "top5": [
+   "EA1955_s24_2",
+   "EA1955_s19_1",
+   "EA1955_s24_3",
+   "EA1955_s91",
+   "IRA1967_sch2"
+  ],
+  "same_section_in_top5": 2,
+  "runs": [],
+  "cited_expected": []
+ },
+ {
+  "set": "five",
+  "id": "F3",
+  "scope": "in_scope",
+  "region": "peninsular",
+  "gate": 0.12137,
+  "expected": [
+   "EA1955_s20",
+   "EA1955_s21_2",
+   "EA1955_s19_1"
+  ],
+  "missing": [],
+  "missing_rank": {},
+  "sib_missing": [],
+  "top5": [
+   "EA1955_s19_1",
+   "TLB1980_r11_1",
+   "TLB1980_r3_1",
+   "EA1955_s20",
+   "EA1955_s21_2"
+  ],
+  "same_section_in_top5": 1,
+  "runs": [],
+  "cited_expected": []
+ }
+]
