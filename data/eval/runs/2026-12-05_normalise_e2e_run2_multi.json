@@ -1,0 +1,272 @@
+[
+ {
+  "arm": "A",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the range of wages my employer can deduct from my wages?",
+  "reply": "REWRITE: What is the range of wages my employer can deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the range of wages my employer can deduct from my wages?",
+  "reply": "REWRITE: What is the range of wages my employer can deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the range of wages my employer can deduct from my wages?",
+  "reply": "REWRITE: What is the range of wages my employer can deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the range of wages my employer can deduct from my wages?",
+  "reply": "REWRITE: What is the range of wages my employer can deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the maximum amount my employer can deduct from my wages?",
+  "reply": "REWRITE: What is the maximum amount my employer can deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the maximum amount my employer may deduct from my wages?",
+  "reply": "REWRITE: What is the maximum amount my employer may deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the maximum amount my employer may deduct from my wages?",
+  "reply": "REWRITE: What is the maximum amount my employer may deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the maximum amount my employer may deduct from my wages?",
+  "reply": "REWRITE: What is the maximum amount my employer may deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the maximum amount my employer may deduct from my wages?",
+  "reply": "REWRITE: What is the maximum amount my employer may deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "what the range of salary he can cut",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "What is the maximum amount my employer may deduct from my wages?",
+  "reply": "REWRITE: What is the maximum amount my employer may deduct from my wages?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "how long he can stop it",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "How long can my employer withhold wages I have already earned?",
+  "reply": "REWRITE: How long can my employer withhold wages I have already earned?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "A",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ },
+ {
+  "arm": "N",
+  "question": "ok and what about lowering my pay rate from next month, can he cut it?",
+  "ok": true,
+  "decision": "rewrite",
+  "query": "Can my employer reduce my wage rate from next month?",
+  "reply": "REWRITE: Can my employer reduce my wage rate from next month?",
+  "options": []
+ }
+]

@@ -1,0 +1,856 @@
+# Always-normalise experiment: reading file (2026-12-05)
+
+Criterion 6: every N rewrite that differs from A, fresh + gold v2, both runs. Criterion 5: every fresh answer only under N. Claude's reading, not legal verification.
+
+## Criterion 6: rewrites (N differs from A)
+- **run 1 FR-01** (in_scope, rewrite, gate A 0.0602 -> N 0.4202)
+  - user: All staffs are given 1 month to sign and acknowledge the changes otherwise salary will be held until the employee signs. My question here is, do the employers have such rights to do so?
+  - A: If all staff are given one month to sign and acknowledge changes, otherwise their wages will be withheld until the employee signs, do employers have the right to do so?
+  - N: Can an employer withhold an employee's wages until the employee signs and acknowledges changes to the terms of employment, where all staff are given one month to sign?
+- **run 1 FR-03** (in_scope, rewrite, gate A 0.6344 -> N 0.7124)
+  - user: On my contract, I must give 3 months notice to company before I resign. They accepted my resignation. But HR told me they will offer me 2-months early release so that means I only have to work 1 month. I know that when a company terminates you in short notice, they must pay you compensation (the amount on months salary agreed in the contract). But does it also apply if they tell you to leave earlier than your notice period?
+  - A: My contract requires me to give 3 months' notice to my employer before I resign. They accepted my resignation, but HR told me they will offer me 2 months' early release, so I only have to work 1 month. I know that when an employer terminates an employee with short notice, it must pay compensation (the amount of months' wages agreed in the contract). Does this also apply if the employer tells me to leave earlier than my notice period?
+  - N: My contract requires me to give 3 months' notice to my employer before I resign. My employer accepted my resignation, but HR told me they will offer me a 2-month early release, meaning I only have to work 1 month. I know that when an employer terminates an employee on short notice, the employer must pay compensation of the amount of months' wages agreed in the contract. Does this also apply if the employer tells me to leave earlier than my notice period?
+- **run 1 FR-05** (in_scope, rewrite, gate A 0.6848 -> N 0.6075)
+  - user: the doctor gave her 3 days MC but my colleague juz took 2 days... when she pass the MC to HR, the HR told her Dental MC cannot be use to claim sick leave, have to deduct from her annual leave... as far as i know, dental expenses reimbursement is a no for some company but does dental MC also is a no too?
+  - A: My colleague was given 3 days of medical certificate by the doctor but took only 2 days. When she passed the medical certificate to HR, HR told her that a dental medical certificate cannot be used to claim sick leave and that it must be deducted from her annual leave. As far as I know, dental expense reimbursement is not provided by some companies, but is a dental medical certificate also not accepted for sick leave?
+  - N: My colleague was given a 3-day medical certificate by a dentist but took only 2 days. When she passed the medical certificate to HR, HR told her that a dental medical certificate cannot be used to claim sick leave and that the absence must be deducted from her annual leave. As far as I know, dental expenses reimbursement is not provided by some companies, but is a dental medical certificate also not accepted for sick leave?
+- **run 1 FR-08** (in_scope, rewrite, gate A 0.4077 -> N 0.1895)
+  - user: Staffs are still entitled 14 days annual leave per year. However, it's counted as pro-rated, meaning around 1 day annual leave able to take in a month. For example, staff resign on May (till this time his annual leave might be around 5 days) but he already taken 8 days in advance. Company will count the 3 days annual leave (advance) as non-paid leave. Anyone can help on this ?
+  - A: If an employee is entitled to 14 days of annual leave per year, accrued on a pro-rated basis of about one day per month, and the employee resigns in May having accrued about 5 days of annual leave but having already taken 8 days in advance, can the employer treat the 3 days of annual leave taken in advance as unpaid leave?
+  - N: If an employee is entitled to 14 days of paid annual leave per year, accrued pro rata at about one day per month, and the employee resigns in May having accrued about 5 days of annual leave but having already taken 8 days, can the employer treat the 3 days of annual leave taken in advance as unpaid leave?
+- **run 1 FR-09** (in_scope, rewrite, gate A 0.0082 -> N 0.0093)
+  - user: I just got my redundant letter by my company. I have worked here for more than 5 years. The letter does state any compensation but it does says ''details of the payment due will be provided within a week''. What does they meant by details of the payment due?
+  - A: I have just received a redundancy letter from my employer. I have worked there for more than 5 years. The letter does not state any compensation but it says "details of the payment due will be provided within a week". What does "details of the payment due" mean?
+  - N: I have received a letter of redundancy from my employer. I have worked there for more than 5 years. The letter does not state any compensation but it says "details of the payment due will be provided within a week". What does "details of the payment due" mean?
+- **run 1 FR-10** (in_scope, rewrite, gate A 0.0145 -> N 0.0048)
+  - user: I was given a termination letter but with no severance pay mentioned, few days ago I had a meeting with my employer and all he said was "Tak mampu" Anyone ever go through JTK? What is the likelihood outcome of my case?
+  - A: I was given a termination letter but no severance pay was mentioned; a few days ago I met with my employer and all he said was "Tak mampu". Has anyone been through the Labour Department (JTK)? What is the likely outcome of my case?
+  - N: I was given a termination letter that does not mention severance pay, and a few days ago my employer said only "Tak mampu" at a meeting. What is the likely outcome if I bring my case to JTK?
+- **run 1 FR-11** (in_scope, rewrite, gate A 0.4703 -> N 0.1192)
+  - user: Benefits frm Termination due to Company Downsizing Full time employee, Work for 3 full years 1 month (4 weeks) notice on 15 Dec 2021, last day 15 Jan 2022 15 days Salary
+  - A: What benefits am I entitled to upon termination due to company downsizing as a full-time employee who worked for 3 years and 1 month, was given 4 weeks' notice on 15 December 2021, with a last day of 15 January 2022, and 15 days' salary?
+  - N: What benefits is a full-time employee entitled to upon termination due to company downsizing, where the employee worked for 3 years and 1 month, was given 4 weeks' notice on 15 December 2021, with the last day of employment on 15 January 2022, and 15 days' wages?
+- **run 1 FR-12** (in_scope, rewrite, gate A 0.0624 -> N 0.3435)
+  - user: Tender resignation during maternity leave, can? the 98 days is under law right? or it depends on employer interpretation?
+  - A: Can I tender my resignation during maternity leave? Is the 98 days of maternity leave provided under the law, or does it depend on the employer's interpretation?
+  - N: Can an employee tender her resignation during maternity leave, and is the 98-day maternity leave period under the law, or does it depend on the employer's interpretation?
+- **run 1 FR-13** (in_scope, keep, gate A 0.0096 -> N 0.0009)
+  - user: my current company until today (08/01/2018), still not yet pay me my december 2017 salary. your salary will get hold until the 7th of following month if you are late report on duty more than 3 times within a month should i go and report this to JTK?
+  - A: My current employer has still not paid my December 2017 wages as of today (08/01/2018). My employer's policy states that wages will be withheld until the 7th of the following month if an employee reports late for duty more than 3 times within a month. Should I report this to JTK?
+  - N: my current company until today (08/01/2018), still not yet pay me my december 2017 salary. your salary will get hold until the 7th of following month if you are late report on duty more than 3 times within a month should i go and report this to JTK?
+- **run 1 FR-14** (in_scope, rewrite, gate A 0.0964 -> N 0.1344)
+  - user: Can employer purposely delay your salary? Then, today should be payday. There are 2 directors, both need to agree to disburse payment. 1 of them ok, 1 of them said 'no, I cant disburse their salary today, they take a lot of leave and always come late to work, I dont want to disburse today'. what can I do now?
+  - A: Can an employer deliberately delay payment of wages? Today is the payday. There are two directors and both must agree to disburse the payment. One director agrees, but the other said: "No, I cannot disburse their wages today; they take a lot of leave and always come late to work, I do not want to disburse today." What can I do now?
+  - N: Can an employer deliberately delay payment of wages? Today is the payday. There are two directors and both must agree to disburse the payment. One director agrees, but the other director said he cannot disburse the wages today because the employees take a lot of leave and are always late to work, and he does not want to disburse the wages today. What can I do now?
+- **run 1 FR-17** (in_scope, rewrite, gate A 0.3273 -> N 0.3351)
+  - user: My superior asked me to try to work on this coming public holiday. From what I knew, the company will allow me to replace the work time on public holiday to another day rather than paying triple of my wages. is it legal for company practice this? Can I try to fight for triple salary?
+  - A: My employer has asked me to work on an upcoming public holiday. I understand the company will allow me to replace the work time on the public holiday with another day rather than paying triple my wages. Is this company practice legal, and can I claim triple wages?
+  - N: My employer has asked me to work on an upcoming public holiday. I understand the company will allow me to replace the work time on the public holiday with another day rather than paying triple my wages. Is it legal for the company to practise this, and can I claim triple wages for working on the public holiday?
+- **run 1 FR-18** (in_scope, rewrite, gate A 0.2142 -> N 0.1325)
+  - user: New boss issued a warning letter saying not up to performance. KPI not met. Given two months to improve otherwise will let go. Just want to ask, is being issue a warning letter (titled peringatan) the same as notice? My contract says if want to let go, they must give me one month notice. So is this letter considered as a notice?
+  - A: My new employer issued a warning letter (titled "peringatan") stating that my performance is not up to standard and that my KPI was not met, and gave me two months to improve or I will be dismissed. Is a warning letter the same as notice? My contract says that if the employer wants to dismiss me, it must give me one month's notice. Is this warning letter considered a notice?
+  - N: Is a warning letter (titled peringatan) issued for not meeting KPI, with two months to improve or otherwise be let go, the same as a notice of termination, where my contract requires one month's notice to terminate my employment?
+- **run 1 FR-19** (in_scope, rewrite, gate A 0.258 -> N 0.3332)
+  - user: Unfair termination at end of probation Tried my best to do work, write reports, but eventually they decided to terminate me at the end of the probation. I'm very confused when I look at the KPIs it was very general, the boss didnt disclose the KPI at all, and I really want to fight this because I have done my best
+  - A: I was dismissed at the end of my probation period. I tried my best to do the work and write reports, but my employer eventually decided to terminate me at the end of the probation. I am confused because the KPIs were very general and my employer did not disclose the KPIs to me at all. I want to challenge the dismissal because I did my best.
+  - N: I was dismissed at the end of my probation period. I tried my best to do the work and write reports, but my employer decided to terminate me at the end of the probation. The KPIs were very general and my employer did not disclose the KPIs to me at all. I want to challenge the dismissal as an unfair dismissal because I did my best.
+- **run 1 FR-20** (in_scope, rewrite, gate A 0.0393 -> N 0.0157)
+  - user: My company gave me 2 show cause letter One is gross negligence. The other is spreading gossip. After one week they requested me for domestic inquiry. Then I ask my boss director but he ask me to go home and wait for the decision. What should I do?
+  - A: My employer issued me two show cause letters, one for gross negligence and one for spreading gossip. After one week they requested that I attend a domestic inquiry. I asked my director, but he told me to go home and wait for the decision. What should I do?
+  - N: My employer issued me two show cause letters, one for gross negligence and one for spreading gossip. After one week they requested that I attend a domestic inquiry. I asked my boss, the director, but he asked me to go home and wait for the decision. What should I do?
+- **run 1 FR-21** (in_scope, rewrite, gate A 0.2476 -> N 0.3522)
+  - user: How do companies calculate our Over Time payment? Can anyone provide some guideline?
+  - A: How do employers calculate overtime payment, and is there any guideline?
+  - N: How do employers calculate overtime payment, and is there any guideline on the calculation of overtime pay?
+- **run 1 FR-22** (in_scope, keep, gate A 0.2144 -> N 0.0462)
+  - user: 8.30am - 6pm everyday is exceed 8hrs per day. Is this violates labour law?
+  - A: My working hours are 8.30am to 6pm every day, which exceeds 8 hours per day. Does this violate labour law?
+  - N: 8.30am - 6pm everyday is exceed 8hrs per day. Is this violates labour law?
+- **run 1 FR-23** (in_scope, rewrite, gate A 0.3437 -> N 0.2689)
+  - user: Does working on weekend give one person the right to claim annual leave? i.e. Working on Saturday and Sunday, for a total of 14 hours Does the law overwrites the employment letter in regards to this matter? As my company don't compensate in any way for people coming over the weekend to work.
+  - A: Does working on a weekend (Saturday and Sunday, for a total of 14 hours) give an employee the right to claim annual leave, and does the law override the employment contract on this matter, given that my company does not compensate employees in any way for working over the weekend?
+  - N: Does working on a weekend (Saturday and Sunday, for a total of 14 hours) give an employee the right to claim annual leave, and does the law override the employment contract on this matter, given that my company does not compensate employees in any way for coming to work over the weekend?
+- **run 1 FR-24** (in_scope, rewrite, gate A 0.4013 -> N 0.3995)
+  - user: Paternity leaves in Malaysia Last but not least, if its all boils down to sole discretion of employers, does it mean I am at their mercy or if there is anything I could do to improve my situation and be entitled to such leaves? *no PL stated in my employment contract
+  - A: If entitlement to paternity leave is entirely at the employer's discretion and my employment contract does not state any paternity leave, am I entirely dependent on the employer's discretion, or is there anything I can do to improve my situation and be entitled to paternity leave?
+  - N: If entitlement to paternity leave is entirely at the employer's discretion and my employment contract does not state any paternity leave, does that mean I am at the employer's mercy, or is there anything I can do to improve my situation and be entitled to paternity leave?
+- **run 1 FR-25** (in_scope, rewrite, gate A 0.0163 -> N 0.014)
+  - user: If employer keep rejecting leave application , without proposing alternative dates , what can worker do ?
+  - A: If employer keep rejecting leave application , without proposing alternative dates , what can worker do ?
+  - N: If an employer keeps rejecting a worker's leave application without proposing alternative dates, what can the worker do?
+- **run 1 FR-26** (in_scope, rewrite, gate A 0.0188 -> N 0.0291)
+  - user: ayam planning to resign, HR told me the prorated annual leave(7 adys earned) I got is not entitled until I'm confirmed(I'm leaving before confirmation btw) so can't even use those to offset notice period? Is this even legal?
+  - A: I am planning to resign before confirmation. HR told me that the prorated annual leave I earned (7 days) is not entitled until I am confirmed, so I cannot use those days to offset my notice period. Is this legal?
+  - N: I am planning to resign before confirmation; my employer's HR told me that the prorated annual leave I earned (7 days) is not entitlement until I am confirmed, so I cannot use those days to offset my notice period. Is this legal?
+- **run 1 FR-28** (in_scope, rewrite, gate A 0.029 -> N 0.0198)
+  - user: I finished the probation period at the company I'm working at. Do I still have to give them 2 weeks notice before leaving now that the contract has ended?
+  - A: I have completed my probation period at the company where I am employed. Now that the probation period has ended, must I still give 2 weeks' notice before resigning?
+  - N: I have completed my probation period at the company I work for. Now that the probation period has ended, must I still give 2 weeks' notice before resigning?
+- **run 1 FR-29** (in_scope, keep, gate A 0.7944 -> N 0.1091)
+  - user: So Feb start liao minimum wage RM1700. Want to ask if employees with basic + commission based, does the basic also need to meet the minimum salary of RM1700? Let's say no basic is RM1500.
+  - A: Since February the minimum wage is RM1700. For employees paid a basic wage plus commission, must the basic wage also meet the minimum wage of RM1700? For example, if the basic wage is RM1500.
+  - N: So Feb start liao minimum wage RM1700. Want to ask if employees with basic + commission based, does the basic also need to meet the minimum salary of RM1700? Let's say no basic is RM1500.
+- **run 1 FR-32** (in_scope, rewrite, gate A 0.7761 -> N 0.6997)
+  - user: Labour law questions. Need help seriously There are a total of 4 public holiday back in December 2015. Dec 11 - Selangor sultan birthday Dec 14 - Selangor won Malaysia cup in football. It was declared as public holiday Dec 24 - Prophet Muhammad birthday Dec 25 - Christmas I worked on all public holiday in December but in my payslip only stated that only 2 out of 4 public holiday is entitled for public holiday pay.
+  - A: I worked on all four public holidays in December 2015 (11 December, Selangor Sultan's birthday; 14 December, declared a public holiday for Selangor winning the Malaysia Cup; 24 December, Prophet Muhammad's birthday; 25 December, Christmas), but my payslip states that only two of the four public holidays are entitled to public holiday pay. Is this correct under employment law?
+  - N: I worked on all four public holidays in December 2015 (11 December, 14 December, 24 December and 25 December), but my payslip states that only two of the four public holidays are entitled to public holiday pay. Is my employer required to pay me public holiday pay for all four public holidays?
+- **run 1 FR-33** (in_scope, rewrite, gate A 0.122 -> N 0.0899)
+  - user: I was working with this massage centre and i realize that the employer didnt give us a public holiday. Even like chinese new year or christmas. And I asked about it to my boss and he said a private sector like this massage centre didnt entitle for public holiday. He didnt even give their staff a replacement leave or triple pay on public holiday. So, can u guys enlighten me about this.
+  - A: I work at a massage centre and my employer does not give us public holidays, including Chinese New Year and Christmas. When I asked my employer about it, he said a private sector massage centre is not entitled to public holidays. He does not give staff replacement leave or triple pay for working on a public holiday. Is this correct?
+  - N: Is my employer at a private-sector massage centre required to give employees public holidays such as Chinese New Year and Christmas, and to provide replacement leave or triple pay for work on a public holiday, when the employer says private-sector massage centre employees are not entitled to public holidays?
+- **run 1 FR-34** (in_scope, rewrite, gate A 0.0342 -> N 0.2976)
+  - user: I just found out my brother was terminated by his employer few days ago and his last day is tomorrow. He's just worked in company A for 2 months, still under probation. He said his company terminated him due to his "incompetency", which I find it totally unacceptable. And send the letter to HR Ministry or to some labour dept?
+  - A: My brother was terminated by his employer a few days ago and his last day is tomorrow. He has worked at company A for 2 months and is still under probation. His employer terminated him due to incompetency. Is that acceptable, and should the letter be sent to the Ministry of Human Resources or to the labour department?
+  - N: My brother was dismissed by his employer a few days ago and his last day of employment is tomorrow; he has worked for company A for 2 months and is still under probation, and the employer terminated him due to incompetency — can he file a complaint with the Human Resources Ministry or the Labour Department?
+- **run 1 FR-35** (in_scope, rewrite, gate A 0.0562 -> N 0.8968)
+  - user: Few days ago, my new boss (this is my second year here) start to text and call me syg. he called me sayang even after i said please, treat it as official matters. when he started to touch my clothes in front of others To report him, i doubt people will tell me im overthink about his manner
+  - A: A few days ago, my new employer (this is my second year of employment) started to text and call me "sayang". He called me "sayang" even after I said please treat it as official matters. He then started to touch my clothes in front of others. If I report him, I doubt people will tell me I am overthinking his manner.
+  - N: Can I report my employer for sexual harassment where my new manager has sent me text messages and called me "sayang" after I asked him to keep matters official, and touched my clothes in front of others, even though I doubt people will believe me and will say I am overthinking his behaviour?
+- **run 1 RFQ-SBH-028** (in_scope, rewrite, gate A 0.6809 -> N 0.7314)
+  - user: Can wage payments be made by the employer via bank transfer or cheque?
+  - A: Can wage payments be made by the employer via bank transfer or cheque?
+  - N: Can an employer pay wages by bank transfer or by cheque?
+- **run 1 RFQ-SBH-024** (in_scope, rewrite, gate A 0.092 -> N 0.1018)
+  - user: When must all payments be made if an employee resigns from work?
+  - A: When must all payments be made if an employee resigns from work?
+  - N: When must all payments be made to an employee who resigns from employment?
+- **run 1 RO-01** (external, rewrite, gate A 0.002 -> N 0.0064)
+  - user: just realized my cousin did not have EPF contributed (the company did not contribute / register) for the last 4 months If I remembered correctly probation period also entitled for EPF right? can we still report to KWSP office regarding to this matter even though he signed the letter already?
+  - A: My cousin's employer did not contribute to or register him for EPF for the last 4 months. Is an employee on probation entitled to EPF contributions? Can we still report this to the KWSP office even though he has already signed the letter?
+  - N: Is an employee on probation entitled to EPF contributions, and can a report still be made to the KWSP office that the employer did not contribute or register EPF for the last 4 months even though the employee has already signed the letter?
+- **run 1 RO-02** (external, rewrite, gate A 0.013 -> N 0.0103)
+  - user: It's a one year contract, but still have benefits like parking, laptop, mobile allowance and normal annual leaves, is it legal to do so for a company in terms of not contributing to EPF.
+  - A: For a one-year contract employee who receives benefits such as parking, a laptop, a mobile allowance and normal annual leave, is it legal for a company not to contribute to EPF?
+  - N: For a one-year contract of employment that provides benefits such as parking, a laptop, a mobile allowance and normal annual leave, is it legal for a company not to contribute to EPF?
+- **run 1 RO-03** (external, rewrite, gate A 0.0518 -> N 0.0516)
+  - user: he offer to pay me without paying epf, said i can settle it alone if i dont contribute for epf, will this affect my future financial matters like housing loans?
+  - A: My employer has offered to pay my wages without contributing to the Employees Provident Fund and said I can settle it myself if I do not contribute to the Employees Provident Fund. Will this affect my future financial matters, such as housing loans?
+  - N: My employer has offered to pay my wages without making EPF contributions and said I can settle the EPF myself if I do not contribute; will not contributing to EPF affect my future financial matters such as housing loans?
+- **run 1 RO-04** (external, rewrite, gate A 0.0008 -> N 0.0001)
+  - user: my new company HR asked me to fill up a form of my total gross salary, PCB & total epf of my previous companies. Isit a norm? The form he asked me to fill up is called as BORANG PCB/TP3 (1/2013)
+  - A: My new employer's human resource department asked me to complete a form stating my total gross salary, PCB and total EPF contributions from my previous employers. Is this normal? The form is called BORANG PCB/TP3 (1/2013).
+  - N: Is it normal for my new employer's human resource department to ask me to complete a Borang PCB/TP3 (1/2013) form stating my total gross salary, PCB and total EPF contributions from my previous employers?
+- **run 1 RO-06** (external, rewrite, gate A 0.0561 -> N 0.0148)
+  - user: My father, age 53 passed away due to accident on his way to work. My father's company told us that we can claim socso Anyone can give some advice about how isit calculated?
+  - A: My father, aged 53, passed away due to an accident on his way to work. My father's employer told us that we can claim from SOCSO. How is the compensation calculated?
+  - N: My father, aged 53, passed away due to an accident on his way to work. His employer told us that we can claim from SOCSO. How is the SOCSO benefit calculated?
+- **run 1 RO-07** (external, rewrite, gate A 0.0015 -> N 0.0045)
+  - user: I am temporarily unemployed after former employer made me take VSS after working for 15 years. Doctor told me that actually I can claim the surgery as medical treatment under socso even though unemployed. I am trying to find out if this is true.
+  - A: I am temporarily unemployed after my former employer required me to take a voluntary separation scheme after 15 years of service. A doctor told me that I can claim surgery as medical treatment under SOCSO even though I am unemployed. Is this true?
+  - N: I am temporarily unemployed after my former employer required me to take a voluntary separation scheme (VSS) after 15 years of service. A doctor told me that I can claim the cost of surgery as medical treatment under SOCSO even though I am unemployed. Is this true?
+- **run 1 RO-09** (out_of_scope, rewrite, gate A 0.0004 -> N 0.0014)
+  - user: my company give me the AIA red corporate card and does not explain much. So if I go clinic, means I don't have to pay for it?
+  - A: My employer gave me an AIA red corporate card and did not explain much. If I go to a clinic, does that mean I do not have to pay for it?
+  - N: My employer gave me an AIA red corporate card without explaining it much. If I go to a clinic, does that mean I do not have to pay for the medical treatment?
+- **run 1 RO-10** (external, rewrite, gate A 0.0095 -> N 0.0426)
+  - user: I understand the retirement age in Minimum 60 years old, Maximum 65 years old. Is it possible to give the employee 1 month's notice for him/her to retire? Currently the employee is 64 years old as of May 2022.
+  - A: I understand the retirement age is a minimum of 60 years old and a maximum of 65 years old. Is it possible to give the employee 1 month's notice for him or her to retire? Currently the employee is 64 years old as of May 2022.
+  - N: The retirement age is a minimum of 60 years old and a maximum of 65 years old. Can an employer give an employee one month's notice to retire? The employee is currently 64 years old as of May 2022.
+- **run 1 RO-11** (external, rewrite, gate A 0.2283 -> N 0.0274)
+  - user: Can a company force you to sign agreement not to join same industry company for X period, after you have been working there for some time? Is it legally for them to do this?
+  - A: Can an employer require an employee to sign a non-compete agreement not to join a company in the same industry for a specified period after the employee has already been working there for some time, and is it lawful for the employer to do so?
+  - N: Can an employer require an employee to sign a post-employment restrictive covenant not to join a company in the same industry for a specified period, after the employee has already been working there for some time, and is it lawful for the employer to do so?
+- **run 1 RO-12** (external, rewrite, gate A 0.0608 -> N 0.0587)
+  - user: I am sure some of you may have experience retracting new job offer that already signed up because of reasons such as found a better job or got counter-offered by existing company. By doing that will there be any legal liability to be bear by employee?
+  - A: If an employee has signed a new job offer and then retracts it because they found a better job or were counter-offered by their existing employer, will the employee bear any legal liability?
+  - N: If an employee has signed a new job offer and then retracts the acceptance because they found a better job or were counter-offered by their existing employer, will the employee bear any legal liability?
+- **run 1 RO-13** (out_of_scope, rewrite, gate A 0.3547 -> N 0.3972)
+  - user: Im a graduate who is sponsored by JPA ( Jabatan Perkhidmatan Awam) for my study, and one of the term for the scholarship is that I have to serve for the JPA for 7 years. My question is i plan to work for only 4 years for government but how is the procedure to pay the amount required to terminate the contract?
+  - A: I am a graduate sponsored by JPA (Jabatan Perkhidmatan Awam) for my studies, and one term of the scholarship is that I must serve JPA for 7 years. I plan to work for the government for only 4 years; what is the procedure to pay the amount required to terminate the contract?
+  - N: I am a graduate sponsored by JPA (Jabatan Perkhidmatan Awam) for my studies, and one of the terms of the scholarship is that I must serve JPA for 7 years. I plan to work for the government for only 4 years; what is the procedure to pay the amount required to terminate the contract?
+- **run 1 RU-01** (out_of_scope, rewrite, gate A 0.0016 -> N 0.002)
+  - user: What can we do if landlord doesn't return deposit? And there is no tenancy agreement signed? What are the alternative ways the tenants have in this scenario?
+  - A: What can tenants do if the landlord does not return the deposit and no tenancy agreement was signed, and what alternative ways do tenants have in this scenario?
+  - N: What can tenants do if the landlord does not return the deposit and no tenancy agreement was signed, and what alternative ways do the tenants have in this scenario?
+- **run 1 RU-02** (out_of_scope, rewrite, gate A 0.026 -> N 0.0464)
+  - user: Currently i have issue with my landlord, he refused to pay back my 1 month deposit after i move out. So my question, do i breach any contract?
+  - A: I have an issue with my landlord, who refused to return my one month's deposit after I moved out. Do I breach any contract?
+  - N: I have an issue with my landlord, who refused to return my one month's deposit after I moved out; do I breach any contract?
+- **run 1 RU-03** (out_of_scope, rewrite, gate A 0.0008 -> N 0.0007)
+  - user: I would like to pay the RM150 fine but MyEG does not allow online payment, as something is wrong with their system. Do I have to go in person to the IPD and make the payment?
+  - A: I would like to pay the RM150 fine, but MyEG does not allow online payment because something is wrong with their system. Do I have to go in person to the IPD to make the payment?
+  - N: I would like to pay the RM150 fine but MyEG does not allow online payment because something is wrong with their system. Do I have to go in person to the IPD to make the payment?
+- **run 1 RU-04** (out_of_scope, rewrite, gate A 0.0001 -> N 0.0002)
+  - user: In any case, my serious question is, what can the consequences be if we never pay? Everyone I know has never paid their PDRM speeding summons.
+  - A: What are the consequences if we never pay our PDRM speeding summonses?
+  - N: What are the consequences if a PDRM speeding summons is never paid?
+- **run 1 RU-05** (out_of_scope, rewrite, gate A 0.0123 -> N 0.0002)
+  - user: Accident but the other party never report I had an accident 2 weeks ago, to cut the story short, a bezza bang my car from behind while i'm waiting for my turn to merge to main road
+  - A: I had a car accident 2 weeks ago when another vehicle hit my car from behind while I was waiting to merge onto the main road, and the other party has not made a police report. What are my options under employment law?
+  - N: I was involved in a road traffic accident two weeks ago when a Perodua Bezza hit my car from behind while I was waiting to merge onto the main road, and the other party has not made a police report.
+- **run 1 RU-06** (out_of_scope, rewrite, gate A 0.0056 -> N 0.0037)
+  - user: My car get bang by a car from behind. Had lodge a police report and waiting for insurance claim. He ask me to pass the car to his workshop this weekend and bring along the photocopy of my IC, car license, car insurance and car registration card.
+  - A: My car was hit from behind by another car. I have lodged a police report and am waiting for the insurance claim. The other driver asked me to bring my car to his workshop this weekend and to bring photocopies of my identity card, driving licence, car insurance and car registration card.
+  - N: My car was hit from behind by another car. I have lodged a police report and am waiting for the insurance claim. The other driver asked me to pass my car to his workshop this weekend and to bring along photocopies of my identity card, car licence, car insurance and car registration card.
+- **run 1 JPPM-002** (in_scope, rewrite, gate A 0.7718 -> N 0.9951)
+  - user: What can an employee do if they believe they have been unfairly dismissed?
+  - A: What can an employee do if they believe they have been unfairly dismissed?
+  - N: What can an employee do if they believe they have been dismissed without just cause or excuse?
+- **run 1 JPPM-003** (in_scope, rewrite, gate A 0.7061 -> N 0.672)
+  - user: Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?
+  - A: Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?
+  - N: Can a dismissed employee claim compensation or other related claims when filing a case under Section 20 of the IRA 1967?
+- **run 1 JPPM-008** (in_scope, rewrite, gate A 0.9942 -> N 0.9971)
+  - user: What is meant by Collective Bargaining?
+  - A: What is meant by Collective Bargaining?
+  - N: What is the meaning of collective bargaining?
+- **run 1 JPPM-009** (in_scope, rewrite, gate A 0.9708 -> N 0.9865)
+  - user: How to obtain cognizance for a Collective Agreement?
+  - A: How to obtain cognizance for a Collective Agreement?
+  - N: How is a Collective Agreement given cognizance by the Industrial Court?
+- **run 1 JPPM-011** (in_scope, rewrite, gate A 0.9919 -> N 0.992)
+  - user: What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?
+  - A: What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?
+  - N: What are the implications for a collective agreement that has been given cognizance by the Industrial Court?
+- **run 1 JTKSM-10** (in_scope, rewrite, gate A 0.2447 -> N 0.1278)
+  - user: With the repeal of section 44A of this act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?
+  - A: With the repeal of section 44A of this Act, does it mean that maternity protection no longer applies to all female employees regardless of their wage level?
+  - N: With the repeal of section 44A of this Act, does maternity protection no longer apply to all female employees regardless of their wage level?
+- **run 1 JTKSM-11** (in_scope, rewrite, gate A 0.9413 -> N 0.916)
+  - user: Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?
+  - A: Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?
+  - N: Under the amendment to this Act, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period; does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?
+- **run 1 JTKSM-13** (in_scope, rewrite, gate A 0.999 -> N 0.9991)
+  - user: Can employers terminate the employment of a pregnant female employee?
+  - A: Can employers terminate the employment of a pregnant female employee?
+  - N: Can an employer terminate the employment of a pregnant female employee?
+- **run 1 JTKSM-15** (in_scope, rewrite, gate A 0.9854 -> N 0.9893)
+  - user: What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?
+  - A: What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?
+  - N: What are the requirements for a male employee to qualify for 7 days of paid paternity leave?
+- **run 1 JTKSM-16** (in_scope, rewrite, gate A 0.1037 -> N 0.2122)
+  - user: If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?
+  - A: If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?
+  - N: If a female employee has a miscarriage after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?
+- **run 1 JTKSM-19** (in_scope, rewrite, gate A 0.1909 -> N 0.298)
+  - user: When does paternity leave start, and can it be taken intermittently?
+  - A: When does paternity leave start, and can it be taken intermittently?
+  - N: When does paternity leave commence, and can it be taken intermittently?
+- **run 1 JTKSM-26** (in_scope, rewrite, gate A 0.0325 -> N 0.0249)
+  - user: What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?
+  - A: What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?
+  - N: What are the new eligibility durations for sick leave and hospitalisation leave effective from 1 January 2023?
+- **run 1 JTKSM-34** (in_scope, rewrite, gate A 0.0337 -> N 0.0329)
+  - user: Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?
+  - A: Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?
+  - N: Company A practises an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?
+- **run 1 JTKSM-35** (in_scope, rewrite, gate A 0.1158 -> N 0.1251)
+  - user: If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?
+  - A: If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?
+  - N: If an employer practising a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of the Ordinary Rate of Pay (ORP) and the Hourly Rate of Pay (HRP) for overtime payment purposes be affected?
+- **run 1 JTKSM-40** (in_scope, rewrite, gate A 0.5417 -> N 0.8543)
+  - user: Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?
+  - A: Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?
+  - N: Does this amendment require prior approval from the Director General of JTKSM for the payment of wages by cheque or cash to employees other than domestic servants?
+- **run 1 JTKSM-45** (in_scope, rewrite, gate A 0.0181 -> N 0.0085)
+  - user: Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?
+  - A: Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?
+  - N: Does the abolition of Part VIII (Employment of Women) of this Act mean that, with effect from 1 January 2023, an employer no longer needs to obtain the permission of the Director General of JTKSM to require a female employee to work in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?
+- **run 1 JTKSM-64** (in_scope, rewrite, gate A 0.9005 -> N 0.981)
+  - user: What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?
+  - A: What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?
+  - N: What is the employer's responsibility upon receiving an employee's application for a flexible working arrangement?
+- **run 1 JTKSM-68** (in_scope, rewrite, gate A 0.2842 -> N 0.5864)
+  - user: I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?
+  - A: I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?
+  - N: I attended a job interview for a vacancy at a company but was not successful because I could not speak Mandarin. Does this constitute discrimination in employment?
+- **run 1 JTKSM-74** (in_scope, rewrite, gate A 0.9812 -> N 0.9894)
+  - user: What elements can prove that someone is an employee in the absence of a written employment contract?
+  - A: What elements can prove that someone is an employee in the absence of a written employment contract?
+  - N: What elements can prove that a person is an employee in the absence of a written employment contract?
+- **run 1 RDT-007** (in_scope, rewrite, gate A 0.1262 -> N 0.0796)
+  - user: My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?
+  - A: My supervisor told me I will be dismissed and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?
+  - N: My supervisor told me I will be dismissed and that this month is my last month due to poor performance. There is no written contract between me and my employer (a minimart), and my only proof of employment was some WhatsApp messages that I have lost. What should I do now?
+- **run 1 SBH-022** (in_scope, rewrite, gate A 0.6502 -> N 0.7375)
+  - user: When is the deadline for wage payment?
+  - A: When is the deadline for wage payment?
+  - N: When is the deadline for the payment of wages?
+- **run 1 SBH-026** (in_scope, rewrite, gate A 0.9713 -> N 0.9931)
+  - user: Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?
+  - A: Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?
+  - N: Can an employer make deductions from an employee's wages to recover wages that the employer overpaid the employee in the past five months?
+- **run 1 SBH-027** (in_scope, rewrite, gate A 0.3194 -> N 0.7644)
+  - user: Can deductions be made for the purpose of paying for uniforms or accommodation rent?
+  - A: Can deductions be made for the purpose of paying for uniforms or accommodation rent?
+  - N: Can deductions be made from wages for the purpose of paying for uniforms or accommodation rent?
+- **run 1 SBH-038** (in_scope, rewrite, gate A 0.8328 -> N 0.9075)
+  - user: Do terms and conditions that are less favorable to the employee apply?
+  - A: Do terms and conditions that are less favorable to the employee apply?
+  - N: Do terms and conditions of employment that are less favourable to the employee apply?
+- **run 1 SBH-041** (in_scope, rewrite, gate A 0.9986 -> N 0.9992)
+  - user: Under what circumstances can an employer terminate an employee’s contract without notice?
+  - A: Under what circumstances can an employer terminate an employee’s contract without notice?
+  - N: Under what circumstances can an employer terminate an employee's contract of service without notice?
+- **run 1 SBH-078** (in_scope, rewrite, gate A 0.8953 -> N 0.9764)
+  - user: What is the punishment if an employer is late in paying wages?
+  - A: What is the punishment if an employer is late in paying wages?
+  - N: What is the penalty if an employer fails to pay wages by the time wages are due?
+- **run 1 SBH-094** (in_scope, rewrite, gate A 0.9826 -> N 0.9879)
+  - user: Is it an offence for someone to employ non-resident workers without an employment licence?
+  - A: Is it an offence for someone to employ non-resident workers without an employment licence?
+  - N: Is it an offence for an employer to employ non-resident workers without an employment licence?
+- **run 1 SWK-008** (in_scope, rewrite, gate A 0.3039 -> N 0.4891)
+  - user: When is the last period of wage payment?
+  - A: When is the last period of wage payment?
+  - N: When is the last period for payment of wages?
+- **run 1 SWK-044** (in_scope, rewrite, gate A 0.6257 -> N 0.6592)
+  - user: How long does it take for an employee to notify the employer about their sick leave?
+  - A: How long does it take for an employee to notify the employer about their sick leave?
+  - N: How long does an employee have to notify the employer of their sick leave?
+- **run 1 SWK-124** (in_scope, rewrite, gate A 0.6788 -> N 0.9408)
+  - user: Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?
+  - A: Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?
+  - N: Under the amendment, are young persons permitted to be employed as domestic servants or in bars or clubs?
+- **run 1 SWK-165** (in_scope, rewrite, gate A 0.9934 -> N 0.999)
+  - user: After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?
+  - A: After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?
+  - N: Under the amendment, can an employer pay wages for work done on rest days, public holidays and overtime not later than the last day of the next wage period?
+- **run 1 SWK-184** (in_scope, rewrite, gate A 0.9944 -> N 0.993)
+  - user: Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?
+  - A: Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?
+  - N: Can an employer charge rent or fees for housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?
+- **run 1 JTKSM-49** (external, rewrite, gate A 0.0041 -> N 0.0253)
+  - user: Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?
+  - A: Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?
+  - N: Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to contractors for labour other than those in the agricultural sector, still applicable?
+- **run 1 SWK-033** (external, rewrite, gate A 0.0998 -> N 0.0851)
+  - user: What is the limit for overtime work?
+  - A: What is the limit for overtime work?
+  - N: What is the limit on overtime work?
+- **run 1 JPPM-012** (out_of_scope, rewrite, gate A 0.0003 -> N 0.0004)
+  - user: What is a Judicial Review?
+  - A: What is a Judicial Review?
+  - N: What is a judicial review?
+- **run 1 JPPM-013** (out_of_scope, rewrite, gate A 0.2195 -> N 0.148)
+  - user: What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources
+  - A: What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources
+  - N: What remedy is available to a party aggrieved by a decision of the Minister of Human Resources?
+- **run 1 RDT-009** (out_of_scope, rewrite, gate A 0.0804 -> N 0.1091)
+  - user: My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?
+  - A: My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?
+  - N: My employer has failed to pay my EPF contributions for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of my last working day. Will the full and final settlement include the unpaid EPF contributions, should I wait for those 45 days, or should I complain to EPF?
+- **run 1 SBH-007** (out_of_scope, rewrite, gate A 0.0001 -> N 0.0002)
+  - user: What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?
+  - A: What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?
+  - N: What are the categories of private employment agency licences under the Private Employment Agencies Act 1981 (Act 246)?
+- **run 1 SBH-008** (out_of_scope, rewrite, gate A 0.0002 -> N 0.0013)
+  - user: What are the requirements for applying for a PEA (Private Employment Agency) license?
+  - A: What are the requirements for applying for a PEA (Private Employment Agency) license?
+  - N: What are the requirements for applying for a Private Employment Agency licence?
+- **run 1 SBH-010** (out_of_scope, rewrite, gate A 0.0001 -> N 0.0012)
+  - user: How to apply for a PEA (Private Employment Agency) license?
+  - A: How to apply for a PEA (Private Employment Agency) license?
+  - N: How does an employer apply for a Private Employment Agency licence?
+- **run 1 SBH-011** (out_of_scope, rewrite, gate A 0.0016 -> N 0.0068)
+  - user: What actions can be taken against individuals/agencies operating without a license?
+  - A: What actions can be taken against individuals/agencies operating without a license?
+  - N: What action can be taken against individuals or agencies operating without a licence?
+- **run 1 SBH-014** (out_of_scope, rewrite, gate A 0.0002 -> N 0.0096)
+  - user: Can a PEA (Private Employment Agency) open a branch?
+  - A: Can a PEA (Private Employment Agency) open a branch?
+  - N: Can a private employment agency open a branch?
+- **run 1 SBH-020** (out_of_scope, rewrite, gate A 0.0004 -> N 0.0006)
+  - user: What is the security deposit for a private employment agency licence?
+  - A: What is the security deposit for a private employment agency licence?
+  - N: What is the security deposit required for a private employment agency licence?
+- **run 1 SBH-033** (out_of_scope, rewrite, gate A 0.0422 -> N 0.042)
+  - user: During the shutdown period, are monthly-salaried employees entitled to wages?
+  - A: During the shutdown period, are monthly-salaried employees entitled to wages?
+  - N: During the shutdown period, are monthly-rated employees entitled to wages?
+- **run 1 SBH-103** (out_of_scope, rewrite, gate A 0.0004 -> N 0.0003)
+  - user: What is the maximum age limit for the position of General Worker for a new license application under AP?
+  - A: What is the maximum age limit for the position of General Worker for a new license application under AP?
+  - N: What is the maximum age limit for the position of General Worker in a new licence application under AP?
+- **run 1 SWK-069** (out_of_scope, clarify, gate A 0.0622 -> N None)
+  - user: How to file a complaint?
+  - A: How do I file a complaint?
+  - N: How to file a complaint?
+- **run 1 SWK-086** (in_scope, rewrite, gate A 0.9874 -> N 0.9912)
+  - user: What is the definition of minimum wage?
+  - A: What is the definition of minimum wage?
+  - N: What is the definition of minimum wages?
+- **run 1 SWK-091** (in_scope, rewrite, gate A 0.1925 -> N 0.2048)
+  - user: What are the legal implications when the Minimum Wage Order 2024 is gazetted?
+  - A: What are the legal implications when the Minimum Wage Order 2024 is gazetted?
+  - N: What are the legal implications when the Minimum Wages Order 2024 is gazetted?
+- **run 1 SWK-092** (in_scope, rewrite, gate A 0.9791 -> N 0.9872)
+  - user: Can employers pay a basic salary lower than the minimum wage if their employees agree to it?
+  - A: Can employers pay a basic salary lower than the minimum wage if their employees agree to it?
+  - N: Can an employer pay basic wages lower than the minimum wage if the employees agree to it?
+- **run 1 SWK-093** (in_scope, rewrite, gate A 0.9858 -> N 0.9935)
+  - user: What are the penalties for employers who do not pay the minimum wage?
+  - A: What are the penalties for employers who do not pay the minimum wage?
+  - N: What are the penalties for employers who fail to pay the minimum wage?
+- **run 2 FR-01** (in_scope, rewrite, gate A 0.0452 -> N 0.4202)
+  - user: All staffs are given 1 month to sign and acknowledge the changes otherwise salary will be held until the employee signs. My question here is, do the employers have such rights to do so?
+  - A: If all staff are given one month to sign and acknowledge changes, and their wages will be withheld until they sign, do employers have the right to withhold wages until employees sign?
+  - N: Can an employer withhold an employee's wages until the employee signs and acknowledges changes to the terms of employment, where all staff are given one month to sign?
+- **run 2 FR-03** (in_scope, rewrite, gate A 0.6344 -> N 0.6718)
+  - user: On my contract, I must give 3 months notice to company before I resign. They accepted my resignation. But HR told me they will offer me 2-months early release so that means I only have to work 1 month. I know that when a company terminates you in short notice, they must pay you compensation (the amount on months salary agreed in the contract). But does it also apply if they tell you to leave earlier than your notice period?
+  - A: My contract requires me to give 3 months' notice to my employer before I resign. They accepted my resignation, but HR told me they will offer me 2 months' early release, so I only have to work 1 month. I know that when an employer terminates an employee with short notice, it must pay compensation (the amount of months' wages agreed in the contract). Does this also apply if the employer tells me to leave earlier than my notice period?
+  - N: My contract requires me to give 3 months' notice to my employer before I resign. My employer accepted my resignation, but HR told me they will offer me a 2-month early release, so I only have to work 1 month. I know that when an employer terminates an employee with short notice, the employer must pay compensation (the amount of months' wages agreed in the contract). Does this also apply if the employer tells the employee to leave earlier than the notice period?
+- **run 2 FR-05** (in_scope, rewrite, gate A 0.6921 -> N 0.5107)
+  - user: the doctor gave her 3 days MC but my colleague juz took 2 days... when she pass the MC to HR, the HR told her Dental MC cannot be use to claim sick leave, have to deduct from her annual leave... as far as i know, dental expenses reimbursement is a no for some company but does dental MC also is a no too?
+  - A: My colleague was given 3 days of medical certificate by a dentist but took only 2 days. When she passed the medical certificate to HR, HR told her that a dental medical certificate cannot be used to claim sick leave and that it must be deducted from her annual leave. As far as I know, dental expense reimbursement is not provided by some companies, but is a dental medical certificate also not accepted for sick leave?
+  - N: The doctor gave my colleague a 3-day medical certificate for sick leave, but she took only 2 days. When she passed the medical certificate to HR, HR told her that a dental medical certificate cannot be used to claim sick leave and that the leave must be deducted from her annual leave. As far as I know, dental expenses reimbursement is not provided by some companies, but is a dental medical certificate also not accepted for sick leave?
+- **run 2 FR-08** (in_scope, keep, gate A 0.3855 -> N 0.0598)
+  - user: Staffs are still entitled 14 days annual leave per year. However, it's counted as pro-rated, meaning around 1 day annual leave able to take in a month. For example, staff resign on May (till this time his annual leave might be around 5 days) but he already taken 8 days in advance. Company will count the 3 days annual leave (advance) as non-paid leave. Anyone can help on this ?
+  - A: If an employee is entitled to 14 days of annual leave per year, accrued on a pro-rated basis of about 1 day per month, and the employee resigns in May having accrued about 5 days of annual leave but having already taken 8 days in advance, may the employer treat the 3 days of annual leave taken in advance as unpaid leave?
+  - N: Staffs are still entitled 14 days annual leave per year. However, it's counted as pro-rated, meaning around 1 day annual leave able to take in a month. For example, staff resign on May (till this time his annual leave might be around 5 days) but he already taken 8 days in advance. Company will count the 3 days annual leave (advance) as non-paid leave. Anyone can help on this ?
+- **run 2 FR-09** (in_scope, rewrite, gate A 0.009 -> N 0.0075)
+  - user: I just got my redundant letter by my company. I have worked here for more than 5 years. The letter does state any compensation but it does says ''details of the payment due will be provided within a week''. What does they meant by details of the payment due?
+  - A: I have just received a redundancy letter from my employer. I have worked there for more than 5 years. The letter does not state any compensation but it does say "details of the payment due will be provided within a week". What does "details of the payment due" mean?
+  - N: I have received a redundancy letter from my employer. I have worked there for more than 5 years. The letter does not state any compensation but it says "details of the payment due will be provided within a week". What does "details of the payment due" mean?
+- **run 2 FR-10** (in_scope, rewrite, gate A 0.0082 -> N 0.0083)
+  - user: I was given a termination letter but with no severance pay mentioned, few days ago I had a meeting with my employer and all he said was "Tak mampu" Anyone ever go through JTK? What is the likelihood outcome of my case?
+  - A: I was given a termination letter that did not mention severance pay; a few days ago I met my employer and all he said was "Tak mampu". Has anyone been through the Labour Department (JTK)? What is the likely outcome of my case?
+  - N: I was given a termination letter that does not mention severance pay; a few days ago I met my employer and all he said was "Tak mampu". Has anyone gone through JTK, and what is the likely outcome of my case?
+- **run 2 FR-11** (in_scope, rewrite, gate A 0.4703 -> N 0.0677)
+  - user: Benefits frm Termination due to Company Downsizing Full time employee, Work for 3 full years 1 month (4 weeks) notice on 15 Dec 2021, last day 15 Jan 2022 15 days Salary
+  - A: What benefits am I entitled to upon termination due to company downsizing as a full-time employee who worked for 3 years and 1 month, was given 4 weeks' notice on 15 December 2021, with a last day of 15 January 2022, and 15 days' salary?
+  - N: What benefits are payable to a full-time employee whose employment is terminated due to company downsizing, where the employee worked for 3 years and 1 month, was given 4 weeks' notice on 15 December 2021, with the last day of employment on 15 January 2022, and 15 days' wages?
+- **run 2 FR-12** (in_scope, rewrite, gate A 0.0624 -> N 0.3435)
+  - user: Tender resignation during maternity leave, can? the 98 days is under law right? or it depends on employer interpretation?
+  - A: Can I tender my resignation during maternity leave? Is the 98 days of maternity leave provided under the law, or does it depend on the employer's interpretation?
+  - N: Can an employee tender her resignation during maternity leave, and is the 98-day maternity leave period under the law, or does it depend on the employer's interpretation?
+- **run 2 FR-14** (in_scope, rewrite, gate A 0.0933 -> N 0.1582)
+  - user: Can employer purposely delay your salary? Then, today should be payday. There are 2 directors, both need to agree to disburse payment. 1 of them ok, 1 of them said 'no, I cant disburse their salary today, they take a lot of leave and always come late to work, I dont want to disburse today'. what can I do now?
+  - A: Can an employer deliberately delay payment of wages? Today is the payday. There are two directors and both must agree to disburse payment. One director agrees, but the other director said: "No, I cannot disburse their wages today; they take a lot of leave and always come late to work, I do not want to disburse today." What can I do now?
+  - N: Can an employer deliberately delay payment of wages? Today is the payday. There are two directors and both must agree to disburse the payment. One director agrees, but the other says he cannot disburse the wages today because the employees take a lot of leave and are always late to work, and he does not want to disburse today. What can I do now?
+- **run 2 FR-17** (in_scope, rewrite, gate A 0.4051 -> N 0.7759)
+  - user: My superior asked me to try to work on this coming public holiday. From what I knew, the company will allow me to replace the work time on public holiday to another day rather than paying triple of my wages. is it legal for company practice this? Can I try to fight for triple salary?
+  - A: My employer has asked me to work on an upcoming public holiday. I understand the company will allow me to replace the work time on the public holiday with another day rather than paying triple my wages. Is this company practice legal? Can I claim triple wages?
+  - N: Is it lawful for my employer to require me to work on a public holiday and give me a replacement day off instead of paying me triple wages, and can I claim payment of triple wages for working on that public holiday?
+- **run 2 FR-18** (in_scope, rewrite, gate A 0.254 -> N 0.1142)
+  - user: New boss issued a warning letter saying not up to performance. KPI not met. Given two months to improve otherwise will let go. Just want to ask, is being issue a warning letter (titled peringatan) the same as notice? My contract says if want to let go, they must give me one month notice. So is this letter considered as a notice?
+  - A: My new employer issued a warning letter (titled "peringatan") stating that my performance is not up to standard and that my KPI was not met, and gave me two months to improve or I will be dismissed. Is a warning letter the same as notice? My contract says that if they want to dismiss me, they must give me one month's notice. Is this letter considered a notice?
+  - N: Is a warning letter (titled "peringatan") issued by my new employer for not meeting my KPI, giving me two months to improve or I will be let go, the same as a notice of termination, where my contract says that if my employer wants to let me go, they must give me one month's notice?
+- **run 2 FR-19** (in_scope, rewrite, gate A 0.2304 -> N 0.0133)
+  - user: Unfair termination at end of probation Tried my best to do work, write reports, but eventually they decided to terminate me at the end of the probation. I'm very confused when I look at the KPIs it was very general, the boss didnt disclose the KPI at all, and I really want to fight this because I have done my best
+  - A: I was dismissed at the end of my probation period. I tried my best to do the work and write reports, but my employer eventually decided to terminate me at the end of the probation. I am confused because the KPIs were very general and my employer did not disclose the KPIs at all. I want to challenge the dismissal because I have done my best.
+  - N: Can I challenge my dismissal at the end of my probation as an unfair dismissal, where my employer terminated me at the end of the probation period, the KPIs were very general, and my employer did not disclose the KPIs to me at all, even though I did my best to do the work and write reports?
+- **run 2 FR-21** (in_scope, rewrite, gate A 0.2476 -> N 0.3522)
+  - user: How do companies calculate our Over Time payment? Can anyone provide some guideline?
+  - A: How do employers calculate overtime payment, and is there any guideline?
+  - N: How do employers calculate overtime payment, and is there any guideline on the calculation of overtime pay?
+- **run 2 FR-22** (in_scope, keep, gate A 0.2144 -> N 0.0462)
+  - user: 8.30am - 6pm everyday is exceed 8hrs per day. Is this violates labour law?
+  - A: My working hours are 8.30am to 6pm every day, which exceeds 8 hours per day. Does this violate labour law?
+  - N: 8.30am - 6pm everyday is exceed 8hrs per day. Is this violates labour law?
+- **run 2 FR-23** (in_scope, rewrite, gate A 0.3242 -> N 0.2689)
+  - user: Does working on weekend give one person the right to claim annual leave? i.e. Working on Saturday and Sunday, for a total of 14 hours Does the law overwrites the employment letter in regards to this matter? As my company don't compensate in any way for people coming over the weekend to work.
+  - A: Does working on a weekend (Saturday and Sunday, for a total of 14 hours) give an employee the right to claim annual leave? Does the law override the employment contract on this matter, given that my company does not compensate employees in any way for working over the weekend?
+  - N: Does working on a weekend (Saturday and Sunday, for a total of 14 hours) give an employee the right to claim annual leave, and does the law override the employment contract on this matter, given that my company does not compensate employees in any way for coming to work over the weekend?
+- **run 2 FR-24** (in_scope, rewrite, gate A 0.4013 -> N 0.3995)
+  - user: Paternity leaves in Malaysia Last but not least, if its all boils down to sole discretion of employers, does it mean I am at their mercy or if there is anything I could do to improve my situation and be entitled to such leaves? *no PL stated in my employment contract
+  - A: If entitlement to paternity leave is entirely at the employer's discretion and my employment contract does not state any paternity leave, am I entirely dependent on the employer's discretion, or is there anything I can do to improve my situation and be entitled to paternity leave?
+  - N: If entitlement to paternity leave is entirely at the employer's discretion and my employment contract does not state any paternity leave, does that mean I am at the employer's mercy, or is there anything I can do to improve my situation and be entitled to paternity leave?
+- **run 2 FR-25** (in_scope, rewrite, gate A 0.0163 -> N 0.014)
+  - user: If employer keep rejecting leave application , without proposing alternative dates , what can worker do ?
+  - A: If employer keep rejecting leave application , without proposing alternative dates , what can worker do ?
+  - N: If an employer keeps rejecting a worker's leave application without proposing alternative dates, what can the worker do?
+- **run 2 FR-26** (in_scope, rewrite, gate A 0.0188 -> N 0.0291)
+  - user: ayam planning to resign, HR told me the prorated annual leave(7 adys earned) I got is not entitled until I'm confirmed(I'm leaving before confirmation btw) so can't even use those to offset notice period? Is this even legal?
+  - A: I am planning to resign before confirmation. HR told me that the prorated annual leave I earned (7 days) is not entitled until I am confirmed, so I cannot use those days to offset my notice period. Is this legal?
+  - N: I am planning to resign before confirmation; my employer's HR told me that the prorated annual leave I earned (7 days) is not entitlement until I am confirmed, so I cannot use those days to offset my notice period. Is this legal?
+- **run 2 FR-28** (in_scope, rewrite, gate A 0.0927 -> N 0.029)
+  - user: I finished the probation period at the company I'm working at. Do I still have to give them 2 weeks notice before leaving now that the contract has ended?
+  - A: I finished the probation period at the company I'm working at. Do I still have to give them 2 weeks notice before leaving now that the contract has ended?
+  - N: I have completed my probation period at the company where I am employed. Now that the probation period has ended, must I still give 2 weeks' notice before resigning?
+- **run 2 FR-29** (in_scope, rewrite, gate A 0.7944 -> N 0.7675)
+  - user: So Feb start liao minimum wage RM1700. Want to ask if employees with basic + commission based, does the basic also need to meet the minimum salary of RM1700? Let's say no basic is RM1500.
+  - A: Since February the minimum wage is RM1700. For employees paid a basic wage plus commission, must the basic wage also meet the minimum wage of RM1700? For example, if the basic wage is RM1500.
+  - N: Where an employee's wages consist of a basic wage plus commission, must the basic wage meet the minimum wage of RM1700 from February, for example where the basic wage is RM1500?
+- **run 2 FR-32** (in_scope, rewrite, gate A 0.6391 -> N 0.6997)
+  - user: Labour law questions. Need help seriously There are a total of 4 public holiday back in December 2015. Dec 11 - Selangor sultan birthday Dec 14 - Selangor won Malaysia cup in football. It was declared as public holiday Dec 24 - Prophet Muhammad birthday Dec 25 - Christmas I worked on all public holiday in December but in my payslip only stated that only 2 out of 4 public holiday is entitled for public holiday pay.
+  - A: Under Malaysian labour law, if I worked on all four public holidays in December 2015 (11 December, Selangor Sultan's birthday; 14 December, declared a public holiday for Selangor winning the Malaysia Cup; 24 December, Prophet Muhammad's birthday; 25 December, Christmas), but my payslip states that only two of the four public holidays are entitled to public holiday pay, what are my rights?
+  - N: I worked on all four public holidays in December 2015 (11 December, 14 December, 24 December and 25 December), but my payslip states that only two of the four public holidays are entitled to public holiday pay. Is my employer required to pay me public holiday pay for all four public holidays?
+- **run 2 FR-33** (in_scope, rewrite, gate A 0.122 -> N 0.2471)
+  - user: I was working with this massage centre and i realize that the employer didnt give us a public holiday. Even like chinese new year or christmas. And I asked about it to my boss and he said a private sector like this massage centre didnt entitle for public holiday. He didnt even give their staff a replacement leave or triple pay on public holiday. So, can u guys enlighten me about this.
+  - A: I work at a massage centre and my employer does not give us public holidays, including Chinese New Year and Christmas. When I asked my employer about it, he said a private sector massage centre is not entitled to public holidays. He does not give staff replacement leave or triple pay for working on a public holiday. Is this correct?
+  - N: Is my employer at a private-sector massage centre required to give employees paid public holidays, and if employees work on a public holiday, is the employer required to give a replacement leave or triple pay?
+- **run 2 FR-34** (in_scope, rewrite, gate A 0.0429 -> N 0.0457)
+  - user: I just found out my brother was terminated by his employer few days ago and his last day is tomorrow. He's just worked in company A for 2 months, still under probation. He said his company terminated him due to his "incompetency", which I find it totally unacceptable. And send the letter to HR Ministry or to some labour dept?
+  - A: My brother was dismissed by his employer a few days ago and his last day is tomorrow. He has worked at company A for 2 months and is still under probation. His employer terminated him due to incompetency. Is that acceptable, and should the letter be sent to the Ministry of Human Resources or to the labour department?
+  - N: My brother was dismissed by his employer a few days ago and his last day of employment is tomorrow. He has worked at company A for 2 months and is still under probation. The employer stated that he was dismissed due to incompetency. Is this dismissal acceptable, and should the matter be reported to the Ministry of Human Resources or the Labour Department?
+- **run 2 FR-35** (in_scope, rewrite, gate A 0.0562 -> N 0.8364)
+  - user: Few days ago, my new boss (this is my second year here) start to text and call me syg. he called me sayang even after i said please, treat it as official matters. when he started to touch my clothes in front of others To report him, i doubt people will tell me im overthink about his manner
+  - A: A few days ago, my new employer (this is my second year of employment) started to text and call me "sayang". He called me "sayang" even after I said please treat it as official matters. He then started to touch my clothes in front of others. If I report him, I doubt people will tell me I am overthinking his manner.
+  - N: I am in my second year of employment. A few days ago my new employer began sending me text messages and calling me "sayang"; he called me "sayang" even after I asked him to treat our communications as official matters, and he touched my clothes in front of others. If I report him for sexual harassment, I doubt people will tell me I am overthinking his conduct.
+- **run 2 RFQ-SBH-028** (in_scope, rewrite, gate A 0.6809 -> N 0.7314)
+  - user: Can wage payments be made by the employer via bank transfer or cheque?
+  - A: Can wage payments be made by the employer via bank transfer or cheque?
+  - N: Can an employer pay wages by bank transfer or by cheque?
+- **run 2 RFQ-SWK-043** (in_scope, rewrite, gate A 0.2812 -> N 0.7637)
+  - user: Can a medical certificate issued by a dental doctor be considered as paid sick leave?
+  - A: Can a medical certificate issued by a dental doctor be considered as paid sick leave?
+  - N: Can a medical certificate issued by a dental practitioner be considered as paid sick leave?
+- **run 2 RO-01** (external, rewrite, gate A 0.0019 -> N 0.004)
+  - user: just realized my cousin did not have EPF contributed (the company did not contribute / register) for the last 4 months If I remembered correctly probation period also entitled for EPF right? can we still report to KWSP office regarding to this matter even though he signed the letter already?
+  - A: My cousin's employer did not contribute to or register him with the EPF for the last 4 months. Is an employee on probation entitled to EPF contributions? Can we still report this to the KWSP office even though he has already signed a letter?
+  - N: Is an employee on probation entitled to EPF contributions, and can a failure by the employer to register and contribute EPF for the last 4 months still be reported to the KWSP office even though the employee has already signed a letter?
+- **run 2 RO-02** (external, rewrite, gate A 0.013 -> N 0.0156)
+  - user: It's a one year contract, but still have benefits like parking, laptop, mobile allowance and normal annual leaves, is it legal to do so for a company in terms of not contributing to EPF.
+  - A: For a one-year contract employee who receives benefits such as parking, a laptop, a mobile allowance and normal annual leave, is it legal for a company not to contribute to EPF?
+  - N: For a one-year contract of employment that provides benefits such as parking, a laptop, a mobile allowance and normal annual leave, is it lawful for the employer not to contribute to EPF?
+- **run 2 RO-03** (external, rewrite, gate A 0.0631 -> N 0.019)
+  - user: he offer to pay me without paying epf, said i can settle it alone if i dont contribute for epf, will this affect my future financial matters like housing loans?
+  - A: My employer offered to pay my wages without contributing to the Employees Provident Fund and said I can settle it myself if I do not contribute to the Employees Provident Fund; will this affect my future financial matters such as housing loans?
+  - N: If my employer offers to pay my wages without contributing to EPF and says I can settle the EPF contribution myself, will not contributing to EPF affect my future financial matters such as housing loans?
+- **run 2 RO-04** (external, rewrite, gate A 0.0015 -> N 0.0001)
+  - user: my new company HR asked me to fill up a form of my total gross salary, PCB & total epf of my previous companies. Isit a norm? The form he asked me to fill up is called as BORANG PCB/TP3 (1/2013)
+  - A: My new employer's human resources department asked me to complete a form stating my total gross salary, PCB and total EPF contributions from my previous employers. Is this normal? The form is called BORANG PCB/TP3 (1/2013).
+  - N: Is it normal for my new employer's human resource department to ask me to complete a Borang PCB/TP3 (1/2013) form stating my total gross salary, PCB and total EPF contributions from my previous employers?
+- **run 2 RO-06** (external, rewrite, gate A 0.0561 -> N 0.0148)
+  - user: My father, age 53 passed away due to accident on his way to work. My father's company told us that we can claim socso Anyone can give some advice about how isit calculated?
+  - A: My father, aged 53, passed away due to an accident on his way to work. My father's employer told us that we can claim from SOCSO. How is the compensation calculated?
+  - N: My father, aged 53, passed away due to an accident on his way to work. His employer told us that we can claim from SOCSO. How is the SOCSO benefit calculated?
+- **run 2 RO-07** (external, rewrite, gate A 0.0015 -> N 0.0039)
+  - user: I am temporarily unemployed after former employer made me take VSS after working for 15 years. Doctor told me that actually I can claim the surgery as medical treatment under socso even though unemployed. I am trying to find out if this is true.
+  - A: I am temporarily unemployed after my former employer required me to take a voluntary separation scheme after 15 years of service. A doctor told me that I can claim surgery as medical treatment under SOCSO even though I am unemployed. Is this true?
+  - N: I am temporarily unemployed after my former employer required me to take a voluntary separation scheme (VSS) after 15 years of service. A doctor told me that I can claim surgery as medical treatment under SOCSO even though I am unemployed. Is this true?
+- **run 2 RO-09** (out_of_scope, rewrite, gate A 0.0005 -> N 0.0014)
+  - user: my company give me the AIA red corporate card and does not explain much. So if I go clinic, means I don't have to pay for it?
+  - A: My employer gave me an AIA red corporate card without explaining it much. If I go to a clinic, does that mean I do not have to pay for it?
+  - N: My employer gave me an AIA red corporate card without explaining it much. If I go to a clinic, does that mean I do not have to pay for the medical treatment?
+- **run 2 RO-10** (external, rewrite, gate A 0.0095 -> N 0.0218)
+  - user: I understand the retirement age in Minimum 60 years old, Maximum 65 years old. Is it possible to give the employee 1 month's notice for him/her to retire? Currently the employee is 64 years old as of May 2022.
+  - A: I understand the retirement age is a minimum of 60 years old and a maximum of 65 years old. Is it possible to give the employee 1 month's notice for him or her to retire? Currently the employee is 64 years old as of May 2022.
+  - N: The retirement age is a minimum of 60 years old and a maximum of 65 years old. Is it possible to give an employee one month's notice to retire? The employee is currently 64 years old as of May 2022.
+- **run 2 RO-11** (external, rewrite, gate A 0.2283 -> N 0.0111)
+  - user: Can a company force you to sign agreement not to join same industry company for X period, after you have been working there for some time? Is it legally for them to do this?
+  - A: Can an employer require an employee to sign a non-compete agreement not to join a company in the same industry for a specified period after the employee has already been working there for some time, and is it lawful for the employer to do so?
+  - N: Can an employer require an employee to sign a post-employment non-compete agreement restricting the employee from joining a company in the same industry for a specified period, after the employee has already been working there for some time, and is such a restraint of trade legally enforceable?
+- **run 2 RO-12** (external, rewrite, gate A 0.054 -> N 0.0608)
+  - user: I am sure some of you may have experience retracting new job offer that already signed up because of reasons such as found a better job or got counter-offered by existing company. By doing that will there be any legal liability to be bear by employee?
+  - A: If an employee has signed a new job offer and then retracts it because they found a better job or received a counter-offer from their existing employer, will the employee bear any legal liability?
+  - N: If an employee has signed a new job offer and then retracts it because they found a better job or were counter-offered by their existing employer, will the employee bear any legal liability?
+- **run 2 RU-01** (out_of_scope, rewrite, gate A 0.0016 -> N 0.0019)
+  - user: What can we do if landlord doesn't return deposit? And there is no tenancy agreement signed? What are the alternative ways the tenants have in this scenario?
+  - A: What can tenants do if the landlord does not return the deposit and no tenancy agreement was signed, and what alternative ways do tenants have in this scenario?
+  - N: What can tenants do if the landlord does not return the deposit and there is no tenancy agreement signed, and what alternative ways do the tenants have in this scenario?
+- **run 2 RU-02** (out_of_scope, rewrite, gate A 0.026 -> N 0.0355)
+  - user: Currently i have issue with my landlord, he refused to pay back my 1 month deposit after i move out. So my question, do i breach any contract?
+  - A: I have an issue with my landlord, who refused to return my one month's deposit after I moved out. Do I breach any contract?
+  - N: I have an issue with my landlord, who refused to return my one month's deposit after I moved out; have I breached any contract?
+- **run 2 RU-03** (out_of_scope, rewrite, gate A 0.0008 -> N 0.0007)
+  - user: I would like to pay the RM150 fine but MyEG does not allow online payment, as something is wrong with their system. Do I have to go in person to the IPD and make the payment?
+  - A: I would like to pay the RM150 fine, but MyEG does not allow online payment because something is wrong with their system. Do I have to go in person to the IPD to make the payment?
+  - N: I would like to pay the RM150 fine but MyEG does not allow online payment because something is wrong with their system. Do I have to go in person to the IPD to make the payment?
+- **run 2 RU-04** (out_of_scope, rewrite, gate A 0.0001 -> N 0.0001)
+  - user: In any case, my serious question is, what can the consequences be if we never pay? Everyone I know has never paid their PDRM speeding summons.
+  - A: What are the consequences if we never pay our PDRM speeding summonses?
+  - N: What are the consequences if we never pay our PDRM speeding summons?
+- **run 2 RU-05** (out_of_scope, rewrite, gate A 0.0005 -> N 0.0002)
+  - user: Accident but the other party never report I had an accident 2 weeks ago, to cut the story short, a bezza bang my car from behind while i'm waiting for my turn to merge to main road
+  - A: I had a car accident 2 weeks ago: another driver hit my car from behind while I was waiting for my turn to merge onto the main road, but the other party has not made a police report.
+  - N: I had a car accident 2 weeks ago when another vehicle hit my car from behind while I was waiting to merge onto the main road, and the other party has not made a police report; what are my options?
+- **run 2 RU-06** (out_of_scope, rewrite, gate A 0.0055 -> N 0.0037)
+  - user: My car get bang by a car from behind. Had lodge a police report and waiting for insurance claim. He ask me to pass the car to his workshop this weekend and bring along the photocopy of my IC, car license, car insurance and car registration card.
+  - A: My car was hit from behind by another car. I have lodged a police report and am waiting for the insurance claim. The other driver asked me to take my car to his workshop this weekend and to bring photocopies of my identity card, driving licence, car insurance and car registration card.
+  - N: My car was hit from behind by another car. I have lodged a police report and am waiting for the insurance claim. The other driver asked me to pass my car to his workshop this weekend and to bring along photocopies of my identity card, car licence, car insurance and car registration card.
+- **run 2 JPPM-002** (in_scope, rewrite, gate A 0.7718 -> N 0.9951)
+  - user: What can an employee do if they believe they have been unfairly dismissed?
+  - A: What can an employee do if they believe they have been unfairly dismissed?
+  - N: What can an employee do if they believe they have been dismissed without just cause or excuse?
+- **run 2 JPPM-003** (in_scope, rewrite, gate A 0.7061 -> N 0.672)
+  - user: Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?
+  - A: Can a dismissed employee claim for compensation or other related claims when filing a case under Section 20 of the IRA 1967?
+  - N: Can a dismissed employee claim compensation or other related claims when filing a case under Section 20 of the IRA 1967?
+- **run 2 JPPM-008** (in_scope, rewrite, gate A 0.9942 -> N 0.9971)
+  - user: What is meant by Collective Bargaining?
+  - A: What is meant by Collective Bargaining?
+  - N: What is the meaning of collective bargaining?
+- **run 2 JPPM-009** (in_scope, rewrite, gate A 0.9708 -> N 0.9865)
+  - user: How to obtain cognizance for a Collective Agreement?
+  - A: How to obtain cognizance for a Collective Agreement?
+  - N: How is a Collective Agreement given cognizance by the Industrial Court?
+- **run 2 JPPM-011** (in_scope, rewrite, gate A 0.9919 -> N 0.992)
+  - user: What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?
+  - A: What are the implications for a Collective Agreement that has been given cognizance by the Industrial Court?
+  - N: What are the implications for a collective agreement that has been given cognizance by the Industrial Court?
+- **run 2 JTKSM-07** (in_scope, rewrite, gate A 0.0095 -> N 0.0261)
+  - user: Does this mean that high-salaried employees are also eligible for overtime pay?
+  - A: Does this mean that high-salaried employees are also eligible for overtime pay?
+  - N: Does this mean that employees with high wages are also eligible for overtime pay?
+- **run 2 JTKSM-11** (in_scope, rewrite, gate A 0.9413 -> N 0.926)
+  - user: Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?
+  - A: Through this act’s amendment, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?
+  - N: Under the amendment to this Act, female employees on maternity leave are allowed to return to work early before the end of the 98-day maternity leave period. Does this mean that employers can instruct female employees on maternity leave to return to work early before the end of the 98-day maternity leave period?
+- **run 2 JTKSM-13** (in_scope, rewrite, gate A 0.999 -> N 0.9991)
+  - user: Can employers terminate the employment of a pregnant female employee?
+  - A: Can employers terminate the employment of a pregnant female employee?
+  - N: Can an employer terminate the employment of a pregnant female employee?
+- **run 2 JTKSM-15** (in_scope, rewrite, gate A 0.9854 -> N 0.9893)
+  - user: What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?
+  - A: What are the requirements to enable a male employee to qualify for 7 days of paid paternity leave?
+  - N: What are the requirements for a male employee to qualify for 7 days of paid paternity leave?
+- **run 2 JTKSM-16** (in_scope, rewrite, gate A 0.1037 -> N 0.2122)
+  - user: If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?
+  - A: If a female employee miscarries after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?
+  - N: If a female employee has a miscarriage after 22 weeks of pregnancy, is her husband eligible for 7 days of paid paternity leave if he meets all other criteria?
+- **run 2 JTKSM-19** (in_scope, rewrite, gate A 0.1909 -> N 0.3551)
+  - user: When does paternity leave start, and can it be taken intermittently?
+  - A: When does paternity leave start, and can it be taken intermittently?
+  - N: When does paternity leave commence, and can paternity leave be taken intermittently?
+- **run 2 JTKSM-26** (in_scope, rewrite, gate A 0.0325 -> N 0.0216)
+  - user: What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?
+  - A: What are the new eligibility durations for sick leave and hospitalization leave effective from January 1, 2023 ?
+  - N: What are the new eligibility periods for sick leave and hospitalisation leave effective from 1 January 2023?
+- **run 2 JTKSM-34** (in_scope, rewrite, gate A 0.0337 -> N 0.045)
+  - user: Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?
+  - A: Company A practices an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?
+  - N: Company A currently practises an 8-hour workday with 6 working days per week. To implement the reduction of working hours from 48 hours per week to 45 hours per week, can Company A reduce the working days to 5 days per week and extend the daily working hours to 9 hours?
+- **run 2 JTKSM-35** (in_scope, rewrite, gate A 0.1158 -> N 0.1251)
+  - user: If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?
+  - A: If an employer practicing a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of Ordinary Rate of Pay (ORP) and Hourly Rate of Pay (HRP) for overtime payment purposes be affected?
+  - N: If an employer practising a 6-day workweek reduces the daily working hours from 8 hours to 7.5 hours to meet the 45-hour weekly working requirement, how will the calculation of the Ordinary Rate of Pay (ORP) and the Hourly Rate of Pay (HRP) for overtime payment purposes be affected?
+- **run 2 JTKSM-37** (in_scope, rewrite, gate A 0.9714 -> N 0.9917)
+  - user: What is the formula for calculating the salary for an incomplete working month as stipulated by this amendment?
+  - A: What is the formula for calculating wages for an incomplete working month as stipulated by this amendment?
+  - N: What is the formula for calculating wages for an incomplete working month?
+- **run 2 JTKSM-40** (in_scope, rewrite, gate A 0.5417 -> N 0.8543)
+  - user: Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?
+  - A: Does this amendment require prior approval from the Director General of JTKSM for salary payments by check or cash to employees other than domestic servants?
+  - N: Does this amendment require prior approval from the Director General of JTKSM for the payment of wages by cheque or cash to employees other than domestic servants?
+- **run 2 JTKSM-45** (in_scope, rewrite, gate A 0.0181 -> N 0.0049)
+  - user: Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?
+  - A: Does the abolition of Part VIII (Employment of Women) of this act mean that, effective from January 1, 2023, employers no longer need to seek permission from the Director General of JTKSM if they intend to have female employees engaged in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?
+  - N: Does the abolition of Part VIII (Employment of Women) of this Act mean that, with effect from 1 January 2023, an employer no longer needs to apply to the Director General of JTKSM for permission to employ a female employee in industrial or agricultural work between 10:00 p.m. and 5:00 a.m.?
+- **run 2 JTKSM-64** (in_scope, rewrite, gate A 0.9005 -> N 0.981)
+  - user: What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?
+  - A: What is the employer’s responsibility upon receiving a request for Flexible Work Arrangements from an employee?
+  - N: What is the employer's responsibility upon receiving an employee's application for a flexible working arrangement?
+- **run 2 JTKSM-68** (in_scope, rewrite, gate A 0.2842 -> N 0.5864)
+  - user: I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?
+  - A: I attended a job interview for a vacancy at a company but was not successful because I couldn’t speak Mandarin. Does this fall under workplace discrimination?
+  - N: I attended a job interview for a vacancy at a company but was not successful because I could not speak Mandarin. Does this constitute discrimination in employment?
+- **run 2 JTKSM-74** (in_scope, rewrite, gate A 0.9812 -> N 0.9894)
+  - user: What elements can prove that someone is an employee in the absence of a written employment contract?
+  - A: What elements can prove that someone is an employee in the absence of a written employment contract?
+  - N: What elements can prove that a person is an employee in the absence of a written employment contract?
+- **run 2 RDT-006** (in_scope, rewrite, gate A 0.317 -> N 0.1188)
+  - user: In my offer letter I need to give 1 month notice. But I haven't gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?
+  - A: In my offer letter I need to give 1 month notice. But I haven't gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?
+  - N: My offer letter requires one month's notice. My employer has not paid my wages for three months, which led me to resign without notice. Must my employer still pay me my three months' wages, or must I pay my employer one month's wages as compensation as stated in the offer letter?
+- **run 2 RDT-007** (in_scope, rewrite, gate A 0.0478 -> N 0.0828)
+  - user: My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?
+  - A: My supervisor said I am going to be sacked and this month is my last month due to poor performance. There is no written contract between me and my workplace (a minimart) and my only proof of employment was some WhatsApp messages that I lost. What should I do now?
+  - N: My supervisor told me I will be dismissed and that this month is my last month due to poor performance. There is no written contract between me and my employer (a minimart) and my only proof of employment was some WhatsApp messages that I have lost. What should I do now?
+- **run 2 SBH-022** (in_scope, rewrite, gate A 0.6502 -> N 0.7277)
+  - user: When is the deadline for wage payment?
+  - A: When is the deadline for wage payment?
+  - N: When is the deadline for payment of wages?
+- **run 2 SBH-026** (in_scope, rewrite, gate A 0.9713 -> N 0.9931)
+  - user: Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?
+  - A: Can wage deductions be made if the employer overpaid the employee’s wages in the past five (5) months?
+  - N: Can an employer make deductions from an employee's wages to recover wages that the employer overpaid the employee in the past five months?
+- **run 2 SBH-027** (in_scope, rewrite, gate A 0.3194 -> N 0.702)
+  - user: Can deductions be made for the purpose of paying for uniforms or accommodation rent?
+  - A: Can deductions be made for the purpose of paying for uniforms or accommodation rent?
+  - N: Can deductions from wages be made for the purpose of paying for uniforms or accommodation rent?
+- **run 2 SBH-038** (in_scope, rewrite, gate A 0.8328 -> N 0.9075)
+  - user: Do terms and conditions that are less favorable to the employee apply?
+  - A: Do terms and conditions that are less favorable to the employee apply?
+  - N: Do terms and conditions of employment that are less favourable to the employee apply?
+- **run 2 SBH-040** (in_scope, rewrite, gate A 0.9078 -> N 0.9955)
+  - user: What is the notice period that must be given by the employer or employee?
+  - A: What is the notice period that must be given by the employer or employee?
+  - N: What is the notice period that must be given by the employer or employee to terminate a contract of service?
+- **run 2 SBH-041** (in_scope, rewrite, gate A 0.9986 -> N 0.9992)
+  - user: Under what circumstances can an employer terminate an employee’s contract without notice?
+  - A: Under what circumstances can an employer terminate an employee’s contract without notice?
+  - N: Under what circumstances can an employer terminate an employee's contract of service without notice?
+- **run 2 SBH-051** (in_scope, rewrite, gate A 0.9404 -> N 0.9595)
+  - user: How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?
+  - A: How much paternity leave entitlement is given to male employees under this amendment to the Ordinance?
+  - N: How much paternity leave is a male employee entitled to under this amendment to the Ordinance?
+- **run 2 SBH-078** (in_scope, rewrite, gate A 0.8953 -> N 0.9221)
+  - user: What is the punishment if an employer is late in paying wages?
+  - A: What is the punishment if an employer is late in paying wages?
+  - N: What is the penalty if an employer fails to pay wages by the due date?
+- **run 2 SBH-094** (in_scope, rewrite, gate A 0.9826 -> N 0.9866)
+  - user: Is it an offence for someone to employ non-resident workers without an employment licence?
+  - A: Is it an offence for someone to employ non-resident workers without an employment licence?
+  - N: Is it an offence for an employer to employ non-resident workers without a valid employment licence?
+- **run 2 SWK-008** (in_scope, rewrite, gate A 0.3039 -> N 0.4891)
+  - user: When is the last period of wage payment?
+  - A: When is the last period of wage payment?
+  - N: When is the last period for payment of wages?
+- **run 2 SWK-044** (in_scope, rewrite, gate A 0.6257 -> N 0.6592)
+  - user: How long does it take for an employee to notify the employer about their sick leave?
+  - A: How long does it take for an employee to notify the employer about their sick leave?
+  - N: How long does an employee have to notify the employer of their sick leave?
+- **run 2 SWK-124** (in_scope, rewrite, gate A 0.6788 -> N 0.8168)
+  - user: Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?
+  - A: Following the amendment, are young persons allowed to work as domestic workers or in bars or clubs?
+  - N: Following the amendment, are young persons allowed to work as domestic servants or in bars or clubs?
+- **run 2 SWK-165** (in_scope, rewrite, gate A 0.9934 -> N 0.9991)
+  - user: After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?
+  - A: After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?
+  - N: Under the amendment, can an employer pay wages for work done on rest days, public holidays and overtime no later than the last day of the next wage period?
+- **run 2 SWK-184** (in_scope, rewrite, gate A 0.9944 -> N 0.993)
+  - user: Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?
+  - A: Can employers charge rent or fees in connection with housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?
+  - N: Can an employer charge rent or fees for housing, childcare centres, community halls, and sports or recreational facilities provided to workers on an estate?
+- **run 2 JTKSM-49** (external, rewrite, gate A 0.0041 -> N 0.0212)
+  - user: Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?
+  - A: Is the Employment (Exemption) Order 2012, which exempts the application of section 33A to Contractors for Labor other than those in the agricultural sector, still applicable?
+  - N: Is the Employment (Exemption) Order 2012, which exempts contractors for labour other than those in the agricultural sector from the application of section 33A, still applicable?
+- **run 2 SBH-073** (external, rewrite, gate A 0.0012 -> N 0.0005)
+  - user: What is the rate of severance pay?
+  - A: What is the rate of severance pay?
+  - N: What is the rate of retrenchment benefits?
+- **run 2 JPPM-012** (out_of_scope, rewrite, gate A 0.0003 -> N 0.0004)
+  - user: What is a Judicial Review?
+  - A: What is a Judicial Review?
+  - N: What is a judicial review?
+- **run 2 JPPM-013** (out_of_scope, rewrite, gate A 0.2195 -> N 0.148)
+  - user: What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources
+  - A: What can be done by a party aggrieved by the decision of the Honorable Minister of Human Resources
+  - N: What remedy is available to a party aggrieved by a decision of the Minister of Human Resources?
+- **run 2 RDT-009** (out_of_scope, rewrite, gate A 0.0804 -> N 0.1091)
+  - user: My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?
+  - A: My employer has failed to pay my EPF for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of the last working day. Will it include the unpaid EPF, should I wait for those 45 days, or should I complain to EPF?
+  - N: My employer has failed to pay my EPF contributions for 6 months and I am leaving. HR says the full and final settlement will be processed within 45 days of my last working day. Will the full and final settlement include the unpaid EPF contributions, should I wait for those 45 days, or should I complain to EPF?
+- **run 2 SBH-007** (out_of_scope, rewrite, gate A 0.0001 -> N 0.0002)
+  - user: What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?
+  - A: What are the categories of private employment agency (PEA) licenses under the Private Employment Agencies Act 1981 (Act 246)?
+  - N: What are the categories of private employment agency licences under the Private Employment Agencies Act 1981 (Act 246)?
+- **run 2 SBH-008** (out_of_scope, rewrite, gate A 0.0002 -> N 0.0013)
+  - user: What are the requirements for applying for a PEA (Private Employment Agency) license?
+  - A: What are the requirements for applying for a PEA (Private Employment Agency) license?
+  - N: What are the requirements for applying for a Private Employment Agency licence?
+- **run 2 SBH-010** (out_of_scope, rewrite, gate A 0.0001 -> N 0.0012)
+  - user: How to apply for a PEA (Private Employment Agency) license?
+  - A: How to apply for a PEA (Private Employment Agency) license?
+  - N: How does an employer apply for a Private Employment Agency licence?
+- **run 2 SBH-011** (out_of_scope, rewrite, gate A 0.0016 -> N 0.0048)
+  - user: What actions can be taken against individuals/agencies operating without a license?
+  - A: What actions can be taken against individuals/agencies operating without a license?
+  - N: What actions can be taken against individuals or agencies operating without a licence?
+- **run 2 SBH-014** (out_of_scope, rewrite, gate A 0.0002 -> N 0.0096)
+  - user: Can a PEA (Private Employment Agency) open a branch?
+  - A: Can a PEA (Private Employment Agency) open a branch?
+  - N: Can a private employment agency open a branch?
+- **run 2 SBH-020** (out_of_scope, rewrite, gate A 0.0004 -> N 0.0006)
+  - user: What is the security deposit for a private employment agency licence?
+  - A: What is the security deposit for a private employment agency licence?
+  - N: What is the security deposit required for a private employment agency licence?
+- **run 2 SBH-103** (out_of_scope, rewrite, gate A 0.0004 -> N 0.0003)
+  - user: What is the maximum age limit for the position of General Worker for a new license application under AP?
+  - A: What is the maximum age limit for the position of General Worker for a new license application under AP?
+  - N: What is the maximum age limit for the position of General Worker in a new licence application under AP?
+- **run 2 SWK-069** (out_of_scope, clarify, gate A 0.0622 -> N None)
+  - user: How to file a complaint?
+  - A: How do I file a complaint?
+  - N: How to file a complaint?
+- **run 2 SWK-092** (in_scope, rewrite, gate A 0.9791 -> N 0.9872)
+  - user: Can employers pay a basic salary lower than the minimum wage if their employees agree to it?
+  - A: Can employers pay a basic salary lower than the minimum wage if their employees agree to it?
+  - N: Can an employer pay basic wages lower than the minimum wage if the employees agree to it?
+- **run 2 SWK-093** (in_scope, rewrite, gate A 0.9858 -> N 0.9957)
+  - user: What are the penalties for employers who do not pay the minimum wage?
+  - A: What are the penalties for employers who do not pay the minimum wage?
+  - N: What are the penalties for an employer who fails to pay the minimum wage?
+
+## Criterion 5: fresh answers only under N
+### run 1 RO-10 (external)
+- Q: I understand the retirement age in Minimum 60 years old, Maximum 65 years old. Is it possible to give the employee 1 month's notice for him/her to retire? Currently the employee is 64 years old as of May 2022.
+- N searched: The retirement age is a minimum of 60 years old and a maximum of 65 years old. Can an employer give an employee one month's notice to retire? The employee is currently 64 years old as of May 2022.
+- expected: []
+- cited: ['EA1955_s12_2', 'ICA2025_1806_p19', 'TLB1980_r4_1']
+
+The sources do not create a separate one-month retirement notice rule; notice to terminate the contract is set by the written contract or, if there is no written notice provision, by the statutory minimum based on length of service [1]. So one month’s notice is enough only if the written contract provides for it, or if it meets that statutory minimum [1].
+
+## Retirement age
+- In one case, the Industrial Court noted that the minimum retirement age is **60** and found that a claimant aged 64 had passed the statutory retirement age; reinstatement was not considered the most appropriate remedy [2].
+- GetRight did not find a provision in the sources on a maximum retirement age of **65**.
+
+## Notice if there is no written notice period
+The length of notice must be the same for both employer and employee [1].
+
+| Situation | Notice required |
+|---|---|
+| Written contract sets a notice period | That contractual length [1] |
+| No written notice provision; employed less than 2 years | Not less than **4 weeks** [1] |
+| No written notice provision; employed 2 years or more but less than 5 years | Not less than **6 weeks** [1] |
+| No written notice provision; employed 5 years or more | Not less than **8 weeks** [1] |
+
+## Retirement and termination benefits
+- If the contract contains a stipulation on retirement age, termination by the employer when the employee attains that retirement age is excluded from termination benefits [3].
+- That exclusion applies only where the contract contains such a stipulation [3].
+
+### run 2 FR-03 (in_scope)
+- Q: On my contract, I must give 3 months notice to company before I resign. They accepted my resignation. But HR told me they will offer me 2-months early release so that means I only have to work 1 month. I know that when a company terminates you in short notice, they must pay you compensation (the amount on months salary agreed in the contract). But does it also apply if they tell you to leave earlier than your notice period?
+- N searched: My contract requires me to give 3 months' notice to my employer before I resign. My employer accepted my resignation, but HR told me they will offer me a 2-month early release, so I only have to work 1 month. I know that when an employer terminates an employee with short notice, the employer must pay compensation (the amount of months' wages agreed in the contract). Does this also apply if the employer tells the employee to leave earlier than the notice period?
+- expected: ['EA1955_s13_1']
+- cited: ['EA1955_s12_2', 'EA1955_s21_1', 'ICA2025_1900_p50']
+
+Your notice period is set by your written contract, and the same length of notice applies to both you and your employer [1]. The sources do not say that an employer must pay you salary in lieu when it agrees to release you early from notice you gave on resignation — GetRight did not find a provision on that point.
+
+## Notice, waiver and early release
+- The length of notice is the same for both sides and is determined by a written term in the contract; only where there is no written term do the statutory minimum periods apply (**four weeks** if employed less than two years, **six weeks** for two to five years, **eight weeks** for five years or more) [1].
+- The provision on notice does not prevent either party from waiving the right to notice, so an early release by agreement sits within what that provision allows [1].
+- Where an employer terminates without notice under the specified provisions, it must pay the wages earned up to and including the day before the termination takes effect, plus any indemnity due, no later than the day the contract ends [2]. Whether that applies to you depends on those provisions being the basis of the termination.
+
+## What the one decided case shows
+- In one case, the Industrial Court found that terminating an employee with immediate effect was not in accordance with a contract clause allowing termination only on **three months' written notice** or payment of **three months' salary** in lieu, and noted the employee was dismissed without notice, salary in lieu or her dues [3]. That was a finding on that case's facts about an employer ending the contract, not a general rule about early release following a resignation [3].
+
+### run 2 FR-08 (in_scope)
+- Q: Staffs are still entitled 14 days annual leave per year. However, it's counted as pro-rated, meaning around 1 day annual leave able to take in a month. For example, staff resign on May (till this time his annual leave might be around 5 days) but he already taken 8 days in advance. Company will count the 3 days annual leave (advance) as non-paid leave. Anyone can help on this ?
+- N searched: Staffs are still entitled 14 days annual leave per year. However, it's counted as pro-rated, meaning around 1 day annual leave able to take in a month. For example, staff resign on May (till this time his annual leave might be around 5 days) but he already taken 8 days in advance. Company will count the 3 days annual leave (advance) as non-paid leave. Anyone can help on this ?
+- expected: ['EA1955_s60E_1', 'EA1955_s60E_2A']
+- cited: ['EA1955_s60E_1', 'EA1955_s60E_1A', 'EA1955_s60E_3', 'EA1955_s60E_3A', 'EA1955_s60E_2A']
+
+The sources deal only with the statutory minimum paid annual leave, which depends on how long you have served; they do not deal with a contractual 14-day entitlement, with month-by-month pro-rating during employment, or with an employer treating leave taken in advance as unpaid leave — GetRight did not find a provision on those points. The rules below apply in Peninsular Malaysia and Labuan.
+
+## What the statutory minimum is
+
+| Continuous service with the same employer | Paid annual leave per 12 months |
+|---|---|
+| Less than 2 years | **8 days** [1] |
+| 2 years or more but less than 5 years | **12 days** [1] |
+| 5 years or more | **16 days** [1] |
+
+- This leave is in addition to rest days and paid holidays [2].
+- Your employer must pay your ordinary rate of pay for each day of paid annual leave, and if you are monthly-rated you are treated as having received the leave pay if you get your monthly wages without any deduction for the leave [3].
+- You are not entitled to this leave if you absent yourself without your employer's permission and without reasonable excuse for more than **10%** of the working days in the 12 months concerned [1].
+
+## If the contract ends before the leave is taken
+
+- Where the contract of service is terminated by either party before you have taken leave you are entitled to, the employer must pay your ordinary rate of pay for every day of that leave [4]; this does not apply where the employee is dismissed on the misconduct ground [4].
+- On termination you are entitled to take, before the termination takes effect, the leave due for the 12 months of service preceding the year of termination, plus leave accrued for completed months in the year of termination [5].
+- If you have not completed 12 months of continuous service in the year your contract terminates, the entitlement for that period is in direct proportion to your completed months of service, with any fraction of a day under half a day disregarded and half a day or more counted as one day [1].
+
+### run 2 RO-10 (external)
+- Q: I understand the retirement age in Minimum 60 years old, Maximum 65 years old. Is it possible to give the employee 1 month's notice for him/her to retire? Currently the employee is 64 years old as of May 2022.
+- N searched: The retirement age is a minimum of 60 years old and a maximum of 65 years old. Is it possible to give an employee one month's notice to retire? The employee is currently 64 years old as of May 2022.
+- expected: []
+- cited: ['EA1955_s12_2', 'ICA2025_1806_p19', 'TLB1980_r4_1']
+
+The sources do not show a maximum retirement age of 65 or a special one-month retirement notice. They show that notice to terminate the contract is set by a written contract term or, if none, by statutory minimum periods, and that in one case the court treated 60 as the statutory minimum retirement age [1][2].
+
+## Retirement age
+- In one case, the Industrial Court referred to a statutory minimum retirement age of 60; the employee was 64 and had passed it, and there was no contractual clause displacing the statutory age [2].
+- GetRight did not find a provision in the sources stating a maximum retirement age of 65.
+
+## Notice for termination
+- The notice length must be the same for employer and employee [1].
+- If the written contract provides for notice, that period determines the notice [1].
+- If there is no written provision, the minimum notice is:
+
+| Service on the date notice is given | Minimum notice if no written term |
+|---|---|
+| Less than two years | **Four weeks** [1] |
+| Two years or more but less than five years | **Six weeks** [1] |
+| Five years or more | **Eight weeks** [1] |
+
+- So, without a written term, one month would meet only the less-than-two-years minimum and would not meet the six- or eight-week minimum [1].
+
+## Retirement-age term and benefits
+- Termination benefits are payable when the contract is terminated for any reason except, among others, by the employer when the employee attains the retirement age if the contract contains a stipulation for that [3].
+- That exception applies only if the contract contains the retirement-age stipulation [3].
+
