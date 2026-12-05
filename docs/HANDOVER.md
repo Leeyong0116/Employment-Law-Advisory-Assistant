@@ -19,7 +19,7 @@ Read this first, then `CLAUDE.md` (rules and current status). Details: `docs/sys
 |---|---|
 | Index | `043b2e106d76`: 2,055 statute and 1,143 Industrial Court award chunks; 10 instruments (`CLAUDE.md` corpus table) |
 | Retrieval | `hybrid_rerank`: bge-m3 dense + BM25, RRF, bge-reranker-large, top 5, expansion (amendments, definitions; cap 12) |
-| Abstention | statute gate 0.0325 (no generation below it); the model's own INSUFFICIENT_CONTEXT check after it |
+| Abstention | statute gate **0.01** (final, 2026-12-05, replacing the calibrated 0.0325; system guide Section 6.5) (no generation below it); the model's own INSUFFICIENT_CONTEXT check after it |
 | Award lane | threshold 0.2, at most 2 paragraphs, after the statute gate (PROVISIONAL: never report this threshold) |
 | Query understanding | `api.query_understanding: true`: every English question goes through the resolver (`src/generation/condense.py`) with thinking off. KEEP / REWRITE / CLARIFY / UNCLEAR. There is no recovery retry. |
 | Generation | DeepSeek `deepseek-flash`, thinking on, prompt **`m4-v6-layout`** (deployed 2026-12-02 by the author's explicit decision, overriding the pre-registered rule: `data/eval/runs/2026-12-02_prompt_final_decision.md`); citations from chunk metadata only |
@@ -63,9 +63,9 @@ Read this first, then `CLAUDE.md` (rules and current status). Details: `docs/sys
 
 ## 5. Limitations to carry into the report (full list: system guide Section 9)
 
-- **Long multi-issue scenario questions** are still declined (7/60 gold v2). Loosening the gate (approach B) gave a wrong answer and an off-topic out-of-scope answer, so it was not adopted (`docs/investigations/2026-12-01_gate-and-reranker.md`).
+- **Long multi-issue scenario questions:** at 0.0325, 7/60 gold v2 were declined. The 2026-12-01 coarse gate (0.00157) was not adopted (`docs/investigations/2026-12-01_gate-and-reranker.md`). The final gate 0.01 (2026-12-05) answers 54/60 in scope, but gives one known wrong answer, GH-IS-09 (EA s.20 not retrieved; system guide Section 9).
 - **Near-domain out-of-scope questions** (EPF, how to complain, a Minister's decision) pass the gate. Only the model's refusal stops them.
-- **The resolver's rewrite wording varies between runs,** so items near 0.0325 can flip. Every answer records `interpreted_as`.
+- **The resolver's rewrite wording varies between runs,** so items near the threshold can flip. Every answer records `interpreted_as`.
 - **Clarification fires only when the resolver notices the ambiguity:** 0/117 on the test sets, 1 development case. A chosen meaning carries over only when the browser sends the clarify turn's options; conversations saved before 2026-12-02 do not have them.
 - **The number check is literal** ("x1.5", "10:00 p.m."), so some rewrites are rejected.
 - **A qualifying sibling subsection can be missed:** expansion adds amendments and definitions, not neighbouring subsections.

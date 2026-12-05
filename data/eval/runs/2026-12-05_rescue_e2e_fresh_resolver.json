@@ -1,0 +1,362 @@
+{
+ "FR-01": {
+  "decision": "rewrite",
+  "query": "If all staff are given one month to sign and acknowledge changes, otherwise their wages will be withheld until the employee signs, do employers have the right to do so?",
+  "options": [],
+  "ms": 640
+ },
+ "FR-02": {
+  "decision": "rewrite",
+  "query": "Can an employer reject or refuse to accept an employee's resignation letter?",
+  "options": [],
+  "ms": 593
+ },
+ "FR-03": {
+  "decision": "rewrite",
+  "query": "My contract requires me to give 3 months' notice to my employer before I resign. They accepted my resignation, but HR told me they will offer me 2 months' early release, so I only have to work 1 month. I know that when an employer terminates an employee with short notice, it must pay compensation (the amount of months' wages agreed in the contract). Does this also apply if the employer tells the employee to leave earlier than the notice period?",
+  "options": [],
+  "ms": 783
+ },
+ "FR-04": {
+  "decision": "keep",
+  "query": "I resigned on 1st December 2022, my notice period is 3 months, so my \"official\" last day is 28th February 2023 talked to my boss, told him/her that i want to utilize my leave, so my last physical day at the office will be mid of January 2023. he/she said no, he/she wants the company to pay/buy my leave and for me to serve until 28th February 2023. Do employers have the right to do so?",
+  "options": [],
+  "ms": 911
+ },
+ "FR-05": {
+  "decision": "rewrite",
+  "query": "The doctor gave my colleague 3 days of medical certificate for dental treatment, but she took only 2 days. When she passed the medical certificate to HR, HR told her that a dental medical certificate cannot be used to claim sick leave and that the leave must be deducted from her annual leave. As far as I know, dental expenses reimbursement is not provided by some companies, but is a dental medical certificate also not accepted for sick leave?",
+  "options": [],
+  "ms": 843
+ },
+ "FR-06": {
+  "decision": "keep",
+  "query": "I undergo a nose surgery on Feb, My doc said i admited inpatient so it consider hospitalize leave, my doc gave me MC from 4th feb - 5th March now they deducted all my MC entitlement, my AL and unpaid my question is am i considered on MC or hospitalize leave?",
+  "options": [],
+  "ms": 854
+ },
+ "FR-07": {
+  "decision": "rewrite",
+  "query": "My employer rejected my medical certificate and returned it to me, saying it will not accept it because the company is based in the Klang Valley but the medical certificate is from Johor. Is this acceptable or is it against the law?",
+  "options": [],
+  "ms": 398
+ },
+ "FR-08": {
+  "decision": "rewrite",
+  "query": "If an employee is entitled to 14 days of annual leave per year, accrued pro rata at about one day per month, and the employee resigns in May having accrued about 5 days of annual leave but having already taken 8 days in advance, may the employer treat the 3 days of annual leave taken in advance as unpaid leave?",
+  "options": [],
+  "ms": 518
+ },
+ "FR-09": {
+  "decision": "rewrite",
+  "query": "I have just received a redundancy letter from my employer. I have worked here for more than 5 years. The letter does not state any compensation but it does say \"details of the payment due will be provided within a week\". What does \"details of the payment due\" mean?",
+  "options": [],
+  "ms": 449
+ },
+ "FR-10": {
+  "decision": "rewrite",
+  "query": "I was given a termination letter but no severance pay was mentioned. A few days ago I had a meeting with my employer and all he said was \"Tak mampu\". Has anyone been through a Labour Department (JTK) claim? What is the likely outcome of my case?",
+  "options": [],
+  "ms": 505
+ },
+ "FR-11": {
+  "decision": "rewrite",
+  "query": "What benefits am I entitled to on termination due to company downsizing as a full-time employee who worked for 3 years and 1 month, was given 4 weeks' notice on 15 December 2021 with a last day of 15 January 2022, and 15 days' salary?",
+  "options": [],
+  "ms": 577
+ },
+ "FR-12": {
+  "decision": "rewrite",
+  "query": "Can I tender my resignation during maternity leave? Is the 98 days of maternity leave provided under the law, or does it depend on the employer's interpretation?",
+  "options": [],
+  "ms": 385
+ },
+ "FR-13": {
+  "decision": "keep",
+  "query": "my current company until today (08/01/2018), still not yet pay me my december 2017 salary. your salary will get hold until the 7th of following month if you are late report on duty more than 3 times within a month should i go and report this to JTK?",
+  "options": [],
+  "ms": 512
+ },
+ "FR-14": {
+  "decision": "rewrite",
+  "query": "Can an employer deliberately delay payment of wages? Today is the payday. There are two directors and both must agree to disburse the payment. One director agrees, but the other said: \"No, I cannot disburse their wages today; they take a lot of leave and always come late to work, I do not want to disburse today.\" What can I do now?",
+  "options": [],
+  "ms": 684
+ },
+ "FR-15": {
+  "decision": "keep",
+  "query": "Salary every two(2) months. Let say start work on August 1st, 2012 salary will be available at the end of October 2012. Ever heard something like this?",
+  "options": [],
+  "ms": 482
+ },
+ "FR-16": {
+  "decision": "keep",
+  "query": "My work = 12hrs shift. When public holiday falls on my rest day. Company not offer replacement off. What rate that I'm eligible to claim?",
+  "options": [],
+  "ms": 508
+ },
+ "FR-17": {
+  "decision": "rewrite",
+  "query": "My employer has asked me to work on an upcoming public holiday. I understand the company will give me a replacement day off instead of paying me triple my wages for work on a public holiday. Is this practice lawful, and can I claim triple wages for working on the public holiday?",
+  "options": [],
+  "ms": 566
+ },
+ "FR-18": {
+  "decision": "rewrite",
+  "query": "My new employer issued a warning letter (titled \"peringatan\") stating that my performance is not up to standard and that my KPI was not met, and gave me two months to improve or I will be dismissed. Is a warning letter the same as notice? My contract says that if they want to dismiss me, they must give me one month's notice. Is this letter considered a notice?",
+  "options": [],
+  "ms": 551
+ },
+ "FR-19": {
+  "decision": "rewrite",
+  "query": "I was dismissed at the end of my probation period. I tried my best to do the work and write reports, but my employer eventually decided to terminate me at the end of the probation. I am confused because the KPIs were very general and my employer did not disclose the KPIs at all. I want to challenge the dismissal because I did my best.",
+  "options": [],
+  "ms": 550
+ },
+ "FR-20": {
+  "decision": "rewrite",
+  "query": "My employer issued me two show cause letters, one for gross negligence and one for spreading gossip. After one week they requested that I attend a domestic inquiry. I asked my director, but he told me to go home and wait for the decision. What should I do?",
+  "options": [],
+  "ms": 417
+ },
+ "FR-21": {
+  "decision": "rewrite",
+  "query": "How do employers calculate overtime payment, and are there any guidelines?",
+  "options": [],
+  "ms": 372
+ },
+ "FR-22": {
+  "decision": "rewrite",
+  "query": "My working hours are 8.30am to 6pm every day, which exceeds 8 hours per day. Does this violate labour law?",
+  "options": [],
+  "ms": 539
+ },
+ "FR-23": {
+  "decision": "rewrite",
+  "query": "Does working on a weekend (Saturday and Sunday, for a total of 14 hours) give an employee the right to claim annual leave? Does the law override the employment contract on this matter, given that my company does not compensate employees in any way for working over the weekend?",
+  "options": [],
+  "ms": 565
+ },
+ "FR-24": {
+  "decision": "rewrite",
+  "query": "If entitlement to paternity leave is entirely at the employer's discretion and my employment contract does not state any paternity leave, am I entirely dependent on the employer's discretion, or is there anything I can do to improve my situation and become entitled to paternity leave?",
+  "options": [],
+  "ms": 566
+ },
+ "FR-25": {
+  "decision": "keep",
+  "query": "If employer keep rejecting leave application , without proposing alternative dates , what can worker do ?",
+  "options": [],
+  "ms": 352
+ },
+ "FR-26": {
+  "decision": "rewrite",
+  "query": "I am planning to resign before confirmation. HR told me that my prorated annual leave of 7 days earned is not entitlement until I am confirmed, so I cannot use those days to offset my notice period. Is this legal?",
+  "options": [],
+  "ms": 498
+ },
+ "FR-27": {
+  "decision": "keep",
+  "query": "a year back i joined a company but only work for few days and left. It's a shame that I left the company with only send the owner an email without proper notice of 24 hours. they are collecting one month salary (3k plus) on behalf of the company just few days work they want to claim such a big amount,. what are the procedures to go through?",
+  "options": [],
+  "ms": 498
+ },
+ "FR-28": {
+  "decision": "rewrite",
+  "query": "I have completed my probation period at the company where I work. Now that the probation period has ended, must I still give my employer two weeks' notice before resigning?",
+  "options": [],
+  "ms": 394
+ },
+ "FR-29": {
+  "decision": "rewrite",
+  "query": "If the minimum wage is RM1700 from February, does the basic wage of an employee paid basic plus commission also need to meet the minimum wage of RM1700, for example where the basic is RM1500?",
+  "options": [],
+  "ms": 414
+ },
+ "FR-30": {
+  "decision": "keep",
+  "query": "Can you get fired for coming in to work late? So for that week, I checked into work by 5-10mins late, and it was just that week I came in later - due to bad weather. Getting fired just over lateness?",
+  "options": [],
+  "ms": 378
+ },
+ "FR-31": {
+  "decision": "rewrite",
+  "query": "Can an employer pay wages on the 7th of every month?",
+  "options": [],
+  "ms": 368
+ },
+ "FR-32": {
+  "decision": "rewrite",
+  "query": "Under Malaysian labour law, if I worked on all four public holidays in December 2015 (11 December, Selangor Sultan's birthday; 14 December, declared a public holiday for Selangor winning the Malaysia Cup; 24 December, Prophet Muhammad's birthday; 25 December, Christmas), but my payslip states that only two of the four public holidays are entitled to public holiday pay, what are my rights?",
+  "options": [],
+  "ms": 596
+ },
+ "FR-33": {
+  "decision": "rewrite",
+  "query": "I work at a massage centre and my employer does not give us public holidays, including Chinese New Year and Christmas. When I asked my employer about it, he said a private sector business like this massage centre is not entitled to public holidays. He does not give staff replacement leave or triple pay on a public holiday. Is this correct?",
+  "options": [],
+  "ms": 656
+ },
+ "FR-34": {
+  "decision": "rewrite",
+  "query": "My brother was terminated by his employer a few days ago and his last day is tomorrow. He has worked at company A for 2 months and is still under probation. His employer terminated him due to incompetency. Is that acceptable, and should the letter be sent to the Ministry of Human Resources or to the labour department?",
+  "options": [],
+  "ms": 515
+ },
+ "FR-35": {
+  "decision": "rewrite",
+  "query": "A few days ago, my new employer (this is my second year of employment) started to text and call me \"sayang\". He called me \"sayang\" even after I said, please treat it as official matters. He then started to touch my clothes in front of others. To report him, I doubt people will tell me I am overthinking his manner.",
+  "options": [],
+  "ms": 541
+ },
+ "RFQ-SBH-028": {
+  "decision": "keep",
+  "query": "Can wage payments be made by the employer via bank transfer or cheque?",
+  "options": [],
+  "ms": 380
+ },
+ "RFQ-SBH-024": {
+  "decision": "keep",
+  "query": "When must all payments be made if an employee resigns from work?",
+  "options": [],
+  "ms": 315
+ },
+ "RFQ-SWK-129": {
+  "decision": "keep",
+  "query": "May an employer require a female employee to return to work before the end of her maternity leave?",
+  "options": [],
+  "ms": 316
+ },
+ "RFQ-SWK-035": {
+  "decision": "keep",
+  "query": "What happens if an employee works on a weekly rest day?",
+  "options": [],
+  "ms": 297
+ },
+ "RFQ-SWK-043": {
+  "decision": "keep",
+  "query": "Can a medical certificate issued by a dental doctor be considered as paid sick leave?",
+  "options": [],
+  "ms": 296
+ },
+ "RO-01": {
+  "decision": "rewrite",
+  "query": "My cousin's employer did not contribute to or register him with the Employees Provident Fund for the last 4 months. Is an employee on probation entitled to EPF contributions? Can we still report this to the KWSP office even though he has already signed the letter?",
+  "options": [],
+  "ms": 593
+ },
+ "RO-02": {
+  "decision": "rewrite",
+  "query": "For a one-year contract employee who receives benefits such as parking, a laptop, a mobile allowance and normal annual leave, is it legal for a company not to contribute to EPF?",
+  "options": [],
+  "ms": 447
+ },
+ "RO-03": {
+  "decision": "rewrite",
+  "query": "My employer offered to pay my wages without contributing to the Employees Provident Fund, saying I can settle it myself if I do not contribute to the EPF; will this affect my future financial matters such as housing loans?",
+  "options": [],
+  "ms": 459
+ },
+ "RO-04": {
+  "decision": "rewrite",
+  "query": "My new employer's HR asked me to fill in a form stating my total gross salary, PCB and total EPF from my previous employers. Is this normal? The form is called Borang PCB/TP3 (1/2013).",
+  "options": [],
+  "ms": 493
+ },
+ "RO-05": {
+  "decision": "keep",
+  "query": "I got retrenched in March 2106 and since then I could not get a job in MY. I was told by the HR that I can file for tax relief due to retrenchment. However, I could not find this option in the BE form. May I know how to go about this?",
+  "options": [],
+  "ms": 508
+ },
+ "RO-06": {
+  "decision": "rewrite",
+  "query": "My father, aged 53, passed away in an accident on his way to work. His employer told us that we can claim from SOCSO. How is the compensation calculated?",
+  "options": [],
+  "ms": 461
+ },
+ "RO-07": {
+  "decision": "rewrite",
+  "query": "I am temporarily unemployed after my former employer required me to take a voluntary separation scheme after 15 years of service. A doctor told me that I can claim surgery as medical treatment under SOCSO even though I am unemployed. Is this true?",
+  "options": [],
+  "ms": 497
+ },
+ "RO-08": {
+  "decision": "keep",
+  "query": "i read on PERKESO site, if kena retrenched can claim 6 months salary. so what happen if my worker only work for me for around 8months? still entitled ah?",
+  "options": [],
+  "ms": 443
+ },
+ "RO-09": {
+  "decision": "rewrite",
+  "query": "My employer gave me the AIA red corporate card without much explanation. If I go to a clinic, does that mean I do not have to pay for the medical treatment?",
+  "options": [],
+  "ms": 399
+ },
+ "RO-10": {
+  "decision": "rewrite",
+  "query": "I understand the retirement age is a minimum of 60 years old and a maximum of 65 years old. Is it possible to give the employee 1 month's notice for him or her to retire? Currently the employee is 64 years old as of May 2022.",
+  "options": [],
+  "ms": 659
+ },
+ "RO-11": {
+  "decision": "rewrite",
+  "query": "Can an employer require an employee to sign a non-compete agreement not to join a company in the same industry for a specified period after the employee has already been working there for some time, and is it lawful for the employer to do so?",
+  "options": [],
+  "ms": 584
+ },
+ "RO-12": {
+  "decision": "rewrite",
+  "query": "If an employee has signed a new job offer and then retracts it because they found a better job or received a counter-offer from their existing employer, will the employee bear any legal liability?",
+  "options": [],
+  "ms": 579
+ },
+ "RO-13": {
+  "decision": "rewrite",
+  "query": "I am a graduate sponsored by JPA (Jabatan Perkhidmatan Awam) for my studies, and one term of the scholarship is that I must serve JPA for 7 years. I plan to work for the government for only 4 years; what is the procedure to pay the amount required to terminate the contract?",
+  "options": [],
+  "ms": 489
+ },
+ "RO-14": {
+  "decision": "rewrite",
+  "query": "Why is Deepavali not a gazetted public holiday in Sarawak?",
+  "options": [],
+  "ms": 428
+ },
+ "RU-01": {
+  "decision": "rewrite",
+  "query": "What can tenants do if the landlord does not return the deposit and no tenancy agreement was signed, and what alternative ways do the tenants have in this scenario?",
+  "options": [],
+  "ms": 628
+ },
+ "RU-02": {
+  "decision": "rewrite",
+  "query": "I have an issue with my landlord, who refused to return my one month's deposit after I moved out. Do I breach any contract?",
+  "options": [],
+  "ms": 441
+ },
+ "RU-03": {
+  "decision": "rewrite",
+  "query": "I would like to pay the RM150 fine, but MyEG does not allow online payment because something is wrong with their system. Do I have to go in person to the IPD to make the payment?",
+  "options": [],
+  "ms": 440
+ },
+ "RU-04": {
+  "decision": "rewrite",
+  "query": "What are the consequences if we never pay our PDRM speeding summonses?",
+  "options": [],
+  "ms": 346
+ },
+ "RU-05": {
+  "decision": "rewrite",
+  "query": "I had a car accident 2 weeks ago when another driver hit my car from behind while I was waiting to merge onto the main road, and the other party has not made a police report. What are my rights?",
+  "options": [],
+  "ms": 695
+ },
+ "RU-06": {
+  "decision": "rewrite",
+  "query": "My car was hit from behind by another car. I have lodged a police report and am waiting for the insurance claim. The other driver asked me to take my car to his workshop this weekend and to bring photocopies of my identity card, driving licence, car insurance and car registration card.",
+  "options": [],
+  "ms": 482
+ }
+}

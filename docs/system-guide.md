@@ -42,7 +42,7 @@ ONLINE (every question; src/retrieval/pipeline.py, then src/generation/answer.py
      ├─ 3 BM25 search (top 20, region filter)
      ├─ 4 RRF fusion (c = 60) -> top 20 candidates
      ├─ 5 reranker (bge-reranker-large) -> top 5
-     ├─ 6 abstention gate .......... top reranker score < 0.0325? -> "No matching provision found", stop, NO LLM call
+     ├─ 6 abstention gate .......... top reranker score < 0.01? -> "No matching provision found", stop, NO LLM call
      ├─ 7 expansion (amendments, same-section definitions; total cap 12)
      ├─ 8 award lane (up to 2 Industrial Court paragraphs scoring >= 0.2, region rule)
      ├─ 9 prompt m4-v4: numbered blocks [1]..[n] with metadata headers + 9 rules
@@ -274,11 +274,11 @@ The RRF score itself is nearly the same at the top for every question, so it car
 |---|---|---|
 | `dense` | top cosine similarity | 0.5598 |
 | `hybrid` | best cosine among the top 5 (RRF scores carry no relevance signal) | 0.5598 |
-| `hybrid_rerank` (the running system) | top reranker score | **0.0325** |
+| `hybrid_rerank` (the running system) | top reranker score | **0.01** (final, 2026-12-05; calibrated value was 0.0325) |
 
 The question is declined if the score is **below** the threshold; a score equal to it is answered.
 
-Where 0.0325 comes from is in Section 6.5. It looks tiny because reranker scores on this corpus are bimodal: clear matches score 0.5 to 1.0, while long scenario questions score low even when retrieval is right (median 0.117 for questions over 25 words vs 0.908 for 15 words or fewer).
+Where the calibrated 0.0325 comes from, and why the final value is 0.01, is in Section 6.5. The values look tiny because reranker scores on this corpus are bimodal: clear matches score 0.5 to 1.0, while long scenario questions score low even when retrieval is right (median 0.117 for questions over 25 words vs 0.908 for 15 words or fewer).
 
 Optional, **off**: `context_min_ratio` (drop chunks scoring below a fraction of the top score). On gold v1 any ratio dropped correct chunks (hit@5 0.926 -> 0.852 at 0.1), because a relevant provision can score far below the top one (2026-11-12).
 
@@ -481,7 +481,7 @@ React + TypeScript + Tailwind + shadcn/ui on Vite. Types are generated from the 
 | `retrieval.max_chunks` | 12 | design | Top 5 + at most 7 expansions; keeps the prompt short |
 | `retrieval.reverse_amendment_cap` | 3 | design | One amending chunk can touch many subsections |
 | `retrieval.exclude_placeholders_from_dense` | true | measured | Nonsense queries landed on near-empty placeholders (M2/M3) |
-| `retrieval.abstention_threshold.hybrid_rerank` | 0.0325 | **calibrated** | Gold v1, 10% budget (Section 6.5) |
+| `retrieval.abstention_threshold.hybrid_rerank` | 0.01 | **experiment** | Pre-registered A/B/C on a fresh set, 2026-12-05 (Section 6.5). Calibrated value 0.0325 (gold v1, 10% budget) |
 | `retrieval.abstention_threshold.dense` / `hybrid` | 0.5598 | **calibrated** | Same rule; gold v2 (was 0.5555 on gold v1) |
 | `retrieval.language_gate.min_words` | 3 | design | Detection on 1 or 2 words is unreliable |
 | `retrieval.language_gate.min_english_share` | 0.3 | measured | 27 questions: English / mixed >= 0.4, Malay <= 0.17 |
@@ -561,6 +561,20 @@ Then the modes are compared on how many out-of-scope questions each declines at 
 Only in-scope scores are candidates: between two of them the in-scope rate does not change, so the highest allowed threshold is always one of them.
 
 The same rule on dense / hybrid cosines gave 0.5555. **Recalibrated on gold v2 (2026-11-30):** hybrid + rerank 0.0325 again (60 in-scope items, 6 may be declined; the 7th lowest is still 0.0325); dense / hybrid 0.5598.
+
+**Final value 0.01 (author's decision, 2026-12-05; plan `docs/plans/2026-12-05-rescue-gate.md`, devlog `docs/devlog/2026-12-05_rescue-gate-fresh-set.md`).**
+- **Why:** the calibrated 0.0325 declined many in-scope questions written in everyday words. The reranker's absolute score follows statutory vocabulary, so "my boss cut my salary" scores about 0.003 even when the right provision ranks first.
+- **Arms**, pre-registered on a fresh, externally sourced set (`data/eval/rescue_fresh_v1.jsonl`: 40 in scope, 20 out of scope), two end-to-end runs:
+  - A: 0.0325;
+  - B: 0.01;
+  - C: 0.0325 plus an LLM rescue check below it.
+- **Fresh set, run 1 / run 2:** in scope not answered A 12 / 14, B 9 / 10, C 6 / 9; out of scope answered A 0 / 1, B 0 / 1, C 0 / 3.
+- **Verdict:** B met every criterion, and its newly answered fresh items were read as accurate (one partial). C failed:
+  - it answered out-of-scope questions (EIS, retirement age);
+  - its rescue decisions agreed between runs on 92.3% of items, below the 95% bar.
+- **Gold v2 (seen):** in scope answered 49 to 54, out of scope answered unchanged.
+- **0.01 was read off previously seen data** (the 12-05 score distribution), not calibrated by the Section 6.5 rule. The 5-fold rates in Section 6.6 describe the calibration rule at 0.0325, not 0.01. Report B with the fresh-set numbers.
+- **Known failure: GH-IS-09** (Section 9).
 
 ### 6.6 Why 5-fold cross-validation, and the numbers to report
 
@@ -721,6 +735,10 @@ Before any change: note the current index version, and save a retrieval baseline
 - **A chosen meaning carries over only if the browser history includes the clarification** (a clarify turn sends its options as its answer, 2026-12-02). Resolver probes: 20/20 kept the chosen meaning with it, 1/10 to 20/20 flipped without the full fix.
 - **Clarification depends on the resolver noticing the ambiguity.** CLARIFY was never produced on gold v2 or the noisy set (0/117), only on the development case; an ambiguous question it misses is searched as one meaning, which `interpreted_as` shows.
 - **Query understanding (2026-12-01):** the noisy everyday set is synthetic and small (30 / 10). Rewritten questions make retrieval non-deterministic (32/40 identical text when repeated). The number check is literal ("x1.5", "10:00 p.m."), so some rewrites are rejected; inside a conversation that gives a clarification request (2/77 standalone questions in the independence test). Malay is still declined.
+- **Gate 0.01 (final, 2026-12-05) has one known wrong answer: GH-IS-09** ("serving my notice, last pay on payday or my last day?"). EA s.20 (wages by the day the contract ends) is dense rank 1 but reranker rank 13 (0.00045), so the context holds only s.19 (the seven-day rule). The top score 0.0297 is below 0.0325, so A declined the question; B answers it, wrongly (2/2 experiment runs, and the validation run).
+  - The answer states a negative ("final wages need not come on the last day"), breaking prompt rule 10.
+  - Kept as a known-failing regression case (`GATE_B_REGRESSION` in `scripts/query_understanding_eval.py`) and not fixed. Possible fixes for future work: always keep the dense top-1 chunk; an s.19 to s.20 link in the metadata; legal-wording rewrite in the resolver.
+- **Out-of-scope safety at 0.01 rests more on the generator:** B passes twice as many fresh out-of-scope questions through the gate (8 vs 4 of 20), and the model refused all 8. The fresh set has only 20 out-of-scope items.
 - **Faithfulness, not legal correctness:** a correctly cited answer can still misread the law; that is checked by reading, not measured automatically.
 
 ---

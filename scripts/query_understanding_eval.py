@@ -53,6 +53,12 @@ REGRESSION = [
     ("wat is judicial review", None, "not answered", None),
     ("private employment agency licence fee how much", "sabah", "not answered", None),
 ]
+# Run by regression() only, kept out of REGRESSION (the recorded prompt-experiment item set).
+# GH-IS-09 (2026-12-05): at gate 0.01 answered wrongly without EA s.20 (final wages by the last day); known failing.
+GATE_B_REGRESSION = [
+    ("I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+     "peninsular", "answered", "EA1955_s20"),
+]
 
 # Multi-turn cases (2026-12-02): a meaning settled by a picked clarification must carry over, unless the user
 # changes it. History as the browser sends it: the clarify turn carries its message and options.
@@ -90,7 +96,7 @@ def regression():
                 "cited": cited, "ms": round((time.perf_counter() - start) * 1000)}
 
     with ThreadPoolExecutor(4) as pool:
-        rows = list(pool.map(run, REGRESSION))
+        rows = list(pool.map(run, REGRESSION + GATE_B_REGRESSION))
     for r in rows:
         print(f"{'PASS' if r['ok'] else 'FAIL'} {r['outcome']:20} {r['ms']:6}ms | {r['question']}\n"
               f"      interpreted_as: {r['interpreted_as']} | options: {r['options']} | cited: {r['cited'][:3]}")

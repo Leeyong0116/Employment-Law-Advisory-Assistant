@@ -1,0 +1,39 @@
+[
+ {
+  "query": "I've handed in my resignation and I'm working out my one month. Will my last pay come on the usual payday or on my last day?",
+  "dense_rank": 1,
+  "bm25_rank": 179,
+  "rrf_rank": 7,
+  "rerank_rank": 13,
+  "rerank_score": 0.00045,
+  "rerank_top5": [
+   [
+    "EA1955_s19_1",
+    0.0297
+   ],
+   [
+    "EA1955_s19_2",
+    0.01901
+   ],
+   [
+    "EA1955_s59_3",
+    0.00236
+   ],
+   [
+    "TLB1980_r12_1",
+    0.00151
+   ],
+   [
+    "TLB1980_r6_1",
+    0.00129
+   ]
+  ],
+  "context": [
+   "EA1955_s19_1",
+   "EA1955_s19_2",
+   "EA1955_s59_3",
+   "TLB1980_r12_1",
+   "TLB1980_r6_1"
+  ]
+ }
+]

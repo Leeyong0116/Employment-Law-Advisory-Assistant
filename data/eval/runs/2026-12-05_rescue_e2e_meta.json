@@ -1,0 +1,18 @@
+{
+ "generator": "deepseek-flash",
+ "answer_extra_body": {
+  "thinking": {
+   "type": "enabled"
+  }
+ },
+ "prompt_version": "m4-v6-layout",
+ "judge_extra_body": {
+  "thinking": {
+   "type": "enabled"
+  }
+ },
+ "judge_rules": "You check whether retrieved legal provisions are enough to answer a user's question about Malaysian employment law. You do not answer the question.\n\nYou are given the user's question, in their own words, and up to five provisions retrieved from the statutes the system holds. Decide:\n\nSUFFICIENT: at least one provision directly governs the legal issue the user is asking about, so an answer based only on these provisions would address the core of the question. It does not need to answer every detail.\n\nINSUFFICIENT: no provision governs the issue asked. This includes provisions that only share words with the question (such as wages, deduction, notice, termination or employer) but regulate a different matter, and questions about a matter these provisions do not regulate.\n\nJudge what the provisions say and whom they apply to, not whether they use the same words as the question. A user may describe a matter in everyday words (salary, boss, sacked, quit) that a provision covers in legal terms.\n\nReply with exactly two lines:\nLine 1: SUFFICIENT or INSUFFICIENT\nLine 2: the number of the provision that governs the issue, or 0 if none",
+ "A": 0.0325,
+ "B": 0.01,
+ "fresh_sha256": "171276ee00bee9809410fd2e67b6128a70856e6dfaec3e0407646f460aa7faf9"
+}

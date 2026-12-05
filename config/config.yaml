@@ -393,7 +393,8 @@ retrieval:
   abstention_threshold:
     dense: 0.5598
     hybrid: 0.5598
-    hybrid_rerank: 0.0325
+    # Final FYP value, B, author 2026-12-05 (plan docs/plans/2026-12-05-rescue-gate.md). A (calibrated): 0.0325; set back to revert.
+    hybrid_rerank: 0.01
   # Share of English words needed to pass; measured on 27 questions, see
   # src/retrieval/language.py.
   language_gate:
