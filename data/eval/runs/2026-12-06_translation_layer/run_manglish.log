@@ -1,0 +1,102 @@
+ Container getright-db Running 
+ Container getright-db Waiting 
+ Container getright-db Healthy 
+ Container fyp-employment-law-chatbot-ml-run-5e1ac96d6c1d Creating 
+ Container fyp-employment-law-chatbot-ml-run-5e1ac96d6c1d Created 
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 1324.34it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<02:26,  2.64it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 205.17it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  34%|███▍      | 133/393 [00:00<00:00, 1327.46it/s]Loading weights:  73%|███████▎  | 286/393 [00:00<00:00, 1436.38it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 1576.07it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (635 > 512). Running this sequence through the model will result in indexing errors
+1 MG-01 abstained low_score | Can my employer deduct RM150 from my wages because I was late 3 times?
+1 MG-02 abstained low_score | My employer says no overtime pay is required for managers, but I am not a manager, only a 
+1 MG-03 answered None | My wages have not been paid and it is already the 10th of the month; HR says to wait. How 
+1 MG-04 answered None | I was dismissed after 2 years of employment without notice; can I claim anything?
+1 MG-05 insufficient_context None | My employer did not grant me leave for my wedding, even though I applied 3 months in advan
+1 MG-06 answered None | Can my employer deduct RM300 from my wages because I took 2 days of sick leave?
+1 MG-07 abstained low_score | If I am required to work on Chinese New Year, am I entitled to triple pay?
+1 MG-08 insufficient_context None | If I resign now, must I serve the one-month notice period or may I pay salary in lieu of n
+1 MG-09 answered None | My employer has asked me to resign, otherwise they will terminate me. Is that fair?
+1 MG-10 answered None | My medical certificate is for 2 days but my employer counts it as unpaid leave; is that al
+1 MG-11 answered None | If I am on a daily rate, what is the rate of pay for work on a public holiday — double or 
+1 MG-12 abstained low_score | I am not sure whether my employer has contributed to SOCSO for me; my payslip does not sho
+1 MG-13 answered None | Can my employer refuse overtime pay for this month and instead give replacement leave for 
+1 MG-14 abstained low_score | I am 7 months pregnant and my employer has suddenly said that they want to transfer me to 
+1 MG-15 answered None | Can annual leave be carried forward? My balance is still 8 days.
+1 MG-16 answered None | If a company closes down, can an employee who has just joined for 6 months get compensatio
+1 MG-17 insufficient_context None | My employer deducts RM80 from my wages every month for a uniform, and they never asked me 
+1 MG-18 abstained low_score | My colleague was terminated because she posted about the company on Facebook. Can the comp
+1 MG-19 insufficient_context None | My employer is forcing all employees to take one week of unpaid leave, but I do not want t
+1 MG-20 answered None | My employment contract states a probation period of 3 months, but I have now been employed
+1 MG-21 answered None | Are part-time employees entitled to annual leave?
+1 MG-22 insufficient_context None | My employer says that if I take maternity leave, my bonus this year will be cancelled. Is 
+1 MG-23 answered None | My last day of work was 31 January, and until now in March I still have not received my fi
+1 MG-24 answered None | Am I entitled to a rest day when I have worked 7 days a week for 2 months?
+1 MG-25 insufficient_context None | My supervisor scolded me in front of everyone and said I do not need to come to work tomor
+1 MG-26 answered None | My employer has not paid my overtime for 3 months, totalling around RM1,200.
+1 MG-27 abstained low_score | How much retrenchment benefit am I entitled to? I have worked here for more than 4 years.
+1 MG-28 answered None | My employment agreement states a notice period of 2 months, but I want to leave earlier. I
+1 MG-29 answered None | My employer never provides payslips; every month my wages are just banked into my account.
+1 MG-30 abstained low_score | Can my employer reduce everyone's wages by 20% because sales have dropped, if the reductio
+2 MG-01 answered None | Can my employer deduct RM150 from my wages because I was late three times?
+2 MG-02 abstained low_score | My employer says no overtime pay is required for managers, but I am not a manager, only a 
+2 MG-03 answered None | My wages have not been paid and it is already the 10th of the month; HR says to wait. How 
+2 MG-04 answered None | I was dismissed after 2 years of employment without notice; can I claim anything?
+2 MG-05 insufficient_context None | My employer did not grant me leave for my wedding, although I applied 3 months in advance.
+2 MG-06 answered None | Can my employer deduct RM300 from my wages because I took 2 days of sick leave?
+2 MG-07 abstained low_score | If I am required to work on Chinese New Year, am I entitled to triple pay?
+2 MG-08 insufficient_context None | If I resign now, must I serve the one-month notice period or may I pay salary in lieu of n
+2 MG-09 answered None | My employer has asked me to resign, otherwise they will terminate me. Is that fair?
+2 MG-10 answered None | My medical certificate is for 2 days but my employer counts it as unpaid leave; is that al
+2 MG-11 answered None | If I am on a daily rate, is the wage for work on a public holiday double or triple?
+2 MG-12 abstained low_score | I am not sure whether my employer has contributed to SOCSO for me; my payslip does not sho
+2 MG-13 answered None | Can my employer refuse overtime pay for this month and replace all overtime with replaceme
+2 MG-14 abstained low_score | I am 7 months pregnant and my employer has suddenly said that they want to transfer me to 
+2 MG-15 answered None | Can annual leave be carried forward? My annual leave balance is still 8 days.
+2 MG-16 abstained low_score | If a company closes down, can a staff member who joined just 6 months ago get compensation
+2 MG-17 answered None | Is my employer allowed to deduct RM80 from my wages every month for a uniform when I never
+2 MG-18 abstained low_score | My colleague was terminated because she posted about the company on Facebook. Can the comp
+2 MG-19 insufficient_context None | My employer is forcing all employees to take one week of unpaid leave, but I do not want t
+2 MG-20 answered None | My employment contract states a probation period of 3 months, but I have now been employed
+2 MG-21 insufficient_context None | Are part-time employees entitled to annual leave?
+2 MG-22 insufficient_context None | My employer says that if I take maternity leave, my bonus this year will be cancelled. Is 
+2 MG-23 answered None | My last day of work was 31 January, and until now in March I have not received my final wa
+2 MG-24 answered None | Am I entitled to a rest day when I have worked 7 days a week for 2 months?
+2 MG-25 insufficient_context None | My supervisor scolded me in front of everyone and said I do not need to come to work tomor
+2 MG-26 answered None | My employer has not paid my overtime for 3 months, totalling around RM1,200.
+2 MG-27 abstained low_score | How much retrenchment benefit am I entitled to? I have worked here for more than 4 years.
+2 MG-28 answered None | My employment agreement states a notice period of two months, but I want to leave earlier.
+2 MG-29 answered None | My employer never provides payslips; every month the wages are just banked into my account
+2 MG-30 abstained low_score | Can my employer reduce everyone's wages by 20% because sales have dropped, if the reductio
+{
+ "balance_before": [
+  {
+   "currency": "USD",
+   "total_balance": "0.10",
+   "granted_balance": "0.00",
+   "topped_up_balance": "0.10"
+  },
+  {
+   "currency": "CNY",
+   "total_balance": "12.62",
+   "granted_balance": "0.00",
+   "topped_up_balance": "12.62"
+  }
+ ],
+ "started": "2026-12-06 16:49:18",
+ "balance_after": [
+  {
+   "currency": "CNY",
+   "total_balance": "12.35",
+   "granted_balance": "0.00",
+   "topped_up_balance": "12.35"
+  },
+  {
+   "currency": "USD",
+   "total_balance": "0.10",
+   "granted_balance": "0.00",
+   "topped_up_balance": "0.10"
+  }
+ ],
+ "estimated_usd_peak": 0.161,
+ "records": 60
+}

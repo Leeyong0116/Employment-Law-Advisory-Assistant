@@ -1,0 +1,269 @@
+{
+ "models": {
+  "deepseek-flash (thinking on)": {
+   "weighted_mean_run1": 4.88,
+   "dimension_means": {
+    "M": 4.99,
+    "C": 4.74,
+    "I": 4.97,
+    "T": 4.98,
+    "E": 4.49,
+    "P": 5,
+    "S": 4.88
+   },
+   "weighted_by_category": {
+    "ms": 4.978,
+    "manglish": 4.66,
+    "zh": 4.98,
+    "en-my": 5.0,
+    "mixed": 4.937
+   },
+   "weighted_malaysian_65": 4.822,
+   "weighted_zh_hans_hant": [
+    5.0,
+    4.95
+   ],
+   "critical_errors_both_runs": 1,
+   "critical_by_category": {
+    "ms": 0,
+    "manglish": 1,
+    "zh": 0,
+    "en-my": 0,
+    "mixed": 0
+   },
+   "critical_malaysian_65": 1,
+   "critical_types": {
+    "commentary": 0,
+    "hallucination": 0,
+    "intent_swap": 1,
+    "meaning": 0,
+    "missing_amount": 0,
+    "negation": 0,
+    "subject": 0,
+    "untranslated": 0
+   },
+   "items_with_any_deduction": 26,
+   "items_at_3_or_less": 19,
+   "not_normalised_outputs_both_runs": 25,
+   "unchanged_non_english_outputs_both_runs": 25,
+   "strict_fail_outputs_both_runs": 2,
+   "gate_fail_outputs_both_runs": 0,
+   "missing_keep_outputs_both_runs": 0,
+   "qmark_mismatch_run1": 0,
+   "commentary_pattern_run1": 3,
+   "en_controls_exact": [
+    15,
+    15
+   ],
+   "exact_match_runs": 39,
+   "semantic_consistent_runs": 95,
+   "calls": 200,
+   "failed_calls": 0,
+   "retries": 0,
+   "finish_reasons": {
+    "stop": 200
+   },
+   "model_returned": [
+    "deepseek-flash"
+   ],
+   "leading_or_trailing_whitespace_raw": 0,
+   "latency_ms": {
+    "mean": 748,
+    "median": 687,
+    "p95": 1228
+   },
+   "tokens": {
+    "prompt": 54076,
+    "completion": 20206,
+    "total": 74282,
+    "reasoning_reported": 16141
+   },
+   "cost": 0.0367,
+   "currency": "USD",
+   "cost_per_1000_queries": 0.183,
+   "critical_manglish_30": 1,
+   "weighted_manglish_30": 4.66
+  },
+  "gemini-4-hydrogen": {
+   "weighted_mean_run1": 4.974,
+   "dimension_means": {
+    "M": 4.97,
+    "C": 4.98,
+    "I": 4.97,
+    "T": 4.99,
+    "E": 4.93,
+    "P": 5,
+    "S": 4.98
+   },
+   "weighted_by_category": {
+    "ms": 4.978,
+    "manglish": 4.95,
+    "zh": 4.98,
+    "en-my": 5.0,
+    "mixed": 4.987
+   },
+   "weighted_malaysian_65": 4.967,
+   "weighted_zh_hans_hant": [
+    4.967,
+    5.0
+   ],
+   "critical_errors_both_runs": 2,
+   "critical_by_category": {
+    "ms": 0,
+    "manglish": 2,
+    "zh": 0,
+    "en-my": 0,
+    "mixed": 0
+   },
+   "critical_malaysian_65": 2,
+   "critical_types": {
+    "commentary": 0,
+    "hallucination": 0,
+    "intent_swap": 2,
+    "meaning": 0,
+    "missing_amount": 0,
+    "negation": 0,
+    "subject": 0,
+    "untranslated": 0
+   },
+   "items_with_any_deduction": 8,
+   "items_at_3_or_less": 5,
+   "not_normalised_outputs_both_runs": 2,
+   "unchanged_non_english_outputs_both_runs": 2,
+   "strict_fail_outputs_both_runs": 0,
+   "gate_fail_outputs_both_runs": 0,
+   "missing_keep_outputs_both_runs": 0,
+   "qmark_mismatch_run1": 0,
+   "commentary_pattern_run1": 5,
+   "en_controls_exact": [
+    15,
+    15
+   ],
+   "exact_match_runs": 52,
+   "semantic_consistent_runs": 99,
+   "calls": 200,
+   "failed_calls": 0,
+   "retries": 0,
+   "finish_reasons": {
+    "stop": 200
+   },
+   "model_returned": [
+    "gemini-4-hydrogen"
+   ],
+   "leading_or_trailing_whitespace_raw": 0,
+   "latency_ms": {
+    "mean": 2660,
+    "median": 2529,
+    "p95": 4036
+   },
+   "tokens": {
+    "prompt": 59540,
+    "completion": 4145,
+    "total": 106812,
+    "reasoning_reported": 0
+   },
+   "cost": 0.4439,
+   "currency": "USD",
+   "cost_per_1000_queries": 2.219,
+   "critical_manglish_30": 2,
+   "weighted_manglish_30": 4.95
+  },
+  "ilmu-v3.1": {
+   "weighted_mean_run1": 4.916,
+   "dimension_means": {
+    "M": 4.92,
+    "C": 4.92,
+    "I": 4.93,
+    "T": 4.94,
+    "E": 4.77,
+    "P": 4.97,
+    "S": 4.94
+   },
+   "weighted_by_category": {
+    "ms": 4.963,
+    "manglish": 4.85,
+    "zh": 4.965,
+    "en-my": 5.0,
+    "mixed": 4.837
+   },
+   "weighted_malaysian_65": 4.882,
+   "weighted_zh_hans_hant": [
+    4.958,
+    4.975
+   ],
+   "critical_errors_both_runs": 5,
+   "critical_by_category": {
+    "ms": 0,
+    "manglish": 2,
+    "zh": 0,
+    "en-my": 0,
+    "mixed": 3
+   },
+   "critical_malaysian_65": 5,
+   "critical_types": {
+    "commentary": 0,
+    "hallucination": 0,
+    "intent_swap": 3,
+    "meaning": 0,
+    "missing_amount": 0,
+    "negation": 0,
+    "subject": 0,
+    "untranslated": 2
+   },
+   "items_with_any_deduction": 22,
+   "items_at_3_or_less": 9,
+   "not_normalised_outputs_both_runs": 6,
+   "unchanged_non_english_outputs_both_runs": 8,
+   "strict_fail_outputs_both_runs": 6,
+   "gate_fail_outputs_both_runs": 0,
+   "missing_keep_outputs_both_runs": 0,
+   "qmark_mismatch_run1": 0,
+   "commentary_pattern_run1": 3,
+   "en_controls_exact": [
+    15,
+    15
+   ],
+   "exact_match_runs": 88,
+   "semantic_consistent_runs": 98,
+   "calls": 200,
+   "failed_calls": 0,
+   "retries": 0,
+   "finish_reasons": {
+    "stop": 200
+   },
+   "model_returned": [
+    "ilmu-v3.1"
+   ],
+   "leading_or_trailing_whitespace_raw": 200,
+   "latency_ms": {
+    "mean": 280,
+    "median": 258,
+    "p95": 406
+   },
+   "tokens": {
+    "prompt": 50490,
+    "completion": 4269,
+    "total": 54759,
+    "reasoning_reported": 0
+   },
+   "cost": 0.2919,
+   "currency": "RM",
+   "cost_per_1000_queries": 1.459,
+   "critical_manglish_30": 2,
+   "weighted_manglish_30": 4.85
+  }
+ },
+ "decisions": {
+  "Q1_malaysian_65": "no measurable advantage",
+  "Q2_manglish_30": "no measurable advantage",
+  "Q5_gemini_justifies_cost": false,
+  "Q6_selected": "deepseek-flash (thinking on)",
+  "Q6_within_margin_of_best": [
+   "deepseek-flash (thinking on)",
+   "gemini-4-hydrogen"
+  ],
+  "Q6_decided_by": "pre-registered tie-break",
+  "Q7_architecture_change": "not sufficient (draft_unverified data, Claude-only scoring, no human review)",
+  "usd_per_rm_assumed": 4.2
+ }
+}

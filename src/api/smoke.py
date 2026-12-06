@@ -78,9 +78,17 @@ def run() -> dict:
 
     malay = client.post("/api/ask", json={"query": MALAY, "region": "sabah"})
     m = malay.json()
-    check("Malay question abstains (language)",
-          malay.status_code == 200 and m["status"] == "abstained" and m["abstention"]["reason"] == "language",
-          {"status_code": malay.status_code, "status": m.get("status")})
+    if config["api"].get("translation", False):  # plan 2026-12-06: translated, searched in English
+        reason = (m.get("abstention") or {}).get("reason")
+        check("Malay question is translated (shown as interpreted_as, not declined on language)",
+              malay.status_code == 200 and reason != "language" and bool(m.get("interpreted_as"))
+              and m.get("query") == MALAY,
+              {"status_code": malay.status_code, "status": m.get("status"), "reason": reason,
+               "interpreted_as": m.get("interpreted_as")})
+    else:
+        check("Malay question abstains (language)",
+              malay.status_code == 200 and m["status"] == "abstained" and m["abstention"]["reason"] == "language",
+              {"status_code": malay.status_code, "status": m.get("status")})
 
     oos = client.post("/api/ask", json={"query": out_of_scope["question"], "region": out_of_scope["region"]})
     o = oos.json()

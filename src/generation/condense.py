@@ -109,6 +109,7 @@ class Resolution:
     decision: Literal["keep", "rewrite", "unclear", "clarify"]
     query: str  # what is searched: the user's exact text for keep, unclear and clarify
     options: tuple[str, ...] = ()  # clarify: the two meanings offered to the user (never searched on a guess)
+    translation: str | None = None  # the checked English text of a question the language gate stopped (translate.py)
 
 
 def format_history(turns: Sequence[Turn]) -> str:

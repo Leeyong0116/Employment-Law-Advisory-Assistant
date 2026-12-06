@@ -264,3 +264,100 @@ def test_a_low_score_decline_is_final_no_retry():
     engine, retriever = _understanding(FakeAnswerer())
     answer = engine.ask("NOMATCH question", "peninsular")
     assert retriever.calls == 1 and answer.abstention.reason == "low_score"
+
+
+# Translation of questions the language gate stops (plan docs/plans/2026-12-06-translation-layer.md)
+
+ENGLISH = "How many days of sick leave do I get?"
+
+
+def _translating(answerer, understand=True):
+    engine, retriever, _ = engine_with([answerer])
+    engine.config = {**engine.config, "api": {**engine.config["api"], "translation": True,
+                                              "query_understanding": understand}}
+    return engine, retriever
+
+
+def test_an_english_question_is_never_translated():
+    answerer = FakeAnswerer(translation=ENGLISH)
+    engine, retriever = _translating(answerer)
+    engine.ask("sick leave days", "peninsular")
+    assert answerer.translated == [] and retriever.seen[0][0] == "sick leave days"
+
+
+def test_a_stopped_question_is_translated_understood_searched_and_shown_in_english():
+    answerer = FakeAnswerer(translation=ENGLISH)
+    engine, retriever = _translating(answerer)
+    answer = engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert answerer.translated == ["Berapa hari cuti sakit?"]
+    assert answerer.resolved == [(ENGLISH, [])]
+    assert retriever.seen[0][0] == ENGLISH
+    assert answerer.originals == [ENGLISH]  # the answer model never sees the Malay text
+    assert answer.status == "answered" and answer.query == "Berapa hari cuti sakit?" and answer.interpreted_as == ENGLISH
+
+
+def test_a_translated_question_that_the_resolver_rewrites_shows_the_rewrite():
+    from src.generation.condense import Resolution
+    rewrite = "How many days of paid sick leave is an employee entitled to?"
+    answerer = FakeAnswerer(translation=ENGLISH, resolution=Resolution("rewrite", rewrite))
+    engine, retriever = _translating(answerer)
+    answer = engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert retriever.seen[0][0] == rewrite and answerer.originals == [ENGLISH] and answer.interpreted_as == rewrite
+
+
+def test_with_understanding_off_a_translation_is_searched_as_is():
+    answerer = FakeAnswerer(translation=ENGLISH)
+    engine, retriever = _translating(answerer, understand=False)
+    answer = engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert answerer.resolved == [] and retriever.seen[0][0] == ENGLISH and answer.interpreted_as == ENGLISH
+
+
+def test_a_refused_translation_gives_the_language_decline_and_no_search_of_a_guess():
+    answerer = FakeAnswerer(translation=None)  # the check refused it (Malay left in, empty)
+    engine, retriever = _translating(answerer)
+    answer = engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert answerer.translated == ["Berapa hari cuti sakit?"] and answerer.resolved == []
+    assert answer.abstention.reason == "language" and answer.interpreted_as is None
+
+
+def test_a_failed_translation_call_gives_the_language_decline():
+    class Failing(FakeAnswerer):
+        def translate(self, question):
+            raise GeneratorError("the generator returned HTTP 500")
+
+    answerer = Failing()
+    engine, _ = _translating(answerer)
+    answer = engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert answer.abstention.reason == "language" and answerer.resolved == []
+
+
+def test_an_expired_session_during_translation_drops_the_answerer():
+    class Expired(FakeAnswerer):
+        def translate(self, question):
+            raise SessionExpired("login page")
+
+    engine, _ = _translating(Expired())
+    with pytest.raises(SessionExpired):
+        engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert engine._answerer is None
+
+
+def test_with_translation_off_a_stopped_question_is_declined_untranslated():
+    answerer = FakeAnswerer(translation=ENGLISH)
+    engine, _, _ = engine_with([answerer])
+    assert engine.ask("Berapa hari cuti sakit?", "sabah").abstention.reason == "language"
+    assert answerer.translated == []
+
+
+def test_a_non_english_follow_up_is_translated_then_resolved_with_its_history():
+    answerer = FakeAnswerer(translation="Is it paid?")
+    engine, retriever = _translating(answerer)
+    engine.ask("Berapa dibayar?", "sabah", [_turn()])
+    assert answerer.translated == ["Berapa dibayar?"] and answerer.resolved == [("Is it paid?", [_turn()])]
+
+
+def test_logs_never_contain_the_translation(caplog):
+    caplog.set_level(logging.DEBUG, logger="getright.api")
+    engine, _ = _translating(FakeAnswerer(translation=ENGLISH))
+    engine.ask("Berapa hari cuti sakit?", "sabah")
+    assert "sick leave" not in caplog.text and "cuti" not in caplog.text and "translation=ok" in caplog.text

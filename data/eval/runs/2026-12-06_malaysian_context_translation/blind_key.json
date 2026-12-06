@@ -1,0 +1,502 @@
+{
+ "BM-01": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "BM-02": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "BM-03": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "BM-04": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-05": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "BM-06": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-07": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-08": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-09": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "BM-10": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-11": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "BM-12": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "BM-13": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-14": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "BM-15": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "BM-16": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "BM-17": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "BM-18": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "BM-19": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "BM-20": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-01": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-02": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-03": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-04": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-05": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-06": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-07": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-08": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-09": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-10": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-11": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-12": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-13": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-14": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-15": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-16": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-17": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-18": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-19": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-20": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-21": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-22": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-23": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-24": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-25": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-26": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MG-27": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MG-28": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-29": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MG-30": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "ZH-01": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "ZH-02": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-03": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-04": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "ZH-05": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-06": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-07": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-08": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-09": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-10": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-11": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-12": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-13": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-14": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-15": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ZH-16": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "ZH-17": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-18": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-19": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ZH-20": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-01": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-02": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MX-03": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-04": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MX-05": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MX-06": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "MX-07": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-08": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-09": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-10": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-11": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-12": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "MX-13": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MX-14": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "MX-15": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-01": {
+  "X": "ilmu-v3.1",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "gemini-4-hydrogen"
+ },
+ "ME-02": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-03": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ME-04": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-05": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "ilmu-v3.1",
+  "Z": "gemini-4-hydrogen"
+ },
+ "ME-06": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-07": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-08": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-09": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-10": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ME-11": {
+  "X": "gemini-4-hydrogen",
+  "Y": "deepseek-flash (thinking on)",
+  "Z": "ilmu-v3.1"
+ },
+ "ME-12": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ME-13": {
+  "X": "ilmu-v3.1",
+  "Y": "gemini-4-hydrogen",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ME-14": {
+  "X": "gemini-4-hydrogen",
+  "Y": "ilmu-v3.1",
+  "Z": "deepseek-flash (thinking on)"
+ },
+ "ME-15": {
+  "X": "deepseek-flash (thinking on)",
+  "Y": "gemini-4-hydrogen",
+  "Z": "ilmu-v3.1"
+ }
+}

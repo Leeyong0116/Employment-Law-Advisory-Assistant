@@ -1,0 +1,801 @@
+1 BM-01 ilmu-v3.1 ok 303 ms
+1 BM-01 deepseek-flash (thinking on) ok 574 ms
+1 BM-01 gemini-4-hydrogen ok 2834 ms
+   spent: ilmu-v3.1 RM 0.0016, deepseek-flash (thinking on) USD 0.0002, gemini-4-hydrogen USD 0.0026
+1 BM-02 deepseek-flash (thinking on) ok 646 ms
+1 BM-02 gemini-4-hydrogen ok 2587 ms
+1 BM-02 ilmu-v3.1 ok 248 ms
+   spent: ilmu-v3.1 RM 0.0031, deepseek-flash (thinking on) USD 0.0004, gemini-4-hydrogen USD 0.0049
+1 BM-03 gemini-4-hydrogen ok 2579 ms
+1 BM-03 ilmu-v3.1 ok 283 ms
+1 BM-03 deepseek-flash (thinking on) ok 446 ms
+   spent: ilmu-v3.1 RM 0.0046, deepseek-flash (thinking on) USD 0.0005, gemini-4-hydrogen USD 0.0082
+1 BM-04 ilmu-v3.1 ok 279 ms
+1 BM-04 deepseek-flash (thinking on) ok 583 ms
+1 BM-04 gemini-4-hydrogen ok 2224 ms
+   spent: ilmu-v3.1 RM 0.0062, deepseek-flash (thinking on) USD 0.0007, gemini-4-hydrogen USD 0.0107
+1 BM-05 deepseek-flash (thinking on) ok 796 ms
+1 BM-05 gemini-4-hydrogen ok 2509 ms
+1 BM-05 ilmu-v3.1 ok 426 ms
+   spent: ilmu-v3.1 RM 0.0077, deepseek-flash (thinking on) USD 0.0009, gemini-4-hydrogen USD 0.0136
+1 BM-06 gemini-4-hydrogen ok 2168 ms
+1 BM-06 ilmu-v3.1 ok 219 ms
+1 BM-06 deepseek-flash (thinking on) ok 732 ms
+   spent: ilmu-v3.1 RM 0.0092, deepseek-flash (thinking on) USD 0.0011, gemini-4-hydrogen USD 0.0152
+1 BM-07 ilmu-v3.1 ok 258 ms
+1 BM-07 deepseek-flash (thinking on) ok 1053 ms
+1 BM-07 gemini-4-hydrogen ok 1741 ms
+   spent: ilmu-v3.1 RM 0.0107, deepseek-flash (thinking on) USD 0.0014, gemini-4-hydrogen USD 0.0168
+1 BM-08 deepseek-flash (thinking on) ok 730 ms
+1 BM-08 gemini-4-hydrogen ok 3030 ms
+1 BM-08 ilmu-v3.1 ok 255 ms
+   spent: ilmu-v3.1 RM 0.0122, deepseek-flash (thinking on) USD 0.0016, gemini-4-hydrogen USD 0.0193
+1 BM-09 gemini-4-hydrogen ok 3224 ms
+1 BM-09 ilmu-v3.1 ok 205 ms
+1 BM-09 deepseek-flash (thinking on) ok 478 ms
+   spent: ilmu-v3.1 RM 0.0136, deepseek-flash (thinking on) USD 0.0017, gemini-4-hydrogen USD 0.0225
+1 BM-10 ilmu-v3.1 ok 281 ms
+1 BM-10 deepseek-flash (thinking on) ok 839 ms
+1 BM-10 gemini-4-hydrogen ok 3260 ms
+   spent: ilmu-v3.1 RM 0.0151, deepseek-flash (thinking on) USD 0.0020, gemini-4-hydrogen USD 0.0248
+1 BM-11 deepseek-flash (thinking on) ok 583 ms
+1 BM-11 gemini-4-hydrogen ok 2634 ms
+1 BM-11 ilmu-v3.1 ok 208 ms
+   spent: ilmu-v3.1 RM 0.0165, deepseek-flash (thinking on) USD 0.0021, gemini-4-hydrogen USD 0.0269
+1 BM-12 gemini-4-hydrogen ok 2668 ms
+1 BM-12 ilmu-v3.1 ok 247 ms
+1 BM-12 deepseek-flash (thinking on) ok 562 ms
+   spent: ilmu-v3.1 RM 0.0180, deepseek-flash (thinking on) USD 0.0023, gemini-4-hydrogen USD 0.0300
+1 BM-13 ilmu-v3.1 ok 253 ms
+1 BM-13 deepseek-flash (thinking on) ok 813 ms
+1 BM-13 gemini-4-hydrogen ok 2091 ms
+   spent: ilmu-v3.1 RM 0.0196, deepseek-flash (thinking on) USD 0.0025, gemini-4-hydrogen USD 0.0317
+1 BM-14 deepseek-flash (thinking on) ok 1295 ms
+1 BM-14 gemini-4-hydrogen ok 3309 ms
+1 BM-14 ilmu-v3.1 ok 214 ms
+   spent: ilmu-v3.1 RM 0.0210, deepseek-flash (thinking on) USD 0.0030, gemini-4-hydrogen USD 0.0341
+1 BM-15 gemini-4-hydrogen ok 3309 ms
+1 BM-15 ilmu-v3.1 ok 221 ms
+1 BM-15 deepseek-flash (thinking on) ok 959 ms
+   spent: ilmu-v3.1 RM 0.0225, deepseek-flash (thinking on) USD 0.0032, gemini-4-hydrogen USD 0.0383
+1 BM-16 ilmu-v3.1 ok 220 ms
+1 BM-16 deepseek-flash (thinking on) ok 705 ms
+1 BM-16 gemini-4-hydrogen ok 2768 ms
+   spent: ilmu-v3.1 RM 0.0239, deepseek-flash (thinking on) USD 0.0034, gemini-4-hydrogen USD 0.0400
+1 BM-17 deepseek-flash (thinking on) ok 569 ms
+1 BM-17 gemini-4-hydrogen ok 2058 ms
+1 BM-17 ilmu-v3.1 ok 267 ms
+   spent: ilmu-v3.1 RM 0.0254, deepseek-flash (thinking on) USD 0.0036, gemini-4-hydrogen USD 0.0416
+1 BM-18 gemini-4-hydrogen ok 2547 ms
+1 BM-18 ilmu-v3.1 ok 264 ms
+1 BM-18 deepseek-flash (thinking on) ok 582 ms
+   spent: ilmu-v3.1 RM 0.0269, deepseek-flash (thinking on) USD 0.0038, gemini-4-hydrogen USD 0.0441
+1 BM-19 ilmu-v3.1 ok 193 ms
+1 BM-19 deepseek-flash (thinking on) ok 605 ms
+1 BM-19 gemini-4-hydrogen ok 1917 ms
+   spent: ilmu-v3.1 RM 0.0283, deepseek-flash (thinking on) USD 0.0040, gemini-4-hydrogen USD 0.0457
+1 BM-20 deepseek-flash (thinking on) ok 1111 ms
+1 BM-20 gemini-4-hydrogen ok 3643 ms
+1 BM-20 ilmu-v3.1 ok 299 ms
+   spent: ilmu-v3.1 RM 0.0300, deepseek-flash (thinking on) USD 0.0044, gemini-4-hydrogen USD 0.0496
+1 MG-01 gemini-4-hydrogen ok 2457 ms
+1 MG-01 ilmu-v3.1 ok 370 ms
+1 MG-01 deepseek-flash (thinking on) ok 878 ms
+   spent: ilmu-v3.1 RM 0.0315, deepseek-flash (thinking on) USD 0.0046, gemini-4-hydrogen USD 0.0514
+1 MG-02 ilmu-v3.1 ok 403 ms
+1 MG-02 deepseek-flash (thinking on) ok 554 ms
+1 MG-02 gemini-4-hydrogen ok 2371 ms
+   spent: ilmu-v3.1 RM 0.0330, deepseek-flash (thinking on) USD 0.0048, gemini-4-hydrogen USD 0.0536
+1 MG-03 deepseek-flash (thinking on) ok 933 ms
+1 MG-03 gemini-4-hydrogen ok 3332 ms
+1 MG-03 ilmu-v3.1 ok 292 ms
+   spent: ilmu-v3.1 RM 0.0347, deepseek-flash (thinking on) USD 0.0051, gemini-4-hydrogen USD 0.0566
+1 MG-04 gemini-4-hydrogen ok 3035 ms
+1 MG-04 ilmu-v3.1 ok 240 ms
+1 MG-04 deepseek-flash (thinking on) ok 687 ms
+   spent: ilmu-v3.1 RM 0.0361, deepseek-flash (thinking on) USD 0.0053, gemini-4-hydrogen USD 0.0583
+1 MG-05 ilmu-v3.1 ok 406 ms
+1 MG-05 deepseek-flash (thinking on) ok 828 ms
+1 MG-05 gemini-4-hydrogen ok 2655 ms
+   spent: ilmu-v3.1 RM 0.0375, deepseek-flash (thinking on) USD 0.0055, gemini-4-hydrogen USD 0.0607
+1 MG-06 deepseek-flash (thinking on) ok 871 ms
+1 MG-06 gemini-4-hydrogen ok 3193 ms
+1 MG-06 ilmu-v3.1 ok 244 ms
+   spent: ilmu-v3.1 RM 0.0390, deepseek-flash (thinking on) USD 0.0058, gemini-4-hydrogen USD 0.0640
+1 MG-07 gemini-4-hydrogen ok 2335 ms
+1 MG-07 ilmu-v3.1 ok 209 ms
+1 MG-07 deepseek-flash (thinking on) ok 568 ms
+   spent: ilmu-v3.1 RM 0.0403, deepseek-flash (thinking on) USD 0.0059, gemini-4-hydrogen USD 0.0662
+1 MG-08 ilmu-v3.1 ok 242 ms
+1 MG-08 deepseek-flash (thinking on) ok 574 ms
+1 MG-08 gemini-4-hydrogen ok 3575 ms
+   spent: ilmu-v3.1 RM 0.0418, deepseek-flash (thinking on) USD 0.0061, gemini-4-hydrogen USD 0.0673
+1 MG-09 deepseek-flash (thinking on) ok 1016 ms
+1 MG-09 gemini-4-hydrogen ok 2288 ms
+1 MG-09 ilmu-v3.1 ok 303 ms
+   spent: ilmu-v3.1 RM 0.0432, deepseek-flash (thinking on) USD 0.0064, gemini-4-hydrogen USD 0.0688
+1 MG-10 gemini-4-hydrogen ok 2879 ms
+1 MG-10 ilmu-v3.1 ok 239 ms
+1 MG-10 deepseek-flash (thinking on) ok 919 ms
+   spent: ilmu-v3.1 RM 0.0447, deepseek-flash (thinking on) USD 0.0067, gemini-4-hydrogen USD 0.0703
+1 MG-11 ilmu-v3.1 ok 237 ms
+1 MG-11 deepseek-flash (thinking on) ok 1034 ms
+1 MG-11 gemini-4-hydrogen ok 2583 ms
+   spent: ilmu-v3.1 RM 0.0462, deepseek-flash (thinking on) USD 0.0071, gemini-4-hydrogen USD 0.0718
+1 MG-12 deepseek-flash (thinking on) ok 502 ms
+1 MG-12 gemini-4-hydrogen ok 2949 ms
+1 MG-12 ilmu-v3.1 ok 1334 ms
+   spent: ilmu-v3.1 RM 0.0477, deepseek-flash (thinking on) USD 0.0072, gemini-4-hydrogen USD 0.0747
+1 MG-13 gemini-4-hydrogen ok 2805 ms
+1 MG-13 ilmu-v3.1 ok 289 ms
+1 MG-13 deepseek-flash (thinking on) ok 585 ms
+   spent: ilmu-v3.1 RM 0.0493, deepseek-flash (thinking on) USD 0.0074, gemini-4-hydrogen USD 0.0776
+1 MG-14 ilmu-v3.1 ok 242 ms
+1 MG-14 deepseek-flash (thinking on) ok 741 ms
+1 MG-14 gemini-4-hydrogen ok 2617 ms
+   spent: ilmu-v3.1 RM 0.0508, deepseek-flash (thinking on) USD 0.0076, gemini-4-hydrogen USD 0.0800
+1 MG-15 deepseek-flash (thinking on) ok 563 ms
+1 MG-15 gemini-4-hydrogen ok 2371 ms
+1 MG-15 ilmu-v3.1 ok 237 ms
+   spent: ilmu-v3.1 RM 0.0522, deepseek-flash (thinking on) USD 0.0078, gemini-4-hydrogen USD 0.0829
+1 MG-16 gemini-4-hydrogen ok 2761 ms
+1 MG-16 ilmu-v3.1 ok 259 ms
+1 MG-16 deepseek-flash (thinking on) ok 777 ms
+   spent: ilmu-v3.1 RM 0.0537, deepseek-flash (thinking on) USD 0.0080, gemini-4-hydrogen USD 0.0849
+1 MG-17 ilmu-v3.1 ok 219 ms
+1 MG-17 deepseek-flash (thinking on) ok 1036 ms
+1 MG-17 gemini-4-hydrogen ok 2758 ms
+   spent: ilmu-v3.1 RM 0.0551, deepseek-flash (thinking on) USD 0.0083, gemini-4-hydrogen USD 0.0874
+1 MG-18 deepseek-flash (thinking on) ok 748 ms
+1 MG-18 gemini-4-hydrogen ok 2528 ms
+1 MG-18 ilmu-v3.1 ok 236 ms
+   spent: ilmu-v3.1 RM 0.0566, deepseek-flash (thinking on) USD 0.0085, gemini-4-hydrogen USD 0.0895
+1 MG-19 gemini-4-hydrogen ok 2122 ms
+1 MG-19 ilmu-v3.1 ok 287 ms
+1 MG-19 deepseek-flash (thinking on) ok 712 ms
+   spent: ilmu-v3.1 RM 0.0581, deepseek-flash (thinking on) USD 0.0087, gemini-4-hydrogen USD 0.0909
+1 MG-20 ilmu-v3.1 ok 271 ms
+1 MG-20 deepseek-flash (thinking on) ok 469 ms
+1 MG-20 gemini-4-hydrogen ok 1994 ms
+   spent: ilmu-v3.1 RM 0.0597, deepseek-flash (thinking on) USD 0.0088, gemini-4-hydrogen USD 0.0931
+1 MG-21 deepseek-flash (thinking on) ok 481 ms
+1 MG-21 gemini-4-hydrogen ok 3740 ms
+1 MG-21 ilmu-v3.1 ok 271 ms
+   spent: ilmu-v3.1 RM 0.0610, deepseek-flash (thinking on) USD 0.0090, gemini-4-hydrogen USD 0.0949
+1 MG-22 gemini-4-hydrogen ok 2086 ms
+1 MG-22 ilmu-v3.1 ok 235 ms
+1 MG-22 deepseek-flash (thinking on) ok 673 ms
+   spent: ilmu-v3.1 RM 0.0625, deepseek-flash (thinking on) USD 0.0091, gemini-4-hydrogen USD 0.0969
+1 MG-23 ilmu-v3.1 ok 572 ms
+1 MG-23 deepseek-flash (thinking on) ok 439 ms
+1 MG-23 gemini-4-hydrogen ok 2530 ms
+   spent: ilmu-v3.1 RM 0.0640, deepseek-flash (thinking on) USD 0.0093, gemini-4-hydrogen USD 0.0990
+1 MG-24 deepseek-flash (thinking on) ok 872 ms
+1 MG-24 gemini-4-hydrogen ok 2415 ms
+1 MG-24 ilmu-v3.1 ok 270 ms
+   spent: ilmu-v3.1 RM 0.0655, deepseek-flash (thinking on) USD 0.0095, gemini-4-hydrogen USD 0.1018
+1 MG-25 gemini-4-hydrogen ok 2644 ms
+1 MG-25 ilmu-v3.1 ok 389 ms
+1 MG-25 deepseek-flash (thinking on) ok 1084 ms
+   spent: ilmu-v3.1 RM 0.0672, deepseek-flash (thinking on) USD 0.0098, gemini-4-hydrogen USD 0.1039
+1 MG-26 ilmu-v3.1 ok 268 ms
+1 MG-26 deepseek-flash (thinking on) ok 822 ms
+1 MG-26 gemini-4-hydrogen ok 2346 ms
+   spent: ilmu-v3.1 RM 0.0687, deepseek-flash (thinking on) USD 0.0101, gemini-4-hydrogen USD 0.1066
+1 MG-27 deepseek-flash (thinking on) ok 1010 ms
+1 MG-27 gemini-4-hydrogen ok 2226 ms
+1 MG-27 ilmu-v3.1 ok 295 ms
+   spent: ilmu-v3.1 RM 0.0702, deepseek-flash (thinking on) USD 0.0104, gemini-4-hydrogen USD 0.1079
+1 MG-28 gemini-4-hydrogen ok 2303 ms
+1 MG-28 ilmu-v3.1 ok 366 ms
+1 MG-28 deepseek-flash (thinking on) ok 783 ms
+   spent: ilmu-v3.1 RM 0.0718, deepseek-flash (thinking on) USD 0.0106, gemini-4-hydrogen USD 0.1104
+1 MG-29 ilmu-v3.1 ok 235 ms
+1 MG-29 deepseek-flash (thinking on) ok 577 ms
+1 MG-29 gemini-4-hydrogen ok 2686 ms
+   spent: ilmu-v3.1 RM 0.0732, deepseek-flash (thinking on) USD 0.0107, gemini-4-hydrogen USD 0.1132
+1 MG-30 deepseek-flash (thinking on) ok 381 ms
+1 MG-30 gemini-4-hydrogen ok 2113 ms
+1 MG-30 ilmu-v3.1 ok 306 ms
+   spent: ilmu-v3.1 RM 0.0747, deepseek-flash (thinking on) USD 0.0108, gemini-4-hydrogen USD 0.1155
+1 ZH-01 gemini-4-hydrogen ok 3339 ms
+1 ZH-01 ilmu-v3.1 ok 293 ms
+1 ZH-01 deepseek-flash (thinking on) ok 1146 ms
+   spent: ilmu-v3.1 RM 0.0762, deepseek-flash (thinking on) USD 0.0111, gemini-4-hydrogen USD 0.1186
+1 ZH-02 ilmu-v3.1 ok 234 ms
+1 ZH-02 deepseek-flash (thinking on) ok 1052 ms
+1 ZH-02 gemini-4-hydrogen ok 2789 ms
+   spent: ilmu-v3.1 RM 0.0777, deepseek-flash (thinking on) USD 0.0113, gemini-4-hydrogen USD 0.1211
+1 ZH-03 deepseek-flash (thinking on) ok 595 ms
+1 ZH-03 gemini-4-hydrogen ok 3667 ms
+1 ZH-03 ilmu-v3.1 ok 173 ms
+   spent: ilmu-v3.1 RM 0.0790, deepseek-flash (thinking on) USD 0.0115, gemini-4-hydrogen USD 0.1227
+1 ZH-04 gemini-4-hydrogen ok 2336 ms
+1 ZH-04 ilmu-v3.1 ok 213 ms
+1 ZH-04 deepseek-flash (thinking on) ok 547 ms
+   spent: ilmu-v3.1 RM 0.0803, deepseek-flash (thinking on) USD 0.0116, gemini-4-hydrogen USD 0.1249
+1 ZH-05 ilmu-v3.1 ok 279 ms
+1 ZH-05 deepseek-flash (thinking on) ok 580 ms
+1 ZH-05 gemini-4-hydrogen ok 2486 ms
+   spent: ilmu-v3.1 RM 0.0818, deepseek-flash (thinking on) USD 0.0118, gemini-4-hydrogen USD 0.1278
+1 ZH-06 deepseek-flash (thinking on) ok 554 ms
+1 ZH-06 gemini-4-hydrogen ok 2466 ms
+1 ZH-06 ilmu-v3.1 ok 239 ms
+   spent: ilmu-v3.1 RM 0.0832, deepseek-flash (thinking on) USD 0.0120, gemini-4-hydrogen USD 0.1299
+1 ZH-07 gemini-4-hydrogen ok 4349 ms
+1 ZH-07 ilmu-v3.1 ok 249 ms
+1 ZH-07 deepseek-flash (thinking on) ok 598 ms
+   spent: ilmu-v3.1 RM 0.0846, deepseek-flash (thinking on) USD 0.0121, gemini-4-hydrogen USD 0.1339
+1 ZH-08 ilmu-v3.1 ok 292 ms
+1 ZH-08 deepseek-flash (thinking on) ok 605 ms
+1 ZH-08 gemini-4-hydrogen ok 2435 ms
+   spent: ilmu-v3.1 RM 0.0863, deepseek-flash (thinking on) USD 0.0123, gemini-4-hydrogen USD 0.1363
+1 ZH-09 deepseek-flash (thinking on) ok 447 ms
+1 ZH-09 gemini-4-hydrogen ok 2822 ms
+1 ZH-09 ilmu-v3.1 ok 225 ms
+   spent: ilmu-v3.1 RM 0.0877, deepseek-flash (thinking on) USD 0.0125, gemini-4-hydrogen USD 0.1380
+1 ZH-10 gemini-4-hydrogen ok 2781 ms
+1 ZH-10 ilmu-v3.1 ok 250 ms
+1 ZH-10 deepseek-flash (thinking on) ok 773 ms
+   spent: ilmu-v3.1 RM 0.0890, deepseek-flash (thinking on) USD 0.0127, gemini-4-hydrogen USD 0.1400
+1 ZH-11 ilmu-v3.1 ok 274 ms
+1 ZH-11 deepseek-flash (thinking on) ok 867 ms
+1 ZH-11 gemini-4-hydrogen ok 4098 ms
+   spent: ilmu-v3.1 RM 0.0905, deepseek-flash (thinking on) USD 0.0129, gemini-4-hydrogen USD 0.1435
+1 ZH-12 deepseek-flash (thinking on) ok 586 ms
+1 ZH-12 gemini-4-hydrogen ok 3061 ms
+1 ZH-12 ilmu-v3.1 ok 240 ms
+   spent: ilmu-v3.1 RM 0.0919, deepseek-flash (thinking on) USD 0.0131, gemini-4-hydrogen USD 0.1466
+1 ZH-13 gemini-4-hydrogen ok 1992 ms
+1 ZH-13 ilmu-v3.1 ok 268 ms
+1 ZH-13 deepseek-flash (thinking on) ok 675 ms
+   spent: ilmu-v3.1 RM 0.0935, deepseek-flash (thinking on) USD 0.0133, gemini-4-hydrogen USD 0.1486
+1 ZH-14 ilmu-v3.1 ok 261 ms
+1 ZH-14 deepseek-flash (thinking on) ok 663 ms
+1 ZH-14 gemini-4-hydrogen ok 3849 ms
+   spent: ilmu-v3.1 RM 0.0950, deepseek-flash (thinking on) USD 0.0135, gemini-4-hydrogen USD 0.1520
+1 ZH-15 deepseek-flash (thinking on) ok 686 ms
+1 ZH-15 gemini-4-hydrogen ok 2775 ms
+1 ZH-15 ilmu-v3.1 ok 229 ms
+   spent: ilmu-v3.1 RM 0.0964, deepseek-flash (thinking on) USD 0.0136, gemini-4-hydrogen USD 0.1547
+1 ZH-16 gemini-4-hydrogen ok 1741 ms
+1 ZH-16 ilmu-v3.1 ok 218 ms
+1 ZH-16 deepseek-flash (thinking on) ok 513 ms
+   spent: ilmu-v3.1 RM 0.0977, deepseek-flash (thinking on) USD 0.0138, gemini-4-hydrogen USD 0.1564
+1 ZH-17 ilmu-v3.1 ok 307 ms
+1 ZH-17 deepseek-flash (thinking on) ok 683 ms
+1 ZH-17 gemini-4-hydrogen ok 2677 ms
+   spent: ilmu-v3.1 RM 0.0992, deepseek-flash (thinking on) USD 0.0140, gemini-4-hydrogen USD 0.1587
+1 ZH-18 deepseek-flash (thinking on) ok 610 ms
+1 ZH-18 gemini-4-hydrogen ok 4127 ms
+1 ZH-18 ilmu-v3.1 ok 306 ms
+   spent: ilmu-v3.1 RM 0.1007, deepseek-flash (thinking on) USD 0.0141, gemini-4-hydrogen USD 0.1633
+1 ZH-19 gemini-4-hydrogen ok 1514 ms
+1 ZH-19 ilmu-v3.1 ok 328 ms
+1 ZH-19 deepseek-flash (thinking on) ok 831 ms
+   spent: ilmu-v3.1 RM 0.1020, deepseek-flash (thinking on) USD 0.0143, gemini-4-hydrogen USD 0.1647
+1 ZH-20 ilmu-v3.1 ok 290 ms
+1 ZH-20 deepseek-flash (thinking on) ok 603 ms
+1 ZH-20 gemini-4-hydrogen ok 2289 ms
+   spent: ilmu-v3.1 RM 0.1035, deepseek-flash (thinking on) USD 0.0145, gemini-4-hydrogen USD 0.1665
+1 MX-01 deepseek-flash (thinking on) ok 820 ms
+1 MX-01 gemini-4-hydrogen ok 3400 ms
+1 MX-01 ilmu-v3.1 ok 276 ms
+   spent: ilmu-v3.1 RM 0.1050, deepseek-flash (thinking on) USD 0.0147, gemini-4-hydrogen USD 0.1696
+1 MX-02 gemini-4-hydrogen ok 2739 ms
+1 MX-02 ilmu-v3.1 ok 260 ms
+1 MX-02 deepseek-flash (thinking on) ok 723 ms
+   spent: ilmu-v3.1 RM 0.1063, deepseek-flash (thinking on) USD 0.0150, gemini-4-hydrogen USD 0.1732
+1 MX-03 ilmu-v3.1 ok 238 ms
+1 MX-03 deepseek-flash (thinking on) ok 884 ms
+1 MX-03 gemini-4-hydrogen ok 2493 ms
+   spent: ilmu-v3.1 RM 0.1077, deepseek-flash (thinking on) USD 0.0152, gemini-4-hydrogen USD 0.1759
+1 MX-04 deepseek-flash (thinking on) ok 1067 ms
+1 MX-04 gemini-4-hydrogen ok 3678 ms
+1 MX-04 ilmu-v3.1 ok 232 ms
+   spent: ilmu-v3.1 RM 0.1092, deepseek-flash (thinking on) USD 0.0155, gemini-4-hydrogen USD 0.1809
+1 MX-05 gemini-4-hydrogen ok 2499 ms
+1 MX-05 ilmu-v3.1 ok 538 ms
+1 MX-05 deepseek-flash (thinking on) ok 903 ms
+   spent: ilmu-v3.1 RM 0.1106, deepseek-flash (thinking on) USD 0.0157, gemini-4-hydrogen USD 0.1837
+1 MX-06 ilmu-v3.1 ok 341 ms
+1 MX-06 deepseek-flash (thinking on) ok 747 ms
+1 MX-06 gemini-4-hydrogen ok 1723 ms
+   spent: ilmu-v3.1 RM 0.1120, deepseek-flash (thinking on) USD 0.0159, gemini-4-hydrogen USD 0.1855
+1 MX-07 deepseek-flash (thinking on) ok 664 ms
+1 MX-07 gemini-4-hydrogen ok 2666 ms
+1 MX-07 ilmu-v3.1 ok 195 ms
+   spent: ilmu-v3.1 RM 0.1134, deepseek-flash (thinking on) USD 0.0161, gemini-4-hydrogen USD 0.1870
+1 MX-08 gemini-4-hydrogen ok 2708 ms
+1 MX-08 ilmu-v3.1 ok 259 ms
+1 MX-08 deepseek-flash (thinking on) ok 758 ms
+   spent: ilmu-v3.1 RM 0.1148, deepseek-flash (thinking on) USD 0.0163, gemini-4-hydrogen USD 0.1891
+1 MX-09 ilmu-v3.1 ok 249 ms
+1 MX-09 deepseek-flash (thinking on) ok 654 ms
+1 MX-09 gemini-4-hydrogen ok 2336 ms
+   spent: ilmu-v3.1 RM 0.1163, deepseek-flash (thinking on) USD 0.0165, gemini-4-hydrogen USD 0.1917
+1 MX-10 deepseek-flash (thinking on) ok 1089 ms
+1 MX-10 gemini-4-hydrogen ok 3489 ms
+1 MX-10 ilmu-v3.1 ok 236 ms
+   spent: ilmu-v3.1 RM 0.1176, deepseek-flash (thinking on) USD 0.0168, gemini-4-hydrogen USD 0.1951
+1 MX-11 gemini-4-hydrogen ok 3801 ms
+1 MX-11 ilmu-v3.1 ok 263 ms
+1 MX-11 deepseek-flash (thinking on) ok 586 ms
+   spent: ilmu-v3.1 RM 0.1192, deepseek-flash (thinking on) USD 0.0170, gemini-4-hydrogen USD 0.1987
+1 MX-12 ilmu-v3.1 ok 270 ms
+1 MX-12 deepseek-flash (thinking on) ok 878 ms
+1 MX-12 gemini-4-hydrogen ok 2631 ms
+   spent: ilmu-v3.1 RM 0.1208, deepseek-flash (thinking on) USD 0.0172, gemini-4-hydrogen USD 0.2002
+1 MX-13 deepseek-flash (thinking on) ok 857 ms
+1 MX-13 gemini-4-hydrogen ok 4076 ms
+1 MX-13 ilmu-v3.1 ok 237 ms
+   spent: ilmu-v3.1 RM 0.1222, deepseek-flash (thinking on) USD 0.0174, gemini-4-hydrogen USD 0.2038
+1 MX-14 gemini-4-hydrogen ok 3523 ms
+1 MX-14 ilmu-v3.1 ok 292 ms
+1 MX-14 deepseek-flash (thinking on) ok 818 ms
+   spent: ilmu-v3.1 RM 0.1237, deepseek-flash (thinking on) USD 0.0177, gemini-4-hydrogen USD 0.2066
+1 MX-15 ilmu-v3.1 ok 310 ms
+1 MX-15 deepseek-flash (thinking on) ok 1414 ms
+1 MX-15 gemini-4-hydrogen ok 2761 ms
+   spent: ilmu-v3.1 RM 0.1252, deepseek-flash (thinking on) USD 0.0181, gemini-4-hydrogen USD 0.2088
+1 ME-01 deepseek-flash (thinking on) ok 547 ms
+1 ME-01 gemini-4-hydrogen ok 1442 ms
+1 ME-01 ilmu-v3.1 ok 223 ms
+   spent: ilmu-v3.1 RM 0.1266, deepseek-flash (thinking on) USD 0.0182, gemini-4-hydrogen USD 0.2095
+1 ME-02 gemini-4-hydrogen ok 2229 ms
+1 ME-02 ilmu-v3.1 ok 245 ms
+1 ME-02 deepseek-flash (thinking on) ok 439 ms
+   spent: ilmu-v3.1 RM 0.1280, deepseek-flash (thinking on) USD 0.0183, gemini-4-hydrogen USD 0.2111
+1 ME-03 ilmu-v3.1 ok 245 ms
+1 ME-03 deepseek-flash (thinking on) ok 520 ms
+1 ME-03 gemini-4-hydrogen ok 1802 ms
+   spent: ilmu-v3.1 RM 0.1293, deepseek-flash (thinking on) USD 0.0184, gemini-4-hydrogen USD 0.2121
+1 ME-04 deepseek-flash (thinking on) ok 427 ms
+1 ME-04 gemini-4-hydrogen ok 2061 ms
+1 ME-04 ilmu-v3.1 ok 259 ms
+   spent: ilmu-v3.1 RM 0.1307, deepseek-flash (thinking on) USD 0.0185, gemini-4-hydrogen USD 0.2131
+1 ME-05 gemini-4-hydrogen ok 1448 ms
+1 ME-05 ilmu-v3.1 ok 216 ms
+1 ME-05 deepseek-flash (thinking on) ok 368 ms
+   spent: ilmu-v3.1 RM 0.1321, deepseek-flash (thinking on) USD 0.0187, gemini-4-hydrogen USD 0.2140
+1 ME-06 ilmu-v3.1 ok 212 ms
+1 ME-06 deepseek-flash (thinking on) ok 755 ms
+1 ME-06 gemini-4-hydrogen ok 2228 ms
+   spent: ilmu-v3.1 RM 0.1334, deepseek-flash (thinking on) USD 0.0188, gemini-4-hydrogen USD 0.2149
+1 ME-07 deepseek-flash (thinking on) ok 463 ms
+1 ME-07 gemini-4-hydrogen ok 1870 ms
+1 ME-07 ilmu-v3.1 ok 234 ms
+   spent: ilmu-v3.1 RM 0.1348, deepseek-flash (thinking on) USD 0.0189, gemini-4-hydrogen USD 0.2156
+1 ME-08 gemini-4-hydrogen ok 2305 ms
+1 ME-08 ilmu-v3.1 ok 313 ms
+1 ME-08 deepseek-flash (thinking on) ok 387 ms
+   spent: ilmu-v3.1 RM 0.1362, deepseek-flash (thinking on) USD 0.0190, gemini-4-hydrogen USD 0.2168
+1 ME-09 ilmu-v3.1 ok 228 ms
+1 ME-09 deepseek-flash (thinking on) ok 538 ms
+1 ME-09 gemini-4-hydrogen ok 1728 ms
+   spent: ilmu-v3.1 RM 0.1376, deepseek-flash (thinking on) USD 0.0191, gemini-4-hydrogen USD 0.2178
+1 ME-10 deepseek-flash (thinking on) ok 549 ms
+1 ME-10 gemini-4-hydrogen ok 1536 ms
+1 ME-10 ilmu-v3.1 ok 285 ms
+   spent: ilmu-v3.1 RM 0.1391, deepseek-flash (thinking on) USD 0.0193, gemini-4-hydrogen USD 0.2189
+1 ME-11 gemini-4-hydrogen ok 4542 ms
+1 ME-11 ilmu-v3.1 ok 292 ms
+1 ME-11 deepseek-flash (thinking on) ok 607 ms
+   spent: ilmu-v3.1 RM 0.1405, deepseek-flash (thinking on) USD 0.0194, gemini-4-hydrogen USD 0.2199
+1 ME-12 ilmu-v3.1 ok 221 ms
+1 ME-12 deepseek-flash (thinking on) ok 465 ms
+1 ME-12 gemini-4-hydrogen ok 1428 ms
+   spent: ilmu-v3.1 RM 0.1418, deepseek-flash (thinking on) USD 0.0195, gemini-4-hydrogen USD 0.2208
+1 ME-13 deepseek-flash (thinking on) ok 454 ms
+1 ME-13 gemini-4-hydrogen ok 1805 ms
+1 ME-13 ilmu-v3.1 ok 219 ms
+   spent: ilmu-v3.1 RM 0.1432, deepseek-flash (thinking on) USD 0.0197, gemini-4-hydrogen USD 0.2218
+1 ME-14 gemini-4-hydrogen ok 1889 ms
+1 ME-14 ilmu-v3.1 ok 206 ms
+1 ME-14 deepseek-flash (thinking on) ok 485 ms
+   spent: ilmu-v3.1 RM 0.1446, deepseek-flash (thinking on) USD 0.0198, gemini-4-hydrogen USD 0.2228
+1 ME-15 ilmu-v3.1 ok 247 ms
+1 ME-15 deepseek-flash (thinking on) ok 390 ms
+1 ME-15 gemini-4-hydrogen ok 1594 ms
+   spent: ilmu-v3.1 RM 0.1459, deepseek-flash (thinking on) USD 0.0199, gemini-4-hydrogen USD 0.2236
+2 BM-01 ilmu-v3.1 ok 360 ms
+2 BM-01 deepseek-flash (thinking on) ok 618 ms
+2 BM-01 gemini-4-hydrogen ok 2177 ms
+   spent: ilmu-v3.1 RM 0.1475, deepseek-flash (thinking on) USD 0.0200, gemini-4-hydrogen USD 0.2261
+2 BM-02 deepseek-flash (thinking on) ok 915 ms
+2 BM-02 gemini-4-hydrogen ok 3045 ms
+2 BM-02 ilmu-v3.1 ok 312 ms
+   spent: ilmu-v3.1 RM 0.1490, deepseek-flash (thinking on) USD 0.0203, gemini-4-hydrogen USD 0.2283
+2 BM-03 gemini-4-hydrogen ok 2036 ms
+2 BM-03 ilmu-v3.1 ok 250 ms
+2 BM-03 deepseek-flash (thinking on) ok 655 ms
+   spent: ilmu-v3.1 RM 0.1505, deepseek-flash (thinking on) USD 0.0205, gemini-4-hydrogen USD 0.2308
+2 BM-04 ilmu-v3.1 ok 222 ms
+2 BM-04 deepseek-flash (thinking on) ok 865 ms
+2 BM-04 gemini-4-hydrogen ok 3795 ms
+   spent: ilmu-v3.1 RM 0.1521, deepseek-flash (thinking on) USD 0.0206, gemini-4-hydrogen USD 0.2337
+2 BM-05 deepseek-flash (thinking on) ok 822 ms
+2 BM-05 gemini-4-hydrogen ok 2094 ms
+2 BM-05 ilmu-v3.1 ok 304 ms
+   spent: ilmu-v3.1 RM 0.1536, deepseek-flash (thinking on) USD 0.0208, gemini-4-hydrogen USD 0.2360
+2 BM-06 gemini-4-hydrogen ok 2229 ms
+2 BM-06 ilmu-v3.1 ok 233 ms
+2 BM-06 deepseek-flash (thinking on) ok 658 ms
+   spent: ilmu-v3.1 RM 0.1551, deepseek-flash (thinking on) USD 0.0210, gemini-4-hydrogen USD 0.2381
+2 BM-07 ilmu-v3.1 ok 248 ms
+2 BM-07 deepseek-flash (thinking on) ok 690 ms
+2 BM-07 gemini-4-hydrogen ok 4036 ms
+   spent: ilmu-v3.1 RM 0.1566, deepseek-flash (thinking on) USD 0.0211, gemini-4-hydrogen USD 0.2420
+2 BM-08 deepseek-flash (thinking on) ok 659 ms
+2 BM-08 gemini-4-hydrogen ok 3003 ms
+2 BM-08 ilmu-v3.1 ok 298 ms
+   spent: ilmu-v3.1 RM 0.1581, deepseek-flash (thinking on) USD 0.0213, gemini-4-hydrogen USD 0.2438
+2 BM-09 gemini-4-hydrogen ok 3022 ms
+2 BM-09 ilmu-v3.1 ok 605 ms
+2 BM-09 deepseek-flash (thinking on) ok 561 ms
+   spent: ilmu-v3.1 RM 0.1595, deepseek-flash (thinking on) USD 0.0214, gemini-4-hydrogen USD 0.2470
+2 BM-10 ilmu-v3.1 ok 287 ms
+2 BM-10 deepseek-flash (thinking on) ok 808 ms
+2 BM-10 gemini-4-hydrogen ok 2756 ms
+   spent: ilmu-v3.1 RM 0.1610, deepseek-flash (thinking on) USD 0.0216, gemini-4-hydrogen USD 0.2509
+2 BM-11 deepseek-flash (thinking on) ok 664 ms
+2 BM-11 gemini-4-hydrogen ok 3424 ms
+2 BM-11 ilmu-v3.1 ok 227 ms
+   spent: ilmu-v3.1 RM 0.1623, deepseek-flash (thinking on) USD 0.0217, gemini-4-hydrogen USD 0.2530
+2 BM-12 gemini-4-hydrogen ok 2126 ms
+2 BM-12 ilmu-v3.1 ok 266 ms
+2 BM-12 deepseek-flash (thinking on) ok 711 ms
+   spent: ilmu-v3.1 RM 0.1638, deepseek-flash (thinking on) USD 0.0219, gemini-4-hydrogen USD 0.2551
+2 BM-13 ilmu-v3.1 ok 316 ms
+2 BM-13 deepseek-flash (thinking on) ok 815 ms
+2 BM-13 gemini-4-hydrogen ok 3292 ms
+   spent: ilmu-v3.1 RM 0.1655, deepseek-flash (thinking on) USD 0.0221, gemini-4-hydrogen USD 0.2579
+2 BM-14 deepseek-flash (thinking on) ok 716 ms
+2 BM-14 gemini-4-hydrogen ok 2919 ms
+2 BM-14 ilmu-v3.1 ok 205 ms
+   spent: ilmu-v3.1 RM 0.1668, deepseek-flash (thinking on) USD 0.0223, gemini-4-hydrogen USD 0.2604
+2 BM-15 gemini-4-hydrogen ok 2606 ms
+2 BM-15 ilmu-v3.1 ok 217 ms
+2 BM-15 deepseek-flash (thinking on) ok 837 ms
+   spent: ilmu-v3.1 RM 0.1683, deepseek-flash (thinking on) USD 0.0225, gemini-4-hydrogen USD 0.2628
+2 BM-16 ilmu-v3.1 ok 214 ms
+2 BM-16 deepseek-flash (thinking on) ok 596 ms
+2 BM-16 gemini-4-hydrogen ok 1616 ms
+   spent: ilmu-v3.1 RM 0.1698, deepseek-flash (thinking on) USD 0.0227, gemini-4-hydrogen USD 0.2643
+2 BM-17 deepseek-flash (thinking on) ok 595 ms
+2 BM-17 gemini-4-hydrogen ok 1752 ms
+2 BM-17 ilmu-v3.1 ok 234 ms
+   spent: ilmu-v3.1 RM 0.1712, deepseek-flash (thinking on) USD 0.0228, gemini-4-hydrogen USD 0.2661
+2 BM-18 gemini-4-hydrogen ok 2165 ms
+2 BM-18 ilmu-v3.1 ok 245 ms
+2 BM-18 deepseek-flash (thinking on) ok 697 ms
+   spent: ilmu-v3.1 RM 0.1727, deepseek-flash (thinking on) USD 0.0229, gemini-4-hydrogen USD 0.2688
+2 BM-19 ilmu-v3.1 ok 197 ms
+2 BM-19 deepseek-flash (thinking on) ok 1391 ms
+2 BM-19 gemini-4-hydrogen ok 2020 ms
+   spent: ilmu-v3.1 RM 0.1742, deepseek-flash (thinking on) USD 0.0233, gemini-4-hydrogen USD 0.2711
+2 BM-20 deepseek-flash (thinking on) ok 854 ms
+2 BM-20 gemini-4-hydrogen ok 2337 ms
+2 BM-20 ilmu-v3.1 ok 285 ms
+   spent: ilmu-v3.1 RM 0.1759, deepseek-flash (thinking on) USD 0.0235, gemini-4-hydrogen USD 0.2718
+2 MG-01 gemini-4-hydrogen ok 2664 ms
+2 MG-01 ilmu-v3.1 ok 260 ms
+2 MG-01 deepseek-flash (thinking on) ok 838 ms
+   spent: ilmu-v3.1 RM 0.1774, deepseek-flash (thinking on) USD 0.0237, gemini-4-hydrogen USD 0.2735
+2 MG-02 ilmu-v3.1 ok 258 ms
+2 MG-02 deepseek-flash (thinking on) ok 614 ms
+2 MG-02 gemini-4-hydrogen ok 2845 ms
+   spent: ilmu-v3.1 RM 0.1789, deepseek-flash (thinking on) USD 0.0238, gemini-4-hydrogen USD 0.2753
+2 MG-03 deepseek-flash (thinking on) ok 919 ms
+2 MG-03 gemini-4-hydrogen ok 2519 ms
+2 MG-03 ilmu-v3.1 ok 345 ms
+   spent: ilmu-v3.1 RM 0.1806, deepseek-flash (thinking on) USD 0.0240, gemini-4-hydrogen USD 0.2775
+2 MG-04 gemini-4-hydrogen ok 3552 ms
+2 MG-04 ilmu-v3.1 ok 227 ms
+2 MG-04 deepseek-flash (thinking on) ok 1041 ms
+   spent: ilmu-v3.1 RM 0.1820, deepseek-flash (thinking on) USD 0.0243, gemini-4-hydrogen USD 0.2800
+2 MG-05 ilmu-v3.1 ok 232 ms
+2 MG-05 deepseek-flash (thinking on) ok 898 ms
+2 MG-05 gemini-4-hydrogen ok 2659 ms
+   spent: ilmu-v3.1 RM 0.1834, deepseek-flash (thinking on) USD 0.0245, gemini-4-hydrogen USD 0.2831
+2 MG-06 deepseek-flash (thinking on) ok 675 ms
+2 MG-06 gemini-4-hydrogen ok 2581 ms
+2 MG-06 ilmu-v3.1 ok 262 ms
+   spent: ilmu-v3.1 RM 0.1849, deepseek-flash (thinking on) USD 0.0246, gemini-4-hydrogen USD 0.2856
+2 MG-07 gemini-4-hydrogen ok 2127 ms
+2 MG-07 ilmu-v3.1 ok 203 ms
+2 MG-07 deepseek-flash (thinking on) ok 1320 ms
+   spent: ilmu-v3.1 RM 0.1862, deepseek-flash (thinking on) USD 0.0250, gemini-4-hydrogen USD 0.2872
+2 MG-08 ilmu-v3.1 ok 265 ms
+2 MG-08 deepseek-flash (thinking on) ok 440 ms
+2 MG-08 gemini-4-hydrogen ok 1554 ms
+   spent: ilmu-v3.1 RM 0.1877, deepseek-flash (thinking on) USD 0.0251, gemini-4-hydrogen USD 0.2884
+2 MG-09 deepseek-flash (thinking on) ok 550 ms
+2 MG-09 gemini-4-hydrogen ok 1822 ms
+2 MG-09 ilmu-v3.1 ok 264 ms
+   spent: ilmu-v3.1 RM 0.1891, deepseek-flash (thinking on) USD 0.0252, gemini-4-hydrogen USD 0.2899
+2 MG-10 gemini-4-hydrogen ok 2191 ms
+2 MG-10 ilmu-v3.1 ok 282 ms
+2 MG-10 deepseek-flash (thinking on) ok 854 ms
+   spent: ilmu-v3.1 RM 0.1906, deepseek-flash (thinking on) USD 0.0254, gemini-4-hydrogen USD 0.2927
+2 MG-11 ilmu-v3.1 ok 311 ms
+2 MG-11 deepseek-flash (thinking on) ok 1031 ms
+2 MG-11 gemini-4-hydrogen ok 2279 ms
+   spent: ilmu-v3.1 RM 0.1920, deepseek-flash (thinking on) USD 0.0257, gemini-4-hydrogen USD 0.2942
+2 MG-12 deepseek-flash (thinking on) ok 657 ms
+2 MG-12 gemini-4-hydrogen ok 5562 ms
+2 MG-12 ilmu-v3.1 ok 277 ms
+   spent: ilmu-v3.1 RM 0.1936, deepseek-flash (thinking on) USD 0.0258, gemini-4-hydrogen USD 0.2967
+2 MG-13 gemini-4-hydrogen ok 2944 ms
+2 MG-13 ilmu-v3.1 ok 316 ms
+2 MG-13 deepseek-flash (thinking on) ok 2706 ms
+   spent: ilmu-v3.1 RM 0.1952, deepseek-flash (thinking on) USD 0.0265, gemini-4-hydrogen USD 0.3001
+2 MG-14 ilmu-v3.1 ok 272 ms
+2 MG-14 deepseek-flash (thinking on) ok 734 ms
+2 MG-14 gemini-4-hydrogen ok 3533 ms
+   spent: ilmu-v3.1 RM 0.1968, deepseek-flash (thinking on) USD 0.0267, gemini-4-hydrogen USD 0.3037
+2 MG-15 deepseek-flash (thinking on) ok 1165 ms
+2 MG-15 gemini-4-hydrogen ok 1843 ms
+2 MG-15 ilmu-v3.1 ok 223 ms
+   spent: ilmu-v3.1 RM 0.1981, deepseek-flash (thinking on) USD 0.0269, gemini-4-hydrogen USD 0.3057
+2 MG-16 gemini-4-hydrogen ok 2070 ms
+2 MG-16 ilmu-v3.1 ok 250 ms
+2 MG-16 deepseek-flash (thinking on) ok 1126 ms
+   spent: ilmu-v3.1 RM 0.1996, deepseek-flash (thinking on) USD 0.0272, gemini-4-hydrogen USD 0.3076
+2 MG-17 ilmu-v3.1 ok 244 ms
+2 MG-17 deepseek-flash (thinking on) ok 1030 ms
+2 MG-17 gemini-4-hydrogen ok 10949 ms
+   spent: ilmu-v3.1 RM 0.2010, deepseek-flash (thinking on) USD 0.0275, gemini-4-hydrogen USD 0.3097
+2 MG-18 deepseek-flash (thinking on) ok 501 ms
+2 MG-18 gemini-4-hydrogen ok 2421 ms
+2 MG-18 ilmu-v3.1 ok 253 ms
+   spent: ilmu-v3.1 RM 0.2025, deepseek-flash (thinking on) USD 0.0276, gemini-4-hydrogen USD 0.3128
+2 MG-19 gemini-4-hydrogen ok 1613 ms
+2 MG-19 ilmu-v3.1 ok 270 ms
+2 MG-19 deepseek-flash (thinking on) ok 830 ms
+   spent: ilmu-v3.1 RM 0.2040, deepseek-flash (thinking on) USD 0.0278, gemini-4-hydrogen USD 0.3144
+2 MG-20 ilmu-v3.1 ok 280 ms
+2 MG-20 deepseek-flash (thinking on) ok 720 ms
+2 MG-20 gemini-4-hydrogen ok 1893 ms
+   spent: ilmu-v3.1 RM 0.2056, deepseek-flash (thinking on) USD 0.0279, gemini-4-hydrogen USD 0.3165
+2 MG-21 deepseek-flash (thinking on) ok 543 ms
+2 MG-21 gemini-4-hydrogen ok 1817 ms
+2 MG-21 ilmu-v3.1 ok 211 ms
+   spent: ilmu-v3.1 RM 0.2070, deepseek-flash (thinking on) USD 0.0281, gemini-4-hydrogen USD 0.3183
+2 MG-22 gemini-4-hydrogen ok 2570 ms
+2 MG-22 ilmu-v3.1 ok 264 ms
+2 MG-22 deepseek-flash (thinking on) ok 383 ms
+   spent: ilmu-v3.1 RM 0.2084, deepseek-flash (thinking on) USD 0.0282, gemini-4-hydrogen USD 0.3201
+2 MG-23 ilmu-v3.1 ok 283 ms
+2 MG-23 deepseek-flash (thinking on) ok 501 ms
+2 MG-23 gemini-4-hydrogen ok 3085 ms
+   spent: ilmu-v3.1 RM 0.2100, deepseek-flash (thinking on) USD 0.0283, gemini-4-hydrogen USD 0.3228
+2 MG-24 deepseek-flash (thinking on) ok 975 ms
+2 MG-24 gemini-4-hydrogen ok 2233 ms
+2 MG-24 ilmu-v3.1 ok 355 ms
+   spent: ilmu-v3.1 RM 0.2114, deepseek-flash (thinking on) USD 0.0285, gemini-4-hydrogen USD 0.3251
+2 MG-25 gemini-4-hydrogen ok 2306 ms
+2 MG-25 ilmu-v3.1 ok 298 ms
+2 MG-25 deepseek-flash (thinking on) ok 940 ms
+   spent: ilmu-v3.1 RM 0.2131, deepseek-flash (thinking on) USD 0.0287, gemini-4-hydrogen USD 0.3273
+2 MG-26 ilmu-v3.1 ok 259 ms
+2 MG-26 deepseek-flash (thinking on) ok 847 ms
+2 MG-26 gemini-4-hydrogen ok 1573 ms
+   spent: ilmu-v3.1 RM 0.2146, deepseek-flash (thinking on) USD 0.0289, gemini-4-hydrogen USD 0.3290
+2 MG-27 deepseek-flash (thinking on) ok 932 ms
+2 MG-27 gemini-4-hydrogen ok 3017 ms
+2 MG-27 ilmu-v3.1 ok 249 ms
+   spent: ilmu-v3.1 RM 0.2161, deepseek-flash (thinking on) USD 0.0292, gemini-4-hydrogen USD 0.3307
+2 MG-28 gemini-4-hydrogen ok 3200 ms
+2 MG-28 ilmu-v3.1 ok 273 ms
+2 MG-28 deepseek-flash (thinking on) ok 628 ms
+   spent: ilmu-v3.1 RM 0.2177, deepseek-flash (thinking on) USD 0.0293, gemini-4-hydrogen USD 0.3336
+2 MG-29 ilmu-v3.1 ok 236 ms
+2 MG-29 deepseek-flash (thinking on) ok 1271 ms
+2 MG-29 gemini-4-hydrogen ok 2875 ms
+   spent: ilmu-v3.1 RM 0.2191, deepseek-flash (thinking on) USD 0.0296, gemini-4-hydrogen USD 0.3369
+2 MG-30 deepseek-flash (thinking on) ok 583 ms
+2 MG-30 gemini-4-hydrogen ok 2639 ms
+2 MG-30 ilmu-v3.1 ok 299 ms
+   spent: ilmu-v3.1 RM 0.2206, deepseek-flash (thinking on) USD 0.0297, gemini-4-hydrogen USD 0.3393
+2 ZH-01 gemini-4-hydrogen ok 2659 ms
+2 ZH-01 ilmu-v3.1 ok 259 ms
+2 ZH-01 deepseek-flash (thinking on) ok 867 ms
+   spent: ilmu-v3.1 RM 0.2221, deepseek-flash (thinking on) USD 0.0298, gemini-4-hydrogen USD 0.3423
+2 ZH-02 ilmu-v3.1 ok 268 ms
+2 ZH-02 deepseek-flash (thinking on) ok 805 ms
+2 ZH-02 gemini-4-hydrogen ok 2881 ms
+   spent: ilmu-v3.1 RM 0.2236, deepseek-flash (thinking on) USD 0.0300, gemini-4-hydrogen USD 0.3451
+2 ZH-03 deepseek-flash (thinking on) ok 548 ms
+2 ZH-03 gemini-4-hydrogen ok 2136 ms
+2 ZH-03 ilmu-v3.1 ok 182 ms
+   spent: ilmu-v3.1 RM 0.2249, deepseek-flash (thinking on) USD 0.0301, gemini-4-hydrogen USD 0.3467
+2 ZH-04 gemini-4-hydrogen ok 2379 ms
+2 ZH-04 ilmu-v3.1 ok 226 ms
+2 ZH-04 deepseek-flash (thinking on) ok 669 ms
+   spent: ilmu-v3.1 RM 0.2263, deepseek-flash (thinking on) USD 0.0302, gemini-4-hydrogen USD 0.3486
+2 ZH-05 ilmu-v3.1 ok 268 ms
+2 ZH-05 deepseek-flash (thinking on) ok 599 ms
+2 ZH-05 gemini-4-hydrogen ok 1735 ms
+   spent: ilmu-v3.1 RM 0.2277, deepseek-flash (thinking on) USD 0.0303, gemini-4-hydrogen USD 0.3505
+2 ZH-06 deepseek-flash (thinking on) ok 620 ms
+2 ZH-06 gemini-4-hydrogen ok 3090 ms
+2 ZH-06 ilmu-v3.1 ok 243 ms
+   spent: ilmu-v3.1 RM 0.2292, deepseek-flash (thinking on) USD 0.0304, gemini-4-hydrogen USD 0.3528
+2 ZH-07 gemini-4-hydrogen ok 4408 ms
+2 ZH-07 ilmu-v3.1 ok 253 ms
+2 ZH-07 deepseek-flash (thinking on) ok 969 ms
+   spent: ilmu-v3.1 RM 0.2306, deepseek-flash (thinking on) USD 0.0306, gemini-4-hydrogen USD 0.3545
+2 ZH-08 ilmu-v3.1 ok 330 ms
+2 ZH-08 deepseek-flash (thinking on) ok 958 ms
+2 ZH-08 gemini-4-hydrogen ok 3370 ms
+   spent: ilmu-v3.1 RM 0.2322, deepseek-flash (thinking on) USD 0.0308, gemini-4-hydrogen USD 0.3573
+2 ZH-09 deepseek-flash (thinking on) ok 756 ms
+2 ZH-09 gemini-4-hydrogen ok 2519 ms
+2 ZH-09 ilmu-v3.1 ok 276 ms
+   spent: ilmu-v3.1 RM 0.2336, deepseek-flash (thinking on) USD 0.0309, gemini-4-hydrogen USD 0.3601
+2 ZH-10 gemini-4-hydrogen ok 2329 ms
+2 ZH-10 ilmu-v3.1 ok 306 ms
+2 ZH-10 deepseek-flash (thinking on) ok 882 ms
+   spent: ilmu-v3.1 RM 0.2349, deepseek-flash (thinking on) USD 0.0311, gemini-4-hydrogen USD 0.3621
+2 ZH-11 ilmu-v3.1 ok 317 ms
+2 ZH-11 deepseek-flash (thinking on) ok 570 ms
+2 ZH-11 gemini-4-hydrogen ok 2799 ms
+   spent: ilmu-v3.1 RM 0.2364, deepseek-flash (thinking on) USD 0.0312, gemini-4-hydrogen USD 0.3655
+2 ZH-12 deepseek-flash (thinking on) ok 603 ms
+2 ZH-12 gemini-4-hydrogen ok 3951 ms
+2 ZH-12 ilmu-v3.1 ok 246 ms
+   spent: ilmu-v3.1 RM 0.2378, deepseek-flash (thinking on) USD 0.0313, gemini-4-hydrogen USD 0.3691
+2 ZH-13 gemini-4-hydrogen ok 2451 ms
+2 ZH-13 ilmu-v3.1 ok 261 ms
+2 ZH-13 deepseek-flash (thinking on) ok 603 ms
+   spent: ilmu-v3.1 RM 0.2393, deepseek-flash (thinking on) USD 0.0314, gemini-4-hydrogen USD 0.3710
+2 ZH-14 ilmu-v3.1 ok 264 ms
+2 ZH-14 deepseek-flash (thinking on) ok 824 ms
+2 ZH-14 gemini-4-hydrogen ok 2682 ms
+   spent: ilmu-v3.1 RM 0.2409, deepseek-flash (thinking on) USD 0.0316, gemini-4-hydrogen USD 0.3742
+2 ZH-15 deepseek-flash (thinking on) ok 865 ms
+2 ZH-15 gemini-4-hydrogen ok 1764 ms
+2 ZH-15 ilmu-v3.1 ok 229 ms
+   spent: ilmu-v3.1 RM 0.2423, deepseek-flash (thinking on) USD 0.0317, gemini-4-hydrogen USD 0.3756
+2 ZH-16 gemini-4-hydrogen ok 4189 ms
+2 ZH-16 ilmu-v3.1 ok 217 ms
+2 ZH-16 deepseek-flash (thinking on) ok 454 ms
+   spent: ilmu-v3.1 RM 0.2436, deepseek-flash (thinking on) USD 0.0318, gemini-4-hydrogen USD 0.3776
+2 ZH-17 ilmu-v3.1 ok 278 ms
+2 ZH-17 deepseek-flash (thinking on) ok 800 ms
+2 ZH-17 gemini-4-hydrogen ok 2950 ms
+   spent: ilmu-v3.1 RM 0.2451, deepseek-flash (thinking on) USD 0.0320, gemini-4-hydrogen USD 0.3811
+2 ZH-18 deepseek-flash (thinking on) ok 801 ms
+2 ZH-18 gemini-4-hydrogen ok 2626 ms
+2 ZH-18 ilmu-v3.1 ok 259 ms
+   spent: ilmu-v3.1 RM 0.2467, deepseek-flash (thinking on) USD 0.0321, gemini-4-hydrogen USD 0.3843
+2 ZH-19 gemini-4-hydrogen ok 1571 ms
+2 ZH-19 ilmu-v3.1 ok 1242 ms
+2 ZH-19 deepseek-flash (thinking on) ok 652 ms
+   spent: ilmu-v3.1 RM 0.2480, deepseek-flash (thinking on) USD 0.0323, gemini-4-hydrogen USD 0.3859
+2 ZH-20 ilmu-v3.1 ok 370 ms
+2 ZH-20 deepseek-flash (thinking on) ok 570 ms
+2 ZH-20 gemini-4-hydrogen ok 4047 ms
+   spent: ilmu-v3.1 RM 0.2494, deepseek-flash (thinking on) USD 0.0324, gemini-4-hydrogen USD 0.3883
+2 MX-01 deepseek-flash (thinking on) ok 1317 ms
+2 MX-01 gemini-4-hydrogen ok 2206 ms
+2 MX-01 ilmu-v3.1 ok 322 ms
+   spent: ilmu-v3.1 RM 0.2509, deepseek-flash (thinking on) USD 0.0327, gemini-4-hydrogen USD 0.3908
+2 MX-02 gemini-4-hydrogen ok 2864 ms
+2 MX-02 ilmu-v3.1 ok 226 ms
+2 MX-02 deepseek-flash (thinking on) ok 924 ms
+   spent: ilmu-v3.1 RM 0.2522, deepseek-flash (thinking on) USD 0.0328, gemini-4-hydrogen USD 0.3938
+2 MX-03 ilmu-v3.1 ok 227 ms
+2 MX-03 deepseek-flash (thinking on) ok 726 ms
+2 MX-03 gemini-4-hydrogen ok 2472 ms
+   spent: ilmu-v3.1 RM 0.2536, deepseek-flash (thinking on) USD 0.0329, gemini-4-hydrogen USD 0.3967
+2 MX-04 deepseek-flash (thinking on) ok 1228 ms
+2 MX-04 gemini-4-hydrogen ok 2896 ms
+2 MX-04 ilmu-v3.1 ok 248 ms
+   spent: ilmu-v3.1 RM 0.2551, deepseek-flash (thinking on) USD 0.0331, gemini-4-hydrogen USD 0.4003
+2 MX-05 gemini-4-hydrogen ok 3501 ms
+2 MX-05 ilmu-v3.1 ok 271 ms
+2 MX-05 deepseek-flash (thinking on) ok 1241 ms
+   spent: ilmu-v3.1 RM 0.2565, deepseek-flash (thinking on) USD 0.0335, gemini-4-hydrogen USD 0.4047
+2 MX-06 ilmu-v3.1 ok 340 ms
+2 MX-06 deepseek-flash (thinking on) ok 727 ms
+2 MX-06 gemini-4-hydrogen ok 2191 ms
+   spent: ilmu-v3.1 RM 0.2580, deepseek-flash (thinking on) USD 0.0336, gemini-4-hydrogen USD 0.4063
+2 MX-07 deepseek-flash (thinking on) ok 604 ms
+2 MX-07 gemini-4-hydrogen ok 1787 ms
+2 MX-07 ilmu-v3.1 ok 224 ms
+   spent: ilmu-v3.1 RM 0.2593, deepseek-flash (thinking on) USD 0.0337, gemini-4-hydrogen USD 0.4082
+2 MX-08 gemini-4-hydrogen ok 3851 ms
+2 MX-08 ilmu-v3.1 ok 413 ms
+2 MX-08 deepseek-flash (thinking on) ok 687 ms
+   spent: ilmu-v3.1 RM 0.2608, deepseek-flash (thinking on) USD 0.0338, gemini-4-hydrogen USD 0.4105
+2 MX-09 ilmu-v3.1 ok 233 ms
+2 MX-09 deepseek-flash (thinking on) ok 595 ms
+2 MX-09 gemini-4-hydrogen ok 2243 ms
+   spent: ilmu-v3.1 RM 0.2622, deepseek-flash (thinking on) USD 0.0340, gemini-4-hydrogen USD 0.4128
+2 MX-10 deepseek-flash (thinking on) ok 778 ms
+2 MX-10 gemini-4-hydrogen ok 3953 ms
+2 MX-10 ilmu-v3.1 ok 213 ms
+   spent: ilmu-v3.1 RM 0.2635, deepseek-flash (thinking on) USD 0.0341, gemini-4-hydrogen USD 0.4155
+2 MX-11 gemini-4-hydrogen ok 3006 ms
+2 MX-11 ilmu-v3.1 ok 391 ms
+2 MX-11 deepseek-flash (thinking on) ok 797 ms
+   spent: ilmu-v3.1 RM 0.2652, deepseek-flash (thinking on) USD 0.0343, gemini-4-hydrogen USD 0.4188
+2 MX-12 ilmu-v3.1 ok 302 ms
+2 MX-12 deepseek-flash (thinking on) ok 1187 ms
+2 MX-12 gemini-4-hydrogen ok 2429 ms
+   spent: ilmu-v3.1 RM 0.2667, deepseek-flash (thinking on) USD 0.0345, gemini-4-hydrogen USD 0.4214
+2 MX-13 deepseek-flash (thinking on) ok 1624 ms
+2 MX-13 gemini-4-hydrogen ok 2307 ms
+2 MX-13 ilmu-v3.1 ok 498 ms
+   spent: ilmu-v3.1 RM 0.2682, deepseek-flash (thinking on) USD 0.0349, gemini-4-hydrogen USD 0.4238
+2 MX-14 gemini-4-hydrogen ok 3327 ms
+2 MX-14 ilmu-v3.1 ok 416 ms
+2 MX-14 deepseek-flash (thinking on) ok 998 ms
+   spent: ilmu-v3.1 RM 0.2697, deepseek-flash (thinking on) USD 0.0350, gemini-4-hydrogen USD 0.4266
+2 MX-15 ilmu-v3.1 ok 544 ms
+2 MX-15 deepseek-flash (thinking on) ok 2189 ms
+2 MX-15 gemini-4-hydrogen ok 2042 ms
+   spent: ilmu-v3.1 RM 0.2712, deepseek-flash (thinking on) USD 0.0355, gemini-4-hydrogen USD 0.4284
+2 ME-01 deepseek-flash (thinking on) ok 494 ms
+2 ME-01 gemini-4-hydrogen ok 2098 ms
+2 ME-01 ilmu-v3.1 ok 234 ms
+   spent: ilmu-v3.1 RM 0.2726, deepseek-flash (thinking on) USD 0.0356, gemini-4-hydrogen USD 0.4294
+2 ME-02 gemini-4-hydrogen ok 3754 ms
+2 ME-02 ilmu-v3.1 ok 241 ms
+2 ME-02 deepseek-flash (thinking on) ok 459 ms
+   spent: ilmu-v3.1 RM 0.2740, deepseek-flash (thinking on) USD 0.0356, gemini-4-hydrogen USD 0.4307
+2 ME-03 ilmu-v3.1 ok 203 ms
+2 ME-03 deepseek-flash (thinking on) ok 511 ms
+2 ME-03 gemini-4-hydrogen ok 1503 ms
+   spent: ilmu-v3.1 RM 0.2753, deepseek-flash (thinking on) USD 0.0357, gemini-4-hydrogen USD 0.4317
+2 ME-04 deepseek-flash (thinking on) ok 625 ms
+2 ME-04 gemini-4-hydrogen ok 1480 ms
+2 ME-04 ilmu-v3.1 ok 198 ms
+   spent: ilmu-v3.1 RM 0.2767, deepseek-flash (thinking on) USD 0.0358, gemini-4-hydrogen USD 0.4327
+2 ME-05 gemini-4-hydrogen ok 2169 ms
+2 ME-05 ilmu-v3.1 ok 224 ms
+2 ME-05 deepseek-flash (thinking on) ok 544 ms
+   spent: ilmu-v3.1 RM 0.2781, deepseek-flash (thinking on) USD 0.0359, gemini-4-hydrogen USD 0.4339
+2 ME-06 ilmu-v3.1 ok 198 ms
+2 ME-06 deepseek-flash (thinking on) ok 407 ms
+2 ME-06 gemini-4-hydrogen ok 2394 ms
+   spent: ilmu-v3.1 RM 0.2794, deepseek-flash (thinking on) USD 0.0359, gemini-4-hydrogen USD 0.4348
+2 ME-07 deepseek-flash (thinking on) ok 458 ms
+2 ME-07 gemini-4-hydrogen ok 2035 ms
+2 ME-07 ilmu-v3.1 ok 243 ms
+   spent: ilmu-v3.1 RM 0.2808, deepseek-flash (thinking on) USD 0.0360, gemini-4-hydrogen USD 0.4360
+2 ME-08 gemini-4-hydrogen ok 1798 ms
+2 ME-08 ilmu-v3.1 ok 226 ms
+2 ME-08 deepseek-flash (thinking on) ok 444 ms
+   spent: ilmu-v3.1 RM 0.2822, deepseek-flash (thinking on) USD 0.0361, gemini-4-hydrogen USD 0.4367
+2 ME-09 ilmu-v3.1 ok 216 ms
+2 ME-09 deepseek-flash (thinking on) ok 397 ms
+2 ME-09 gemini-4-hydrogen ok 2090 ms
+   spent: ilmu-v3.1 RM 0.2835, deepseek-flash (thinking on) USD 0.0362, gemini-4-hydrogen USD 0.4379
+2 ME-10 deepseek-flash (thinking on) ok 366 ms
+2 ME-10 gemini-4-hydrogen ok 2066 ms
+2 ME-10 ilmu-v3.1 ok 242 ms
+   spent: ilmu-v3.1 RM 0.2850, deepseek-flash (thinking on) USD 0.0363, gemini-4-hydrogen USD 0.4390
+2 ME-11 gemini-4-hydrogen ok 2659 ms
+2 ME-11 ilmu-v3.1 ok 261 ms
+2 ME-11 deepseek-flash (thinking on) ok 495 ms
+   spent: ilmu-v3.1 RM 0.2864, deepseek-flash (thinking on) USD 0.0363, gemini-4-hydrogen USD 0.4400
+2 ME-12 ilmu-v3.1 ok 228 ms
+2 ME-12 deepseek-flash (thinking on) ok 483 ms
+2 ME-12 gemini-4-hydrogen ok 2169 ms
+   spent: ilmu-v3.1 RM 0.2878, deepseek-flash (thinking on) USD 0.0364, gemini-4-hydrogen USD 0.4409
+2 ME-13 deepseek-flash (thinking on) ok 484 ms
+2 ME-13 gemini-4-hydrogen ok 1975 ms
+2 ME-13 ilmu-v3.1 ok 256 ms
+   spent: ilmu-v3.1 RM 0.2892, deepseek-flash (thinking on) USD 0.0365, gemini-4-hydrogen USD 0.4420
+2 ME-14 gemini-4-hydrogen ok 2930 ms
+2 ME-14 ilmu-v3.1 ok 227 ms
+2 ME-14 deepseek-flash (thinking on) ok 779 ms
+   spent: ilmu-v3.1 RM 0.2906, deepseek-flash (thinking on) USD 0.0366, gemini-4-hydrogen USD 0.4430
+2 ME-15 ilmu-v3.1 ok 196 ms
+2 ME-15 deepseek-flash (thinking on) ok 494 ms
+2 ME-15 gemini-4-hydrogen ok 2113 ms
+   spent: ilmu-v3.1 RM 0.2919, deepseek-flash (thinking on) USD 0.0367, gemini-4-hydrogen USD 0.4439
+COMPLETE {'ilmu-v3.1': 0.2918851199999998, 'deepseek-flash (thinking on)': 0.036669168000000016, 'gemini-4-hydrogen': 0.44385}

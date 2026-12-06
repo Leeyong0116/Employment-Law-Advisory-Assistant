@@ -23,6 +23,7 @@ import logging
 import threading
 import time
 from collections import defaultdict
+from dataclasses import replace
 from pathlib import Path
 from typing import Callable, Sequence
 
@@ -108,25 +109,52 @@ class Engine:
         return answer
 
     def resolve(self, query: str, history: Sequence = ()) -> Resolution:
-        """What to search for (follow-ups 2026-11-30; query understanding 2026-12-01).
+        """What to search for (follow-ups 2026-11-30; query understanding 2026-12-01; translation 2026-12-06).
 
-        The language gate on the raw text comes first (Malay is never translated past it;
-        retrieve() then abstains on it). Then one KEEP / REWRITE / UNCLEAR call for a follow-up,
-        and for a first question too when `api.query_understanding` is on (otherwise the user's
-        exact text, with no model call). A first question falls back to the user's text if the
-        call fails; a follow-up never does.
+        The language gate on the raw text comes first. A question it stops is translated when
+        `api.translation` is on (translate.py); a failed or refused translation, or the switch off,
+        searches the raw text, so retrieve() gives the language decline. Then one KEEP / REWRITE /
+        UNCLEAR call for a follow-up, and for a first question too when `api.query_understanding` is
+        on (otherwise the exact text, with no model call). A first question falls back to its text
+        if the call fails; a follow-up never does.
         """
         understand = history or self.config["api"].get("query_understanding", False)
-        if not understand or not self.retriever.language_gate.check(query).passed:
+        if self.retriever.language_gate.check(query).passed:
+            return self._understand(query, history) if understand else Resolution("keep", query)
+        english = self._translate(query) if self.config["api"].get("translation", False) else None
+        if english is None:
             return Resolution("keep", query)
-        start = time.perf_counter()
+        resolution = self._understand(english, history) if understand else Resolution("keep", english)
+        return replace(resolution, translation=english)
+
+    def _with_answerer(self, call: Callable):
+        """call(answerer); an expired session drops this answerer so the next request rebuilds it."""
         answerer = self._get_answerer()
         try:
-            resolution = answerer.resolve(query, list(history))
+            return call(answerer)
         except SessionExpired:
             with self._answerer_lock:
                 if self._answerer is answerer:
                     self._answerer = None
+            raise
+
+    def _translate(self, query: str) -> str | None:
+        start = time.perf_counter()
+        try:
+            english = self._with_answerer(lambda answerer: answerer.translate(query))
+        except SessionExpired:
+            raise
+        except GeneratorError as error:
+            log.warning("translation failed type=%s: language decline", type(error).__name__)
+            return None
+        log.info("translation=%s ms=%d", "ok" if english else "refused", _ms(start))
+        return english
+
+    def _understand(self, query: str, history: Sequence) -> Resolution:
+        start = time.perf_counter()
+        try:
+            resolution = self._with_answerer(lambda answerer: answerer.resolve(query, list(history)))
+        except SessionExpired:
             raise
         except GeneratorError as error:
             if history:
@@ -142,8 +170,8 @@ class Engine:
 
     @staticmethod
     def interpreted(answer: GeneratedAnswer, query: str, resolution: Resolution) -> GeneratedAnswer:
-        """The answer under the user's own question, with the rewritten one shown beside it."""
-        if resolution.decision != "rewrite":
+        """The answer under the user's own question, with the rewritten or translated one shown beside it."""
+        if resolution.decision != "rewrite" and resolution.translation is None:
             return answer
         return answer.model_copy(update={"query": query, "interpreted_as": resolution.query})
 
@@ -152,7 +180,7 @@ class Engine:
         if resolution.decision in ("unclear", "clarify"):
             return self.unclear(query, region, resolution.options)
         result = self.retrieve(resolution.query, region)
-        return self.interpreted(self.answer(result, query), query, resolution)
+        return self.interpreted(self.answer(result, resolution.translation or query), query, resolution)
 
     def provision(self, chunk_id: str) -> Provision | None:
         chunk = self.retriever.chunks.get(chunk_id)

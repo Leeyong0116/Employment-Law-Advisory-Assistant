@@ -1,0 +1,9 @@
+{
+ "stopped": null,
+ "spent": {
+  "ilmu-v3.1": 0.2918851199999998,
+  "deepseek-flash (thinking on)": 0.036669168000000016,
+  "gemini-4-hydrogen": 0.44385
+ },
+ "finished_utc": "2026-12-06T14:12:01+00:00"
+}

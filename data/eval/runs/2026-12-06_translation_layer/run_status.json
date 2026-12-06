@@ -1,0 +1,33 @@
+{
+ "balance_before": [
+  {
+   "currency": "CNY",
+   "total_balance": "13.31",
+   "granted_balance": "0.00",
+   "topped_up_balance": "13.31"
+  },
+  {
+   "currency": "USD",
+   "total_balance": "0.10",
+   "granted_balance": "0.00",
+   "topped_up_balance": "0.10"
+  }
+ ],
+ "started": "2026-12-06 15:32:46",
+ "balance_after": [
+  {
+   "currency": "USD",
+   "total_balance": "0.10",
+   "granted_balance": "0.00",
+   "topped_up_balance": "0.10"
+  },
+  {
+   "currency": "CNY",
+   "total_balance": "12.76",
+   "granted_balance": "0.00",
+   "topped_up_balance": "12.76"
+  }
+ ],
+ "estimated_usd_peak": 0.2544,
+ "records": 80
+}

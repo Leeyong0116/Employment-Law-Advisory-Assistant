@@ -272,3 +272,12 @@ def test_prompt_version_follows_the_few_shot_switch_or_the_given_version():
     assert Answerer(_fake("Eight days [1]."), two_shot).answer(result).generator.prompt_version == "m4-v8.2-2shot"
     assert Answerer(_fake("Eight days [1]."), CONFIG).answer(result).generator.prompt_version == "m4-v6-layout"
     assert Answerer(_fake("Eight days [1]."), two_shot, prompt_version="m4-v7").answer(result).generator.prompt_version == "m4-v7"
+
+
+def test_translation_uses_the_answer_model_and_is_checked():
+    """Plan 2026-12-06 translation layer: the answer model's settings (thinking on), never the resolver's."""
+    answer_model, resolve_model = _fake("  How many days of sick leave?  "), _fake("unused")
+    answerer = Answerer(answer_model, CONFIG, resolve_model=resolve_model)
+    assert answerer.translate("Berapa hari cuti sakit?") == "How many days of sick leave?"
+    assert (answer_model.calls, resolve_model.calls) == (1, 0)
+    assert Answerer(_fake("Berapa hari cuti sakit?"), CONFIG).translate("Berapa hari cuti sakit?") is None

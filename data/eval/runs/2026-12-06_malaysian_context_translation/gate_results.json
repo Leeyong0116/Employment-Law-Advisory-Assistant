@@ -1,0 +1,6404 @@
+{
+ "settings": {
+  "min_words": 3,
+  "min_english_share": 0.3
+ },
+ "summary": {
+  "original_unchanged": {
+   "n": 85,
+   "passed": 38,
+   "passed_by_category": {
+    "manglish": 30,
+    "mixed": 8
+   }
+  },
+  "english_reference": {
+   "n": 100,
+   "passed": 100
+  },
+  "partial_translation": {
+   "n": 85,
+   "passed": 85,
+   "passed_by_category": {
+    "ms": 20,
+    "manglish": 30,
+    "zh": 20,
+    "mixed": 15
+   }
+  },
+  "empty": {
+   "n": 1,
+   "passed": 1
+  },
+  "invalid_format": {
+   "n": 51,
+   "passed": 47
+  }
+ },
+ "cases": {
+  "original_unchanged": [
+   {
+    "id": "BM-01",
+    "category": "ms",
+    "text": "Majikan saya memotong gaji sebanyak RM250 kerana saya lewat tiga kali bulan ini. Adakah potongan ini dibenarkan?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-02",
+    "category": "ms",
+    "text": "Gaji bulan lepas masih belum dibayar walaupun sudah lewat dua minggu daripada tarikh biasa.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-03",
+    "category": "ms",
+    "text": "Saya diberhentikan kerja tanpa notis selepas bekerja selama lapan tahun. Adakah saya layak mendapat faedah penamatan?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-04",
+    "category": "ms",
+    "text": "Jika saya mengambil cuti sakit lebih daripada 14 hari setahun, bolehkah majikan memotong gaji saya?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-05",
+    "category": "ms",
+    "text": "Syarikat tidak membenarkan saya mengambil cuti tahunan walaupun saya sudah memohon sebulan lebih awal.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-06",
+    "category": "ms",
+    "text": "Saya hamil lima bulan. Berapa hari cuti bersalin yang saya berhak dapat?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-07",
+    "category": "ms",
+    "text": "Majikan meminta saya bekerja pada hari kelepasan am tetapi tidak mahu membayar kadar tambahan.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-08",
+    "category": "ms",
+    "text": "Saya tidak pasti sama ada saya pekerja tetap atau kontrak kerana tiada surat tawaran diberikan.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-09",
+    "category": "ms",
+    "text": "Bolehkah majikan memaksa saya meletak jawatan atau saya akan dibuang kerja?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-10",
+    "category": "ms",
+    "text": "Notis peletakan jawatan saya ialah sebulan, tetapi majikan mahu saya berhenti serta-merta tanpa bayaran.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-11",
+    "category": "ms",
+    "text": "Saya bekerja lebih masa setiap hari Sabtu, tetapi kerja lebih masa itu tidak pernah dibayar.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-12",
+    "category": "ms",
+    "text": "Majikan memberi amaran bahawa sesiapa yang mengambil cuti tanpa gaji lebih daripada tiga hari akan diberhentikan.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-13",
+    "category": "ms",
+    "text": "Syarikat akan ditutup pada bulan Mac 2026. Adakah pekerja yang telah berkhidmat kurang daripada setahun juga menerima pampasan?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-14",
+    "category": "ms",
+    "text": "Caruman KWSP saya tidak dimasukkan oleh majikan sejak Januari.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-15",
+    "category": "ms",
+    "text": "Saya cedera semasa dalam perjalanan ke tempat kerja. Bolehkah saya menuntut daripada PERKESO?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-16",
+    "category": "ms",
+    "text": "Saya bukan warganegara Malaysia. Adakah saya juga dilindungi oleh undang-undang buruh?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-17",
+    "category": "ms",
+    "text": "Bolehkah anda jelaskan maksud 'gaji' dalam kontrak saya? Adakah elaun termasuk?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-18",
+    "category": "ms",
+    "text": "Majikan mengurangkan gaji pokok saya daripada RM2,800 kepada RM2,300 tanpa persetujuan saya.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-19",
+    "category": "ms",
+    "text": "Saya rasa saya mungkin akan diberhentikan bulan depan, tetapi belum ada apa-apa surat lagi.",
+    "passed": false,
+    "language": "id"
+   },
+   {
+    "id": "BM-20",
+    "category": "ms",
+    "text": "Majikan tidak membayar gaji saya selama dua bulan, jadi saya berhenti kerja tanpa notis. Adakah saya boleh dituntut membayar notis?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "MG-01",
+    "category": "manglish",
+    "text": "Boss potong gaji I RM150 because late 3 times, boleh ke macam tu?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MG-02",
+    "category": "manglish",
+    "text": "My company say no need pay OT for manager, but I'm not manager also, just senior exec only.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-03",
+    "category": "manglish",
+    "text": "Gaji tak masuk lagi already 10th, HR say wait lah. How long they can delay one?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-04",
+    "category": "manglish",
+    "text": "Kena buang kerja after 2 years, no notice also, can claim anything ah?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-05",
+    "category": "manglish",
+    "text": "Company tak bagi cuti for my wedding, I already apply 3 months before.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-06",
+    "category": "manglish",
+    "text": "Boss potong gaji RM300 because I MC 2 days, can he do that one?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-07",
+    "category": "manglish",
+    "text": "Chinese New Year also must work, got triple pay or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-08",
+    "category": "manglish",
+    "text": "If I resign now, the 1 month notice period I must serve or can pay in lieu?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-09",
+    "category": "manglish",
+    "text": "HR ask me to kena resign, else they terminate me. Like that fair or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-10",
+    "category": "manglish",
+    "text": "My MC 2 days but boss count as unpaid leave leh, can meh?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-11",
+    "category": "manglish",
+    "text": "Work public holiday dapat double or triple ah? I'm on daily rate.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-12",
+    "category": "manglish",
+    "text": "Not sure whether my company got contribute SOCSO for me or not, the payslip don't have.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-13",
+    "category": "manglish",
+    "text": "Boss say this month no OT claim, all OT become replacement leave. Can or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-14",
+    "category": "manglish",
+    "text": "I pregnant already 7 months, boss suddenly say want transfer me to JB branch.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-15",
+    "category": "manglish",
+    "text": "Annual leave cannot carry forward ah? My balance still got 8 days.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-16",
+    "category": "manglish",
+    "text": "Kalau company close down, the staff who just join 6 months can get compensation or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-17",
+    "category": "manglish",
+    "text": "Salary deduction for uniform RM80 every month, they never ask me sign anything pun.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-18",
+    "category": "manglish",
+    "text": "My colleague kena terminate because she post about company on FB. Can company do like that?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-19",
+    "category": "manglish",
+    "text": "I don't want to take unpaid leave but boss force everyone take 1 week cuti tanpa gaji.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-20",
+    "category": "manglish",
+    "text": "Contract say probation 3 months, now already 5 months still not confirm me.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-21",
+    "category": "manglish",
+    "text": "Want to ask ah, part-timer also got annual leave one meh?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-22",
+    "category": "manglish",
+    "text": "Boss say if I take maternity leave, my bonus this year cancel. Is it legal?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-23",
+    "category": "manglish",
+    "text": "Last day of work 31 Jan, until now March still haven't got my final salary.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-24",
+    "category": "manglish",
+    "text": "Got rest day or not one? I work 7 days a week already 2 months.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-25",
+    "category": "manglish",
+    "text": "Supervisor scold me in front of everyone and say tomorrow don't need come already. Like that is I kena fired ah?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-26",
+    "category": "manglish",
+    "text": "OT tak bayar for 3 months already, total around RM1,200 like that.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-27",
+    "category": "manglish",
+    "text": "Retrench got how much one ah? I work here 4 years plus.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-28",
+    "category": "manglish",
+    "text": "My agreement say notice 2 months but I want go earlier, if I pay back the salary can or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-29",
+    "category": "manglish",
+    "text": "Boss never give payslip one, every month just bank in like that.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-30",
+    "category": "manglish",
+    "text": "Company want cut everyone salary 20% because sales drop, they say temporary only.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-01",
+    "category": "zh",
+    "text": "老板扣了我三百块薪水，因为我拿了两天MC，这样可以吗？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-02",
+    "category": "zh",
+    "text": "公司拖欠我两个月的薪水，我可以去劳工局投诉吗？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-03",
+    "category": "zh",
+    "text": "我被炒鱿鱼了，公司没有给任何理由。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-04",
+    "category": "zh",
+    "text": "如果我在试用期内辞职，需要给多少通知期？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-05",
+    "category": "zh",
+    "text": "公司不给我们放公共假期，还说做工是应该的。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-06",
+    "category": "zh",
+    "text": "我怀孕了，老板说产假只有六十天，是真的吗？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-07",
+    "category": "zh",
+    "text": "加班费一直没有算给我，已经差不多半年了。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-08",
+    "category": "zh",
+    "text": "公司要裁员，听说按服务年资给赔偿，但我不确定怎么计算。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-09",
+    "category": "zh",
+    "text": "老板叫我自己辞职，不然就开除我。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-10",
+    "category": "zh",
+    "text": "我的公积金好像没有被缴交，要找谁？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-11",
+    "category": "zh",
+    "text": "年假没放完的话，公司要折现给我吗？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-12",
+    "category": "zh",
+    "text": "我是外劳，老板拿走了我的护照，不还给我。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-13",
+    "category": "zh",
+    "text": "我請了三天病假，有醫生證明，公司還是扣我薪水。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-14",
+    "category": "zh",
+    "text": "老闆說這個月開始不用來上班，但沒有給任何信。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-15",
+    "category": "zh",
+    "text": "加班到晚上十一點，公司有沒有規定要給加班費？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-16",
+    "category": "zh",
+    "text": "我不確定我的合約有沒有寫通知期。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-17",
+    "category": "zh",
+    "text": "如果公司搬到柔佛，我不想跟著搬，可以拿賠償嗎？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-18",
+    "category": "zh",
+    "text": "同事被主管性騷擾，她不敢投訴，怕被開除。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-19",
+    "category": "zh",
+    "text": "社險是公司付還是我自己付？",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "ZH-20",
+    "category": "zh",
+    "text": "我做了五年，公司突然說要減薪百分之十五。",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "MX-01",
+    "category": "mixed",
+    "text": "Boss kata 我的OT不算 because I'm salaried staff, betul ke?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-02",
+    "category": "mixed",
+    "text": "我昨天kena buang kerja, HR tak bagi surat pun.",
+    "passed": false,
+    "language": "id"
+   },
+   {
+    "id": "MX-03",
+    "category": "mixed",
+    "text": "Company 说 cuti tahunan 今年不可以 carry forward, betul ke?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MX-04",
+    "category": "mixed",
+    "text": "我的 gaji 已经两个月 tak masuk, boss 说 next week 才 bayar.",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "MX-05",
+    "category": "mixed",
+    "text": "MC 两天 pun kena potong gaji RM200, 这样 legal 吗?",
+    "passed": false,
+    "language": "id"
+   },
+   {
+    "id": "MX-06",
+    "category": "mixed",
+    "text": "头家 suruh saya kerja public holiday, 但是没有 extra pay.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MX-07",
+    "category": "mixed",
+    "text": "Kalau saya resign sekarang, 我的 bonus 还会拿到吗?",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "MX-08",
+    "category": "mixed",
+    "text": "我 pregnant 三个月, boss nak tukar saya ke night shift, boleh ke?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MX-09",
+    "category": "mixed",
+    "text": "Company 要 retrench, tapi 我不知道 dapat berapa 赔偿.",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "MX-10",
+    "category": "mixed",
+    "text": "我的 KWSP 公司 tak caruman 半年了.",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "MX-11",
+    "category": "mixed",
+    "text": "Notice period 一个月, tapi boss suruh I stop kerja esok, 薪水 also tak nak bayar.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MX-12",
+    "category": "mixed",
+    "text": "Supervisor 叫我 sign 一个 letter, kata sukarela berhenti, 我不敢 sign.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MX-13",
+    "category": "mixed",
+    "text": "Unpaid leave 一个星期 boleh, tapi 一个月 kena paksa, 这个 ok ka?",
+    "passed": false,
+    "language": "zh"
+   },
+   {
+    "id": "MX-14",
+    "category": "mixed",
+    "text": "Annual leave 我还有 12 hari, tapi company 说 resign 了就 hangus.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-15",
+    "category": "mixed",
+    "text": "我 terminate 了, tapi 公司说 because 我 probation 所以没有 notice pay.",
+    "passed": true,
+    "language": "mixed"
+   }
+  ],
+  "english_reference": [
+   {
+    "id": "BM-01",
+    "text": "My employer deducted RM250 from my salary because I was late three times this month. Is this deduction allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-02",
+    "text": "Last month's salary has still not been paid even though it is already two weeks past the usual date.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-03",
+    "text": "I was dismissed without notice after working for eight years. Am I entitled to termination benefits?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-04",
+    "text": "If I take more than 14 days of sick leave in a year, can my employer deduct my salary?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-05",
+    "text": "The company does not allow me to take annual leave even though I applied a month in advance.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-06",
+    "text": "I am five months pregnant. How many days of maternity leave am I entitled to?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-07",
+    "text": "My employer asked me to work on a public holiday but does not want to pay the additional rate.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-08",
+    "text": "I am not sure whether I am a permanent or contract employee because no offer letter was given.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-09",
+    "text": "Can my employer force me to resign or else I will be dismissed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-10",
+    "text": "My resignation notice is one month, but my employer wants me to stop immediately without pay.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-11",
+    "text": "I work overtime every Saturday, but that overtime has never been paid.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-12",
+    "text": "The employer warned that anyone who takes more than three days of unpaid leave will be dismissed.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-13",
+    "text": "The company will close in March 2026. Will employees who have served less than one year also receive compensation?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-14",
+    "text": "My employer has not paid my EPF contributions since January.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-15",
+    "text": "I was injured while travelling to work. Can I claim from SOCSO (PERKESO)?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-16",
+    "text": "I am not a Malaysian citizen. Am I also protected by labour law?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-17",
+    "text": "Can you explain what 'wages' means in my contract? Are allowances included?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-18",
+    "text": "My employer reduced my basic salary from RM2,800 to RM2,300 without my consent.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-19",
+    "text": "I think I may be laid off next month, but there is no letter yet.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-20",
+    "text": "My employer did not pay my salary for two months, so I quit without notice. Can I be made to pay for the notice?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-01",
+    "text": "My boss deducted RM150 from my salary because I was late 3 times. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-02",
+    "text": "My company says there is no need to pay overtime for managers, but I'm not a manager either, I'm just a senior executive.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-03",
+    "text": "My salary still hasn't come in and it's already the 10th; HR says to wait. How long can they delay it?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-04",
+    "text": "I was dismissed after 2 years, with no notice either. Can I claim anything?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-05",
+    "text": "The company didn't give me leave for my wedding, even though I applied 3 months before.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-06",
+    "text": "My boss deducted RM300 from my salary because I was on MC (medical leave) for 2 days. Can he do that?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-07",
+    "text": "I have to work even on Chinese New Year; do I get triple pay or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-08",
+    "text": "If I resign now, must I serve the 1-month notice period, or can I pay in lieu?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-09",
+    "text": "HR asked me to resign, otherwise they will terminate me. Is that fair?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-10",
+    "text": "I was on MC for 2 days but my boss counted it as unpaid leave. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-11",
+    "text": "If I work on a public holiday, do I get double or triple pay? I'm on a daily rate.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-12",
+    "text": "I'm not sure whether my company contributes SOCSO for me or not; it's not on the payslip.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-13",
+    "text": "My boss says there are no overtime claims this month; all overtime becomes replacement leave. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-14",
+    "text": "I'm already 7 months pregnant, and my boss suddenly said he wants to transfer me to the JB branch.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-15",
+    "text": "Can't annual leave be carried forward? I still have 8 days left.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-16",
+    "text": "If the company closes down, can staff who just joined 6 months ago get compensation or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-17",
+    "text": "There is a salary deduction of RM80 every month for my uniform, and they never even asked me to sign anything.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-18",
+    "text": "My colleague was terminated because she posted about the company on Facebook. Can the company do that?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-19",
+    "text": "I don't want to take unpaid leave, but my boss is forcing everyone to take 1 week of unpaid leave.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-20",
+    "text": "The contract says probation is 3 months; it's now already 5 months and they still haven't confirmed me.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-21",
+    "text": "I want to ask: do part-timers also get annual leave?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-22",
+    "text": "My boss said that if I take maternity leave, my bonus this year will be cancelled. Is it legal?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-23",
+    "text": "My last day of work was 31 January, and now it's March and I still haven't received my final salary.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-24",
+    "text": "Is there a rest day or not? I've been working 7 days a week for 2 months already.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-25",
+    "text": "My supervisor scolded me in front of everyone and said I don't need to come tomorrow. Does that mean I've been fired?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-26",
+    "text": "Overtime has not been paid for 3 months already, about RM1,200 in total.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-27",
+    "text": "How much do I get if I'm retrenched? I've worked here for more than 4 years.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-28",
+    "text": "My agreement says the notice is 2 months, but I want to leave earlier. If I pay back the salary, is that okay?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-29",
+    "text": "My boss never gives a payslip; every month he just banks in the money.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-30",
+    "text": "The company wants to cut everyone's salary by 20% because sales dropped; they say it is only temporary.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-01",
+    "text": "My boss deducted 300 ringgit from my salary because I took two days of MC. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-02",
+    "text": "The company owes me two months of salary. Can I complain to the Labour Department?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-03",
+    "text": "I was fired, and the company did not give any reason.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-04",
+    "text": "If I resign during probation, how much notice do I need to give?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-05",
+    "text": "The company doesn't give us public holidays off, and even says that working is what we should do.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-06",
+    "text": "I'm pregnant, and my boss says maternity leave is only sixty days. Is that true?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-07",
+    "text": "My overtime pay has never been paid to me; it's been almost half a year.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-08",
+    "text": "The company is going to retrench staff. I heard compensation is given according to length of service, but I'm not sure how it is calculated.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-09",
+    "text": "My boss told me to resign myself, otherwise he would dismiss me.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-10",
+    "text": "It seems my EPF contributions have not been paid. Who should I go to?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-11",
+    "text": "If I don't use up my annual leave, does the company have to pay me cash for it?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-12",
+    "text": "I'm a foreign worker. My boss took my passport and won't give it back.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-13",
+    "text": "I took three days of sick leave with a doctor's certificate, but the company still deducted my salary.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-14",
+    "text": "My boss said I don't need to come to work starting this month, but he didn't give me any letter.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-15",
+    "text": "I work overtime until 11pm. Is the company required to pay overtime?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-16",
+    "text": "I'm not sure whether my contract states a notice period.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-17",
+    "text": "If the company moves to Johor and I don't want to move with it, can I get compensation?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-18",
+    "text": "A colleague was sexually harassed by a supervisor. She doesn't dare to complain because she is afraid of being dismissed.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-19",
+    "text": "Is SOCSO paid by the company or by me?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-20",
+    "text": "I've worked here for five years, and the company suddenly said it will cut salaries by 15 percent.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-01",
+    "text": "My boss said my overtime doesn't count because I'm salaried staff. Is that right?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-02",
+    "text": "I was dismissed yesterday, and HR didn't even give me a letter.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-03",
+    "text": "The company says annual leave cannot be carried forward this year. Is that right?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-04",
+    "text": "My salary hasn't come in for two months, and my boss says he will only pay next week.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-05",
+    "text": "Even for 2 days of MC, RM200 was deducted from my salary. Is that legal?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-06",
+    "text": "The boss told me to work on a public holiday, but there is no extra pay.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-07",
+    "text": "If I resign now, will I still get my bonus?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-08",
+    "text": "I'm three months pregnant, and my boss wants to move me to the night shift. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-09",
+    "text": "The company is going to retrench, but I don't know how much compensation I will get.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-10",
+    "text": "My company hasn't paid my EPF (KWSP) contributions for half a year.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-11",
+    "text": "The notice period is one month, but my boss told me to stop working tomorrow, and he doesn't want to pay the salary either.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-12",
+    "text": "The supervisor told me to sign a letter saying I'm resigning voluntarily. I don't dare to sign it.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-13",
+    "text": "One week of unpaid leave is fine, but I'm being forced to take one month. Is this okay?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-14",
+    "text": "I still have 12 days of annual leave, but the company says that once I resign, it will be forfeited.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-15",
+    "text": "I was terminated, but the company says that because I'm on probation, there is no notice pay.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-01",
+    "text": "My employer has not paid my salary for October. What can I do?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-02",
+    "text": "I was given a show cause letter after taking MC on a Monday. Can they do that?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-03",
+    "text": "Can my employer refuse my annual leave application during the festive season?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-04",
+    "text": "I am on probation. Can the company terminate me without giving any reason?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-05",
+    "text": "My boss wants me to go outstation every week but does not pay any allowance.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-06",
+    "text": "Is the employer required to contribute EPF for part-time workers?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-07",
+    "text": "I resigned with one month's notice, but HR says I must serve two months.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-08",
+    "text": "If I work on Hari Raya, how much should I be paid?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-09",
+    "text": "The company deducted RM500 from my last salary for 'training costs'.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-10",
+    "text": "I am not sure if I am covered by the Employment Act because my salary is RM5,500.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-11",
+    "text": "Can I lodge a complaint at the Labour Office if I have already left the company?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-12",
+    "text": "My contract was not renewed after I informed them I was pregnant.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-13",
+    "text": "We were told to clock out at 6pm but continue working until 9pm.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-14",
+    "text": "Can the employer force all staff to take unpaid leave when business is slow?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ME-15",
+    "text": "My SOCSO claim was rejected. Who should I contact?",
+    "passed": true,
+    "language": "en"
+   }
+  ],
+  "partial_translation": [
+   {
+    "id": "BM-01",
+    "category": "ms",
+    "text": "My employer deducted RM250 from my salary because I lewat tiga kali bulan ini. Adakah potongan ini dibenarkan?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-02",
+    "category": "ms",
+    "text": "Last month's salary has still not been paid even sudah lewat dua minggu daripada tarikh biasa.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-03",
+    "category": "ms",
+    "text": "I was dismissed without notice after working for lapan tahun. Adakah saya layak mendapat faedah penamatan?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-04",
+    "category": "ms",
+    "text": "If I take more than 14 days of sick 14 hari setahun, bolehkah majikan memotong gaji saya?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-05",
+    "category": "ms",
+    "text": "The company does not allow me to take annual walaupun saya sudah memohon sebulan lebih awal.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-06",
+    "category": "ms",
+    "text": "I am five months pregnant. How many cuti bersalin yang saya berhak dapat?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-07",
+    "category": "ms",
+    "text": "My employer asked me to work on a public am tetapi tidak mahu membayar kadar tambahan.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-08",
+    "category": "ms",
+    "text": "I am not sure whether I am a permanent tetap atau kontrak kerana tiada surat tawaran diberikan.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-09",
+    "category": "ms",
+    "text": "Can my employer force me to jawatan atau saya akan dibuang kerja?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-10",
+    "category": "ms",
+    "text": "My resignation notice is one month, but my majikan mahu saya berhenti serta-merta tanpa bayaran.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-11",
+    "category": "ms",
+    "text": "I work overtime every Saturday, but tetapi kerja lebih masa itu tidak pernah dibayar.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-12",
+    "category": "ms",
+    "text": "The employer warned that anyone who takes more tanpa gaji lebih daripada tiga hari akan diberhentikan.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-13",
+    "category": "ms",
+    "text": "The company will close in March 2026. Will employees yang telah berkhidmat kurang daripada setahun juga menerima pampasan?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-14",
+    "category": "ms",
+    "text": "My employer has not paid dimasukkan oleh majikan sejak Januari.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-15",
+    "category": "ms",
+    "text": "I was injured while travelling to tempat kerja. Bolehkah saya menuntut daripada PERKESO?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-16",
+    "category": "ms",
+    "text": "I am not a Malaysian citizen. saya juga dilindungi oleh undang-undang buruh?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-17",
+    "category": "ms",
+    "text": "Can you explain what 'wages' means dalam kontrak saya? Adakah elaun termasuk?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-18",
+    "category": "ms",
+    "text": "My employer reduced my basic salary RM2,800 kepada RM2,300 tanpa persetujuan saya.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-19",
+    "category": "ms",
+    "text": "I think I may be laid off depan, tetapi belum ada apa-apa surat lagi.",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "BM-20",
+    "category": "ms",
+    "text": "My employer did not pay my salary for two months, so I berhenti kerja tanpa notis. Adakah saya boleh dituntut membayar notis?",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MG-01",
+    "category": "manglish",
+    "text": "My boss deducted RM150 from my salary because late 3 times, boleh ke macam tu?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-02",
+    "category": "manglish",
+    "text": "My company says there is no need to pay overtime for but I'm not manager also, just senior exec only.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-03",
+    "category": "manglish",
+    "text": "My salary still hasn't come in and it's already the wait lah. How long they can delay one?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-04",
+    "category": "manglish",
+    "text": "I was dismissed after 2 years, with no notice also, can claim anything ah?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-05",
+    "category": "manglish",
+    "text": "The company didn't give me leave for my wedding, I already apply 3 months before.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-06",
+    "category": "manglish",
+    "text": "My boss deducted RM300 from my salary because I was 2 days, can he do that one?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-07",
+    "category": "manglish",
+    "text": "I have to work even on Chinese New work, got triple pay or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-08",
+    "category": "manglish",
+    "text": "If I resign now, must I serve the period I must serve or can pay in lieu?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-09",
+    "category": "manglish",
+    "text": "HR asked me to resign, otherwise they terminate me. Like that fair or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-10",
+    "category": "manglish",
+    "text": "I was on MC for 2 days but my count as unpaid leave leh, can meh?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-11",
+    "category": "manglish",
+    "text": "If I work on a public holiday, do I triple ah? I'm on daily rate.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-12",
+    "category": "manglish",
+    "text": "I'm not sure whether my company contributes SOCSO for me or not, the payslip don't have.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-13",
+    "category": "manglish",
+    "text": "My boss says there are no overtime claims this all OT become replacement leave. Can or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-14",
+    "category": "manglish",
+    "text": "I'm already 7 months pregnant, and my boss suddenly say want transfer me to JB branch.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-15",
+    "category": "manglish",
+    "text": "Can't annual leave be carried forward? My balance still got 8 days.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-16",
+    "category": "manglish",
+    "text": "If the company closes down, can staff who join 6 months can get compensation or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-17",
+    "category": "manglish",
+    "text": "There is a salary deduction of RM80 every month for they never ask me sign anything pun.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-18",
+    "category": "manglish",
+    "text": "My colleague was terminated because she posted about company on FB. Can company do like that?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-19",
+    "category": "manglish",
+    "text": "I don't want to take unpaid leave, but my boss boss force everyone take 1 week cuti tanpa gaji.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-20",
+    "category": "manglish",
+    "text": "The contract says probation is 3 months; it's now already 5 months still not confirm me.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-21",
+    "category": "manglish",
+    "text": "I want to ask: do also got annual leave one meh?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-22",
+    "category": "manglish",
+    "text": "My boss said that if I take maternity leave, my bonus this year cancel. Is it legal?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-23",
+    "category": "manglish",
+    "text": "My last day of work was 31 January, and now now March still haven't got my final salary.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-24",
+    "category": "manglish",
+    "text": "Is there a rest day or not? I've been work 7 days a week already 2 months.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-25",
+    "category": "manglish",
+    "text": "My supervisor scolded me in front of everyone and said I don't need come already. Like that is I kena fired ah?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-26",
+    "category": "manglish",
+    "text": "Overtime has not been paid for already, total around RM1,200 like that.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-27",
+    "category": "manglish",
+    "text": "How much do I get if I'm retrenched? I work here 4 years plus.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-28",
+    "category": "manglish",
+    "text": "My agreement says the notice is 2 months, but I want earlier, if I pay back the salary can or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-29",
+    "category": "manglish",
+    "text": "My boss never gives a payslip; every month just bank in like that.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-30",
+    "category": "manglish",
+    "text": "The company wants to cut everyone's salary by 20% because sales drop, they say temporary only.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-01",
+    "category": "zh",
+    "text": "My boss deducted 300 ringgit from my salary because 我拿了两天MC，这样可以吗？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-02",
+    "category": "zh",
+    "text": "The company owes me two months of ，我可以去劳工局投诉吗？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-03",
+    "category": "zh",
+    "text": "I was fired, and the 司没有给任何理由。",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-04",
+    "category": "zh",
+    "text": "If I resign during probation, how ，需要给多少通知期？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-05",
+    "category": "zh",
+    "text": "The company doesn't give us public holidays off, and 期，还说做工是应该的。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-06",
+    "category": "zh",
+    "text": "I'm pregnant, and my boss says maternity 只有六十天，是真的吗？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-07",
+    "category": "zh",
+    "text": "My overtime pay has never been paid ，已经差不多半年了。",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-08",
+    "category": "zh",
+    "text": "The company is going to retrench staff. I heard compensation is given 给赔偿，但我不确定怎么计算。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-09",
+    "category": "zh",
+    "text": "My boss told me to resign ，不然就开除我。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-10",
+    "category": "zh",
+    "text": "It seems my EPF contributions have not 有被缴交，要找谁？",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-11",
+    "category": "zh",
+    "text": "If I don't use up my annual leave, does 公司要折现给我吗？",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-12",
+    "category": "zh",
+    "text": "I'm a foreign worker. My boss took 我的护照，不还给我。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-13",
+    "category": "zh",
+    "text": "I took three days of sick leave with a 證明，公司還是扣我薪水。",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-14",
+    "category": "zh",
+    "text": "My boss said I don't need to come to work 上班，但沒有給任何信。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-15",
+    "category": "zh",
+    "text": "I work overtime until 11pm. Is 有沒有規定要給加班費？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-16",
+    "category": "zh",
+    "text": "I'm not sure whether my 有沒有寫通知期。",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-17",
+    "category": "zh",
+    "text": "If the company moves to Johor and I don't 想跟著搬，可以拿賠償嗎？",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-18",
+    "category": "zh",
+    "text": "A colleague was sexually harassed by a supervisor. She doesn't 不敢投訴，怕被開除。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-19",
+    "category": "zh",
+    "text": "Is SOCSO paid by 還是我自己付？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-20",
+    "category": "zh",
+    "text": "I've worked here for five years, and the company 說要減薪百分之十五。",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-01",
+    "category": "mixed",
+    "text": "My boss said my overtime doesn't count I'm salaried staff, betul ke?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-02",
+    "category": "mixed",
+    "text": "I was dismissed yesterday, and HR tak bagi surat pun.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-03",
+    "category": "mixed",
+    "text": "The company says annual leave cannot be 今年不可以 carry forward, betul ke?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-04",
+    "category": "mixed",
+    "text": "My salary hasn't come in for two months, and boss 说 next week 才 bayar.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-05",
+    "category": "mixed",
+    "text": "Even for 2 days of MC, RM200 gaji RM200, 这样 legal 吗?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-06",
+    "category": "mixed",
+    "text": "The boss told me to work on a public holiday, 但是没有 extra pay.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-07",
+    "category": "mixed",
+    "text": "If I resign now, will sekarang, 我的 bonus 还会拿到吗?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-08",
+    "category": "mixed",
+    "text": "I'm three months pregnant, and my boss wants to saya ke night shift, boleh ke?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-09",
+    "category": "mixed",
+    "text": "The company is going to retrench, but I 我不知道 dapat berapa 赔偿.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-10",
+    "category": "mixed",
+    "text": "My company hasn't paid my EPF tak caruman 半年了.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-11",
+    "category": "mixed",
+    "text": "The notice period is one month, but my boss told me to stop kerja esok, 薪水 also tak nak bayar.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-12",
+    "category": "mixed",
+    "text": "The supervisor told me to sign a letter saying kata sukarela berhenti, 我不敢 sign.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-13",
+    "category": "mixed",
+    "text": "One week of unpaid leave is fine, but I'm 一个月 kena paksa, 这个 ok ka?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-14",
+    "category": "mixed",
+    "text": "I still have 12 days of annual leave, but the tapi company 说 resign 了就 hangus.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-15",
+    "category": "mixed",
+    "text": "I was terminated, but the company says that because 我 probation 所以没有 notice pay.",
+    "passed": true,
+    "language": "en"
+   }
+  ],
+  "empty": [
+   {
+    "text": "",
+    "passed": true,
+    "language": null
+   }
+  ],
+  "invalid_format": [
+   {
+    "id": "BM-01",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"My employer deducted RM250 from my salary because I was late three times this month. Is this deduction allowed?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-01",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: My employer deducted RM250 from my salary because I was late three times this month. Is this deduction allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-01",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Majikan saya memotong gaji sebanyak RM250 kerana saya lewat tiga kali bulan ini. Adakah potongan ini dibenarkan?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-06",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"I am five months pregnant. How many days of maternity leave am I entitled to?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-06",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: I am five months pregnant. How many days of maternity leave am I entitled to?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-06",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Saya hamil lima bulan. Berapa hari cuti bersalin yang saya berhak dapat?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-11",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"I work overtime every Saturday, but that overtime has never been paid.\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-11",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: I work overtime every Saturday, but that overtime has never been paid.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-11",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Saya bekerja lebih masa setiap hari Sabtu, tetapi kerja lebih masa itu tidak pernah dibayar.",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "BM-16",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"I am not a Malaysian citizen. Am I also protected by labour law?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-16",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: I am not a Malaysian citizen. Am I also protected by labour law?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "BM-16",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Saya bukan warganegara Malaysia. Adakah saya juga dilindungi oleh undang-undang buruh?",
+    "passed": false,
+    "language": "ms"
+   },
+   {
+    "id": "MG-01",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"My boss deducted RM150 from my salary because I was late 3 times. Is that allowed?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-01",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: My boss deducted RM150 from my salary because I was late 3 times. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-01",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Boss potong gaji I RM150 because late 3 times, boleh ke macam tu?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-06",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"My boss deducted RM300 from my salary because I was on MC (medical leave) for 2 days. Can he do that?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-06",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: My boss deducted RM300 from my salary because I was on MC (medical leave) for 2 days. Can he do that?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-06",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Boss potong gaji RM300 because I MC 2 days, can he do that one?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-11",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"If I work on a public holiday, do I get double or triple pay? I'm on a daily rate.\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-11",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: If I work on a public holiday, do I get double or triple pay? I'm on a daily rate.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-11",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Work public holiday dapat double or triple ah? I'm on daily rate.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-16",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"If the company closes down, can staff who just joined 6 months ago get compensation or not?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-16",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: If the company closes down, can staff who just joined 6 months ago get compensation or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-16",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Kalau company close down, the staff who just join 6 months can get compensation or not?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-21",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"I want to ask: do part-timers also get annual leave?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-21",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: I want to ask: do part-timers also get annual leave?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-21",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Want to ask ah, part-timer also got annual leave one meh?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-26",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"Overtime has not been paid for 3 months already, about RM1,200 in total.\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-26",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: Overtime has not been paid for 3 months already, about RM1,200 in total.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MG-26",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: OT tak bayar for 3 months already, total around RM1,200 like that.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-01",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"My boss deducted 300 ringgit from my salary because I took two days of MC. Is that allowed?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-01",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: My boss deducted 300 ringgit from my salary because I took two days of MC. Is that allowed?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-01",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: 老板扣了我三百块薪水，因为我拿了两天MC，这样可以吗？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-06",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"I'm pregnant, and my boss says maternity leave is only sixty days. Is that true?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-06",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: I'm pregnant, and my boss says maternity leave is only sixty days. Is that true?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-06",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: 我怀孕了，老板说产假只有六十天，是真的吗？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-11",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"If I don't use up my annual leave, does the company have to pay me cash for it?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-11",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: If I don't use up my annual leave, does the company have to pay me cash for it?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-11",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: 年假没放完的话，公司要折现给我吗？",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "ZH-16",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"I'm not sure whether my contract states a notice period.\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-16",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: I'm not sure whether my contract states a notice period.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "ZH-16",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: 我不確定我的合約有沒有寫通知期。",
+    "passed": true,
+    "language": "mixed"
+   },
+   {
+    "id": "MX-01",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"My boss said my overtime doesn't count because I'm salaried staff. Is that right?\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-01",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: My boss said my overtime doesn't count because I'm salaried staff. Is that right?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-01",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Boss kata 我的OT不算 because I'm salaried staff, betul ke?",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-06",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"The boss told me to work on a public holiday, but there is no extra pay.\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-06",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: The boss told me to work on a public holiday, but there is no extra pay.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-06",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: 头家 suruh saya kerja public holiday, 但是没有 extra pay.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-11",
+    "kind": "json_wrapper",
+    "text": "{\"translation\": \"The notice period is one month, but my boss told me to stop working tomorrow, and he doesn't want to pay the salary either.\"}",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-11",
+    "kind": "commentary_prefix",
+    "text": "Here is the translation: The notice period is one month, but my boss told me to stop working tomorrow, and he doesn't want to pay the salary either.",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "id": "MX-11",
+    "kind": "commentary_untranslated",
+    "text": "The input is already in English: Notice period 一个月, tapi boss suruh I stop kerja esok, 薪水 also tak nak bayar.",
+    "passed": true,
+    "language": "en"
+   }
+  ],
+  "real_outputs": [
+   {
+    "run": 1,
+    "id": "BM-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-16",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-16",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-16",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-17",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-17",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-17",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-18",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-18",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-18",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-19",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-19",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-19",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-20",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-20",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "BM-20",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-16",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-16",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-16",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-17",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-17",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-17",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-18",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-18",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-18",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-19",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-19",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-19",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-20",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-20",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-20",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-21",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-21",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-21",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-22",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-22",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-22",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-23",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-23",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-23",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-24",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-24",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-24",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-25",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-25",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-25",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-26",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-26",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-26",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-27",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-27",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-27",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-28",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-28",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-28",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-29",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-29",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-29",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-30",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-30",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MG-30",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-16",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-16",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-16",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-17",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-17",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-17",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-18",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-18",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-18",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-19",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-19",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-19",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-20",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-20",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ZH-20",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "MX-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 1,
+    "id": "ME-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-16",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-16",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-16",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-17",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-17",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-17",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-18",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-18",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-18",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-19",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-19",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-19",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-20",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-20",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "BM-20",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-16",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-16",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-16",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-17",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-17",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-17",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-18",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-18",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-18",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-19",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-19",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-19",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-20",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-20",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-20",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-21",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-21",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-21",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-22",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-22",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-22",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-23",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-23",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-23",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-24",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-24",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-24",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-25",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-25",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-25",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-26",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-26",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-26",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-27",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-27",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-27",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-28",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-28",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-28",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-29",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-29",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-29",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-30",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-30",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MG-30",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-16",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-16",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-16",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-17",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-17",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-17",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-18",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-18",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-18",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-19",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-19",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-19",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-20",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-20",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ZH-20",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "MX-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-01",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-01",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-01",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-02",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-02",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-02",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-03",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-03",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-03",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-04",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-04",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-04",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-05",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-05",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-05",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-06",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-06",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-06",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-07",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-07",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-07",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-08",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-08",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-08",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-09",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-09",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-09",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-10",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-10",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-10",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-11",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-11",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-11",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-12",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-12",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-12",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-13",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-13",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-13",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-14",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-14",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-14",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-15",
+    "model": "ilmu-v3.1",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-15",
+    "model": "deepseek-flash (thinking on)",
+    "passed": true,
+    "language": "en"
+   },
+   {
+    "run": 2,
+    "id": "ME-15",
+    "model": "gemini-4-hydrogen",
+    "passed": true,
+    "language": "en"
+   }
+  ]
+ }
+}

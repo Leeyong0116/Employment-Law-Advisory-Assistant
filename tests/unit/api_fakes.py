@@ -102,10 +102,16 @@ class FakeRetriever:
 
 
 class FakeAnswerer:
-    """`resolution`: what resolve() returns for a follow-up (default: keep the question)."""
+    """`resolution`: what resolve() returns for a follow-up (default: keep the question).
+    `translation`: what translate() returns (None: refused by the translation check)."""
 
-    def __init__(self, error: Exception | None = None, resolution=None):
+    def __init__(self, error: Exception | None = None, resolution=None, translation=None):
         self.error, self.resolution, self.resolved, self.originals = error, resolution, [], []
+        self.translation, self.translated = translation, []
+
+    def translate(self, question):
+        self.translated.append(question)
+        return self.translation
 
     def resolve(self, question, turns):
         from src.generation.condense import Resolution

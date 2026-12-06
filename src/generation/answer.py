@@ -26,6 +26,7 @@ from src.generation.condense import resolve as resolve_follow_up
 from src.generation.llm import GeneratorError, build_chat_model, invoke_with_retry
 from src.generation.prompt import FOLLOW_UPS, INSUFFICIENT, LIMITS, PROMPTS, build_prompt, version_for
 from src.generation.schema import Abstention, AnswerChecks, GeneratedAnswer, GeneratorInfo
+from src.generation.translate import TRANSLATE_PROMPT, translate
 from src.retrieval.schema import RetrievalResult, RetrievedChunk
 
 
@@ -130,6 +131,7 @@ class Answerer:
                      for d in config["corpus"]["documents"]]
         self.chain = PROMPTS[self.prompt_version] | model
         self.resolve_chain = RESOLVE_PROMPT | (resolve_model or model)  # query understanding (condense.py)
+        self.translate_chain = TRANSLATE_PROMPT | model  # the answer model's settings, as benchmarked (thinking on)
 
     @classmethod
     def from_config(cls, config_path: str | Path = "config/config.yaml") -> "Answerer":
@@ -144,6 +146,10 @@ class Answerer:
     def resolve(self, question: str, turns: list[Turn]) -> Resolution:
         """KEEP / REWRITE / UNCLEAR for a follow-up, with the same chat model (condense.py)."""
         return resolve_follow_up(self.resolve_chain, question, turns, retries=self.settings["retries"])
+
+    def translate(self, question: str) -> str | None:
+        """The checked English text of a question the language gate stopped, or None (translate.py)."""
+        return translate(self.translate_chain, question, retries=self.settings["retries"])
 
     def answer(self, result: RetrievalResult, original: str | None = None) -> GeneratedAnswer:
         base = dict(query=result.query, region=result.region, index_version=result.index_version)

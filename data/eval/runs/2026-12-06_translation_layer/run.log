@@ -1,0 +1,123 @@
+ Container getright-db Running 
+ Container getright-db Waiting 
+ Container getright-db Healthy 
+ Container fyp-employment-law-chatbot-ml-run-ce148d93e912 Creating 
+ Container fyp-employment-law-chatbot-ml-run-ce148d93e912 Created 
+checked 600 outputs; sheets written for 100 items
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 1453.26it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<01:34,  4.07it/s]Loading weights:  66%|██████▌   | 257/391 [00:01<00:00, 264.50it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 211.33it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   7%|▋         | 26/393 [00:00<00:01, 258.50it/s]Loading weights:  13%|█▎        | 52/393 [00:00<00:02, 127.65it/s]Loading weights:  18%|█▊        | 69/393 [00:00<00:02, 127.22it/s]Loading weights:  21%|██▏       | 84/393 [00:00<00:02, 124.43it/s]Loading weights:  27%|██▋       | 105/393 [00:00<00:02, 143.30it/s]Loading weights:  31%|███       | 121/393 [00:00<00:01, 142.86it/s]Loading weights:  35%|███▌      | 138/393 [00:00<00:01, 143.39it/s]Loading weights:  40%|████      | 159/393 [00:01<00:01, 161.17it/s]Loading weights:  45%|████▍     | 176/393 [00:01<00:01, 156.65it/s]Loading weights:  49%|████▉     | 193/393 [00:01<00:01, 136.78it/s]Loading weights:  54%|█████▍    | 212/393 [00:01<00:01, 143.39it/s]Loading weights:  60%|██████    | 237/393 [00:01<00:01, 141.12it/s]Loading weights:  64%|██████▍   | 252/393 [00:01<00:01, 135.28it/s]Loading weights:  69%|██████▉   | 272/393 [00:01<00:00, 146.19it/s]Loading weights:  75%|███████▍  | 294/393 [00:01<00:00, 164.49it/s]Loading weights:  80%|███████▉  | 313/393 [00:02<00:00, 170.96it/s]Loading weights:  84%|████████▍ | 331/393 [00:02<00:00, 150.94it/s]Loading weights:  90%|████████▉ | 352/393 [00:02<00:00, 157.64it/s]Loading weights: 100%|██████████| 393/393 [00:02<00:00, 159.16it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (635 > 512). Running this sequence through the model will result in indexing errors
+1 BM-01 answered None | My employer deducted RM250 from my salary because I was late three times this month. Is th
+1 BM-02 answered None | Last month's salary still has not been paid even though it is already two weeks late from 
+1 BM-03 answered None | I was terminated from work without notice after working for eight years. Am I eligible to 
+1 BM-04 answered None | If I take more than 14 days of sick leave in a year, can my employer deduct my salary?
+1 BM-05 answered None | The company does not allow me to take annual leave even though I applied more than a month
+1 BM-06 answered None | I am five months pregnant. How many days of maternity leave am I entitled to?
+1 BM-07 answered None | My employer asked me to work on a public holiday but does not want to pay the additional r
+1 BM-08 insufficient_context None | I am not sure whether I am a permanent employee or a contract employee because no offer le
+1 BM-09 answered None | Can an employer force me to resign or I will be dismissed?
+1 BM-10 insufficient_context None | My resignation notice is one month, but the employer wants me to stop immediately without 
+1 BM-11 answered None | I work overtime every Saturday, but that overtime has never been paid.
+1 BM-12 insufficient_context None | The employer warns that anyone who takes more than three days of unpaid leave will be dism
+1 BM-13 answered None | The company will be closed in March 2026. Do employees who have served less than a year al
+1 BM-14 abstained low_score | My EPF contributions have not been paid in by my employer since January.
+1 BM-15 abstained low_score | I was injured while travelling to work. Can I claim from PERKESO?
+1 BM-16 answered None | I am not a Malaysian citizen. Am I also protected by labour law?
+1 BM-17 answered None | Can you explain the meaning of 'salary' in my contract? Are allowances included?
+1 BM-18 abstained low_score | My employer reduced my basic salary from RM2,800 to RM2,300 without my consent.
+1 BM-19 answered None | I think I may be terminated next month, but there is no letter yet.
+1 BM-20 answered None | My employer has not paid my salary for two months, so I resigned without notice. Can I be 
+1 ZH-01 answered None | Is my employer allowed to deduct 300 from my wages because I took two days of sick leave o
+1 ZH-02 abstained low_score | My company has owed me two months' salary — can I go to the Labour Office to file a compla
+1 ZH-03 answered None | I was dismissed, and the company did not give any reason.
+1 ZH-04 answered None | If I resign during my probation period, how much notice period do I need to give?
+1 ZH-05 answered None | Is it lawful for my employer not to give us public holidays off and to require us to work 
+1 ZH-06 answered None | I am pregnant, and my boss said maternity leave is only sixty days — is that true?
+1 ZH-07 answered None | My overtime pay has still not been calculated and paid to me; it has been almost half a ye
+1 ZH-08 abstained low_score | The company is going to retrench employees. I heard that compensation is given based on ye
+1 ZH-09 answered None | My employer told me to resign voluntarily, otherwise he will dismiss me.
+1 ZH-10 abstained low_score | My EPF contributions seem not to have been paid — who should I look for?
+1 ZH-11 abstained low_score | If I haven't used up my annual leave, does the company have to convert it into cash for me
+1 ZH-12 insufficient_context None | I am a foreign worker; my employer has taken my passport and will not return it to me.
+1 ZH-13 answered None | I took three days of sick leave, with a medical certificate, and the company still deducte
+1 ZH-14 insufficient_context None | My employer told me that starting this month I no longer need to come to work, but did not
+1 ZH-15 answered None | Working overtime until 11 pm — is the company required to pay overtime pay?
+1 ZH-16 answered None | I am not sure whether my contract states a notice period.
+1 ZH-17 abstained low_score | If the company moves to Johor and I don't want to move with it, can I get compensation?
+1 ZH-18 answered None | A colleague was sexually harassed by her supervisor; she does not dare to complain because
+1 ZH-19 abstained low_score | Is SOCSO paid by the company or do I pay it myself?
+1 ZH-20 insufficient_context None | I have worked for my employer for five years, and the company suddenly said it wants to re
+2 BM-01 answered None | My employer deducted RM250 from my salary because I was late three times this month. Is th
+2 BM-02 answered None | Last month's salary still has not been paid even though it is already two weeks late from 
+2 BM-03 answered None | I was terminated from work without notice after working for eight years. Am I eligible to 
+2 BM-04 answered None | If I take more than 14 days of sick leave in a year, can the employer deduct my salary?
+2 BM-05 answered None | The company does not allow me to take annual leave even though I applied more than a month
+2 BM-06 answered None | I am five months pregnant. How many days of maternity leave am I entitled to get?
+2 BM-07 answered None | My employer asks me to work on a public holiday but does not want to pay the additional ra
+2 BM-08 answered None | I am not sure whether I am a permanent employee or a contract employee because no offer le
+2 BM-09 insufficient_context None | Can an employer force me to resign or else I will be dismissed?
+2 BM-10 insufficient_context None | My resignation notice is one month, but the employer wants me to leave immediately without
+2 BM-11 answered None | I work overtime every Saturday, but that overtime work is never paid.
+2 BM-12 insufficient_context None | The employer warns that anyone who takes more than three days of unpaid leave will be dism
+2 BM-13 answered None | The company will be closed in March 2026. Do employees who have served for less than a yea
+2 BM-14 abstained low_score | My EPF contributions have not been paid in by my employer since January.
+2 BM-15 abstained low_score | I was injured while on the way to work. Can I claim from PERKESO?
+2 BM-16 answered None | I am not a Malaysian citizen. Am I also protected by labour law?
+2 BM-17 answered None | Can you explain the meaning of 'salary' in my contract? Are allowances included?
+2 BM-18 abstained low_score | My employer reduced my basic salary from RM2,800 to RM2,300 without my consent.
+2 BM-19 answered None | I feel that I might be terminated next month, but there is no letter yet.
+2 BM-20 answered None | My employer has not paid my wages for two months, so I resigned without notice. Can my emp
+2 ZH-01 answered None | Is my employer allowed to deduct 300 from my wages because I took two days of sick leave o
+2 ZH-02 abstained low_score | The company has owed me two months' salary; can I go to the Labour Department to lodge a c
+2 ZH-03 answered None | I was dismissed, and the company did not give any reason.
+2 ZH-04 answered None | If I resign during my probation period, how much notice period do I need to give?
+2 ZH-05 answered None | Is an employer required to give employees public holidays off, and can an employer require
+2 ZH-06 answered None | I am pregnant, and my boss said maternity leave is only sixty days — is that true?
+2 ZH-07 answered None | My overtime pay has not been calculated and paid to me all along, and it has been almost h
+2 ZH-08 answered None | The company is going to retrench employees; I heard compensation is given based on length 
+2 ZH-09 answered None | My employer told me to resign voluntarily, otherwise he will terminate my employment.
+2 ZH-10 abstained low_score | My EPF contributions appear not to have been made; who should I contact?
+2 ZH-11 abstained low_score | If I haven't finished using my annual leave, does the company have to convert it into cash
+2 ZH-12 insufficient_context None | I am a foreign worker. My employer has taken my passport and will not return it to me.
+2 ZH-13 answered None | I took three days of sick leave and had a medical certificate, but the company still deduc
+2 ZH-14 abstained low_score | My employer said that starting this month I do not need to come to work, but did not give 
+2 ZH-15 answered None | If I work overtime until 11 pm, is there a rule requiring my employer to pay overtime pay?
+2 ZH-16 answered None | I am not sure whether my contract states a notice period.
+2 ZH-17 abstained low_score | If the company moves to Johor and I don't want to move with it, can I get compensation?
+2 ZH-18 answered None | If an employee is sexually harassed by her supervisor and does not dare to lodge a complai
+2 ZH-19 abstained low_score | Is SOCSO paid by the company or by me?
+2 ZH-20 insufficient_context None | I have worked for my employer for five years, and the company suddenly said it wants to re
+{
+ "balance_before": [
+  {
+   "currency": "CNY",
+   "total_balance": "13.31",
+   "granted_balance": "0.00",
+   "topped_up_balance": "13.31"
+  },
+  {
+   "currency": "USD",
+   "total_balance": "0.10",
+   "granted_balance": "0.00",
+   "topped_up_balance": "0.10"
+  }
+ ],
+ "started": "2026-12-06 15:32:46",
+ "balance_after": [
+  {
+   "currency": "USD",
+   "total_balance": "0.10",
+   "granted_balance": "0.00",
+   "topped_up_balance": "0.10"
+  },
+  {
+   "currency": "CNY",
+   "total_balance": "12.76",
+   "granted_balance": "0.00",
+   "topped_up_balance": "12.76"
+  }
+ ],
+ "estimated_usd_peak": 0.2544,
+ "records": 80
+}
