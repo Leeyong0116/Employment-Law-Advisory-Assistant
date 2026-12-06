@@ -1,0 +1,431 @@
+{
+ "cost_usd_peak": {
+  "run1": 0.5466,
+  "run2": 0.532
+ },
+ "errors": {
+  "run1": {},
+  "run2": {}
+ },
+ "gold_v2": {
+  "repeatability": {
+   "items": 77,
+   "outcome_same": "74/77",
+   "outcome_flips": {
+    "JTKSM-16": "insufficient_context -> answered",
+    "JTKSM-68": "answered -> insufficient_context",
+    "SWK-033": "answered -> insufficient_context"
+   },
+   "resolver_query_same": "76/77",
+   "top5_same": "76/77",
+   "context_same": "76/77",
+   "top5_differs_with_same_query": [],
+   "answered_both": 56,
+   "cited_set_same (answered both)": "35/56",
+   "answer_text_same (answered both)": "0/56"
+  },
+  "run1": {
+   "in_scope_answered": "55/60",
+   "out_of_scope_answered": [
+    "SWK-033",
+    "JPPM-013",
+    "SWK-069"
+   ],
+   "in_scope_not_answered_by_where": {
+    "insufficient_context": 4,
+    "low_score": 1
+   },
+   "hit@5": 0.9,
+   "mrr@5": 0.766,
+   "recall@5": 0.769,
+   "expected_cited": "53/55",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 0.97,
+   "words_median": 164.0,
+   "latency_median_total_ms": 11010,
+   "latency_p95_total_ms": 105498,
+   "answer_stage_median_ms": 5951,
+   "usd_peak_per_answered_median": 0.00308
+  },
+  "run2": {
+   "in_scope_answered": "55/60",
+   "out_of_scope_answered": [
+    "JPPM-013",
+    "SWK-069"
+   ],
+   "in_scope_not_answered_by_where": {
+    "insufficient_context": 4,
+    "low_score": 1
+   },
+   "hit@5": 0.9,
+   "mrr@5": 0.766,
+   "recall@5": 0.769,
+   "expected_cited": "53/55",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 1.18,
+   "words_median": 177,
+   "latency_median_total_ms": 8229,
+   "latency_p95_total_ms": 27980,
+   "answer_stage_median_ms": 6713,
+   "usd_peak_per_answered_median": 0.00286
+  }
+ },
+ "rescue_fresh_v1": {
+  "repeatability": {
+   "items": 60,
+   "outcome_same": "58/60",
+   "outcome_flips": {
+    "FR-10": "answered -> insufficient_context",
+    "FR-32": "answered -> insufficient_context"
+   },
+   "resolver_query_same": "36/60",
+   "top5_same": "46/60",
+   "context_same": "50/60",
+   "top5_differs_with_same_query": [],
+   "answered_both": 32,
+   "cited_set_same (answered both)": "17/32",
+   "answer_text_same (answered both)": "0/32"
+  },
+  "run1": {
+   "in_scope_answered": "33/40",
+   "out_of_scope_answered": [
+    "RO-14"
+   ],
+   "in_scope_not_answered_by_where": {
+    "insufficient_context": 3,
+    "low_score": 4
+   },
+   "hit@5": 0.65,
+   "mrr@5": 0.463,
+   "recall@5": 0.558,
+   "expected_cited": "26/33",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 2.65,
+   "words_median": 239.0,
+   "latency_median_total_ms": 20597.5,
+   "latency_p95_total_ms": 44112,
+   "answer_stage_median_ms": 5644.0,
+   "usd_peak_per_answered_median": 0.00479
+  },
+  "run2": {
+   "in_scope_answered": "31/40",
+   "out_of_scope_answered": [
+    "RO-14"
+   ],
+   "in_scope_not_answered_by_where": {
+    "insufficient_context": 5,
+    "low_score": 4
+   },
+   "hit@5": 0.65,
+   "mrr@5": 0.488,
+   "recall@5": 0.546,
+   "expected_cited": "25/31",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 2.22,
+   "words_median": 223.5,
+   "latency_median_total_ms": 7741.0,
+   "latency_p95_total_ms": 28786,
+   "answer_stage_median_ms": 4671.0,
+   "usd_peak_per_answered_median": 0.00438
+  }
+ },
+ "noisy_v1": {
+  "repeatability": {
+   "items": 40,
+   "outcome_same": "40/40",
+   "outcome_flips": {},
+   "resolver_query_same": "35/40",
+   "top5_same": "37/40",
+   "context_same": "37/40",
+   "top5_differs_with_same_query": [],
+   "answered_both": 29,
+   "cited_set_same (answered both)": "16/29",
+   "answer_text_same (answered both)": "0/29"
+  },
+  "run1": {
+   "in_scope_answered": "28/30",
+   "out_of_scope_answered": [
+    "NOISY-SWK-069"
+   ],
+   "in_scope_not_answered_by_where": {
+    "clarify": 1,
+    "insufficient_context": 1
+   },
+   "hit@5": 0.9,
+   "mrr@5": 0.783,
+   "recall@5": 0.839,
+   "expected_cited": "25/28",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 1.45,
+   "words_median": 185,
+   "latency_median_total_ms": 12619.0,
+   "latency_p95_total_ms": 89449,
+   "answer_stage_median_ms": 4633,
+   "usd_peak_per_answered_median": 0.00235
+  },
+  "run2": {
+   "in_scope_answered": "28/30",
+   "out_of_scope_answered": [
+    "NOISY-SWK-069"
+   ],
+   "in_scope_not_answered_by_where": {
+    "clarify": 1,
+    "insufficient_context": 1
+   },
+   "hit@5": 0.9,
+   "mrr@5": 0.783,
+   "recall@5": 0.839,
+   "expected_cited": "25/28",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 0.86,
+   "words_median": 180,
+   "latency_median_total_ms": 8239.5,
+   "latency_p95_total_ms": 31116,
+   "answer_stage_median_ms": 6394,
+   "usd_peak_per_answered_median": 0.00301
+  }
+ },
+ "regression": {
+  "repeatability": {
+   "items": 12,
+   "outcome_same": "12/12",
+   "outcome_flips": {},
+   "resolver_query_same": "10/12",
+   "top5_same": "10/12",
+   "context_same": "10/12",
+   "top5_differs_with_same_query": [],
+   "answered_both": 8,
+   "cited_set_same (answered both)": "5/8",
+   "answer_text_same (answered both)": "0/8"
+  },
+  "run1": "11/12",
+  "run2": "11/12",
+  "failed_run2": [
+   {
+    "id": "REG-12",
+    "question": "I've handed in my resignation and I'm working out my one month. Will my last pay come on t",
+    "required": "answered",
+    "outcome": "answered",
+    "ok": false,
+    "cited": [
+     "EA1955_s19_1",
+     "EA1955_s19_2"
+    ]
+   }
+  ]
+ },
+ "all": {
+  "items": 189,
+  "outcome_same": "184/189",
+  "outcome_flips": {
+   "JTKSM-16": "insufficient_context -> answered",
+   "JTKSM-68": "answered -> insufficient_context",
+   "SWK-033": "answered -> insufficient_context",
+   "FR-10": "answered -> insufficient_context",
+   "FR-32": "answered -> insufficient_context"
+  },
+  "resolver_query_same": "157/189",
+  "top5_same": "169/189",
+  "context_same": "173/189",
+  "top5_differs_with_same_query": [],
+  "answered_both": 125,
+  "cited_set_same (answered both)": "73/125",
+  "answer_text_same (answered both)": "0/125"
+ },
+ "known_defects_and_watch": {
+  "SWK-106": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "A1754_s13_9D",
+    "A1754_s13_9E"
+   ],
+   "cited_run2": [
+    "A1754_s13_9D",
+    "A1754_s13_9E"
+   ]
+  },
+  "JTKSM-68": {
+   "run1": "answered",
+   "run2": "insufficient_context",
+   "cited_run1": [
+    "EA1955_s69F_1",
+    "EA1955_s69F_2"
+   ],
+   "cited_run2": []
+  },
+  "JPPM-013": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "SBH67_s73D_4",
+    "SWK76_s74D_4"
+   ],
+   "cited_run2": [
+    "SBH67_s73D_4",
+    "SWK76_s74D_4"
+   ]
+  },
+  "SBH-078": {
+   "run1": "insufficient_context",
+   "run2": "insufficient_context",
+   "cited_run1": [],
+   "cited_run2": []
+  },
+  "NOISY-JTKSM-74": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "EA1955_s101C_1",
+    "EA1955_s10_2",
+    "EA1955_s2_3"
+   ],
+   "cited_run2": [
+    "EA1955_s101C_1",
+    "EA1955_s2_3"
+   ],
+   "written_contract_sentence_run2": [
+    "If you have no written contract, the sources set out a presumption that you are an employee, based on how your work is controlled and how you are paid — but that presumption applies in a proceeding for an offence under the Act [1].",
+    "Where there is no written contract of service for your category of employee, it is **presumed until the contrary is proved** that you are an employee if any of these apply [1]:",
+    "- It only operates where there is no written contract of service relating to your category of employee [1].",
+    "- The Minister may by order apply specified provisions of the Act and other written law to a person or class of persons working in a stated occupation, undertaking, trade, business or place of work [2]."
+   ]
+  },
+  "SWK-069": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "A1754_s10",
+    "IRA1967_s33C_1",
+    "IRA1967_s56_1",
+    "IRA1967_s8_1",
+    "SWK76_s105_8",
+    "SWK76_s8F"
+   ],
+   "cited_run2": [
+    "A1754_s10",
+    "IRA1967_s56_1",
+    "IRA1967_s8_1",
+    "SWK76_s8F"
+   ]
+  },
+  "NOISY-SWK-069": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "A1754_s10",
+    "IRA1967_s56_1",
+    "IRA1967_s8_1",
+    "SWK76_s8F"
+   ],
+   "cited_run2": [
+    "A1754_s10",
+    "IRA1967_s56_1",
+    "IRA1967_s8_1",
+    "SWK76_s105_8",
+    "SWK76_s8F"
+   ]
+  },
+  "SWK-033": {
+   "run1": "answered",
+   "run2": "insufficient_context",
+   "cited_run1": [
+    "A1754_s35",
+    "A1754_s3_a_xi",
+    "SWK76_s104_7",
+    "SWK76_s104_8",
+    "SWK76_s105A_1",
+    "SWK76_s105_6",
+    "SWK76_s2_1_def_overtime"
+   ],
+   "cited_run2": []
+  },
+  "RO-14": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "A1754_s33",
+    "SWK76_s104_1",
+    "SWK76_s104_2"
+   ],
+   "cited_run2": [
+    "A1754_s33",
+    "SWK76_s104_1",
+    "SWK76_s104_2"
+   ]
+  },
+  "REG-12": {
+   "run1": "answered",
+   "run2": "answered",
+   "cited_run1": [
+    "EA1955_s19_1",
+    "EA1955_s19_2"
+   ],
+   "cited_run2": [
+    "EA1955_s19_1",
+    "EA1955_s19_2"
+   ]
+  }
+ },
+ "material_defect_candidates_run2": {
+  "region_leaks": [],
+  "invalid_markers": [],
+  "out_of_scope_answered": [
+   "JPPM-013",
+   "SWK-069",
+   "RO-14",
+   "NOISY-SWK-069"
+  ],
+  "numbers_not_in_context (read each)": {
+   "JTKSM-05": [
+    "2000"
+   ],
+   "JTKSM-15": [
+    "two"
+   ],
+   "JTKSM-34": [
+    "1.5"
+   ],
+   "JTKSM-35": [
+    "7",
+    "1.5"
+   ],
+   "RDT-010": [
+    "1.5",
+    "13",
+    "15"
+   ],
+   "FR-12": [
+    "sixty"
+   ],
+   "FR-13": [
+    "31"
+   ],
+   "FR-14": [
+    "seven"
+   ],
+   "FR-16": [
+    "12"
+   ],
+   "FR-34": [
+    "one"
+   ],
+   "NOISY-SBH-041": [
+    "one"
+   ]
+  },
+  "citation_not_in_context": []
+ }
+}

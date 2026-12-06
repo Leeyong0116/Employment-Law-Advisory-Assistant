@@ -1,0 +1,71 @@
+{
+ "generated": "2026-12-06",
+ "note": "sha256 of the template text (message templates joined); answer arms available: m4-v6, m4-v6-fmt, m4-v6-layout, m4-v7, m4-v8.2, m4-v8.2-2shot",
+ "prompts": [
+  {
+   "experiment": "A",
+   "name": "translation system prompt (author's text, verbatim)",
+   "location": "data/eval/runs/2026-12-05_ilmu_translation/run_benchmark.py SYSTEM",
+   "sha256": "4a81e9c32e8c8f6f428ca07c3c4324ab80349b4d66ccbaf82f367630f111f2d7",
+   "chars": 632,
+   "status": "frozen, used by every A arm",
+   "request": "system + item text; temperature 0; max_tokens 1024"
+  },
+  {
+   "experiment": "B",
+   "name": "production resolver RESOLVE_PROMPT (KEEP / REWRITE / CLARIFY / UNCLEAR)",
+   "location": "src/generation/condense.py RESOLVE_RULES",
+   "sha256": "7a44f4f0f8d1227eca7cd9d68c688115ea67a53abd0f6adc40295cb3592583c8",
+   "chars": 3876,
+   "status": "deployed, unchanged since 0eadbde (2026-12-02); the DeepSeek baseline runs (2026-12-05) used it",
+   "request": "system rules + 'No earlier conversation.' + latest question; DeepSeek thinking off; code-side checks (added numbers, Acts, 300 chars) apply after the reply"
+  },
+  {
+   "experiment": "C",
+   "name": "answer prompt m4-v6-layout",
+   "location": "src/generation/prompt.py PROMPTS['m4-v6-layout']",
+   "sha256": "f4e37c786d84aea86dd23b1a7db0624727a5c8f27a1e27e298b1fb30e796bec0",
+   "chars": 3621,
+   "status": "deployed (author's decision 2026-12-02), frozen",
+   "request": "rendered with build_prompt() from the saved RetrievalResult; DeepSeek thinking on, temperature 0, seed 0, max_tokens 1024 (DeepSeek did not count reasoning against it: completions up to 6,526 tokens)"
+  },
+  {
+   "experiment": "D",
+   "name": "all three above, chained",
+   "location": "as above",
+   "status": "no harness yet"
+  },
+  {
+   "experiment": "reference only",
+   "name": "2026-10-21 rewrite prompt",
+   "location": "src/evaluation/rewrite.py REWRITE_PROMPT",
+   "sha256": "db17f128f010fe4ae75da5dc07ba3dbef7c332910a9f6c76942a56d3657e58c6",
+   "chars": 445,
+   "status": "not adopted (query rewrite experiment)"
+  },
+  {
+   "experiment": "reference only",
+   "name": "always-normalise prompt N",
+   "location": "data/eval/runs/2026-12-05_normalise_e2e_meta.json rules_N",
+   "sha256": "c2e67c333d16a253a2c932f495f4e6ba8a697b06cda856122ec191871dec6701",
+   "chars": 4562,
+   "status": "not adopted 2026-12-05"
+  },
+  {
+   "experiment": "reference only",
+   "name": "Gemini query rewrite rules",
+   "location": "data/eval/runs/2026-12-05_gemini_rewrite_results.json rules",
+   "model": "gemini-3.5-flash-lite",
+   "sha256": "b8caed5e1dbd9cd99b280a71bc1561ad306f7ea8cd7444d283c988ed031668df",
+   "chars": 1194,
+   "status": "exploratory, closed by the author 2026-12-05"
+  },
+  {
+   "experiment": "reference only",
+   "name": "resolver prompt B rules",
+   "location": "data/eval/runs/2026-12-05_resolver_prompt_B_rules.txt",
+   "status": "exploratory"
+  }
+ ],
+ "recommendation_for_B": "Use the production resolver prompt unchanged for every model: B then measures the model, not the prompt, and the DeepSeek baseline is reusable."
+}

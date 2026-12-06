@@ -1,0 +1,74 @@
+{
+ "ilmu-v3.1": {
+  "avg": [
+   4.85,
+   4.95,
+   4.95,
+   4.95,
+   4.9,
+   4.85
+  ],
+  "overall": 4.91,
+  "by_lang": {
+   "ms": 4.92,
+   "en-my": 4.69,
+   "zh-Hans": 5,
+   "zh-Hant": 4.97,
+   "en": 5
+  },
+  "items_below5": 9,
+  "serious": 2,
+  "requests": 80,
+  "ok": 80,
+  "failed_attempts": 0,
+  "mean_ms": 295,
+  "median_ms": 270,
+  "p95_ms": 455,
+  "in_tok": 12786,
+  "out_tok": 2085,
+  "reasoning_tok": 0,
+  "cost_rm": 0.0845,
+  "cost_rm_sst": 0.09126,
+  "per_1000_queries_rm": 1.141,
+  "run_identical": 39,
+  "leading_newline": 80,
+  "markdown": 0,
+  "en_exact": 5
+ },
+ "ilmu-mini-v3.3": {
+  "avg": [
+   4.72,
+   4.88,
+   4.85,
+   4.92,
+   4.97,
+   4.65
+  ],
+  "overall": 4.83,
+  "by_lang": {
+   "ms": 4.69,
+   "en-my": 4.71,
+   "zh-Hans": 4.97,
+   "zh-Hant": 4.93,
+   "en": 5
+  },
+  "items_below5": 13,
+  "serious": 6,
+  "requests": 80,
+  "ok": 80,
+  "failed_attempts": 0,
+  "mean_ms": 255,
+  "median_ms": 219,
+  "p95_ms": 438,
+  "in_tok": 12386,
+  "out_tok": 1987,
+  "reasoning_tok": 0,
+  "cost_rm": 0.00486,
+  "cost_rm_sst": 0.00525,
+  "per_1000_queries_rm": 0.066,
+  "run_identical": 38,
+  "leading_newline": 0,
+  "markdown": 0,
+  "en_exact": 4
+ }
+}

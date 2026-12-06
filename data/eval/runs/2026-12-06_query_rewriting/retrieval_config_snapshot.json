@@ -1,0 +1,90 @@
+{
+ "config_sha256": "93bd24e7ac2d034471852ebe747f8e82ef777b878d1e0740ee3e3eb10e897720",
+ "git_head": "59b3d8bf6c1b78284e61d6c6b290893d8789badb",
+ "indexing": {
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_dim": 1024,
+  "embed_batch_size": 16,
+  "bm25_dir": "data/processed/index/bm25",
+  "award_bm25_dir": "data/processed/index/bm25_awards",
+  "manifest_path": "data/processed/index/manifest.json"
+ },
+ "retrieval": {
+  "regions": {
+   "peninsular": [
+    "Peninsular Malaysia and Labuan",
+    "Malaysia"
+   ],
+   "sabah": [
+    "Sabah",
+    "Malaysia"
+   ],
+   "sarawak": [
+    "Sarawak",
+    "Malaysia"
+   ]
+  },
+  "top_k_dense": 20,
+  "top_k_sparse": 20,
+  "rerank_pool": 20,
+  "reranker_model": "BAAI/bge-reranker-large",
+  "top_k_final": 5,
+  "max_chunks": 12,
+  "reverse_amendment_cap": 3,
+  "exclude_placeholders_from_dense": true,
+  "abstention_threshold": {
+   "dense": 0.5598,
+   "hybrid": 0.5598,
+   "hybrid_rerank": 0.01
+  },
+  "language_gate": {
+   "min_words": 3,
+   "min_english_share": 0.3
+  },
+  "context_min_ratio": null,
+  "award_lane": {
+   "enabled": true,
+   "top_k_dense": 20,
+   "top_k_sparse": 20,
+   "rerank_pool": 10,
+   "max_awards": 2,
+   "threshold": 0.2
+  }
+ },
+ "retrieval_mode": "hybrid_rerank",
+ "query_understanding": true,
+ "gate_threshold_in_use": 0.01,
+ "index_manifest": {
+  "index_version": "043b2e106d76",
+  "chunks": 3198,
+  "statute_chunks": 2055,
+  "award_chunks": 1143,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_dim": 1024,
+  "reused_vectors": 3040,
+  "embedded_vectors": 158,
+  "embed_seconds": 19.7,
+  "removed_stale_rows": 0,
+  "built_at": "2026-11-30T13:45:20+00:00",
+  "skipped": false
+ },
+ "bm25_manifest_sha256": "e4263fcc51e2e96a7a28d50394c001c09cd41642fcf6e800badd41b7334d7a10",
+ "resolver": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "seed": 0,
+  "max_tokens": 1024,
+  "resolver_overrides": {
+   "extra_body": {
+    "thinking": {
+     "type": "disabled"
+    }
+   }
+  }
+ },
+ "metrics_k": 5,
+ "metrics_note": "top 5 = the reranked statute chunks (top_k_final); expansion and award chunks excluded, as in the 2026-12-05 baseline",
+ "index_version_observed": [
+  "043b2e106d76"
+ ]
+}

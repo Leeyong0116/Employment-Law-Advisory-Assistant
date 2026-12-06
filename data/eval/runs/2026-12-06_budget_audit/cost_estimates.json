@@ -1,0 +1,746 @@
+{
+ "generated": "2026-12-06",
+ "paid_requests_made": 0,
+ "assumptions": {
+  "usd_per_myr": 0.23809523809523808,
+  "tokenizer_factor_vs_deepseek": {
+   "deepseek": 1.0,
+   "anthropic": 1.42,
+   "openai": 1.0,
+   "gemini": 1.15,
+   "ilmu": 1.0
+  },
+  "reasoning_uncertainty_for_unmeasured": 1.5,
+  "output_caps_proposed": {
+   "translation": 1024,
+   "rewrite": 1024,
+   "answer": 8192
+  },
+  "worst_input_factor_unmeasured": 1.1,
+  "cached_input": "not assumed (conservative)",
+  "worst_case_definition": "every request at the largest measured input and at the full output cap",
+  "D_mix": {
+   "queries": 15,
+   "runs": 1,
+   "expected": {
+    "translated": 9,
+    "resolved": 15,
+    "generated": 12
+   },
+   "worst": {
+    "translated": 15,
+    "resolved": 15,
+    "generated": 15
+   }
+  },
+  "prices_usd_per_1M": {
+   "deepseek": {
+    "expected": [
+     0.3,
+     1.2
+    ],
+    "worst": [
+     0.3,
+     1.2
+    ],
+    "note": "peak rate used for both (off-peak is half)"
+   },
+   "anthropic": {
+    "expected": [
+     2.0,
+     10.0
+    ],
+    "worst": [
+     2.0,
+     10.0
+    ],
+    "note": "claude-sonnet-5-5 standard; no long-context step"
+   },
+   "openai": {
+    "expected": [
+     2.0,
+     10.0
+    ],
+    "worst": [
+     2.0,
+     10.0
+    ],
+    "note": "gpt-6.2-sol Standard, <=272K context"
+   },
+   "gemini": {
+    "expected": [
+     1.5,
+     7.5
+    ],
+    "worst": [
+     1.5,
+     7.5
+    ],
+    "note": "gemini-4-hydrogen paid tier (free tier also exists)"
+   },
+   "ilmu": {
+    "expected": [
+     1.0285714285714287,
+     4.114285714285715
+    ],
+    "worst": [
+     1.0285714285714287,
+     4.114285714285715
+    ],
+    "note": "ilmu-v3.1 RM 4 / RM 16 per 1M + 8% SST, converted at the assumed rate"
+   }
+  }
+ },
+ "measured_bases_deepseek_tokens": {
+  "translation": {
+   "in_mean": 177,
+   "in_max": 202,
+   "out_mean": 141,
+   "out_max": 424,
+   "reasoning_mean": 116
+  },
+  "rewrite": {
+   "in_mean": 846,
+   "in_max": 903,
+   "out_mean": 141,
+   "out_max": 479,
+   "reasoning_mean": 116
+  },
+  "answer": {
+   "in_mean": 1795,
+   "in_max": 2931,
+   "out_mean": 1889,
+   "out_max": 6526,
+   "reasoning_mean": 1670
+  }
+ },
+ "per_request": {
+  "translation": {
+   "deepseek": {
+    "in_mean": 177,
+    "in_max": 202,
+    "out_mean": 141,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 116,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.00022282499999999995,
+    "usd_worst": 0.0012893999999999998,
+    "basis": "measured"
+   },
+   "anthropic": {
+    "in_mean": 263,
+    "in_max": 304,
+    "out_mean": 301,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 248,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0035362225,
+    "usd_worst": 0.010848,
+    "basis": "estimated"
+   },
+   "openai": {
+    "in_mean": 177,
+    "in_max": 334,
+    "out_mean": 212,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 175,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0024747750000000002,
+    "usd_worst": 0.0109088,
+    "basis": "estimated"
+   },
+   "gemini": {
+    "in_mean": 204,
+    "in_max": 334,
+    "out_mean": 244,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 201,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0021344934374999997,
+    "usd_worst": 0.0081816,
+    "basis": "estimated"
+   },
+   "ilmu": {
+    "in_mean": 177,
+    "in_max": 202,
+    "out_mean": 26,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 0,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.00028974857142857144,
+    "usd_worst": 0.0044208,
+    "basis": "measured"
+   }
+  },
+  "rewrite": {
+   "deepseek": {
+    "in_mean": 846,
+    "in_max": 903,
+    "out_mean": 25,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 116,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.00028384125,
+    "usd_worst": 0.0014996999999999999,
+    "basis": "measured"
+   },
+   "anthropic": {
+    "in_mean": 1236,
+    "in_max": 1269,
+    "out_mean": 301,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 248,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0054845521875,
+    "usd_worst": 0.012778,
+    "basis": "estimated"
+   },
+   "openai": {
+    "in_mean": 846,
+    "in_max": 1396,
+    "out_mean": 212,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 175,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.003813515625,
+    "usd_worst": 0.0130318,
+    "basis": "estimated"
+   },
+   "gemini": {
+    "in_mean": 973,
+    "in_max": 1396,
+    "out_mean": 244,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 201,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0032891572265625,
+    "usd_worst": 0.00977385,
+    "basis": "estimated"
+   },
+   "ilmu": {
+    "in_mean": 846,
+    "in_max": 903,
+    "out_mean": 26,
+    "out_max_cap": 1024,
+    "reasoning_mean_est": 0,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0009774,
+    "usd_worst": 0.005141828571428572,
+    "basis": "estimated"
+   }
+  },
+  "answer": {
+   "deepseek": {
+    "in_mean": 1795,
+    "in_max": 2931,
+    "out_mean": 1889,
+    "out_max_cap": 8192,
+    "reasoning_mean_est": 1670,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.0028056052631578944,
+    "usd_worst": 0.010709699999999999,
+    "basis": "measured"
+   },
+   "anthropic": {
+    "in_mean": 2552,
+    "in_max": 4386,
+    "out_mean": 4024,
+    "out_max_cap": 8192,
+    "reasoning_mean_est": 3557,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.04534736052631578,
+    "usd_worst": 0.090692,
+    "basis": "estimated"
+   },
+   "openai": {
+    "in_mean": 1795,
+    "in_max": 4825,
+    "out_mean": 2834,
+    "out_max_cap": 8192,
+    "reasoning_mean_est": 2505,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.03192955263157895,
+    "usd_worst": 0.0915692,
+    "basis": "estimated"
+   },
+   "gemini": {
+    "in_mean": 2064,
+    "in_max": 4825,
+    "out_mean": 3259,
+    "out_max_cap": 8192,
+    "reasoning_mean_est": 2881,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.02753923914473684,
+    "usd_worst": 0.0686769,
+    "basis": "estimated"
+   },
+   "ilmu": {
+    "in_mean": 1795,
+    "in_max": 2931,
+    "out_mean": 26,
+    "out_max_cap": 8192,
+    "reasoning_mean_est": 0,
+    "cached_tokens_assumed": 0,
+    "usd_expected": 0.001953081203007519,
+    "usd_worst": 0.03671897142857144,
+    "basis": "estimated"
+   }
+  }
+ },
+ "experiments": {
+  "A_translation": {
+   "stage": "translation",
+   "queries": 40,
+   "runs": 2,
+   "reused_no_cost": {
+    "deepseek": "deepseek-flash thinking on, 2 runs, results_raw_deepseek.jsonl",
+    "ilmu": "ilmu-v3.1, 2 runs, results_raw.jsonl"
+   },
+   "new": {
+    "anthropic": {
+     "in_mean": 263,
+     "in_max": 304,
+     "out_mean": 301,
+     "out_max_cap": 1024,
+     "reasoning_mean_est": 248,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.0035362225,
+     "usd_worst": 0.010848,
+     "basis": "estimated",
+     "requests": 80,
+     "total_expected": 0.2829,
+     "total_worst": 0.8678
+    },
+    "openai": {
+     "in_mean": 177,
+     "in_max": 334,
+     "out_mean": 212,
+     "out_max_cap": 1024,
+     "reasoning_mean_est": 175,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.0024747750000000002,
+     "usd_worst": 0.0109088,
+     "basis": "estimated",
+     "requests": 80,
+     "total_expected": 0.198,
+     "total_worst": 0.8727
+    },
+    "gemini": {
+     "in_mean": 204,
+     "in_max": 334,
+     "out_mean": 244,
+     "out_max_cap": 1024,
+     "reasoning_mean_est": 201,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.0021344934374999997,
+     "usd_worst": 0.0081816,
+     "basis": "estimated",
+     "requests": 80,
+     "total_expected": 0.1708,
+     "total_worst": 0.6545
+    }
+   }
+  },
+  "B_rewrite": {
+   "stage": "rewrite",
+   "queries": 20,
+   "runs": 2,
+   "reused_no_cost": {
+    "deepseek": "production resolver (thinking off), 2 runs: 2026-12-05_normalise_e2e_run{1,2}.jsonl arm A (gold_v2, noisy_v1, fresh)"
+   },
+   "new": {
+    "anthropic": {
+     "in_mean": 1236,
+     "in_max": 1269,
+     "out_mean": 301,
+     "out_max_cap": 1024,
+     "reasoning_mean_est": 248,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.0054845521875,
+     "usd_worst": 0.012778,
+     "basis": "estimated",
+     "requests": 40,
+     "total_expected": 0.2194,
+     "total_worst": 0.5111
+    },
+    "openai": {
+     "in_mean": 846,
+     "in_max": 1396,
+     "out_mean": 212,
+     "out_max_cap": 1024,
+     "reasoning_mean_est": 175,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.003813515625,
+     "usd_worst": 0.0130318,
+     "basis": "estimated",
+     "requests": 40,
+     "total_expected": 0.1525,
+     "total_worst": 0.5213
+    },
+    "gemini": {
+     "in_mean": 973,
+     "in_max": 1396,
+     "out_mean": 244,
+     "out_max_cap": 1024,
+     "reasoning_mean_est": 201,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.0032891572265625,
+     "usd_worst": 0.00977385,
+     "basis": "estimated",
+     "requests": 40,
+     "total_expected": 0.1316,
+     "total_worst": 0.391
+    }
+   }
+  },
+  "C_answer": {
+   "stage": "answer",
+   "queries": 20,
+   "runs": 2,
+   "reused_no_cost": {
+    "deepseek": "m4-v6-layout thinking on, 2 runs on the saved contexts: 2026-12-02_prompt_gold-v2_answers_m4-v6-layout{,_run2}.jsonl"
+   },
+   "new": {
+    "anthropic": {
+     "in_mean": 2552,
+     "in_max": 4386,
+     "out_mean": 4024,
+     "out_max_cap": 8192,
+     "reasoning_mean_est": 3557,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.04534736052631578,
+     "usd_worst": 0.090692,
+     "basis": "estimated",
+     "requests": 40,
+     "total_expected": 1.8139,
+     "total_worst": 3.6277
+    },
+    "openai": {
+     "in_mean": 1795,
+     "in_max": 4825,
+     "out_mean": 2834,
+     "out_max_cap": 8192,
+     "reasoning_mean_est": 2505,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.03192955263157895,
+     "usd_worst": 0.0915692,
+     "basis": "estimated",
+     "requests": 40,
+     "total_expected": 1.2772,
+     "total_worst": 3.6628
+    },
+    "gemini": {
+     "in_mean": 2064,
+     "in_max": 4825,
+     "out_mean": 3259,
+     "out_max_cap": 8192,
+     "reasoning_mean_est": 2881,
+     "cached_tokens_assumed": 0,
+     "usd_expected": 0.02753923914473684,
+     "usd_worst": 0.0686769,
+     "basis": "estimated",
+     "requests": 40,
+     "total_expected": 1.1016,
+     "total_worst": 2.7471
+    }
+   }
+  }
+ },
+ "D_end_to_end_per_configuration": {
+  "deepseek": {
+   "stages": [
+    "translation",
+    "rewrite",
+    "answer"
+   ],
+   "calls_expected": 36,
+   "calls_worst": 45,
+   "total_expected": 0.0399,
+   "total_worst": 0.2025
+  },
+  "anthropic": {
+   "stages": [
+    "translation",
+    "rewrite",
+    "answer"
+   ],
+   "calls_expected": 36,
+   "calls_worst": 45,
+   "total_expected": 0.6583,
+   "total_worst": 1.7148
+  },
+  "openai": {
+   "stages": [
+    "translation",
+    "rewrite",
+    "answer"
+   ],
+   "calls_expected": 36,
+   "calls_worst": 45,
+   "total_expected": 0.4626,
+   "total_worst": 1.7326
+  },
+  "gemini": {
+   "stages": [
+    "translation",
+    "rewrite",
+    "answer"
+   ],
+   "calls_expected": 36,
+   "calls_worst": 45,
+   "total_expected": 0.399,
+   "total_worst": 1.2995
+  },
+  "ilmu": {
+   "stages": [
+    "translation"
+   ],
+   "calls_expected": 9,
+   "calls_worst": 15,
+   "total_expected": 0.0026,
+   "total_worst": 0.0663
+  }
+ },
+ "plans": {
+  "full_plan_one_D_config_each": {
+   "sizes": {
+    "A_translation": [
+     40,
+     2
+    ],
+    "B_rewrite": [
+     20,
+     2
+    ],
+    "C_answer": [
+     20,
+     2
+    ]
+   },
+   "d_configs": {
+    "deepseek": 1,
+    "anthropic": 1,
+    "openai": 1,
+    "gemini": 1,
+    "ilmu": 1
+   },
+   "per_provider": {
+    "deepseek": {
+     "expected": 0.04,
+     "worst": 0.203,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "anthropic": {
+     "expected": 2.975,
+     "worst": 6.721,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "openai": {
+     "expected": 2.09,
+     "worst": 6.789,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "gemini": {
+     "expected": 1.803,
+     "worst": 5.092,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "ilmu": {
+     "expected": 0.003,
+     "worst": 0.066,
+     "under_4_expected": true,
+     "under_4_worst": true
+    }
+   }
+  },
+  "full_plan_no_D": {
+   "sizes": {
+    "A_translation": [
+     40,
+     2
+    ],
+    "B_rewrite": [
+     20,
+     2
+    ],
+    "C_answer": [
+     20,
+     2
+    ]
+   },
+   "d_configs": {},
+   "per_provider": {
+    "deepseek": {
+     "expected": 0.0,
+     "worst": 0.0,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "anthropic": {
+     "expected": 2.316,
+     "worst": 5.007,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "openai": {
+     "expected": 1.628,
+     "worst": 5.057,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "gemini": {
+     "expected": 1.404,
+     "worst": 3.793,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "ilmu": {
+     "expected": 0.0,
+     "worst": 0.0,
+     "under_4_expected": true,
+     "under_4_worst": true
+    }
+   }
+  },
+  "strict_worst_case_C_one_run_D_one_config": {
+   "sizes": {
+    "A_translation": [
+     40,
+     2
+    ],
+    "B_rewrite": [
+     20,
+     2
+    ],
+    "C_answer": [
+     20,
+     1
+    ]
+   },
+   "d_configs": {
+    "deepseek": 1,
+    "anthropic": 1,
+    "openai": 1,
+    "gemini": 1,
+    "ilmu": 1
+   },
+   "per_provider": {
+    "deepseek": {
+     "expected": 0.04,
+     "worst": 0.203,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "anthropic": {
+     "expected": 2.067,
+     "worst": 4.908,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "openai": {
+     "expected": 1.452,
+     "worst": 4.958,
+     "under_4_expected": true,
+     "under_4_worst": false
+    },
+    "gemini": {
+     "expected": 1.252,
+     "worst": 3.719,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "ilmu": {
+     "expected": 0.003,
+     "worst": 0.066,
+     "under_4_expected": true,
+     "under_4_worst": true
+    }
+   }
+  },
+  "strict_safe_A40x2_B20x2_C14x2_no_D": {
+   "sizes": {
+    "A_translation": [
+     40,
+     2
+    ],
+    "B_rewrite": [
+     20,
+     2
+    ],
+    "C_answer": [
+     14,
+     2
+    ]
+   },
+   "d_configs": {},
+   "per_provider": {
+    "deepseek": {
+     "expected": 0.0,
+     "worst": 0.0,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "anthropic": {
+     "expected": 1.772,
+     "worst": 3.918,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "openai": {
+     "expected": 1.244,
+     "worst": 3.958,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "gemini": {
+     "expected": 1.074,
+     "worst": 2.969,
+     "under_4_expected": true,
+     "under_4_worst": true
+    },
+    "ilmu": {
+     "expected": 0.0,
+     "worst": 0.0,
+     "under_4_expected": true,
+     "under_4_worst": true
+    }
+   }
+  }
+ },
+ "sensitivity_expected_reasoning_x2.5": {
+  "deepseek": {
+   "expected": 0.04,
+   "worst": 0.203,
+   "under_4_expected": true,
+   "under_4_worst": true
+  },
+  "anthropic": {
+   "expected": 4.659,
+   "worst": 6.721,
+   "under_4_expected": false,
+   "under_4_worst": false
+  },
+  "openai": {
+   "expected": 3.276,
+   "worst": 6.789,
+   "under_4_expected": true,
+   "under_4_worst": false
+  },
+  "gemini": {
+   "expected": 2.826,
+   "worst": 5.092,
+   "under_4_expected": true,
+   "under_4_worst": false
+  },
+  "ilmu": {
+   "expected": 0.003,
+   "worst": 0.066,
+   "under_4_expected": true,
+   "under_4_worst": true
+  }
+ }
+}

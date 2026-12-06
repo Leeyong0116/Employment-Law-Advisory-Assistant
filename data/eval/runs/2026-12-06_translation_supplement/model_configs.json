@@ -1,0 +1,65 @@
+{
+ "dataset": "/home/leeyong/projects/employment-chatbot/Employment-Law-Advisory-Assistant/data/eval/runs/2026-12-05_ilmu_translation/translation_set_v1.jsonl",
+ "dataset_sha256": "d81166651248bcfd3313e05f9d68c3f53b30bc41502939e6fff145da2c67ed18",
+ "system_prompt_sha256": "4a81e9c32e8c8f6f428ca07c3c4324ab80349b4d66ccbaf82f367630f111f2d7",
+ "runs": 2,
+ "stop_usd_per_provider": 3.5,
+ "models": {
+  "claude-sonnet-5-5": {
+   "provider": "anthropic",
+   "url": "https://api.anthropic.com/v1/messages",
+   "headers": {
+    "anthropic-version": "2026-10-21"
+   },
+   "body": {
+    "max_tokens": 1024,
+    "thinking": {
+     "type": "between_tools"
+    },
+    "output_config": {
+     "effort": "low"
+    }
+   },
+   "price_usd_per_1M": {
+    "input": 2.0,
+    "cache_read": 0.1,
+    "output": 10.0
+   },
+   "why": "Thinking cannot be disabled on Sonnet 5.5 ('disabled' returns 400); 'between_tools' turns off up-front thinking (no tools here) and effort 'low' is the lowest effort. temperature returns 400 on this model: not sent.",
+   "key_env_name": "ANTHROPIC_API_KEY"
+  },
+  "gpt-6.2-sol": {
+   "provider": "openai",
+   "url": "https://api.openai.com/v1/chat/completions",
+   "headers": {},
+   "system_role": "developer",
+   "body": {
+    "max_completion_tokens": 1024,
+    "reasoning_effort": "low"
+   },
+   "price_usd_per_1M": {
+    "input": 2.0,
+    "cached_input": 0.1,
+    "output": 10.0
+   },
+   "why": "Chat Completions supported; 'none' is rejected, 'low' is the lowest listed effort. temperature/top_p must be omitted on GPT-6.2. 'developer' replaces 'system' for o1 and newer models (same prompt text).",
+   "key_env_name": "OPENAI_API_KEY"
+  },
+  "gemini-4-hydrogen": {
+   "provider": "gemini",
+   "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+   "headers": {},
+   "body": {
+    "max_tokens": 1024,
+    "reasoning_effort": "low"
+   },
+   "price_usd_per_1M": {
+    "input": 1.5,
+    "cache": 0.075,
+    "output_including_thinking": 7.5
+   },
+   "why": "Reasoning cannot be turned off on Gemini 4; documented OpenAI-compatible endpoint, reasoning_effort 'low' maps to thinking level low (the lowest). temperature is ignored by Gemini 4: not sent.",
+   "key_env_name": "GEMINI_API_KEY"
+  }
+ }
+}

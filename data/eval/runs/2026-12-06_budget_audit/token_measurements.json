@@ -1,0 +1,110 @@
+{
+ "how": "Prompts rendered offline in the ml container from the saved gold v2 contexts (m4-v6-layout), the production resolver prompt (no history) on gold v2 + noisy v1 questions, and the translation system prompt with each translation_set_v1 item. o200k_base via tiktoken 0.14.0 (proxy for OpenAI; GPT-6.2 tokenizer not verified). Anthropic counts from POST /v1/messages/count_tokens (claude-sonnet-5-5), documented free. No generation request was made.",
+ "answer_o200k": {
+  "n": 57,
+  "mean": 1762,
+  "max": 2914
+ },
+ "answer_deepseek_recorded": {
+  "n": 57,
+  "mean": 1795,
+  "max": 2931
+ },
+ "answer_chars": {
+  "n": 57,
+  "mean": 7947,
+  "max": 13727
+ },
+ "resolver_o200k": {
+  "n": 117,
+  "mean": 846,
+  "max": 903
+ },
+ "translation_system_o200k": 122,
+ "anthropic": {
+  "answer": {
+   "n": 57,
+   "mean": 2552,
+   "max": 4386
+  },
+  "resolver": {
+   "n": 20,
+   "mean": 1236,
+   "max": 1269
+  },
+  "translation": {
+   "n": 40,
+   "mean": 263,
+   "max": 304
+  },
+  "ratio_answer_vs_deepseek": {
+   "n": 57,
+   "mean": 1.418,
+   "max": 1.512,
+   "min": 1.364
+  },
+  "ratio_resolver_vs_o200k": {
+   "mean": 1.466
+  },
+  "per_item_answer": {
+   "JPPM-002": 2800,
+   "JPPM-003": 2555,
+   "JPPM-005": 2051,
+   "JPPM-008": 2061,
+   "JPPM-009": 1827,
+   "JPPM-011": 1849,
+   "JTKSM-10": 3133,
+   "JTKSM-11": 3491,
+   "JTKSM-13": 3235,
+   "JTKSM-15": 1917,
+   "JTKSM-16": 2880,
+   "JTKSM-19": 2632,
+   "JTKSM-34": 2624,
+   "JTKSM-35": 2497,
+   "JTKSM-37": 2408,
+   "JTKSM-40": 1809,
+   "JTKSM-44": 1991,
+   "JTKSM-64": 1673,
+   "JTKSM-68": 1795,
+   "JTKSM-71": 3465,
+   "JTKSM-74": 3084,
+   "RDT-005": 2177,
+   "RDT-006": 3196,
+   "RDT-007": 2655,
+   "SBH-022": 1715,
+   "SBH-026": 1948,
+   "SBH-027": 1971,
+   "SBH-038": 2120,
+   "SBH-040": 2062,
+   "SBH-041": 3835,
+   "SBH-043": 2110,
+   "SBH-046": 2026,
+   "SBH-051": 2805,
+   "SBH-078": 1949,
+   "SBH-094": 3109,
+   "SWK-008": 2554,
+   "SWK-023": 2900,
+   "SWK-028": 2854,
+   "SWK-040": 2228,
+   "SWK-044": 2717,
+   "SWK-106": 3564,
+   "SWK-124": 4386,
+   "SWK-134": 2264,
+   "SWK-152": 2643,
+   "SWK-155": 2749,
+   "SWK-165": 2816,
+   "SWK-184": 4374,
+   "SWK-033": 2409,
+   "JPPM-013": 1984,
+   "RDT-009": 2639,
+   "SBH-033": 2180,
+   "SWK-069": 2896,
+   "SWK-086": 3366,
+   "SWK-088": 2484,
+   "SWK-091": 1994,
+   "SWK-092": 1899,
+   "SWK-093": 2128
+  }
+ },
+ "o200k_vs_deepseek_answer_ratio": 0.98
+}

@@ -1,0 +1,9 @@
+{
+ "stopped": null,
+ "spent_usd_this_run": {
+  "anthropic": 0.48915999999999993,
+  "openai": 0.2233471,
+  "gemini": 1.0680111000000003
+ },
+ "finished_utc": "2026-12-05T17:29:50+00:00"
+}

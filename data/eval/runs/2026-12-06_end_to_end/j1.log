@@ -1,0 +1,64 @@
+ Container getright-db Running 
+ Container getright-db Waiting 
+ Container getright-db Healthy 
+ Container fyp-employment-law-chatbot-ml-run-90a22e4ce098 Creating 
+ Container fyp-employment-law-chatbot-ml-run-90a22e4ce098 Created 
+0 done, 55 to judge; J1 spent so far USD 0.0000
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 1811.38it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<01:35,  4.06it/s]Loading weights:  86%|████████▌ | 337/391 [00:01<00:00, 344.70it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 258.70it/s]
+JPPM-002     {"faithfulness": 1.0, "answer_relevancy": 0.783, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.1126
+JPPM-005     {"faithfulness": 1.0, "answer_relevancy": 0.6, "context_precision_with_reference": 0.833, "context_recall": 0.333} errors=[] J1 USD 0.1227
+JPPM-003     {"faithfulness": 0.941, "answer_relevancy": 0.587, "context_precision_with_reference": 0.333, "context_recall": 0.0} errors=[] J1 USD 0.1409
+JPPM-008     {"faithfulness": 1.0, "answer_relevancy": 0.703, "context_precision_with_reference": 0.95, "context_recall": 0.667} errors=[] J1 USD 0.2507
+JPPM-009     {"faithfulness": 1.0, "answer_relevancy": 0.692, "context_precision_with_reference": 1.0, "context_recall": 0.75} errors=[] J1 USD 0.2683
+JPPM-011     {"faithfulness": 1.0, "answer_relevancy": 0.781, "context_precision_with_reference": 0.833, "context_recall": 0.333} errors=[] J1 USD 0.2885
+JTKSM-05     {"faithfulness": 0.6, "answer_relevancy": 0.768, "context_precision_with_reference": 1.0, "context_recall": 0.667} errors=[] J1 USD 0.3574
+JTKSM-11     {"faithfulness": 0.714, "answer_relevancy": 0.782, "context_precision_with_reference": 0.833, "context_recall": 1.0} errors=[] J1 USD 0.4184
+JTKSM-10     {"faithfulness": 0.929, "answer_relevancy": 0.667, "context_precision_with_reference": 0.5, "context_recall": 0.5} errors=[] J1 USD 0.4762
+JTKSM-13     {"faithfulness": 0.9, "answer_relevancy": 0.675, "context_precision_with_reference": 0.917, "context_recall": 1.0} errors=[] J1 USD 0.5263
+JTKSM-15     {"faithfulness": 1.0, "answer_relevancy": 0.691, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.5523
+JTKSM-19     {"faithfulness": 1.0, "answer_relevancy": 0.686, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.5897
+JTKSM-26     {"faithfulness": 0.846, "answer_relevancy": 0.839, "context_precision_with_reference": 1.0, "context_recall": 0.375} errors=[] J1 USD 0.6904
+JTKSM-34     {"faithfulness": 0.727, "answer_relevancy": 0.764, "context_precision_with_reference": 0.5, "context_recall": 1.0} errors=[] J1 USD 0.6997
+JTKSM-35     {"faithfulness": 0.864, "answer_relevancy": 0.811, "context_precision_with_reference": 0.2, "context_recall": 1.0} errors=[] J1 USD 0.7643
+JTKSM-40     {"faithfulness": 0.4, "answer_relevancy": 0.687, "context_precision_with_reference": 0.7, "context_recall": 1.0} errors=[] J1 USD 0.8127
+JTKSM-37     {"faithfulness": 0.875, "answer_relevancy": 0.859, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.8211
+JTKSM-44     {"faithfulness": 0.5, "answer_relevancy": 0.71, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.8802
+JTKSM-64     {"faithfulness": 1.0, "answer_relevancy": 0.826, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.9363
+JTKSM-68     {"faithfulness": 0.7, "answer_relevancy": 0.789, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.9449
+JTKSM-71     {"faithfulness": 1.0, "answer_relevancy": 0.752, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 0.9737
+JTKSM-74     {"faithfulness": 1.0, "answer_relevancy": 0.664, "context_precision_with_reference": 1.0, "context_recall": 0.714} errors=[] J1 USD 1.0913
+RDT-005      {"faithfulness": 0.714, "answer_relevancy": 0.634, "context_precision_with_reference": 0.583, "context_recall": 0.0} errors=[] J1 USD 1.1176
+RDT-006      {"faithfulness": 0.875, "answer_relevancy": 0.757, "context_precision_with_reference": 1.0, "context_recall": 0.0} errors=[] J1 USD 1.1258
+RDT-007      {"faithfulness": 0.615, "answer_relevancy": 0.665, "context_precision_with_reference": 1.0, "context_recall": 0.333} errors=[] J1 USD 1.2404
+RDT-008      {"faithfulness": 0.818, "answer_relevancy": 0.665, "context_precision_with_reference": 0.95, "context_recall": 0.0} errors=[] J1 USD 1.3141
+RDT-010      {"faithfulness": 0.833, "answer_relevancy": 0.671, "context_precision_with_reference": 1.0, "context_recall": 0.333} errors=[] J1 USD 1.3319
+SBH-022      {"faithfulness": 1.0, "answer_relevancy": 0.688, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 1.3590
+SBH-026      {"faithfulness": 1.0, "answer_relevancy": 0.879, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 1.4279
+SBH-027      {"faithfulness": 0.556, "answer_relevancy": 0.883, "context_precision_with_reference": 0.75, "context_recall": 1.0} errors=[] J1 USD 1.4507
+SBH-038      {"faithfulness": 0.778, "answer_relevancy": 0.726, "context_precision_with_reference": 1.0, "context_recall": 0.0} errors=[] J1 USD 1.4828
+SBH-040      {"faithfulness": 0.923, "answer_relevancy": 0.761, "context_precision_with_reference": 0.5, "context_recall": 0.0} errors=[] J1 USD 1.5708
+SBH-041      {"faithfulness": 1.0, "answer_relevancy": 0.73, "context_precision_with_reference": 0.45, "context_recall": 1.0} errors=[] J1 USD 1.5925
+SBH-046      {"faithfulness": 1.0, "answer_relevancy": 0.712, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 1.6210
+SBH-051      {"faithfulness": 1.0, "answer_relevancy": 0.648, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 1.6910
+SBH-094      {"faithfulness": 1.0, "answer_relevancy": 0.732, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 1.7356
+SWK-008      {"faithfulness": 0.778, "answer_relevancy": 0.702, "context_precision_with_reference": 0.75, "context_recall": 1.0} errors=[] J1 USD 1.7554
+SWK-023      {"faithfulness": 1.0, "answer_relevancy": 0.676, "context_precision_with_reference": 1.0, "context_recall": 0.0} errors=[] J1 USD 1.8122
+SWK-028      {"faithfulness": 1.0, "answer_relevancy": 0.729, "context_precision_with_reference": 0.7, "context_recall": 0.571} errors=[] J1 USD 1.8766
+SWK-040      {"faithfulness": 1.0, "answer_relevancy": 0.723, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 1.9223
+SWK-044      {"faithfulness": 1.0, "answer_relevancy": 0.781, "context_precision_with_reference": 0.5, "context_recall": 1.0} errors=[] J1 USD 1.9306
+SWK-106      {"faithfulness": 1.0, "answer_relevancy": 0.848, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 2.0100
+SWK-124      {"faithfulness": 0.875, "answer_relevancy": 0.818, "context_precision_with_reference": 0.5, "context_recall": 1.0} errors=[] J1 USD 2.0486
+SWK-134      {"faithfulness": 1.0, "answer_relevancy": 0.669, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 2.0652
+SWK-145      {"faithfulness": 0.938, "answer_relevancy": 0.677, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 2.1724
+SWK-155      {"faithfulness": 1.0, "answer_relevancy": 0.703, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 2.2086
+SWK-152      {"faithfulness": 0.786, "answer_relevancy": 0.8, "context_precision_with_reference": 1.0, "context_recall": 0.571} errors=[] J1 USD 2.2236
+SWK-165      {"faithfulness": 1.0, "answer_relevancy": 0.694, "context_precision_with_reference": 1.0, "context_recall": 1.0} errors=[] J1 USD 2.2979
+SWK-086      {"faithfulness": 1.0, "answer_relevancy": 0.856, "context_precision_with_reference": 1.0, "context_recall": 0.0} errors=[] J1 USD 2.3281
+SWK-184      {"faithfulness": 0.889, "answer_relevancy": 0.678, "context_precision_with_reference": 0.917, "context_recall": 0.5} errors=[] J1 USD 2.3563
+SWK-088      {"faithfulness": 0.9, "answer_relevancy": 0.566, "context_precision_with_reference": 0.583, "context_recall": 0.8} errors=[] J1 USD 2.4482
+SWK-089      {"faithfulness": 1.0, "answer_relevancy": 0.673, "context_precision_with_reference": 0.0, "context_recall": 0.0} errors=[] J1 USD 2.4704
+SWK-091      {"faithfulness": 0.944, "answer_relevancy": 0.687, "context_precision_with_reference": 0.333, "context_recall": 0.333} errors=[] J1 USD 2.5191
+SWK-092      {"faithfulness": 1.0, "answer_relevancy": 0.841, "context_precision_with_reference": 0.887, "context_recall": 1.0} errors=[] J1 USD 2.5551
+SWK-093      {"faithfulness": 1.0, "answer_relevancy": 0.787, "context_precision_with_reference": 1.0, "context_recall": 0.286} errors=[] J1 USD 2.5648
+J1 finished: USD 2.5648; OpenAI cumulative 2026-12-06 USD 3.1305

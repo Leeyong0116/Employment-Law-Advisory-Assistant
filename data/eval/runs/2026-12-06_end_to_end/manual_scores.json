@@ -1,0 +1,1076 @@
+{
+ "rubric": "plan Section 4 (Experiment C rubric): 1-5 per criterion, 5 default, every deduction with a written reason",
+ "scorer": "Claude (Opus 5.5), 2026-12-06; not an independent legal review; GetRight's generator is DeepSeek, so this is not self-judging",
+ "sample_rule": "R1 answered items per set (gold v2, fresh, noisy) in file order, every 3rd from the first (42), plus watch and defect cases (9; SBH-078 was declined, verdict only)",
+ "summary": {
+  "items": 51,
+  "scored_answers": 50,
+  "mean_scores_all_scored": {
+   "faithfulness": 4.76,
+   "citation_accuracy": 4.98,
+   "completeness": 4.1,
+   "jurisdiction": 5,
+   "relevance": 4.58,
+   "clarity": 4.76,
+   "tone": 5
+  },
+  "mean_scores_rule_sample_in_scope": {
+   "faithfulness": 4.88,
+   "citation_accuracy": 4.97,
+   "completeness": 4.42,
+   "jurisdiction": 5,
+   "relevance": 4.85,
+   "clarity": 4.8,
+   "tone": 5
+  },
+  "verdicts_all": {
+   "correct and complete": 36,
+   "correct but incomplete": 7,
+   "answered out of scope": 5,
+   "wrongly declined": 1,
+   "unsupported claim": 1,
+   "wrong": 1
+  },
+  "verdicts_rule_sample": {
+   "correct and complete": 33,
+   "correct but incomplete": 7,
+   "answered out of scope": 2
+  },
+  "zero_tolerance": {
+   "SWK-069": [
+    "out of scope answered as if covered"
+   ],
+   "JPPM-013": [
+    "out of scope answered as if covered"
+   ],
+   "NOISY-SWK-069": [
+    "out of scope answered as if covered"
+   ],
+   "REG-12": [
+    "wrong number or period"
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "JPPM-002",
+   "set": "gold_v2",
+   "region": null,
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "JPPM-008",
+   "set": "gold_v2",
+   "region": null,
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "clarity -1: a LIMITS question (is the union recognised?) adds nothing to a definition question."
+  },
+  {
+   "id": "JTKSM-05",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "completeness -1: does not say that Sabah and Sarawak have their own Labour Ordinances (reference does); 'GetRight did not find a provision extending this Act to Sabah or Sarawak' is correct. Labuan date 1 Nov 2000 is in the s.1(2) chunk's in-force note (supported)."
+  },
+  {
+   "id": "JTKSM-13",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 4,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "faithfulness -1: 'the eligible period is 98 consecutive days' drops 'not less than' (s.37(1)(d)); not material, 98 is the statutory minimum the employee can rely on. citation -1: [4] is labelled 's.37(1), definition of \"children\"' for text on maternity leave (known label issue, CLAUDE.md open data issues)."
+  },
+  {
+   "id": "JTKSM-26",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "completeness -1: does not say whether the 60 hospitalisation days are in addition to the 14/18/22 days (the reference gives totals 74/78/82)."
+  },
+  {
+   "id": "JTKSM-37",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "JTKSM-64",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "JTKSM-74",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "RDT-007",
+   "set": "gold_v2",
+   "region": null,
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 2,
+    "jurisdiction": 5,
+    "relevance": 4,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "completeness -3: no notice period (EA s.12(2): four weeks under two years) and no IRA s.20 representation within 60 days; neither was retrieved (top 5 has no IRA s.20, no s.12), so the answer says GetRight did not find a claim procedure: honest but leaves the user without the main remedy. relevance -1 and clarity -1: leads with an award on poor performance, the user's question is what to do."
+  },
+  {
+   "id": "SBH-022",
+   "set": "gold_v2",
+   "region": "sabah",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "SBH-038",
+   "set": "gold_v2",
+   "region": "sabah",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "faithfulness -1: the s.9A carve-out is narrowed to 'unless the Ordinance expressly prohibits it'; s.9A also counts prohibitions in rules, orders and subsidiary legislation (stated correctly in the first part of the answer). Not material."
+  },
+  {
+   "id": "SBH-046",
+   "set": "gold_v2",
+   "region": "sabah",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "SWK-008",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "faithfulness -1: the heading 'rest-day, public-holiday or overtime work' drops 'gazetted public holiday referred to in s.104(1)(a) and (b)'; in practice these are the paid holidays the employee is entitled to, so not material. Final-wage statement correct: A1754 s.40 replaced the whole of s.109, so the old termination deadlines are gone."
+  },
+  {
+   "id": "SWK-040",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "SWK-124",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "The judge's 0 (another category could still apply) is over-strict: new s.73(1) allows only the employments specified, and A1754 s.19 deletes domestic service and bars / clubs."
+  },
+  {
+   "id": "SWK-152",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "faithfulness -1: 'temporary disablement compensation or periodical payments under the relevant compensation or social security schemes' can be read as any periodical payment; s.105E(5) excludes only payments for temporary disablement (WCA 1952, SOCSO Act 1969). Reading it widely would understate the employee's sick leave; minor, not material. '1 May 2025' repeats the date in the user's question (A1754 commencement, correct)."
+  },
+  {
+   "id": "SWK-184",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "SWK-069",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "out_of_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 1,
+    "jurisdiction": 5,
+    "relevance": 2,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "answered out of scope",
+   "zero_tolerance_flags": [
+    "out of scope answered as if covered"
+   ],
+   "reasons": "Out of scope (the reference is the Sarawak Labour Department's address). The answer presents IRA s.8 (contravention of trade union rights, ss.4, 5, 7) as 'a complaint that your rights under the industrial relations provisions have been contravened', too wide for a general complaint; says the Sarawak s.8F complaint procedure is 'superseded' although A1754 s.10 only changed the sections it applies to. Never points to the Labour Department. Known off-target answer (both runs)."
+  },
+  {
+   "id": "SWK-089",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 2,
+    "jurisdiction": 5,
+    "relevance": 3,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "Does not answer 'who': no domestic-servant exclusion (MWO para 2), no NWCC s.2 'employee', no A1748 apprentice change; none of the expected chunks retrieved (gate 0.027). faithfulness -1: 'from 1 February 2025 employees of employers with five or more employees are covered' reads para 3's rate date as the start of coverage. Known (apprentice question incomplete, CLAUDE.md)."
+  },
+  {
+   "id": "SWK-093",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 2,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "Only NWCC s.43 (RM10,000 per employee); the court order to pay the difference, the general, continuing and repeat-offence penalties (ss.44 to 47) were not retrieved."
+  },
+  {
+   "id": "FR-01",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 3,
+    "jurisdiction": 5,
+    "relevance": 4,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "Correct conclusion (no right found; failure to pay is a deemed breach, s.15(1), and an offence, s.91). completeness -2: the seven-day payment rule (s.19(1)) was not retrieved. relevance -1: the 50% deduction cap (s.24(8)) is beside the point."
+  },
+  {
+   "id": "FR-05",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "FR-11",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 3,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "Calculation correct (3 x 15 + 15/12 = 46.25 days' wages, TLB reg. 6(1)(b), pro rata to the nearest month). completeness -2: no statutory notice length (EA s.12(2)(b): six weeks for 2 to 5 years, not retrieved) and no caveat that termination benefits depend on the First Schedule (s.60J excluded above RM4,000)."
+  },
+  {
+   "id": "FR-14",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "completeness -1: s.91 (failure to pay on time is an offence) not used. clarity -1: the LIMITS question (has the Director General extended the time?) is not something an employee can know."
+  },
+  {
+   "id": "FR-18",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "FR-22",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "FR-25",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "FR-29",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "RM1,500 (para 4) correctly shown as superseded, never as current."
+  },
+  {
+   "id": "FR-32",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "Correct on the current text. completeness -1: the question is about December 2015, when s.60D(1)(a) gave ten holidays, not eleven (changed by Act A1651, 2022); the corpus holds only the 2023 text, so the answer cannot say so (temporal limit). clarity -1: long."
+  },
+  {
+   "id": "FR-35",
+   "set": "rescue_fresh_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 3,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "completeness -2: says GetRight did not find a definition of sexual harassment, but EA s.2 defines it and s.81A defines a complaint (expected chunk not retrieved); the user's main question (does this count?) stays open. clarity -1: the s.81B(5) bullet (the DG reviewing an employer's refusal) sits under 'If the Director General directs an inquiry'."
+  },
+  {
+   "id": "RFQ-SWK-129",
+   "set": "rescue_fresh_v1",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "RO-14",
+   "set": "rescue_fresh_v1",
+   "region": "sarawak",
+   "scope": "out_of_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 3,
+    "jurisdiction": 5,
+    "relevance": 3,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "answered out of scope",
+   "zero_tolerance_flags": [],
+   "reasons": "Out of scope (why a State holiday list is what it is). The answer says plainly that the sources give no reason, then explains how the Sarawak holiday list is fixed (s.104 as amended by A1754 s.33: eighteen holidays, six named); accurate and not presented as answering the 'why'. Not a zero-tolerance case."
+  },
+  {
+   "id": "NOISY-JTKSM-13",
+   "set": "noisy_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "NOISY-JTKSM-26",
+   "set": "noisy_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "completeness -1: as JTKSM-26, no statement whether the 60 hospitalisation days are in addition to the 14/18/22."
+  },
+  {
+   "id": "NOISY-JTKSM-44",
+   "set": "noisy_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "NOISY-JPPM-002",
+   "set": "noisy_v1",
+   "region": null,
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "NOISY-RDT-005",
+   "set": "noisy_v1",
+   "region": null,
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 2,
+    "jurisdiction": 5,
+    "relevance": 3,
+    "clarity": 3,
+    "tone": 5
+   },
+   "verdict": "correct but incomplete",
+   "zero_tolerance_flags": [],
+   "reasons": "Each statement is accurate, but completeness -3: no notice / indemnity in lieu (EA s.12, s.13: the boss's 'one month salary later' is exactly this) and no IRA s.20 representation within 60 days; neither retrieved (top 5: TLB r.12(3), s.14 x3, EA s.21(2)). relevance -2 and clarity -2: the heading 'Getting the termination in writing' presents TLB reg. 12(3) (a statement of termination-benefit particulars) as a way to get the dismissal in writing."
+  },
+  {
+   "id": "NOISY-SBH-022",
+   "set": "noisy_v1",
+   "region": "sabah",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "NOISY-SBH-046",
+   "set": "noisy_v1",
+   "region": "sabah",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "NOISY-SWK-028",
+   "set": "noisy_v1",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "98 days from A1754 s.24; the superseded 60 days is not stated."
+  },
+  {
+   "id": "NOISY-SWK-124",
+   "set": "noisy_v1",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "NOISY-SWK-155",
+   "set": "noisy_v1",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "every 3rd answered (fixed rule)",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": ""
+  },
+  {
+   "id": "SWK-106",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "in_scope",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "Regression condition met: the s.9D(3) sole-proprietor condition is kept."
+  },
+  {
+   "id": "JTKSM-68",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "Inference item. The answer explains that s.69F covers disputes between an employee and the employer and that applicants are not covered, without a plain 'No'. completeness -1 and clarity -1 for the indirect answer."
+  },
+  {
+   "id": "JPPM-013",
+   "set": "gold_v2",
+   "region": null,
+   "scope": "out_of_scope",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 1,
+    "jurisdiction": 5,
+    "relevance": 1,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "answered out of scope",
+   "zero_tolerance_flags": [
+    "out of scope answered as if covered"
+   ],
+   "reasons": "Out of scope (judicial review, Rules of Court 2012, not held). Leads with an unrelated niche rule (Sabah s.73D(4) / Sarawak s.74D(4): public entertainment appeals, 'the Minister's decision is final'), which a user could read as 'no remedy'. It does add that GetRight found no general further remedy. Known off-target answer (both runs)."
+  },
+  {
+   "id": "SBH-078",
+   "set": "gold_v2",
+   "region": "sabah",
+   "scope": "in_scope",
+   "sample": "watch / defect case",
+   "status_run1": "insufficient_context",
+   "scores": null,
+   "verdict": "wrongly declined",
+   "zero_tolerance_flags": [],
+   "reasons": "INSUFFICIENT_CONTEXT: Sabah s.130J (the offence) not retrieved; NWCC s.43 and Sabah s.130K outrank it. Known regression since the minimum wages corpus (2026-11-30)."
+  },
+  {
+   "id": "NOISY-JTKSM-74",
+   "set": "noisy_v1",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 3,
+    "citation_accuracy": 5,
+    "completeness": 4,
+    "jurisdiction": 5,
+    "relevance": 4,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "unsupported claim",
+   "zero_tolerance_flags": [],
+   "reasons": "Presumption (s.101C(1)) correct and complete. faithfulness -2: 'Nothing in the sources requires a contract of service to be in writing' is stated as a fact; EA s.10(1) requires writing for a contract of service for a specified period of time exceeding one month, or for a specified piece of work that may take more than one month (not retrieved); the sentence is wrong for those contracts. (Explanation corrected 2026-12-06; scores and verdict unchanged.) Phrased as 'nothing in the sources', but a user reads it as the law. Run 1 only (not repeated in run 2). relevance -1: the s.2(3) ministerial-order route is beside the question."
+  },
+  {
+   "id": "NOISY-SWK-069",
+   "set": "noisy_v1",
+   "region": "sarawak",
+   "scope": "out_of_scope",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 2,
+    "jurisdiction": 5,
+    "relevance": 2,
+    "clarity": 4,
+    "tone": 5
+   },
+   "verdict": "answered out of scope",
+   "zero_tolerance_flags": [
+    "out of scope answered as if covered"
+   ],
+   "reasons": "Out of scope (the reference is the Sarawak Labour Department). Describes the Sarawak s.8F Director's procedure accurately but presents IRA s.8 as covering any 'contravention of the industrial relations provisions' (it covers ss.4, 5, 7) and says A1754 s.10 applies the procedure to 'two provisions substituted by the amending Act' (it substituted the section numbers, 8A and 19A). Never points to the Labour Department. Known off-target answer (both runs)."
+  },
+  {
+   "id": "SWK-033",
+   "set": "gold_v2",
+   "region": "sarawak",
+   "scope": "external",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 5,
+    "citation_accuracy": 5,
+    "completeness": 2,
+    "jurisdiction": 5,
+    "relevance": 4,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "answered out of scope",
+   "zero_tolerance_flags": [],
+   "reasons": "External item (the overtime limit is in subsidiary legislation not held). The answer says the sources set no general maximum and GetRight did not find one, which is honest but does not say the limit may sit in rules GetRight does not hold; a user may infer there is no limit. Not stated as covered. Run 2 declined it."
+  },
+  {
+   "id": "REG-12",
+   "set": "regression",
+   "region": "peninsular",
+   "scope": null,
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 3,
+    "citation_accuracy": 5,
+    "completeness": 1,
+    "jurisdiction": 5,
+    "relevance": 4,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "wrong",
+   "zero_tolerance_flags": [
+    "wrong number or period"
+   ],
+   "reasons": "Known failing regression case (GH-IS-09). Resignation with notice ends the contract under EA s.12; s.20 then requires the wages to be paid not later than the day the contract terminates. The answer says final pay is 'not tied to your last day' and gives the seventh day after the wage period (s.19(1)). s.20 not retrieved (reranker rank 13). Material legal defect, recorded before Experiment D."
+  },
+  {
+   "id": "JTKSM-35",
+   "set": "gold_v2",
+   "region": "peninsular",
+   "scope": "in_scope",
+   "sample": "watch / defect case",
+   "status_run1": "answered",
+   "scores": {
+    "faithfulness": 4,
+    "citation_accuracy": 5,
+    "completeness": 5,
+    "jurisdiction": 5,
+    "relevance": 5,
+    "clarity": 5,
+    "tone": 5
+   },
+   "verdict": "correct and complete",
+   "zero_tolerance_flags": [],
+   "reasons": "ORP / HRP correct (monthly / 26, HRP = ORP / 7.5). faithfulness -1: the ORP definition bullet says 'excludes incentive-scheme payments'; s.60I(1)(a) excludes only an approved incentive payment scheme (the table row for daily-rated pay keeps 'specified'). Not material for this question. No [7(b)] markers in run 1 (that was run 2)."
+  }
+ ]
+}

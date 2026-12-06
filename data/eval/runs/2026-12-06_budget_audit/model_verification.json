@@ -1,0 +1,147 @@
+{
+ "generated": "2026-12-06",
+ "method": "Official documentation (read 2026-12-06) plus free GET model-list endpoints with this project's keys. No generation request.",
+ "models": [
+  {
+   "requested": "DeepSeek Thinking ON",
+   "api_model_id": "deepseek-flash",
+   "status": "VERIFIED",
+   "evidence": [
+    "api-docs.deepseek.com/quick_start/pricing: deepseek-flash, 'non-thinking and thinking (default) modes'",
+    "GET /models with the project key lists deepseek-flash"
+   ],
+   "thinking": "body {\"thinking\": {\"type\": \"enabled\"}} (default enabled); disabled for the production resolver",
+   "temperature": "accepted (sent as 0; DeepSeek is not deterministic at 0, see the 2026-11-27 repeat)",
+   "pricing_usd_per_1M": {
+    "input_cache_miss": "0.15 off-peak / 0.30 peak",
+    "input_cache_hit": "0.003 off-peak / 0.006 peak",
+    "output": "0.60 off-peak / 1.20 peak"
+   },
+   "reasoning_billing": "NOT EXPLICITLY STATED (docs bill 'total number of input and output tokens'; usage reports reasoning inside completion_tokens: treated as output)",
+   "billing_rules": "Peak 01:00-04:00 and 06:00-10:00 UTC Mon-Fri (09:00-12:00 and 14:00-18:00 Malaysia time), excluding Chinese public holidays; off-peak half price. Balance: GET /user/balance.",
+   "balance_2026_12_06": "USD 0.10 + CNY 6.82 topped up (GET /user/balance, is_available true); about USD 1.05 in total at an assumed 7.1 CNY per USD",
+   "sources": [
+    "https://api-docs.deepseek.com/quick_start/pricing",
+    "https://api-docs.deepseek.com/guides/thinking_mode",
+    "https://api-docs.deepseek.com/api/get-user-balance"
+   ]
+  },
+  {
+   "requested": "Claude Sonnet",
+   "api_model_id": "claude-sonnet-5-5",
+   "status": "VERIFIED",
+   "evidence": [
+    "platform.claude.com models overview: Claude Sonnet 5.5, API ID claude-sonnet-5-5 (pinned snapshot)",
+    "GET /v1/models with the project key lists claude-sonnet-5-5"
+   ],
+   "thinking": "adaptive only: {\"thinking\": {\"type\": \"adaptive\"}} with output_config.effort (default high); budget_tokens is rejected with HTTP 400 on this model",
+   "temperature": "with thinking: UNVERIFIED (pages read were silent)",
+   "pricing_usd_per_1M": {
+    "input": 2.0,
+    "output": 10.0,
+    "cache_write_5m": 2.5,
+    "cache_write_1h": 4.0,
+    "cache_read": 0.1,
+    "batch": "50% off (1.00 / 5.00)",
+    "long_context": "none (1M context at standard price)"
+   },
+   "reasoning_billing": "thinking tokens are billed as output tokens",
+   "token_counting": "POST /v1/messages/count_tokens, documented free (used for this audit)",
+   "billing_rules": "Prepaid credits, minimum purchase USD 5, no free credits; balance is not readable with an API key (Console only); auto-reload default not stated",
+   "sources": [
+    "https://platform.claude.com/docs/en/models/overview",
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+    "https://platform.claude.com/docs/en/build-with-claude/token-counting"
+   ]
+  },
+  {
+   "requested": "Gemini Hydrogen",
+   "api_model_id": "gemini-4-hydrogen",
+   "status": "VERIFIED",
+   "evidence": [
+    "aistudio.google.com/docs/models/gemini-4-hydrogen: 'Stable: gemini-4-hydrogen', latest update November 2026",
+    "GET v1beta/models with the project key lists models/gemini-4-hydrogen"
+   ],
+   "thinking": "thinking_level low / medium / high / xhigh, default high; 'minimal' not supported on Gemini 4; turning thinking off: NOT STATED (no Off level listed)",
+   "temperature": "UNVERIFIED",
+   "pricing_usd_per_1M": {
+    "input": 1.5,
+    "output_including_thinking": 7.5,
+    "implicit_cache": 0.075,
+    "batch": "0.75 / 3.75",
+    "priority": "2.70 / 13.50",
+    "free_tier": "yes (free of charge; free-tier data 'used to improve our products')"
+   },
+   "reasoning_billing": "thinking tokens billed as output",
+   "token_counting": "countTokens exists; cost NOT VERIFIED, so not used",
+   "billing_rules": "prepaid and pay-as-you-go mentioned; minimums and balance API not stated; whether this key is on the free or paid tier cannot be seen from the API",
+   "sources": [
+    "https://aistudio.google.com/docs/models",
+    "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+    "https://aistudio.google.com/docs/pricing",
+    "https://aistudio.google.com/docs/thinking"
+   ]
+  },
+  {
+   "requested": "GPT-6.2 Sol",
+   "api_model_id": "gpt-6.2-sol",
+   "status": "VERIFIED (an API model ID, not only a ChatGPT name)",
+   "evidence": [
+    "developers.openai.com/api/docs/models: Model ID gpt-6.2-sol ('Our go-to model for everyday work')",
+    "GET /v1/models with the project key lists gpt-6.2-sol"
+   ],
+   "thinking": "reasoning_effort (Chat Completions) / reasoning.effort (Responses): low, medium, high, xhigh, max; 'none' rejected; default for GPT-6.2 NOT STATED, so set it explicitly",
+   "temperature": "not supported on GPT-6.2: omit temperature and top_p (migration guide); temperature 0 parity with the other arms is impossible",
+   "pricing_usd_per_1M": {
+    "input": 2.0,
+    "cached_input": 0.1,
+    "output": 10.0,
+    "long_context_over_272K": "4.00 / 15.00 (not reached here)",
+    "batch": "50% (1.00 / 5.00)",
+    "fast_mode": "2x",
+    "flex": "not supported"
+   },
+   "reasoning_billing": "reasoning tokens billed as output",
+   "token_counting": "POST /v1/responses/input_tokens exists; billing NOT STATED, so not used (o200k_base used as a local proxy)",
+   "billing_rules": "Credit balance is not readable with a normal API key (dashboard only); hard spend limits per org / project / key are available (HTTP 429 when reached); minimum purchase and expiry not stated",
+   "sources": [
+    "https://developers.openai.com/api/docs/models",
+    "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "https://developers.openai.com/api/docs/pricing",
+    "https://developers.openai.com/api/docs/guides/reasoning",
+    "https://developers.openai.com/api/docs/guides/latest-model",
+    "https://developers.openai.com/api/docs/guides/spend-limits"
+   ]
+  },
+  {
+   "requested": "ILMU v3.1",
+   "api_model_id": "ilmu-v3.1",
+   "status": "VERIFIED",
+   "evidence": [
+    "GET https://api.ilmu.ai/v1/models with the project key lists ilmu-v3.1 (also on 2026-12-05)"
+   ],
+   "thinking": "no reasoning switch documented; 0 reasoning tokens observed in 80 calls",
+   "temperature": "accepted (0)",
+   "pricing": {
+    "currency": "MYR",
+    "input_per_1M": 4.0,
+    "output_per_1M": 16.0,
+    "tax": "before 8% SST"
+   },
+   "reasoning_billing": "reasoning tokens counted inside completion_tokens, at the output rate",
+   "billing_rules": "PAYG credit, organisation-wide RM balance, valid 12 months; failed requests not billed; no balance API (Console usage page, CSV export); HTTP 402 billing.no_allocation when empty",
+   "sources": [
+    "https://docs.ilmu.ai/docs/models/pricing.md",
+    "https://docs.ilmu.ai/docs/admin/usage-cost.md",
+    "https://docs.ilmu.ai/specs/openapi.yaml"
+   ]
+  }
+ ],
+ "not_substituted": [
+  "gpt-6.2-sol-healthcare, gpt-6.2-astra (listed, not requested)",
+  "gemini-4-live-translate (listed, not requested)",
+  "claude-sonnet-5 (older Sonnet)"
+ ],
+ "key_names_note": "The .env names are ANTROPIC_API_KEY and OPNEAI_API_KEY (misspelled). SDK defaults (ANTHROPIC_API_KEY, OPENAI_API_KEY) will not find them; benchmark scripts must read these names or the author renames them."
+}

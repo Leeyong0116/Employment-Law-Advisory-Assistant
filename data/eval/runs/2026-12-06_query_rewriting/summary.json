@@ -1,0 +1,302 @@
+{
+ "deepseek-flash (thinking off, reused)": {
+  "manual_scores_run1": {
+   "meaning": 5,
+   "legal_terminology": 5,
+   "retrieval_intent": 4.95,
+   "clarity": 4.95,
+   "completeness": 4.95
+  },
+  "manual_mean": 4.97,
+  "items_below_5": 3,
+  "unsupported_assumptions": [],
+  "hallucinated_terms_or_facts": [],
+  "format_compliance": [
+   "20/20",
+   "20/20"
+  ],
+  "rewrites_rejected_by_production_checks": [
+   0,
+   0
+  ],
+  "decisions": [
+   {
+    "original": 0,
+    "keep": 1,
+    "rewrite": 18,
+    "clarify": 1,
+    "unclear": 0,
+    "failed": 0
+   },
+   {
+    "original": 0,
+    "keep": 1,
+    "rewrite": 18,
+    "clarify": 1,
+    "unclear": 0,
+    "failed": 0
+   }
+  ],
+  "retrieval_run1": {
+   "recall@5": 0.833,
+   "precision@5": 0.2,
+   "mrr@5": 0.744,
+   "ndcg@5": 0.763,
+   "hit@5": 0.867,
+   "in_scope_gate_pass": "14/15",
+   "out_of_scope_gate_pass": "2/5"
+  },
+  "retrieval_run2": {
+   "recall@5": 0.833,
+   "precision@5": 0.2,
+   "mrr@5": 0.744,
+   "ndcg@5": 0.763,
+   "hit@5": 0.867,
+   "in_scope_gate_pass": "14/15",
+   "out_of_scope_gate_pass": "2/5"
+  },
+  "deductions": {
+   "NOISY-SBH-022": "'latest' dropped: 'When must an employer pay wages?'",
+   "NOISY-SBH-010": "KEEP: 'PEA' left unexpanded (rule 2 asks to write out abbreviations)",
+   "NOISY-SBH-027": "CLARIFY although 'for uniform or room rent' signals a deduction (the prompt's own rule 0 example names uniforms); nothing searched"
+  }
+ },
+ "claude-sonnet-5-5": {
+  "manual_scores_run1": {
+   "meaning": 4.9,
+   "legal_terminology": 5,
+   "retrieval_intent": 5,
+   "clarity": 5,
+   "completeness": 5
+  },
+  "manual_mean": 4.98,
+  "items_below_5": 2,
+  "unsupported_assumptions": [
+   "NOISY-RDT-009 leaving -> resigning"
+  ],
+  "hallucinated_terms_or_facts": [],
+  "format_compliance": [
+   "20/20",
+   "20/20"
+  ],
+  "rewrites_rejected_by_production_checks": [
+   1,
+   1
+  ],
+  "decisions": [
+   {
+    "original": 0,
+    "keep": 1,
+    "rewrite": 19,
+    "clarify": 0,
+    "unclear": 0,
+    "failed": 0
+   },
+   {
+    "original": 0,
+    "keep": 1,
+    "rewrite": 19,
+    "clarify": 0,
+    "unclear": 0,
+    "failed": 0
+   }
+  ],
+  "retrieval_run1": {
+   "recall@5": 0.9,
+   "precision@5": 0.213,
+   "mrr@5": 0.767,
+   "ndcg@5": 0.796,
+   "hit@5": 0.933,
+   "in_scope_gate_pass": "15/15",
+   "out_of_scope_gate_pass": "2/5"
+  },
+  "retrieval_run2": {
+   "recall@5": 0.9,
+   "precision@5": 0.213,
+   "mrr@5": 0.767,
+   "ndcg@5": 0.796,
+   "hit@5": 0.933,
+   "in_scope_gate_pass": "15/15",
+   "out_of_scope_gate_pass": "2/5"
+  },
+  "deductions": {
+   "NOISY-SWK-092": "'workers agree' (plural) became 'an employee agrees'",
+   "NOISY-RDT-009": "'leaving' narrowed to 'resigning' (both runs)"
+  },
+  "latency_ms_mean_median_p95": [
+   1800,
+   1816,
+   2366
+  ],
+  "tokens_in_out": [
+   49230,
+   1669
+  ],
+  "identical_runs": 11
+ },
+ "gpt-6.2-sol": {
+  "manual_scores_run1": {
+   "meaning": 5,
+   "legal_terminology": 5,
+   "retrieval_intent": 4.95,
+   "clarity": 5,
+   "completeness": 5
+  },
+  "manual_mean": 4.99,
+  "items_below_5": 1,
+  "unsupported_assumptions": [],
+  "hallucinated_terms_or_facts": [],
+  "format_compliance": [
+   "20/20",
+   "20/20"
+  ],
+  "rewrites_rejected_by_production_checks": [
+   0,
+   0
+  ],
+  "decisions": [
+   {
+    "original": 0,
+    "keep": 0,
+    "rewrite": 19,
+    "clarify": 1,
+    "unclear": 0,
+    "failed": 0
+   },
+   {
+    "original": 0,
+    "keep": 0,
+    "rewrite": 19,
+    "clarify": 1,
+    "unclear": 0,
+    "failed": 0
+   }
+  ],
+  "retrieval_run1": {
+   "recall@5": 0.9,
+   "precision@5": 0.213,
+   "mrr@5": 0.767,
+   "ndcg@5": 0.796,
+   "hit@5": 0.933,
+   "in_scope_gate_pass": "15/15",
+   "out_of_scope_gate_pass": "0/5"
+  },
+  "retrieval_run2": {
+   "recall@5": 0.9,
+   "precision@5": 0.213,
+   "mrr@5": 0.767,
+   "ndcg@5": 0.796,
+   "hit@5": 0.933,
+   "in_scope_gate_pass": "15/15",
+   "out_of_scope_gate_pass": "1/5"
+  },
+  "deductions": {
+   "NOISY-SBH-033": "CLARIFY on temporary vs permanent shutdown, a distinction the user did not raise; nothing searched (both runs)"
+  },
+  "latency_ms_mean_median_p95": [
+   1836,
+   1728,
+   2563
+  ],
+  "tokens_in_out": [
+   34034,
+   1107
+  ],
+  "identical_runs": 10
+ },
+ "gemini-4-hydrogen": {
+  "manual_scores_run1": {
+   "meaning": 4.85,
+   "legal_terminology": 5,
+   "retrieval_intent": 4.95,
+   "clarity": 5,
+   "completeness": 4.9
+  },
+  "manual_mean": 4.94,
+  "items_below_5": 3,
+  "unsupported_assumptions": [
+   "NOISY-RDT-009 leaving -> resigning"
+  ],
+  "hallucinated_terms_or_facts": [
+   "NOISY-RDT-006 offer letter -> employment contract"
+  ],
+  "format_compliance": [
+   "20/20",
+   "20/20"
+  ],
+  "rewrites_rejected_by_production_checks": [
+   0,
+   0
+  ],
+  "decisions": [
+   {
+    "original": 0,
+    "keep": 0,
+    "rewrite": 20,
+    "clarify": 0,
+    "unclear": 0,
+    "failed": 0
+   },
+   {
+    "original": 0,
+    "keep": 0,
+    "rewrite": 20,
+    "clarify": 0,
+    "unclear": 0,
+    "failed": 0
+   }
+  ],
+  "retrieval_run1": {
+   "recall@5": 0.9,
+   "precision@5": 0.213,
+   "mrr@5": 0.767,
+   "ndcg@5": 0.796,
+   "hit@5": 0.933,
+   "in_scope_gate_pass": "15/15",
+   "out_of_scope_gate_pass": "2/5"
+  },
+  "retrieval_run2": {
+   "recall@5": 0.9,
+   "precision@5": 0.213,
+   "mrr@5": 0.756,
+   "ndcg@5": 0.787,
+   "hit@5": 0.933,
+   "in_scope_gate_pass": "15/15",
+   "out_of_scope_gate_pass": "2/5"
+  },
+  "deductions": {
+   "NOISY-RDT-006": "'offer letter' became 'employment contract' twice: a stated fact changed (run 2 kept 'offer letter')",
+   "NOISY-JTKSM-44": "'JTKSM' dropped: 'Director General of Labour' (run 2 the same)",
+   "NOISY-RDT-009": "'leaving' narrowed to 'resigning' (run 2 kept 'leaving')"
+  },
+  "latency_ms_mean_median_p95": [
+   2605,
+   2368,
+   3914
+  ],
+  "tokens_in_out": [
+   35552,
+   8783
+  ],
+  "identical_runs": 6
+ },
+ "original_query": {
+  "retrieval": {
+   "recall@5": 0.833,
+   "precision@5": 0.2,
+   "mrr@5": 0.783,
+   "ndcg@5": 0.793,
+   "hit@5": 0.867,
+   "in_scope_gate_pass": "14/15",
+   "out_of_scope_gate_pass": "1/5"
+  }
+ },
+ "notes": [
+  "CL NOISY-JPPM-002 'unfairly sacked' -> 'dismissed without just cause or excuse' (the IRA s.20 wording): more legalistic, not deducted",
+  "CL NOISY-JTKSM-19: its REWRITE ('...instead of one continuous period') was rejected by the production check (added number 'one'), so the user's text was searched; counted under format/check, content not deducted",
+  "GP NOISY-RDT-006 'compensation' -> 'wages in lieu of notice': an accurate legal mapping, not deducted",
+  "CL run 2 NOISY-SWK-124 'clubs' -> 'night clubs' (run 2 only, not scored)",
+  "No rewrite stated a legal conclusion (none said the employer acted unlawfully)"
+ ],
+ "scorer": "Claude (this assistant), manual, not human; a Claude model is among the arms (self-preference risk)"
+}

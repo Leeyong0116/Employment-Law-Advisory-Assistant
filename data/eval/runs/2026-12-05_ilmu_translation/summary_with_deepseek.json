@@ -1,0 +1,142 @@
+{
+ "ilmu-v3.1": {
+  "scores": [
+   4.85,
+   4.95,
+   4.95,
+   4.95,
+   4.9,
+   4.85
+  ],
+  "overall": 4.91,
+  "by_lang": {
+   "ms": 4.92,
+   "en-my": 4.69,
+   "zh-Hans": 5,
+   "zh-Hant": 4.97,
+   "en": 5
+  },
+  "below5": 9,
+  "le3": 2,
+  "ok": "80/80",
+  "failed": 0,
+  "lat_mean_med_p95": [
+   295,
+   270,
+   455
+  ],
+  "tok_in_out": [
+   12786,
+   2085
+  ],
+  "reasoning": 0,
+  "cost": "RM 0.0913 (RM 1.14/1k)",
+  "identical_runs": 39,
+  "en_exact": 5
+ },
+ "ilmu-mini-v3.3": {
+  "scores": [
+   4.72,
+   4.88,
+   4.85,
+   4.92,
+   4.97,
+   4.65
+  ],
+  "overall": 4.83,
+  "by_lang": {
+   "ms": 4.69,
+   "en-my": 4.71,
+   "zh-Hans": 4.97,
+   "zh-Hant": 4.93,
+   "en": 5
+  },
+  "below5": 13,
+  "le3": 6,
+  "ok": "80/80",
+  "failed": 0,
+  "lat_mean_med_p95": [
+   255,
+   219,
+   438
+  ],
+  "tok_in_out": [
+   12386,
+   1987
+  ],
+  "reasoning": 0,
+  "cost": "RM 0.0053 (RM 0.07/1k)",
+  "identical_runs": 38,
+  "en_exact": 4
+ },
+ "deepseek-flash (thinking off)": {
+  "scores": [
+   4.85,
+   4.95,
+   4.92,
+   4.97,
+   5,
+   4.65
+  ],
+  "overall": 4.89,
+  "by_lang": {
+   "ms": 4.92,
+   "en-my": 4.62,
+   "zh-Hans": 4.98,
+   "zh-Hant": 4.97,
+   "en": 5
+  },
+  "below5": 12,
+  "le3": 3,
+  "ok": "80/80",
+  "failed": 0,
+  "lat_mean_med_p95": [
+   723,
+   742,
+   1113
+  ],
+  "tok_in_out": [
+   12196,
+   1876
+  ],
+  "reasoning": 0,
+  "cost": "USD 0.0030 off-peak (USD 0.037/1k; peak x2)",
+  "identical_runs": 27,
+  "en_exact": 4
+ },
+ "deepseek-flash (thinking on)": {
+  "scores": [
+   4.92,
+   4.97,
+   4.97,
+   4.95,
+   5,
+   4.85
+  ],
+  "overall": 4.94,
+  "by_lang": {
+   "ms": 4.94,
+   "en-my": 4.83,
+   "zh-Hans": 5,
+   "zh-Hant": 4.97,
+   "en": 5
+  },
+  "below5": 7,
+  "le3": 2,
+  "ok": "80/80",
+  "failed": 0,
+  "lat_mean_med_p95": [
+   1198,
+   1190,
+   1802
+  ],
+  "tok_in_out": [
+   14196,
+   11306
+  ],
+  "reasoning": 9312,
+  "cost": "USD 0.0089 off-peak (USD 0.111/1k; peak x2)",
+  "identical_runs": 14,
+  "en_exact": 5
+ }
+}

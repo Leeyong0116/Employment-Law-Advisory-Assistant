@@ -1,0 +1,33 @@
+{
+ "contexts_file": "/app/data/eval/runs/2026-12-02_prompt_gold-v2_contexts.jsonl",
+ "contexts_sha256": "0fcee02466210fdeb4a73a5972c3dda17248a4b1ea3aefa7e5d05357408078f0",
+ "prompt_version": "m4-v6-layout",
+ "rule": "all non-in-scope context items + in-scope index round(k*51/14), k=0..14",
+ "ids": [
+  "JPPM-002",
+  "JPPM-009",
+  "JTKSM-11",
+  "JTKSM-19",
+  "JTKSM-40",
+  "JTKSM-68",
+  "RDT-006",
+  "SBH-027",
+  "SBH-041",
+  "SBH-078",
+  "SWK-023",
+  "SWK-106",
+  "SWK-155",
+  "SWK-086",
+  "SWK-093",
+  "SWK-033",
+  "JPPM-013",
+  "RDT-009",
+  "SBH-033",
+  "SWK-069"
+ ],
+ "roles": [
+  "human",
+  "system"
+ ],
+ "baseline_context_ids_match": true
+}

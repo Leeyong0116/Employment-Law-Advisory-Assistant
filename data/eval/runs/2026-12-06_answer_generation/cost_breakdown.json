@@ -1,0 +1,26 @@
+{
+ "usd_list_prices": {
+  "claude-sonnet-5-5": 0.4892,
+  "gpt-6.2-sol": 0.2234,
+  "gemini-4-hydrogen": 1.068,
+  "deepseek": 0
+ },
+ "estimate_in_proposal": {
+  "claude-sonnet-5-5": 1.81,
+  "gpt-6.2-sol": 1.28,
+  "gemini-4-hydrogen": 1.1
+ },
+ "cumulative_2026_12_06_incl_translation_and_rewriting": {
+  "anthropic": 0.6874,
+  "openai": 0.353,
+  "gemini": 1.4121,
+  "deepseek": 0
+ },
+ "per_1000_answers_usd": {
+  "claude-sonnet-5-5": 12.2,
+  "gpt-6.2-sol": 5.6,
+  "gemini-4-hydrogen": 26.7,
+  "deepseek_estimate": "about 1.8 at peak price from the baseline's median tokens (1,860 in, 1,030 out); not measured"
+ },
+ "note": "List prices applied to returned usage; Gemini output includes hidden thinking (total minus prompt). Confirm in the provider consoles."
+}

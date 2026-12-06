@@ -1,0 +1,34 @@
+{
+ "main_run": [],
+ "aborted_attempt1": [
+  {
+   "run": 1,
+   "id": "BM-01",
+   "model": "claude-sonnet-5-5",
+   "ok": false,
+   "error": "StopIteration: "
+  },
+  {
+   "run": 1,
+   "id": "BM-01",
+   "model": "gpt-6.2-sol",
+   "ok": false,
+   "error": "StopIteration: "
+  },
+  {
+   "run": 1,
+   "id": "BM-01",
+   "model": "gemini-4-hydrogen",
+   "ok": true,
+   "error": null
+  },
+  {
+   "run": 1,
+   "id": "BM-02",
+   "model": "gpt-6.2-sol",
+   "ok": false,
+   "error": "StopIteration: "
+  }
+ ],
+ "note": "Main run: 240/240 succeeded on the first attempt. The aborted first attempt (4 rows) is kept: Claude and GPT failed before sending (key names), the runner was stopped by hand after item 1; its first-call stop rule only covered HTTP errors and was widened before the rerun."
+}

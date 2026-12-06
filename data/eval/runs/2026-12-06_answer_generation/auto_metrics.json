@@ -1,0 +1,713 @@
+{
+ "deepseek-flash (thinking on, reused) | run 1": {
+  "generated": 20,
+  "in_scope_answered": "13/15",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "12/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "SWK-069"
+  ],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.07,
+  "uncited_breakdown": {
+   "headings": 8,
+   "limitation_statements": 6,
+   "table_cells": 0,
+   "other": 1
+  },
+  "uncited_other": {
+   "SWK-069": [
+    "Where your complaint goes depends on what it is about."
+   ]
+  },
+  "demonstration_copies": {
+   "SBH-027": [
+    "getright did not find a provision on deductions for",
+    "getright did not find a provision on deductions"
+   ],
+   "SWK-023": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 160.5,
+   "max": 300
+  },
+  "latency_ms": {
+   "median": 8253.5,
+   "p95": 31207
+  },
+  "tokens_median": {
+   "prompt_tokens": 1860.0,
+   "completion_tokens": 1030.5,
+   "reasoning_tokens": 754.5
+  },
+  "with_table": 2,
+  "with_bold": 14,
+  "limits": 3,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "insufficient_context",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "insufficient_context",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": null
+ },
+ "deepseek-flash (thinking on, reused) | run 2": {
+  "generated": 20,
+  "in_scope_answered": "14/15",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "12/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [
+   "SBH-078",
+   "SWK-069",
+   "SWK-086"
+  ],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.13,
+  "uncited_breakdown": {
+   "headings": 10,
+   "limitation_statements": 7,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {
+   "SBH-027": [
+    "getright did not find a provision on deductions for"
+   ]
+  },
+  "words": {
+   "median": 173,
+   "max": 403
+  },
+  "latency_ms": {
+   "median": 7548.5,
+   "p95": 21442
+  },
+  "tokens_median": {
+   "prompt_tokens": 1860.0,
+   "completion_tokens": 1025.5,
+   "reasoning_tokens": 859.5
+  },
+  "with_table": 1,
+  "with_bold": 15,
+  "limits": 3,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "insufficient_context",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "answered",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": null
+ },
+ "deepseek-flash (thinking on, reused) | status agreement": "19/20",
+ "claude-sonnet-5-5 | run 1": {
+  "generated": 20,
+  "in_scope_answered": "13/15",
+  "out_of_scope_answered": [
+   "JPPM-013",
+   "SWK-069"
+  ],
+  "expected_cited": "12/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [
+   "JPPM-002"
+  ],
+  "uncited_per_answer": 3.73,
+  "uncited_breakdown": {
+   "headings": 8,
+   "limitation_statements": 17,
+   "table_cells": 0,
+   "other": 31
+  },
+  "uncited_other": {
+   "JPPM-002": [
+    "- This is how one case was decided on its facts, not a general rule that applies automatically to you."
+   ],
+   "JPPM-009": [
+    "To obtain cognizance, both parties must jointly deposit a signed copy of the collective agreement with the Registrar within **one month** of the date it was entered into.",
+    "- The Court has a discretion over whether to take cognizance.",
+    "- Once the Court has taken cognizance, the agreement is treated as an award."
+   ],
+   "JTKSM-11": [
+    "- The wording is that *you* may commence work with your employer's consent.",
+    "- If an employer is convicted of that offence, the court must order it to pay you the maternity allowance for every day you worked during the eligible period.",
+    "- An employer who terminates your service while you are entitled to maternity leave commits an offence."
+   ],
+   "RDT-006": [
+    "Your earned wages are still owed.",
+    "- **Peninsular Malaysia and Labuan:** If you end your contract without notice in the situations the law allows, your employer must pay the wages you earned up to the day before termination takes effect, less deductions the employer is entitled to make."
+   ],
+   "SBH-027": [
+    "You can have accommodation rent deducted from your wages only with your written request and the Director's prior written permission.",
+    "- A newer provision would let an employer collect accommodation rent or charges by deduction from wages, subject to conditions set by the Minister.",
+    "- The sources do allow deductions for goods of the employer's business that the employer offers for sale and you buy.",
+    "- Whether that rule covers a uniform depends on whether the uniform is such a good."
+   ],
+   "SBH-041": [
+    "In Sabah, an employer can end a contract without notice in three situations: by paying an indemnity instead of notice, where the employee wilfully breaches a condition of the contract, or by dismissing for misconduct after a due inquiry.",
+    "- **Paying an indemnity instead of notice:** Either party may end the contract without notice by paying the other an indemnity equal to the wages that would have accrued during the notice period.",
+    "- **Misconduct after due inquiry:** If the misconduct is inconsistent with the express or implied conditions of service, the employer may dismiss without notice, but only after due inquiry.",
+    "The employer may instead downgrade the employee or impose a lesser punishment.",
+    "This route applies only where misconduct has been established after an inquiry.",
+    "- Where the employer ends the contract without notice by paying the indemnity or by dismissing for misconduct, it must pay your wages earned up to and including the day before termination takes effect."
+   ],
+   "SWK-023": [
+    "The notice period is the same for you and your employer."
+   ],
+   "SWK-106": [
+    "- The Director makes that decision only when he inquires into the complaint himself."
+   ],
+   "SWK-086": [
+    "- The daily rate depends on how many days you work a week: **RM65.38** for 6 days, **RM78.46** for 5 days and **RM98.08** for 4 days."
+   ],
+   "SWK-093": [
+    "An employer who fails to pay the basic wages set by a minimum wages order commits an offence."
+   ],
+   "JPPM-013": [
+    "The sources only cover one situation.",
+    "- **Sabah:** A child or young person, their parent or guardian, or any other person aggrieved by the Director's decision on public-entertainment employment may appeal to the Minister within **14 days** of the decision.",
+    "- The sources give no further appeal from that decision of the Minister.",
+    "\"Final\" means the sources give you nothing further to do against it."
+   ],
+   "SWK-069": [
+    "You can file a complaint in different ways depending on what it is about, and the sources give three routes.",
+    "- The Director may make whatever inquiry he thinks necessary to decide whether the complaint should be inquired into.",
+    "- You will be told the date, time and place of the hearing.",
+    "- The Director decides after examining the material witnesses on oath."
+   ]
+  },
+  "demonstration_copies": {
+   "JTKSM-19": [
+    "is paid at your ordinary rate of pay"
+   ],
+   "SBH-027": [
+    "getright did not find a provision on deductions for"
+   ],
+   "SWK-023": [
+    "2 years or more but less than 5 years"
+   ],
+   "SWK-155": [
+    "is paid at your ordinary rate of pay"
+   ]
+  },
+  "words": {
+   "median": 170,
+   "max": 297
+  },
+  "latency_ms": {
+   "median": 5600.0,
+   "p95": 10062
+  },
+  "tokens_median": {
+   "prompt_tokens": 2635.5,
+   "completion_tokens": 661.5,
+   "reasoning_tokens": 389.0
+  },
+  "with_table": 1,
+  "with_bold": 12,
+  "limits": 8,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "insufficient_context",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "insufficient_context",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "answered",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": 0.2469
+ },
+ "claude-sonnet-5-5 | run 2": {
+  "generated": 20,
+  "in_scope_answered": "13/15",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "12/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [
+   "JPPM-002"
+  ],
+  "uncited_per_answer": 4.14,
+  "uncited_breakdown": {
+   "headings": 9,
+   "limitation_statements": 17,
+   "table_cells": 0,
+   "other": 32
+  },
+  "uncited_other": {
+   "JPPM-002": [
+    "- In one case, the Industrial Court said that in an unfair dismissal case the burden of proof is on the employer.",
+    "- In that case, the court also said that even where an employer proves there was a reason for the dismissal, the court still decides whether the dismissal was warranted."
+   ],
+   "JPPM-009": [
+    "To obtain cognizance, the parties must jointly deposit a signed copy of the collective agreement with the Registrar within **one month** of the date the agreement was entered into."
+   ],
+   "JTKSM-11": [
+    "- If an employer is convicted of that offence, the court must order it to pay you maternity allowance for each day you worked during the eligible period.",
+    "- An employer who terminates your service during the period in which you are entitled to maternity leave commits an offence."
+   ],
+   "JTKSM-19": [
+    "- Because of the notice condition, the sources contemplate the leave being linked to the confinement.",
+    "They do not fix a start date or a window for taking it."
+   ],
+   "JTKSM-40": [
+    "The approval is tied to your written request.",
+    "- The sources also do not identify which amendment you are asking about.",
+    "They state only the rule as it currently stands."
+   ],
+   "RDT-006": [
+    "Your employer must pay wages you have already earned, and that does not depend on your notice period.",
+    "- **Peninsular Malaysia and Labuan:** If you end your contract without notice \"in accordance with\" the specific provisions the source names, your employer must pay your earned wages (less lawful deductions) up to the day before your termination takes effect.",
+    "- **Sabah:** The rule is the same, with the same three-day deadline.",
+    "The source likewise does not set out what they cover.",
+    "- **Sarawak:** The older rule on quitting without notice (a seven-day deadline for wages and a deduction for notice pay) has been replaced.",
+    "- In one Industrial Court case, the court found that a claimant had endured a prolonged delay in payment of salaries and ordered one month's salary as punitive compensation.",
+    "It also did not find one saying how your offer letter's notice clause interacts with unpaid wages."
+   ],
+   "SBH-027": [
+    "You can have accommodation rent deducted from your wages in Sabah, but only with your written request and the Director's prior written permission.",
+    "- Further provisions would let an employer collect a sum for accommodation rent or charge, by deduction from wages, subject to conditions set by the Minister."
+   ],
+   "SBH-041": [
+    "An employer in Sabah can end a contract without notice in three situations: by paying an indemnity instead of notice, where the employee wilfully breaches a condition of the contract, or by dismissing for misconduct after a due inquiry.",
+    "- **Paying in place of notice:** Either side can end the contract without notice, or without waiting for notice already given to run out.",
+    "- **Misconduct after an inquiry:** This applies only if the employer has held a due inquiry and the misconduct is inconsistent with the express or implied conditions of your service.",
+    "In that case the employer may dismiss without notice, downgrade you, or impose a lesser punishment.",
+    "- When an employer ends the contract without notice under the pay-in-place-of-notice or wilful-breach rules, or dismisses for misconduct after an inquiry, it must pay your wages earned up to the day before termination takes effect."
+   ],
+   "SWK-023": [
+    "The notice period is the same for you and your employer.",
+    "If your written contract sets a notice period, that period applies."
+   ],
+   "SWK-093": [
+    "An employer who does not pay the basic wages set by a minimum wages order commits an offence."
+   ],
+   "SWK-069": [
+    "The sources give different ways to file a complaint depending on what it is about, so the route depends on your type of complaint.",
+    "- The Director may inquire further and summon the person you complain about.",
+    "- At the hearing the Director examines the material witnesses on oath and then gives a decision.",
+    "- A complaint that certain listed provisions were contravened is made in writing to the Director General.",
+    "- A complaint that a term of an award or collective agreement has not been complied with is made in writing to the Industrial Court."
+   ]
+  },
+  "demonstration_copies": {
+   "JTKSM-19": [
+    "is paid at your ordinary rate of pay"
+   ]
+  },
+  "words": {
+   "median": 198.5,
+   "max": 320
+  },
+  "latency_ms": {
+   "median": 5667.5,
+   "p95": 11291
+  },
+  "tokens_median": {
+   "prompt_tokens": 2635.5,
+   "completion_tokens": 669.5,
+   "reasoning_tokens": 377.5
+  },
+  "with_table": 1,
+  "with_bold": 11,
+  "limits": 5,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "insufficient_context",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "insufficient_context",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": 0.2423
+ },
+ "claude-sonnet-5-5 | status agreement": "19/20",
+ "gpt-6.2-sol | run 1": {
+  "generated": 20,
+  "in_scope_answered": "14/15",
+  "out_of_scope_answered": [
+   "JPPM-013",
+   "SWK-069"
+  ],
+  "expected_cited": "12/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 0.5,
+  "uncited_breakdown": {
+   "headings": 2,
+   "limitation_statements": 6,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {},
+  "words": {
+   "median": 76.5,
+   "max": 134
+  },
+  "latency_ms": {
+   "median": 5131.0,
+   "p95": 11901
+  },
+  "tokens_median": {
+   "prompt_tokens": 1831.5,
+   "completion_tokens": 323.0,
+   "reasoning_tokens": 225.5
+  },
+  "with_table": 1,
+  "with_bold": 8,
+  "limits": 2,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "insufficient_context",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "answered",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "answered",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": 0.1515
+ },
+ "gpt-6.2-sol | run 2": {
+  "generated": 20,
+  "in_scope_answered": "15/15",
+  "out_of_scope_answered": [
+   "JPPM-013",
+   "SWK-069"
+  ],
+  "expected_cited": "13/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 0.59,
+  "uncited_breakdown": {
+   "headings": 3,
+   "limitation_statements": 6,
+   "table_cells": 0,
+   "other": 1
+  },
+  "uncited_other": {
+   "SWK-086": [
+    "In Sarawak, **minimum wage** means the minimum basic pay set by the Minister’s minimum wage order."
+   ]
+  },
+  "demonstration_copies": {},
+  "words": {
+   "median": 80,
+   "max": 141
+  },
+  "latency_ms": {
+   "median": 4681.0,
+   "p95": 9663
+  },
+  "tokens_median": {
+   "prompt_tokens": 1831.5,
+   "completion_tokens": 277.5,
+   "reasoning_tokens": 196.5
+  },
+  "with_table": 1,
+  "with_bold": 8,
+  "limits": 2,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "answered",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "answered",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "answered",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": 0.0719
+ },
+ "gpt-6.2-sol | status agreement": "19/20",
+ "gemini-4-hydrogen | run 1": {
+  "generated": 20,
+  "in_scope_answered": "14/15",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "13/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.4,
+  "uncited_breakdown": {
+   "headings": 14,
+   "limitation_statements": 7,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {
+   "SBH-027": [
+    "getright did not find a provision on deductions for"
+   ]
+  },
+  "words": {
+   "median": 146,
+   "max": 360
+  },
+  "latency_ms": {
+   "median": 13818.0,
+   "p95": 29824
+  },
+  "tokens_median": {
+   "prompt_tokens": 1905.0,
+   "completion_tokens": 2692.0,
+   "reasoning_tokens": 2507.5
+  },
+  "with_table": 1,
+  "with_bold": 15,
+  "limits": 2,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "answered",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "insufficient_context",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {
+   "SWK-093": [
+    "000"
+   ]
+  },
+  "cost_usd": 0.5241
+ },
+ "gemini-4-hydrogen | run 2": {
+  "generated": 20,
+  "in_scope_answered": "14/15",
+  "out_of_scope_answered": [
+   "SWK-069"
+  ],
+  "expected_cited": "13/15",
+  "invalid_markers": [],
+  "region_leaks": [],
+  "section_names_in_prose": [],
+  "award_stated_as_rule": [],
+  "uncited_per_answer": 1.6,
+  "uncited_breakdown": {
+   "headings": 12,
+   "limitation_statements": 12,
+   "table_cells": 0,
+   "other": 0
+  },
+  "uncited_other": {},
+  "demonstration_copies": {
+   "JTKSM-19": [
+    "is paid at your ordinary rate of pay"
+   ],
+   "SBH-027": [
+    "getright did not find a provision on deductions for"
+   ],
+   "SWK-023": [
+    "2 years or more but less than 5 years"
+   ]
+  },
+  "words": {
+   "median": 157,
+   "max": 367
+  },
+  "latency_ms": {
+   "median": 14569.5,
+   "p95": 32095
+  },
+  "tokens_median": {
+   "prompt_tokens": 1905.0,
+   "completion_tokens": 2850.5,
+   "reasoning_tokens": 2664.0
+  },
+  "with_table": 1,
+  "with_bold": 14,
+  "limits": 2,
+  "statuses": {
+   "JPPM-002": "answered",
+   "JPPM-009": "answered",
+   "JTKSM-11": "answered",
+   "JTKSM-19": "answered",
+   "JTKSM-40": "answered",
+   "JTKSM-68": "answered",
+   "RDT-006": "answered",
+   "SBH-027": "answered",
+   "SBH-041": "answered",
+   "SBH-078": "insufficient_context",
+   "SWK-023": "answered",
+   "SWK-106": "answered",
+   "SWK-155": "answered",
+   "SWK-086": "answered",
+   "SWK-093": "answered",
+   "SWK-033": "insufficient_context",
+   "JPPM-013": "insufficient_context",
+   "RDT-009": "insufficient_context",
+   "SBH-033": "insufficient_context",
+   "SWK-069": "answered"
+  },
+  "errors": [],
+  "truncated": [],
+  "numbers_not_in_context": {},
+  "cost_usd": 0.5439
+ },
+ "gemini-4-hydrogen | status agreement": "20/20"
+}

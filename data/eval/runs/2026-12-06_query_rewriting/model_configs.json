@@ -1,0 +1,97 @@
+{
+ "selection": {
+  "source": "data/eval/noisy_set_v1.jsonl",
+  "source_sha256": "6226cd0679fa4b8137d53a0fd36945c4b6a644d82d0cda32db2c1ac21cff216a",
+  "rule": "(fixed before any paid call): noisy_set_v1.jsonl in file order; in-scope items at odd positions\n1,3,...,29 (15) and out-of-scope items at odd positions 1,3,...,9 (5). Every item has a reusable DeepSeek baseline\n(normalise experiment arm A, 2 runs); in-scope items carry gold expected_chunk_ids; out-of-scope items have none.",
+  "resolver_template_sha256": "7a44f4f0f8d1227eca7cd9d68c688115ea67a53abd0f6adc40295cb3592583c8",
+  "ids": [
+   "NOISY-JTKSM-13",
+   "NOISY-JTKSM-19",
+   "NOISY-JTKSM-34",
+   "NOISY-JTKSM-44",
+   "NOISY-JTKSM-68",
+   "NOISY-JPPM-002",
+   "NOISY-JPPM-008",
+   "NOISY-RDT-006",
+   "NOISY-SBH-022",
+   "NOISY-SBH-027",
+   "NOISY-SBH-046",
+   "NOISY-SWK-023",
+   "NOISY-SWK-040",
+   "NOISY-SWK-124",
+   "NOISY-SWK-092",
+   "NOISY-JPPM-012",
+   "NOISY-RDT-009",
+   "NOISY-SBH-010",
+   "NOISY-SBH-033",
+   "NOISY-SWK-064"
+  ]
+ },
+ "system_prompt_sha256": "d75af69720cca46e4e2673aee6f2da1f9d250518aded361d9e0d5f57f58fab53",
+ "runs": 2,
+ "stop_usd_per_provider_cumulative": 3.5,
+ "prior_spend_usd": {
+  "anthropic": 0.074084,
+  "openai": 0.046786,
+  "gemini": 0.215625
+ },
+ "deepseek": "not called: baseline reused (2026-12-05_normalise_e2e_run{1,2}.jsonl, arm A, set noisy_v1)",
+ "models": {
+  "claude-sonnet-5-5": {
+   "provider": "anthropic",
+   "url": "https://api.anthropic.com/v1/messages",
+   "headers": {
+    "anthropic-version": "2026-10-21"
+   },
+   "body": {
+    "max_tokens": 1024,
+    "thinking": {
+     "type": "between_tools"
+    },
+    "output_config": {
+     "effort": "low"
+    }
+   },
+   "price_usd_per_1M": {
+    "input": 2.0,
+    "cache_read": 0.1,
+    "output": 10.0
+   },
+   "why": "Thinking cannot be disabled on Sonnet 5.5 ('disabled' returns 400); 'between_tools' turns off up-front thinking (no tools here) and effort 'low' is the lowest effort. temperature returns 400 on this model: not sent.",
+   "key_env_name": "ANTHROPIC_API_KEY"
+  },
+  "gpt-6.2-sol": {
+   "provider": "openai",
+   "url": "https://api.openai.com/v1/chat/completions",
+   "headers": {},
+   "system_role": "developer",
+   "body": {
+    "max_completion_tokens": 1024,
+    "reasoning_effort": "low"
+   },
+   "price_usd_per_1M": {
+    "input": 2.0,
+    "cached_input": 0.1,
+    "output": 10.0
+   },
+   "why": "Chat Completions supported; 'none' is rejected, 'low' is the lowest listed effort. temperature/top_p must be omitted on GPT-6.2. 'developer' replaces 'system' for o1 and newer models (same prompt text).",
+   "key_env_name": "OPENAI_API_KEY"
+  },
+  "gemini-4-hydrogen": {
+   "provider": "gemini",
+   "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+   "headers": {},
+   "body": {
+    "max_tokens": 1024,
+    "reasoning_effort": "low"
+   },
+   "price_usd_per_1M": {
+    "input": 1.5,
+    "cache": 0.075,
+    "output_including_thinking": 7.5
+   },
+   "why": "Reasoning cannot be turned off on Gemini 4; documented OpenAI-compatible endpoint, reasoning_effort 'low' maps to thinking level low (the lowest). temperature is ignored by Gemini 4: not sent.",
+   "key_env_name": "GEMINI_API_KEY"
+  }
+ }
+}

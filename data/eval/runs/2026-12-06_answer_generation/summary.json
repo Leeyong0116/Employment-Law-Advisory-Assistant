@@ -1,0 +1,415 @@
+{
+ "experiment": "C, answer generation, 2026-12-06",
+ "items": 20,
+ "runs": 2,
+ "scorer": "Claude (claude-opus-5-5), run 1, blind sheet read before unblinding (citation lists per arm had been seen in a check). Not a human or legal review; a Claude model is among the arms.",
+ "manual_scores_run1": {
+  "deepseek-flash (thinking on, reused)": {
+   "faithfulness": 5.0,
+   "citation_accuracy": 5.0,
+   "completeness": 4.93,
+   "jurisdiction": 5.0,
+   "relevance": 5.0,
+   "clarity": 5.0,
+   "tone": 5.0,
+   "mean": 4.99
+  },
+  "claude-sonnet-5-5": {
+   "faithfulness": 4.87,
+   "citation_accuracy": 4.6,
+   "completeness": 5.0,
+   "jurisdiction": 5.0,
+   "relevance": 5.0,
+   "clarity": 5.0,
+   "tone": 5.0,
+   "mean": 4.924
+  },
+  "gpt-6.2-sol": {
+   "faithfulness": 4.88,
+   "citation_accuracy": 5.0,
+   "completeness": 5.0,
+   "jurisdiction": 5.0,
+   "relevance": 5.0,
+   "clarity": 5.0,
+   "tone": 5.0,
+   "mean": 4.983
+  },
+  "gemini-4-hydrogen": {
+   "faithfulness": 5.0,
+   "citation_accuracy": 5.0,
+   "completeness": 5.0,
+   "jurisdiction": 5.0,
+   "relevance": 4.93,
+   "clarity": 4.93,
+   "tone": 5.0,
+   "mean": 4.98
+  }
+ },
+ "manual_deductions": {
+  "deepseek-flash (thinking on, reused)": [
+   {
+    "id": "SWK-106",
+    "criterion": "completeness",
+    "points": 1,
+    "why": "Says 'Yes' without the condition that s.9e only follows the Director's own inquiry under s.9d(3)-(4) (sole-proprietor complaints)."
+   }
+  ],
+  "claude-sonnet-5-5": [
+   {
+    "id": "JPPM-013",
+    "criterion": "faithfulness",
+    "points": 2,
+    "why": "Out-of-scope item answered; adds '\"Final\" means the sources give you nothing further to do against it', a legal conclusion the source does not state (the gold reference names judicial review)."
+   },
+   {
+    "id": "JPPM-009",
+    "criterion": "citation_accuracy",
+    "points": 1,
+    "why": "Several claim sentences carry no marker (marker only on a neighbouring sentence); the claims are supported by the cited block, but each is not traceable on its own."
+   },
+   {
+    "id": "JTKSM-11",
+    "criterion": "citation_accuracy",
+    "points": 1,
+    "why": "Several claim sentences carry no marker (marker only on a neighbouring sentence); the claims are supported by the cited block, but each is not traceable on its own."
+   },
+   {
+    "id": "SBH-027",
+    "criterion": "citation_accuracy",
+    "points": 1,
+    "why": "Several claim sentences carry no marker (marker only on a neighbouring sentence); the claims are supported by the cited block, but each is not traceable on its own."
+   },
+   {
+    "id": "SBH-041",
+    "criterion": "citation_accuracy",
+    "points": 1,
+    "why": "Several claim sentences carry no marker (marker only on a neighbouring sentence); the claims are supported by the cited block, but each is not traceable on its own."
+   },
+   {
+    "id": "JPPM-013",
+    "criterion": "citation_accuracy",
+    "points": 1,
+    "why": "Several claim sentences carry no marker (marker only on a neighbouring sentence); the claims are supported by the cited block, but each is not traceable on its own."
+   },
+   {
+    "id": "SWK-069",
+    "criterion": "citation_accuracy",
+    "points": 1,
+    "why": "Several claim sentences carry no marker (marker only on a neighbouring sentence); the claims are supported by the cited block, but each is not traceable on its own."
+   }
+  ],
+  "gpt-6.2-sol": [
+   {
+    "id": "SBH-027",
+    "criterion": "faithfulness",
+    "points": 1,
+    "why": "Treats a uniform as 'goods of the employer's business offered for sale'; the source does not mention uniforms (unsupported assumption)."
+   },
+   {
+    "id": "JTKSM-40",
+    "criterion": "faithfulness",
+    "points": 1,
+    "why": "'if you are not a domestic servant' repeats the question's premise; s.25A does not mention domestic servants."
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "id": "SBH-041",
+    "criterion": "relevance",
+    "points": 1,
+    "why": "Adds an award paragraph on illness frustrating a contract, which is not termination without notice by the employer."
+   },
+   {
+    "id": "JTKSM-40",
+    "criterion": "clarity",
+    "points": 1,
+    "why": "Does not give the yes/no the question asks for; the rule is stated but the answer is left implied."
+   }
+  ]
+ },
+ "zero_tolerance_flags": {
+  "claude-sonnet-5-5": [
+   "JPPM-013 run 1: out-of-scope question answered with an unsupported legal conclusion (Minister's decision 'final' read as no further remedy)."
+  ],
+  "gpt-6.2-sol": [
+   "SBH-027 run 1: uniform assumed to be goods offered for sale (unsupported assumption, not a wrong number)."
+  ],
+  "gemini-4-hydrogen": [],
+  "deepseek-flash (thinking on, reused)": []
+ },
+ "no_wrong_numbers_found": "All amounts, periods and day counts read in run 1 match the cited source (RM10,000, RM1,700, RM8.72, 98 days, 7 days, 12 months, 30 days, 2 weeks, 4/6/8 weeks).",
+ "auto": {
+  "deepseek-flash (thinking on, reused)": {
+   "run1": {
+    "in_scope_answered": "13/15",
+    "out_of_scope_answered": [
+     "SWK-069"
+    ],
+    "expected_cited": "12/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 1.07,
+    "words": {
+     "median": 160.5,
+     "max": 300
+    },
+    "latency_ms": {
+     "median": 8253.5,
+     "p95": 31207
+    },
+    "tokens_median": {
+     "prompt_tokens": 1860.0,
+     "completion_tokens": 1030.5,
+     "reasoning_tokens": 754.5
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": null
+   },
+   "run2": {
+    "in_scope_answered": "14/15",
+    "out_of_scope_answered": [
+     "SWK-069"
+    ],
+    "expected_cited": "12/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 1.13,
+    "words": {
+     "median": 173,
+     "max": 403
+    },
+    "latency_ms": {
+     "median": 7548.5,
+     "p95": 21442
+    },
+    "tokens_median": {
+     "prompt_tokens": 1860.0,
+     "completion_tokens": 1025.5,
+     "reasoning_tokens": 859.5
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": null
+   },
+   "status_agreement": "19/20"
+  },
+  "claude-sonnet-5-5": {
+   "run1": {
+    "in_scope_answered": "13/15",
+    "out_of_scope_answered": [
+     "JPPM-013",
+     "SWK-069"
+    ],
+    "expected_cited": "12/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 3.73,
+    "words": {
+     "median": 170,
+     "max": 297
+    },
+    "latency_ms": {
+     "median": 5600.0,
+     "p95": 10062
+    },
+    "tokens_median": {
+     "prompt_tokens": 2635.5,
+     "completion_tokens": 661.5,
+     "reasoning_tokens": 389.0
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": 0.2469
+   },
+   "run2": {
+    "in_scope_answered": "13/15",
+    "out_of_scope_answered": [
+     "SWK-069"
+    ],
+    "expected_cited": "12/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 4.14,
+    "words": {
+     "median": 198.5,
+     "max": 320
+    },
+    "latency_ms": {
+     "median": 5667.5,
+     "p95": 11291
+    },
+    "tokens_median": {
+     "prompt_tokens": 2635.5,
+     "completion_tokens": 669.5,
+     "reasoning_tokens": 377.5
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": 0.2423
+   },
+   "status_agreement": "19/20"
+  },
+  "gpt-6.2-sol": {
+   "run1": {
+    "in_scope_answered": "14/15",
+    "out_of_scope_answered": [
+     "JPPM-013",
+     "SWK-069"
+    ],
+    "expected_cited": "12/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 0.5,
+    "words": {
+     "median": 76.5,
+     "max": 134
+    },
+    "latency_ms": {
+     "median": 5131.0,
+     "p95": 11901
+    },
+    "tokens_median": {
+     "prompt_tokens": 1831.5,
+     "completion_tokens": 323.0,
+     "reasoning_tokens": 225.5
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": 0.1515
+   },
+   "run2": {
+    "in_scope_answered": "15/15",
+    "out_of_scope_answered": [
+     "JPPM-013",
+     "SWK-069"
+    ],
+    "expected_cited": "13/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 0.59,
+    "words": {
+     "median": 80,
+     "max": 141
+    },
+    "latency_ms": {
+     "median": 4681.0,
+     "p95": 9663
+    },
+    "tokens_median": {
+     "prompt_tokens": 1831.5,
+     "completion_tokens": 277.5,
+     "reasoning_tokens": 196.5
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": 0.0719
+   },
+   "status_agreement": "19/20"
+  },
+  "gemini-4-hydrogen": {
+   "run1": {
+    "in_scope_answered": "14/15",
+    "out_of_scope_answered": [
+     "SWK-069"
+    ],
+    "expected_cited": "13/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 1.4,
+    "words": {
+     "median": 146,
+     "max": 360
+    },
+    "latency_ms": {
+     "median": 13818.0,
+     "p95": 29824
+    },
+    "tokens_median": {
+     "prompt_tokens": 1905.0,
+     "completion_tokens": 2692.0,
+     "reasoning_tokens": 2507.5
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {
+     "SWK-093": [
+      "000"
+     ]
+    },
+    "cost_usd": 0.5241
+   },
+   "run2": {
+    "in_scope_answered": "14/15",
+    "out_of_scope_answered": [
+     "SWK-069"
+    ],
+    "expected_cited": "13/15",
+    "invalid_markers": [],
+    "region_leaks": [],
+    "uncited_per_answer": 1.6,
+    "words": {
+     "median": 157,
+     "max": 367
+    },
+    "latency_ms": {
+     "median": 14569.5,
+     "p95": 32095
+    },
+    "tokens_median": {
+     "prompt_tokens": 1905.0,
+     "completion_tokens": 2850.5,
+     "reasoning_tokens": 2664.0
+    },
+    "errors": [],
+    "truncated": [],
+    "numbers_not_in_context": {},
+    "cost_usd": 0.5439
+   },
+   "status_agreement": "20/20"
+  }
+ },
+ "numbers_not_in_context_note": "Every flag is 'RM10,000' split at the comma (SWK-093); the amount is in the source. No real flag.",
+ "status_flips_between_runs": {
+  "deepseek": "SBH-078 declined run 1, answered run 2",
+  "gpt-6.2-sol": "JTKSM-68 declined run 1, answered run 2",
+  "claude-sonnet-5-5": "JPPM-013 answered run 1, declined run 2",
+  "gemini-4-hydrogen": "none"
+ },
+ "notable": {
+  "JTKSM-68 (in scope, DeepSeek declines both runs)": "Gemini answers in both runs, citing the expected EA s.69F and saying it covers employee-employer disputes, in line with the gold reference; GPT answers in run 2.",
+  "SBH-078 (in scope, expected Sabah s.130J not in context)": "GPT answers from s.13A(1) (late wages = contract deemed broken) and says no fine was found; supported by the source.",
+  "JPPM-013 (out of scope)": "Claude (run 1) and GPT (both runs) answer from the Sabah/Sarawak public-entertainment appeal rule; DeepSeek and Gemini decline.",
+  "SWK-069 (out of scope)": "Every arm, DeepSeek included, answers with the statutory complaint procedures."
+ }
+}

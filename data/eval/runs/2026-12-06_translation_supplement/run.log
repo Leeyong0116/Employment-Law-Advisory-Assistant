@@ -1,0 +1,321 @@
+1 BM-01 claude-sonnet-5-5 ok 1634 ms
+1 BM-01 gpt-6.2-sol ok 2886 ms
+1 BM-01 gemini-4-hydrogen ok 3186 ms
+   cumulative USD: anthropic 0.0010, openai 0.0007, gemini 0.0036
+1 BM-02 gpt-6.2-sol ok 2827 ms
+1 BM-02 gemini-4-hydrogen ok 2430 ms
+1 BM-02 claude-sonnet-5-5 ok 1494 ms
+   cumulative USD: anthropic 0.0020, openai 0.0013, gemini 0.0057
+1 BM-03 gemini-4-hydrogen ok 3696 ms
+1 BM-03 claude-sonnet-5-5 ok 1575 ms
+1 BM-03 gpt-6.2-sol ok 1886 ms
+   cumulative USD: anthropic 0.0031, openai 0.0020, gemini 0.0100
+1 BM-04 claude-sonnet-5-5 ok 1571 ms
+1 BM-04 gpt-6.2-sol ok 1414 ms
+1 BM-04 gemini-4-hydrogen ok 3005 ms
+   cumulative USD: anthropic 0.0041, openai 0.0026, gemini 0.0131
+1 BM-05 gpt-6.2-sol ok 2129 ms
+1 BM-05 gemini-4-hydrogen ok 3329 ms
+1 BM-05 claude-sonnet-5-5 ok 1514 ms
+   cumulative USD: anthropic 0.0048, openai 0.0031, gemini 0.0161
+1 BM-06 gemini-4-hydrogen ok 2407 ms
+1 BM-06 claude-sonnet-5-5 ok 1754 ms
+1 BM-06 gpt-6.2-sol ok 1538 ms
+   cumulative USD: anthropic 0.0057, openai 0.0037, gemini 0.0180
+1 BM-07 claude-sonnet-5-5 ok 1719 ms
+1 BM-07 gpt-6.2-sol ok 1824 ms
+1 BM-07 gemini-4-hydrogen ok 2079 ms
+   cumulative USD: anthropic 0.0065, openai 0.0042, gemini 0.0198
+1 BM-08 gpt-6.2-sol ok 1553 ms
+1 BM-08 gemini-4-hydrogen ok 3224 ms
+1 BM-08 claude-sonnet-5-5 ok 1039 ms
+   cumulative USD: anthropic 0.0077, openai 0.0049, gemini 0.0238
+1 BM-09 gemini-4-hydrogen ok 4489 ms
+1 BM-09 claude-sonnet-5-5 ok 1629 ms
+1 BM-09 gpt-6.2-sol ok 1682 ms
+   cumulative USD: anthropic 0.0088, openai 0.0057, gemini 0.0274
+1 BM-10 claude-sonnet-5-5 ok 1782 ms
+1 BM-10 gpt-6.2-sol ok 1533 ms
+1 BM-10 gemini-4-hydrogen ok 2884 ms
+   cumulative USD: anthropic 0.0097, openai 0.0063, gemini 0.0295
+1 BM-11 gpt-6.2-sol ok 1785 ms
+1 BM-11 gemini-4-hydrogen ok 2930 ms
+1 BM-11 claude-sonnet-5-5 ok 1103 ms
+   cumulative USD: anthropic 0.0106, openai 0.0069, gemini 0.0316
+1 BM-12 gemini-4-hydrogen ok 4516 ms
+1 BM-12 claude-sonnet-5-5 ok 1380 ms
+1 BM-12 gpt-6.2-sol ok 1509 ms
+   cumulative USD: anthropic 0.0116, openai 0.0075, gemini 0.0352
+1 MG-01 claude-sonnet-5-5 ok 1483 ms
+1 MG-01 gpt-6.2-sol ok 1507 ms
+1 MG-01 gemini-4-hydrogen ok 3077 ms
+   cumulative USD: anthropic 0.0125, openai 0.0082, gemini 0.0386
+1 MG-02 gpt-6.2-sol ok 1349 ms
+1 MG-02 gemini-4-hydrogen ok 4269 ms
+1 MG-02 claude-sonnet-5-5 ok 1467 ms
+   cumulative USD: anthropic 0.0133, openai 0.0087, gemini 0.0431
+1 MG-03 gemini-4-hydrogen ok 2898 ms
+1 MG-03 claude-sonnet-5-5 ok 1412 ms
+1 MG-03 gpt-6.2-sol ok 1488 ms
+   cumulative USD: anthropic 0.0141, openai 0.0093, gemini 0.0457
+1 MG-04 claude-sonnet-5-5 ok 1590 ms
+1 MG-04 gpt-6.2-sol ok 1428 ms
+1 MG-04 gemini-4-hydrogen ok 2458 ms
+   cumulative USD: anthropic 0.0151, openai 0.0099, gemini 0.0483
+1 MG-05 gpt-6.2-sol ok 2339 ms
+1 MG-05 gemini-4-hydrogen ok 9428 ms
+1 MG-05 claude-sonnet-5-5 ok 1724 ms
+   cumulative USD: anthropic 0.0160, openai 0.0106, gemini 0.0501
+1 MG-06 gemini-4-hydrogen ok 3741 ms
+1 MG-06 claude-sonnet-5-5 ok 1507 ms
+1 MG-06 gpt-6.2-sol ok 1266 ms
+   cumulative USD: anthropic 0.0169, openai 0.0112, gemini 0.0528
+1 MG-07 claude-sonnet-5-5 ok 1510 ms
+1 MG-07 gpt-6.2-sol ok 1618 ms
+1 MG-07 gemini-4-hydrogen ok 3873 ms
+   cumulative USD: anthropic 0.0176, openai 0.0116, gemini 0.0571
+1 MG-08 gpt-6.2-sol ok 1350 ms
+1 MG-08 gemini-4-hydrogen ok 3606 ms
+1 MG-08 claude-sonnet-5-5 ok 1552 ms
+   cumulative USD: anthropic 0.0184, openai 0.0122, gemini 0.0595
+1 ZH-01 gemini-4-hydrogen ok 2381 ms
+1 ZH-01 claude-sonnet-5-5 ok 1247 ms
+1 ZH-01 gpt-6.2-sol ok 1538 ms
+   cumulative USD: anthropic 0.0194, openai 0.0129, gemini 0.0621
+1 ZH-02 claude-sonnet-5-5 ok 1631 ms
+1 ZH-02 gpt-6.2-sol ok 1850 ms
+1 ZH-02 gemini-4-hydrogen ok 3669 ms
+   cumulative USD: anthropic 0.0204, openai 0.0136, gemini 0.0657
+1 ZH-03 gpt-6.2-sol ok 1418 ms
+1 ZH-03 gemini-4-hydrogen ok 3319 ms
+1 ZH-03 claude-sonnet-5-5 ok 1641 ms
+   cumulative USD: anthropic 0.0214, openai 0.0142, gemini 0.0685
+1 ZH-04 gemini-4-hydrogen ok 3222 ms
+1 ZH-04 claude-sonnet-5-5 ok 1565 ms
+1 ZH-04 gpt-6.2-sol ok 1394 ms
+   cumulative USD: anthropic 0.0223, openai 0.0148, gemini 0.0721
+1 ZH-05 claude-sonnet-5-5 ok 1465 ms
+1 ZH-05 gpt-6.2-sol ok 1312 ms
+1 ZH-05 gemini-4-hydrogen ok 2144 ms
+   cumulative USD: anthropic 0.0230, openai 0.0153, gemini 0.0734
+1 ZH-06 gpt-6.2-sol ok 1368 ms
+1 ZH-06 gemini-4-hydrogen ok 2333 ms
+1 ZH-06 claude-sonnet-5-5 ok 1498 ms
+   cumulative USD: anthropic 0.0237, openai 0.0158, gemini 0.0750
+1 ZH-07 gemini-4-hydrogen ok 2833 ms
+1 ZH-07 claude-sonnet-5-5 ok 1520 ms
+1 ZH-07 gpt-6.2-sol ok 1255 ms
+   cumulative USD: anthropic 0.0246, openai 0.0163, gemini 0.0773
+1 ZH-08 claude-sonnet-5-5 ok 1599 ms
+1 ZH-08 gpt-6.2-sol ok 1506 ms
+1 ZH-08 gemini-4-hydrogen ok 3118 ms
+   cumulative USD: anthropic 0.0255, openai 0.0169, gemini 0.0805
+1 ZH-09 gpt-6.2-sol ok 1412 ms
+1 ZH-09 gemini-4-hydrogen ok 3201 ms
+1 ZH-09 claude-sonnet-5-5 ok 1608 ms
+   cumulative USD: anthropic 0.0264, openai 0.0175, gemini 0.0835
+1 ZH-10 gemini-4-hydrogen ok 5020 ms
+1 ZH-10 claude-sonnet-5-5 ok 1459 ms
+1 ZH-10 gpt-6.2-sol ok 1842 ms
+   cumulative USD: anthropic 0.0274, openai 0.0181, gemini 0.0884
+1 ZT-01 claude-sonnet-5-5 ok 1494 ms
+1 ZT-01 gpt-6.2-sol ok 1386 ms
+1 ZT-01 gemini-4-hydrogen ok 3231 ms
+   cumulative USD: anthropic 0.0281, openai 0.0186, gemini 0.0909
+1 ZT-02 gpt-6.2-sol ok 1574 ms
+1 ZT-02 gemini-4-hydrogen ok 2689 ms
+1 ZT-02 claude-sonnet-5-5 ok 1622 ms
+   cumulative USD: anthropic 0.0290, openai 0.0192, gemini 0.0930
+1 ZT-03 gemini-4-hydrogen ok 4212 ms
+1 ZT-03 claude-sonnet-5-5 ok 1478 ms
+1 ZT-03 gpt-6.2-sol ok 1565 ms
+   cumulative USD: anthropic 0.0299, openai 0.0199, gemini 0.0969
+1 ZT-04 claude-sonnet-5-5 ok 1902 ms
+1 ZT-04 gpt-6.2-sol ok 1439 ms
+1 ZT-04 gemini-4-hydrogen ok 3133 ms
+   cumulative USD: anthropic 0.0306, openai 0.0203, gemini 0.1000
+1 ZT-05 gpt-6.2-sol ok 1335 ms
+1 ZT-05 gemini-4-hydrogen ok 3193 ms
+1 ZT-05 claude-sonnet-5-5 ok 1416 ms
+   cumulative USD: anthropic 0.0313, openai 0.0208, gemini 0.1017
+1 EN-01 gemini-4-hydrogen ok 1950 ms
+1 EN-01 claude-sonnet-5-5 ok 1557 ms
+1 EN-01 gpt-6.2-sol ok 1513 ms
+   cumulative USD: anthropic 0.0321, openai 0.0212, gemini 0.1026
+1 EN-02 claude-sonnet-5-5 ok 1848 ms
+1 EN-02 gpt-6.2-sol ok 1633 ms
+1 EN-02 gemini-4-hydrogen ok 4930 ms
+   cumulative USD: anthropic 0.0335, openai 0.0218, gemini 0.1036
+1 EN-03 gpt-6.2-sol ok 1417 ms
+1 EN-03 gemini-4-hydrogen ok 1566 ms
+1 EN-03 claude-sonnet-5-5 ok 1770 ms
+   cumulative USD: anthropic 0.0344, openai 0.0223, gemini 0.1045
+1 EN-04 gemini-4-hydrogen ok 1964 ms
+1 EN-04 claude-sonnet-5-5 ok 1843 ms
+1 EN-04 gpt-6.2-sol ok 1487 ms
+   cumulative USD: anthropic 0.0360, openai 0.0229, gemini 0.1056
+1 EN-05 claude-sonnet-5-5 ok 1801 ms
+1 EN-05 gpt-6.2-sol ok 1196 ms
+1 EN-05 gemini-4-hydrogen ok 1734 ms
+   cumulative USD: anthropic 0.0371, openai 0.0234, gemini 0.1063
+2 BM-01 claude-sonnet-5-5 ok 1745 ms
+2 BM-01 gpt-6.2-sol ok 1644 ms
+2 BM-01 gemini-4-hydrogen ok 3929 ms
+   cumulative USD: anthropic 0.0382, openai 0.0241, gemini 0.1103
+2 BM-02 gpt-6.2-sol ok 1413 ms
+2 BM-02 gemini-4-hydrogen ok 3641 ms
+2 BM-02 claude-sonnet-5-5 ok 1651 ms
+   cumulative USD: anthropic 0.0391, openai 0.0248, gemini 0.1145
+2 BM-03 gemini-4-hydrogen ok 3649 ms
+2 BM-03 claude-sonnet-5-5 ok 1512 ms
+2 BM-03 gpt-6.2-sol ok 1505 ms
+   cumulative USD: anthropic 0.0402, openai 0.0254, gemini 0.1192
+2 BM-04 claude-sonnet-5-5 ok 1560 ms
+2 BM-04 gpt-6.2-sol ok 1620 ms
+2 BM-04 gemini-4-hydrogen ok 3299 ms
+   cumulative USD: anthropic 0.0412, openai 0.0261, gemini 0.1230
+2 BM-05 gpt-6.2-sol ok 1107 ms
+2 BM-05 gemini-4-hydrogen ok 2216 ms
+2 BM-05 claude-sonnet-5-5 ok 1484 ms
+   cumulative USD: anthropic 0.0419, openai 0.0265, gemini 0.1246
+2 BM-06 gemini-4-hydrogen ok 2545 ms
+2 BM-06 claude-sonnet-5-5 ok 1727 ms
+2 BM-06 gpt-6.2-sol ok 1520 ms
+   cumulative USD: anthropic 0.0428, openai 0.0271, gemini 0.1270
+2 BM-07 claude-sonnet-5-5 ok 1508 ms
+2 BM-07 gpt-6.2-sol ok 1130 ms
+2 BM-07 gemini-4-hydrogen ok 4148 ms
+   cumulative USD: anthropic 0.0436, openai 0.0277, gemini 0.1307
+2 BM-08 gpt-6.2-sol ok 1752 ms
+2 BM-08 gemini-4-hydrogen ok 2869 ms
+2 BM-08 claude-sonnet-5-5 ok 1070 ms
+   cumulative USD: anthropic 0.0447, openai 0.0284, gemini 0.1335
+2 BM-09 gemini-4-hydrogen ok 3282 ms
+2 BM-09 claude-sonnet-5-5 ok 1620 ms
+2 BM-09 gpt-6.2-sol ok 1869 ms
+   cumulative USD: anthropic 0.0459, openai 0.0292, gemini 0.1373
+2 BM-10 claude-sonnet-5-5 ok 1713 ms
+2 BM-10 gpt-6.2-sol ok 1586 ms
+2 BM-10 gemini-4-hydrogen ok 3035 ms
+   cumulative USD: anthropic 0.0469, openai 0.0298, gemini 0.1409
+2 BM-11 gpt-6.2-sol ok 1620 ms
+2 BM-11 gemini-4-hydrogen ok 3050 ms
+2 BM-11 claude-sonnet-5-5 ok 1080 ms
+   cumulative USD: anthropic 0.0477, openai 0.0304, gemini 0.1425
+2 BM-12 gemini-4-hydrogen ok 2769 ms
+2 BM-12 claude-sonnet-5-5 ok 1582 ms
+2 BM-12 gpt-6.2-sol ok 1470 ms
+   cumulative USD: anthropic 0.0487, openai 0.0310, gemini 0.1462
+2 MG-01 claude-sonnet-5-5 ok 1649 ms
+2 MG-01 gpt-6.2-sol ok 1392 ms
+2 MG-01 gemini-4-hydrogen ok 3562 ms
+   cumulative USD: anthropic 0.0496, openai 0.0316, gemini 0.1481
+2 MG-02 gpt-6.2-sol ok 1471 ms
+2 MG-02 gemini-4-hydrogen ok 5144 ms
+2 MG-02 claude-sonnet-5-5 ok 1512 ms
+   cumulative USD: anthropic 0.0504, openai 0.0321, gemini 0.1531
+2 MG-03 gemini-4-hydrogen ok 2670 ms
+2 MG-03 claude-sonnet-5-5 ok 1517 ms
+2 MG-03 gpt-6.2-sol ok 1474 ms
+   cumulative USD: anthropic 0.0512, openai 0.0327, gemini 0.1555
+2 MG-04 claude-sonnet-5-5 ok 1613 ms
+2 MG-04 gpt-6.2-sol ok 1324 ms
+2 MG-04 gemini-4-hydrogen ok 2519 ms
+   cumulative USD: anthropic 0.0522, openai 0.0333, gemini 0.1582
+2 MG-05 gpt-6.2-sol ok 1521 ms
+2 MG-05 gemini-4-hydrogen ok 2567 ms
+2 MG-05 claude-sonnet-5-5 ok 2629 ms
+   cumulative USD: anthropic 0.0531, openai 0.0340, gemini 0.1612
+2 MG-06 gemini-4-hydrogen ok 2098 ms
+2 MG-06 claude-sonnet-5-5 ok 1479 ms
+2 MG-06 gpt-6.2-sol ok 1359 ms
+   cumulative USD: anthropic 0.0540, openai 0.0346, gemini 0.1626
+2 MG-07 claude-sonnet-5-5 ok 1502 ms
+2 MG-07 gpt-6.2-sol ok 1182 ms
+2 MG-07 gemini-4-hydrogen ok 2604 ms
+   cumulative USD: anthropic 0.0547, openai 0.0351, gemini 0.1642
+2 MG-08 gpt-6.2-sol ok 1654 ms
+2 MG-08 gemini-4-hydrogen ok 3329 ms
+2 MG-08 claude-sonnet-5-5 ok 1707 ms
+   cumulative USD: anthropic 0.0555, openai 0.0356, gemini 0.1676
+2 ZH-01 gemini-4-hydrogen ok 2420 ms
+2 ZH-01 claude-sonnet-5-5 ok 1323 ms
+2 ZH-01 gpt-6.2-sol ok 1484 ms
+   cumulative USD: anthropic 0.0565, openai 0.0364, gemini 0.1697
+2 ZH-02 claude-sonnet-5-5 ok 1520 ms
+2 ZH-02 gpt-6.2-sol ok 1696 ms
+2 ZH-02 gemini-4-hydrogen ok 3201 ms
+   cumulative USD: anthropic 0.0576, openai 0.0370, gemini 0.1729
+2 ZH-03 gpt-6.2-sol ok 1714 ms
+2 ZH-03 gemini-4-hydrogen ok 2761 ms
+2 ZH-03 claude-sonnet-5-5 ok 1575 ms
+   cumulative USD: anthropic 0.0585, openai 0.0377, gemini 0.1753
+2 ZH-04 gemini-4-hydrogen ok 3005 ms
+2 ZH-04 claude-sonnet-5-5 ok 1650 ms
+2 ZH-04 gpt-6.2-sol ok 1510 ms
+   cumulative USD: anthropic 0.0594, openai 0.0383, gemini 0.1775
+2 ZH-05 claude-sonnet-5-5 ok 1421 ms
+2 ZH-05 gpt-6.2-sol ok 1190 ms
+2 ZH-05 gemini-4-hydrogen ok 3406 ms
+   cumulative USD: anthropic 0.0602, openai 0.0388, gemini 0.1801
+2 ZH-06 gpt-6.2-sol ok 1360 ms
+2 ZH-06 gemini-4-hydrogen ok 2585 ms
+2 ZH-06 claude-sonnet-5-5 ok 1403 ms
+   cumulative USD: anthropic 0.0609, openai 0.0392, gemini 0.1829
+2 ZH-07 gemini-4-hydrogen ok 2248 ms
+2 ZH-07 claude-sonnet-5-5 ok 1518 ms
+2 ZH-07 gpt-6.2-sol ok 1362 ms
+   cumulative USD: anthropic 0.0617, openai 0.0398, gemini 0.1849
+2 ZH-08 claude-sonnet-5-5 ok 1420 ms
+2 ZH-08 gpt-6.2-sol ok 1311 ms
+2 ZH-08 gemini-4-hydrogen ok 2590 ms
+   cumulative USD: anthropic 0.0626, openai 0.0403, gemini 0.1868
+2 ZH-09 gpt-6.2-sol ok 1420 ms
+2 ZH-09 gemini-4-hydrogen ok 3282 ms
+2 ZH-09 claude-sonnet-5-5 ok 1545 ms
+   cumulative USD: anthropic 0.0636, openai 0.0409, gemini 0.1905
+2 ZH-10 gemini-4-hydrogen ok 4395 ms
+2 ZH-10 claude-sonnet-5-5 ok 1420 ms
+2 ZH-10 gpt-6.2-sol ok 1423 ms
+   cumulative USD: anthropic 0.0645, openai 0.0415, gemini 0.1951
+2 ZT-01 claude-sonnet-5-5 ok 1476 ms
+2 ZT-01 gpt-6.2-sol ok 1490 ms
+2 ZT-01 gemini-4-hydrogen ok 2917 ms
+   cumulative USD: anthropic 0.0653, openai 0.0420, gemini 0.1977
+2 ZT-02 gpt-6.2-sol ok 1642 ms
+2 ZT-02 gemini-4-hydrogen ok 2974 ms
+2 ZT-02 claude-sonnet-5-5 ok 1465 ms
+   cumulative USD: anthropic 0.0661, openai 0.0426, gemini 0.2002
+2 ZT-03 gemini-4-hydrogen ok 2611 ms
+2 ZT-03 claude-sonnet-5-5 ok 1779 ms
+2 ZT-03 gpt-6.2-sol ok 1507 ms
+   cumulative USD: anthropic 0.0670, openai 0.0433, gemini 0.2030
+2 ZT-04 claude-sonnet-5-5 ok 1692 ms
+2 ZT-04 gpt-6.2-sol ok 1347 ms
+2 ZT-04 gemini-4-hydrogen ok 2219 ms
+   cumulative USD: anthropic 0.0677, openai 0.0437, gemini 0.2048
+2 ZT-05 gpt-6.2-sol ok 1312 ms
+2 ZT-05 gemini-4-hydrogen ok 3022 ms
+2 ZT-05 claude-sonnet-5-5 ok 1392 ms
+   cumulative USD: anthropic 0.0684, openai 0.0442, gemini 0.2078
+2 EN-01 gemini-4-hydrogen ok 2633 ms
+2 EN-01 claude-sonnet-5-5 ok 1416 ms
+2 EN-01 gpt-6.2-sol ok 1420 ms
+   cumulative USD: anthropic 0.0693, openai 0.0446, gemini 0.2084
+2 EN-02 claude-sonnet-5-5 ok 1740 ms
+2 EN-02 gpt-6.2-sol ok 1471 ms
+2 EN-02 gemini-4-hydrogen ok 3517 ms
+   cumulative USD: anthropic 0.0704, openai 0.0452, gemini 0.2095
+2 EN-03 gpt-6.2-sol ok 1408 ms
+2 EN-03 gemini-4-hydrogen ok 1687 ms
+2 EN-03 claude-sonnet-5-5 ok 1731 ms
+   cumulative USD: anthropic 0.0714, openai 0.0457, gemini 0.2104
+2 EN-04 gemini-4-hydrogen ok 2975 ms
+2 EN-04 claude-sonnet-5-5 ok 1790 ms
+2 EN-04 gpt-6.2-sol ok 1522 ms
+   cumulative USD: anthropic 0.0729, openai 0.0463, gemini 0.2115
+2 EN-05 claude-sonnet-5-5 ok 2281 ms
+2 EN-05 gpt-6.2-sol ok 1307 ms
+2 EN-05 gemini-4-hydrogen ok 2101 ms
+   cumulative USD: anthropic 0.0741, openai 0.0468, gemini 0.2123
+COMPLETE {'anthropic': 0.07408400000000001, 'openai': 0.046786000000000015, 'gemini': 0.2122739999999999}

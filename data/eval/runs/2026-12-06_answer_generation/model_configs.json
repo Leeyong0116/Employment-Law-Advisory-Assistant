@@ -1,0 +1,90 @@
+{
+ "items": [
+  "JPPM-002",
+  "JPPM-009",
+  "JTKSM-11",
+  "JTKSM-19",
+  "JTKSM-40",
+  "JTKSM-68",
+  "RDT-006",
+  "SBH-027",
+  "SBH-041",
+  "SBH-078",
+  "SWK-023",
+  "SWK-106",
+  "SWK-155",
+  "SWK-086",
+  "SWK-093",
+  "SWK-033",
+  "JPPM-013",
+  "RDT-009",
+  "SBH-033",
+  "SWK-069"
+ ],
+ "prompt_sha256": {
+  "JPPM-002": "00aea4195bf1bd658b7866a34dd06a5894c364c0be8143a125f5cbf64899e8cc",
+  "JPPM-009": "e863c060927f2f4f17a8b493016b91c377097ad15e11e29137430a97e0d5586e",
+  "JTKSM-11": "8c41012f0301726c3c58dc7d8b3c8d3d6bb9eaea0fdc4bebf83268b4618fe9de",
+  "JTKSM-19": "cabf82c5e243beb0289e19c67fe5cf74a2f46ce8722e17db629b88b878bfee6c",
+  "JTKSM-40": "aac0c56c4d8bc867e80d9e9bb53f69fc6e3caa983b509dda4af07dae968eaffc",
+  "JTKSM-68": "b5fe97d92b2d59c30cba2075f3dd7556f003b52774dc6f9dbb80edea43a5dcc6",
+  "RDT-006": "b82d94b83db41a388fd2fcd2ed98e9b2a1ba8495f04e1c4528764e41530019c1",
+  "SBH-027": "3787f704833f3fbb6d93b8f14ab52ccc9c151a0808caf25dde482401c43aa560",
+  "SBH-041": "baa955470769b9b2dc27d14343c7ddbe6af2df44fc0441ad4db9afa1ed25cbbc",
+  "SBH-078": "740da2b0de4a46cdeea92fdb7d05b1c5ad022d4d13509493d92eab31f7533949",
+  "SWK-023": "040e1989aa64321c2278d8ab87e72999520daab5192426381f7107459eabad9b",
+  "SWK-106": "0b51cf1d367330de7d8e18b4ccc02f7665ec800324cf16c5e7ae2ffc1a56ded2",
+  "SWK-155": "bff731f9fcba0154d245310cefe14f9f111280b7ef902b5e76673c87228a67b5",
+  "SWK-086": "cb2ed17f74ef0b4cdba7dbcc5a63d57616658f1a41b09a32369e45ab195118b8",
+  "SWK-093": "be0c763a4508c75ef4c23caf64b7f80a298a69679cb2423955c85df059998944",
+  "SWK-033": "82730c1bd1cb3d30303fbc76eeebf090fe9e4733371c78011458e99d87a9fa88",
+  "JPPM-013": "ee096236281ec6f10247e83873c2bb09b26497d034f3b19ff045be95ce94a6ed",
+  "RDT-009": "afdc9c082e1a53d66cefef6eab63558fb5ecd53ef87493ca1dee764cbe911d0a",
+  "SBH-033": "5dbcad86e1492e312d60a4f829475217ad61edacdd3af3c7e010a679761400cf",
+  "SWK-069": "2d9817716da2d9319579da9ec134695084bb562a1b19a0d1407d2a3ea86d659d"
+ },
+ "prompt_version": "m4-v6-layout",
+ "runs": 2,
+ "max_output_tokens": 8192,
+ "stop_usd_cumulative": 3.5,
+ "prior_spend_usd": {
+  "anthropic": 0.1982,
+  "openai": 0.1297,
+  "gemini": 0.3441
+ },
+ "deepseek": "not called: 2026-12-02_prompt_gold-v2_answers_m4-v6-layout{,_run2}.jsonl reused",
+ "models": {
+  "claude-sonnet-5-5": {
+   "provider": "anthropic",
+   "url": "https://api.anthropic.com/v1/messages",
+   "body": {
+    "max_tokens": 8192,
+    "output_config": {
+     "effort": "high"
+    }
+   },
+   "why": "No thinking field: adaptive thinking (the Sonnet 5.5 default); effort high (the default, set explicitly). temperature returns 400.",
+   "key_env_name": "ANTHROPIC_API_KEY"
+  },
+  "gpt-6.2-sol": {
+   "provider": "openai",
+   "url": "https://api.openai.com/v1/chat/completions",
+   "body": {
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "high"
+   },
+   "why": "reasoning_effort high (GPT-6.2 default not documented: set explicitly). temperature must be omitted; system text sent as 'developer'.",
+   "key_env_name": "OPENAI_API_KEY"
+  },
+  "gemini-4-hydrogen": {
+   "provider": "gemini",
+   "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+   "body": {
+    "max_tokens": 8192,
+    "reasoning_effort": "high"
+   },
+   "why": "reasoning_effort high (= thinking level high, the Hydrogen default). temperature ignored on Gemini 4: not sent.",
+   "key_env_name": "GEMINI_API_KEY"
+  }
+ }
+}

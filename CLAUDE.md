@@ -189,6 +189,59 @@ Full milestone history: `docs/status-history.md`. How everything works, every nu
   - After the s.2 change, re-run gold v1 answers once (covers the Sarawak fix too).
 - **Final gate decision (author, 2026-12-05, plan `docs/plans/2026-12-05-rescue-gate.md`, devlog `docs/devlog/2026-12-05_rescue-gate-fresh-set.md`):** threshold 0.01 (B) adopted as the final FYP configuration; rescue check (C) rejected. Fresh set `data/eval/rescue_fresh_v1.jsonl` (frozen): in scope not answered 12/14 to 9/10, out of scope answered unchanged; gold v2 in scope answered 49 to 54. **Known limitation: GH-IS-09** answered wrongly (EA s.20 at reranker rank 13; generator states a negative), kept as a failing regression case, not fixed. **No further threshold tuning, gate experiments, retrieval or generator changes.** Applied on branch `gate-b-0.01`, not committed or pushed.
 - **Not adopted (kept as evidence):** two-signal gate, query rewrite (author's preference: "original first, else rewrite"), `context_min_ratio` (off), always-normalise resolver (no KEEP, 2026-12-05, plan `docs/plans/2026-12-05-always-normalise.md`, devlog `docs/devlog/2026-12-05_always-normalise.md`: failed criteria 1, 2 and 6, with facts dropped, a reference removed and RO-10 out of scope answered; F5-fe gained, F4 still declined; not adopted by the author), Gemini query rewrite (`gemini-3.5-flash-lite`, 2026-12-05, exploratory on previously seen sets, closed by the author: devlog `docs/devlog/2026-12-05_gemini-query-rewrite.md`). Limits for the report: `docs/system-guide.md` Section 9.
+- **Model benchmarks 2026-12-06 (isolated, not integrated; budget audit `data/eval/runs/2026-12-06_budget_audit/`):**
+  - **Translation:** report `data/eval/runs/2026-12-06_translation_supplement/REPORT.md`. Gemini 4 Hydrogen 4.99, GPT-6.2 Sol 4.96, Claude Sonnet 5.5 4.95 (adds commentary to English input), DeepSeek thinking on 4.94, ILMU v3.1 4.91. No translation layer adopted.
+  - **Query rewriting, Experiment B:** report `data/eval/runs/2026-12-06_query_rewriting/REPORT.md`, closed by the author. The production rewriter stays (DeepSeek, thinking off). GPT-6.2 Sol is recorded as the strongest alternative, not integrated. Rewriting changed retrieval on 1 of 20 queries.
+  - **Experiment C (answer generation): completed 2026-12-06, closed by the author; blind evaluation by the author PENDING** (`data/eval/runs/2026-12-06_answer_generation/blind_sheet_run1.md`, key `blind_key.json`). Report `data/eval/runs/2026-12-06_answer_generation/REPORT.md`. DeepSeek (thinking on) stays the production generator and baseline; nothing integrated. Gemini 4 Hydrogen strongest on difficult in-scope questions (English only: multilingual not tested); GPT-6.2 Sol strongest citation traceability; Claude Sonnet 5.5 careful but leaves claim sentences without markers. Manual means DeepSeek 4.99, GPT 4.98, Gemini 4.98, Claude 4.92. Cases: SWK-106 is a regression case (answer must keep the s.9d(3) sole-proprietor condition; DeepSeek run 1 dropped it); JTKSM-68 (in scope, DeepSeek declines) and JPPM-013 (out of scope, two candidates answered) kept as key evaluation cases. USD 1.78.
+  - **Experiment D (end-to-end RAG evaluation):** plan revision 2 (author's conditions 2026-12-06: unseen set of 30, DeepSeek hard max USD 1.30, GPT-6.2 Sol judge trial of 3 questions only, OpenAI remaining USD 3.15), `docs/plans/2026-12-06-experiment-d-end-to-end.md`; approved and in execution (devlog `docs/devlog/2026-12-06_experiment-d-stage1.md`).
+    - **Stage 1 run 1 done:** 189/189; follow-ups 15/15; regression 11/12 (GH-IS-09 known). DeepSeek USD 0.573 of 1.30 (peak price).
+    - **Gold v2 R1:** in scope answered 55/60, out of scope answered 3/17, hit@5 0.900, expected cited 53/55, 0 leaks.
+    - **Defect candidates for the author:** NOISY-JTKSM-74 ("nothing in the sources requires a written contract", wrong in law for contracts that EA s.10(1) covers: a specified period over one month, or a specified piece of work that may take over one month; s.10(1) not retrieved); off-target out-of-scope answers JPPM-013, SWK-069, NOISY-SWK-069.
+    - **J0:** the first try failed (400 on `max_tokens`). The retry (evaluation-only rewrite: `max_completion_tokens`, no temperature / top_p, effort low) worked.
+      - The diagnosis found the judge had been given bare chunk text, so it failed every territory claim.
+      - **Judges must see the sources with their headers, as the generator does (production `_block`).**
+    - **J1 done (GPT-6.2 Sol judge, 55 answered in-scope gold v2 items from R1):** faithfulness 0.895, answer relevancy 0.730, context precision (top 5) 0.836, context recall 0.692.
+      - Of 61 unsupported statements, 36 are "did not find" sentences (a RAGAS limit, kept in the score).
+      - The 25 others are listed in the devlog: dropped qualifiers JTKSM-13, JTKSM-35, SWK-152, SWK-008 are for the manual check.
+      - USD 2.565. OpenAI 2026-12-06 cumulative USD 3.13 of 3.50; stage 2 judging needs a cap decision (about USD 0.8 needed, 0.37 left).
+    - **Manual evaluation M done** (`manual_review.md` in the run folder):
+      - citations 30/30 pass;
+      - rubric over 51 items: 36 correct and complete, 7 incomplete (retrieval gaps), 5 out of scope answered, no new material defect;
+      - the 4 judge-flagged qualifiers are not material (run 2 kept all four);
+      - **the author's 20-item faithfulness sheet (`author_faithfulness_sheet.md`) is waiting to be filled in.**
+    - **Run 2 done (author's approval, no cap):** 189/189, USD 0.532 (Experiment D DeepSeek total 1.105 at peak).
+      - Gold v2: same as R1 (55/60, hit@5 0.900, expected cited 53/55), out of scope answered 2/17.
+      - Repeatability: outcome 184/189, resolver output 157/189, retrieval deterministic for the same query, cited set 73/125, text 0/125.
+      - NOISY-JTKSM-74's wrong sentence is not repeated (intermittent).
+      - New candidate defect JTKSM-35: `[7(b)]`-style markers are not parsed, so the sources are dropped from the list; the `invalid_markers` check misses this form.
+    - **Unseen set frozen 2026-12-06:** `data/eval/unseen_v1.jsonl`, sha256 `3a7ee6bacd0944db...` (30 items: 22 / 3 / 5; borderline UN-21, UN-23).
+      - 10 reference answers were corrected before the freeze, after evidence audits; nothing changes after a run.
+    - **Stage 2 done (R3, R4), USD 0.152; Experiment D DeepSeek total 1.257:**
+      - in scope answered 12/22 in both runs (gold v2: 55/60);
+      - hit@5 0.682 / 0.636 (gold v2: 0.900);
+      - out of scope answered 1/8 and 0/8;
+      - expected cited 12/12 and 11/12; 0 leaks.
+      - Unseen forum questions lose mainly at retrieval and the gate. Answers given hold up, and the amendment tests passed.
+      - **J2** (cap raised by the author to USD 3.75, R3 only): stopped by the guard at 9/12. Not judged: UN-27, UN-28, UN-30.
+        - Faithfulness 0.819, relevancy 0.689, context precision 0.710, recall 0.657.
+        - OpenAI cumulative USD 3.629.
+      - **Manual stage 2** (`manual_scores_stage2.json`; Claude, written blind to J2):
+        - 10 correct and complete, 2 incomplete;
+        - 10 wrongly declined: 7 at retrieval or the gate, 3 cautious declines on partial retrieval;
+        - no zero-tolerance flag.
+        - UN-06 R4 framing is a defect candidate.
+      - **Finalisation audit 2026-12-06** (devlog `docs/devlog/2026-12-06_experiment-d-finalisation.md`):
+        - all figures recomputed from the records;
+        - `REPORT.md` consolidated; the pre-audit copy is `REPORT_preaudit_2026-12-06.md`;
+        - FYP text in `docs/reports/fyp-evaluation-results-summary.md`.
+        - 6 discrepancies, none in a results table:
+          - OpenAI cost line (Experiment D OpenAI total USD 3.276, the day's total 3.629);
+          - citation text counts (20 / 7 / 3);
+          - UN-25 decline label;
+          - old s.10(1) wording in the stage 1 devlog;
+          - the "two items fit" claim for J2;
+          - a log label.
+        - Notes added; no score or label changed.
 - **Open data issues:**
   - `cross_references_external` lists every other statute a provision names, held or not (chunk metadata unchanged). **Fixed at answer time 2026-11-30:** `answer.py` drops a reference that exactly matches a registry `short_name` (optionally with its "[act_number]"), so held statutes no longer get "which GetRight does not hold";
   - EA s.37(1) citation label names the whole subsection after a mid-sentence definition;

@@ -1,0 +1,138 @@
+{
+ "generated": "2026-12-06",
+ "datasets": [
+  {
+   "path": "data/eval/runs/2026-12-05_ilmu_translation/translation_set_v1.jsonl",
+   "sha256": "d81166651248bcfd3313e05f9d68c3f53b30bc41502939e6fff145da2c67ed18",
+   "items": 40,
+   "by_lang": {
+    "ms": 12,
+    "en-my": 8,
+    "zh-Hans": 10,
+    "zh-Hant": 5,
+    "en": 5
+   },
+   "use": "A (frozen, synthetic, 40 items: ms 12, en-my 8, zh-Hans 10, zh-Hant 5, en 5)",
+   "status": "frozen 2026-12-05; seen by DeepSeek / ILMU runs",
+   "reference": "key_facts and watch fields per item; no bilingual human reference translations"
+  },
+  {
+   "path": "data/eval/noisy_set_v1.jsonl",
+   "sha256": "6226cd0679fa4b8137d53a0fd36945c4b6a644d82d0cda32db2c1ac21cff216a",
+   "items": 40,
+   "by_in_scope": {
+    "True": 30,
+    "False": 10
+   },
+   "use": "B source (everyday wording, the case rewriting is for): recommend 20 = 15 in scope + 5 out of scope, selection rule fixed before any run",
+   "status": "frozen ccd409b; previously used (query understanding, normalise experiments): label as seen",
+   "reference": "expected_chunk_ids, expected_citations, reference_answer; no gold rewrites"
+  },
+  {
+   "path": "data/eval/gold_set_v2.jsonl",
+   "sha256": "1ea84f069d90afaec12eb76521e7ae7f04e2091592183dd5f22a1f8c700b1b15",
+   "items": 77,
+   "by_scope_class": {
+    "in_scope": 60,
+    "external": 3,
+    "out_of_scope": 14
+   },
+   "use": "B alternative source; C questions and references",
+   "status": "frozen; repeatedly used: label as seen",
+   "reference": "expected_chunk_ids, expected_citations, reference_answer"
+  },
+  {
+   "path": "data/eval/runs/2026-12-02_prompt_gold-v2_contexts.jsonl",
+   "sha256": "0fcee02466210fdeb4a73a5972c3dda17248a4b1ea3aefa7e5d05357408078f0",
+   "items": 77,
+   "by_outcome": {
+    "context": 57,
+    "clarify": 1,
+    "abstained:low_score": 19
+   },
+   "by_scope_of_context_items": {
+    "in": 52,
+    "external": 1,
+    "out": 4
+   },
+   "use": "C frozen contexts: 57 items reach generation (52 in, 4 out, 1 external); recommend 20 = all 5 out/external + 15 in scope stratified by topic",
+   "status": "built with the 0.0325 gate (production is now 0.01): identical for every model, but items that pass only at 0.01 are absent",
+   "reference": "gold v2 expected citations via id"
+  },
+  {
+   "path": "data/eval/rescue_fresh_v1.jsonl",
+   "sha256": "171276ee00bee9809410fd2e67b6128a70856e6dfaec3e0407646f460aa7faf9",
+   "items": 60,
+   "by_scope_class": {
+    "in_scope": 40,
+    "external": 11,
+    "out_of_scope": 9
+   },
+   "use": "D candidate source (English) or B alternative",
+   "status": "frozen 2026-12-05; used by gate and normalise experiments: label as seen",
+   "reference": "expected_chunk_ids, reference_answer"
+  },
+  {
+   "path": "data/eval/gold_set.jsonl",
+   "sha256": "4f18d7033e2141dfe31ce86a6a651340d24c8ff3f27cf5d3b1a7471be522f5bb",
+   "items": 77,
+   "use": "not planned (gold v1 baseline only)",
+   "status": "frozen"
+  }
+ ],
+ "previous_results": [
+  {
+   "path": "data/eval/runs/2026-12-05_ilmu_translation/results_raw_deepseek.jsonl",
+   "sha256": "78900294e88bb51b3bfe24848a623ffc65b38b393f5cccb7965a1f0dbfd2ad87",
+   "use": "A reuse: deepseek-flash thinking on and off, 2 runs, tokens and latency recorded"
+  },
+  {
+   "path": "data/eval/runs/2026-12-05_ilmu_translation/results_raw.jsonl",
+   "sha256": "5a8868ca1943e28f0e0c7920d613827b895e453095d764a32856254d13e52bdc",
+   "use": "A reuse: ilmu-v3.1 (and ilmu-mini-v3.3), 2 runs, tokens recorded"
+  },
+  {
+   "path": "data/eval/runs/2026-12-05_ilmu_translation/scores.py",
+   "sha256": "69c76aaaacf3db47d3a20ce864bf08f913d0cb9432dd5e99a15365be0059f8c0",
+   "use": "A: manual scores (Claude, not human) for the 4 existing arms"
+  },
+  {
+   "path": "data/eval/runs/2026-12-05_normalise_e2e_run1.jsonl",
+   "sha256": "862f6e086f9aeac5b0d4dc5fc0926bf26ef6d13769eb5deb0cbd4ec115ea3f44",
+   "use": "B reuse: arm A = production resolver (DeepSeek, thinking off) on gold_v2 77, fresh 60, noisy_v1 40 (+21 others); decisions, rewrites, hit@5; no token counts"
+  },
+  {
+   "path": "data/eval/runs/2026-12-05_normalise_e2e_run2.jsonl",
+   "sha256": "b4f4d09dbc347ace1c90cdac080e6842a592b02b2e26533f247aeee6c240707c",
+   "use": "B reuse: run 2 of the same"
+  },
+  {
+   "path": "data/eval/runs/2026-12-02_prompt_gold-v2_answers_m4-v6-layout.jsonl",
+   "sha256": "ecabcf669e3f39090fa5e8fd9fa00c381f2f02d2a9687163a5517010e84951bd",
+   "use": "C reuse: deployed prompt on the saved contexts, thinking on, run 1, full usage"
+  },
+  {
+   "path": "data/eval/runs/2026-12-02_prompt_gold-v2_answers_m4-v6-layout_run2.jsonl",
+   "sha256": "089bb195643420bfff435779e891e2219c594c5bb95a7b6b551b0d5da478fe2c",
+   "use": "C reuse: run 2"
+  },
+  {
+   "path": "data/eval/runs/2026-12-05_gateB_gold-v2.jsonl",
+   "sha256": "d543e739cbee9c10c78552ceccdf321cced7a00d092bcab03db71f5ee395baf8",
+   "use": "D reference: current production (gate 0.01) end to end on gold v2, statuses and citations; no token counts"
+  },
+  {
+   "path": "data/eval/runs/2026-12-01_qu_answers.jsonl",
+   "sha256": "e355f721b0653a4c191cbdbdd85272f12a8ffde6ac6ed78cf77638077690aded",
+   "use": "reference: query understanding off/on answers (2026-12-01)"
+  }
+ ],
+ "missing": [
+  "No pre-registered 20-item subsets for B and C, and no 15-item mixed-language D set: fix them (by a written rule) before any run",
+  "No gold rewrites for B (scoring must reuse the normalise criteria: facts kept, no added Acts or numbers, hit@5 after local retrieval)",
+  "No human reference translations for A (synthetic set; scores so far are Claude's, not a bilingual reviewer's)",
+  "No D harness: production has no translation stage (the language gate refuses non-English); D needs an isolated script",
+  "Resolver token usage was never recorded (estimated here from rendered prompts)",
+  "Saved C contexts predate gate 0.01"
+ ]
+}

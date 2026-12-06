@@ -1,0 +1,41 @@
+# Devlog 2026-12-06: LLM benchmark budget audit (audit only)
+
+**Status:** done. No paid request, no production change, nothing committed. Waiting for the author.
+
+- **Task:** cost and feasibility audit for four planned benchmarks:
+  - A: translation;
+  - B: query rewriting;
+  - C: answer generation;
+  - D: end to end.
+  - Providers: DeepSeek, Claude, Gemini, GPT and ILMU, with about USD 5 each, at most USD 4 spent.
+- **Report:** `data/eval/runs/2026-12-06_budget_audit/BUDGET_REPORT.md`, with JSON files beside it.
+- **Network calls (all free):**
+  - model-list GETs on all five providers;
+  - DeepSeek `GET /user/balance`;
+  - 117 Anthropic `count_tokens` calls (documented free).
+- **Models:** all verified as API IDs: `deepseek-flash`, `claude-sonnet-5-5`, `gemini-4-hydrogen`, `gpt-6.2-sol`, `ilmu-v3.1`.
+- **Token counts:**
+  - Answer and resolver prompts were rendered offline from the saved contexts. The rendering matches DeepSeek's recorded counts (ratio 0.98).
+  - Claude's tokenizer counts 1.42 times DeepSeek's tokens on the same prompts.
+- **Result:**
+  - The full plan fits on expected cost for every provider. Anthropic is highest, at USD 2.98.
+  - At the strict worst case (all calls at the output cap), Anthropic, OpenAI and Gemini do not fit.
+  - DeepSeek's balance is about USD 1.05, not USD 5, and that key is also the demo's.
+  - The DeepSeek A, B and C baselines are reusable at no cost.
+- **Recommendation:**
+  - Keep the planned sizes, with:
+    - a USD 3.50 per-provider spend guard;
+    - item-interleaved order;
+    - A to C before D;
+    - D sized from the measured costs.
+  - Strict fallback: C at 14x2 and no D.
+  - Top up DeepSeek manually before D.
+- **Author decisions needed:**
+  - which plan to adopt;
+  - the reasoning settings for B;
+  - the selection rules for the B, C and D sets;
+  - the DeepSeek top-up;
+  - whether to use the Gemini free tier.
+- **Noticed:**
+  - The `.env` key names are misspelled (`ANTROPIC_API_KEY`, `OPNEAI_API_KEY`).
+  - `src/generation/prompt.py` has an uncommitted trailing-whitespace line that predates this session. It was left untouched.

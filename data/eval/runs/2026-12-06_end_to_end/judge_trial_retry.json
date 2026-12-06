@@ -1,0 +1,1102 @@
+{
+ "model": "gpt-6.2-sol",
+ "ragas": "0.4.3",
+ "price_per_1m": [
+  2.0,
+  10.0
+ ],
+ "stopped": null,
+ "compat_rewrite": true,
+ "temperature_compatibility": {
+  "parameters_sent": [
+   {
+    "max_completion_tokens": 8192,
+    "max_tokens": null,
+    "model": "gpt-6.2-sol",
+    "n": null,
+    "reasoning_effort": "low",
+    "temperature": null,
+    "top_p": null
+   }
+  ],
+  "rejected": []
+ },
+ "calls": 38,
+ "trial_usd": 0.13814,
+ "openai_cumulative_usd": 0.4912,
+ "per_question_usd": [
+  0.03834,
+  0.04972,
+  0.05008
+ ],
+ "items": [
+  {
+   "id": "JPPM-005",
+   "n_context": 5,
+   "user_input": "What are the requirements for filing a representation for reinstatement?",
+   "reference": "To make a final decision to seek reinstatement at the same company, file the representation within sixty (60) days from the date of dismissal, and lodge the representation at the DIRM branch office nearest to the employee’s last place of employment.",
+   "response": "In Malaysia, if you are a workman and consider that you were dismissed without just cause or excuse, you may make a written representation to the Director General asking to be reinstated in your former employment, whether or not you are a member of a trade union of workmen. The representation may be filed at the office of the Director General nearest to the place of employment from which you were dismissed. The Director General will not entertain it unless it is filed within **60 days** of the dismissal; if you were dismissed with notice, you may file at any time during the notice period but not later than **60 days** from the expiry of that notice.",
+   "scores": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.5993603415325972,
+    "context_precision_with_reference": 0.8333333332916666,
+    "context_recall": 0.3333333333333333
+   },
+   "usd_by_metric": {
+    "faithfulness": 0.00973,
+    "answer_relevancy": 0.00626,
+    "context_precision_with_reference": 0.01551,
+    "context_recall": 0.00684
+   },
+   "calls_by_metric": {
+    "faithfulness": 2,
+    "answer_relevancy": 3,
+    "context_precision_with_reference": 5,
+    "context_recall": 1
+   },
+   "usd": 0.03834
+  },
+  {
+   "id": "RDT-006",
+   "n_context": 6,
+   "user_input": "In my offer letter I need to give 1 month notice. But I haven't gotten my salary for 3 months, which led me to quit without notice. Do my employers still need to pay me my 3 months salary, or do I need to pay my employers a month salary as compensation stated in the offer letter?",
+   "reference": "An employer who fails to pay wages as required is deemed to have broken the contract of service (EA s.15(1); Sabah s.13A(1); Sarawak s.14A(1)). Either party may terminate a contract of service without notice in the event of a wilful breach of a condition of the contract by the other party (EA s.13(2); Sabah s.12(2); Sarawak s.13(2)); terminating on that ground does not require notice.",
+   "response": "Your employer must still pay the wages you earned up to the day before your resignation took effect, less lawful deductions, by the deadline for your territory: **not later than the third day after termination** in Peninsular Malaysia and Labuan and in Sabah, and in Sarawak **not later than the seventh day after the last day of the wage period**. The sources do not answer whether you must pay your employer one month’s wages as compensation under the offer letter.\n\n## Unpaid wages\n\n- In Peninsular Malaysia and Labuan, if your resignation without notice is on the statutory ground covered by the source, your employer must pay wages earned up to and including the day before termination, less lawful deductions, **not later than the third day after termination**.\n- In Sabah, the same three-day deadline applies on the corresponding statutory ground.\n- In Sarawak, the current rule requires your employer to pay wages for each wage period, less lawful deductions, **not later than the seventh day after the last day of that wage period**. The Director may extend that time if satisfied payment within it is not reasonably practicable.\n\n## One month’s compensation\n\n- GetRight did not find a provision in the sources on whether an offer-letter clause requiring one month’s notice, or one month’s wages in lieu, makes you liable to pay your employer after you resign without notice.\n- The current Sarawak time-of-payment provision does not set out such a liability.",
+   "scores": {
+    "faithfulness": 0.14285714285714285,
+    "answer_relevancy": 0.7500338850571432,
+    "context_precision_with_reference": 0.16666666665,
+    "context_recall": 0.0
+   },
+   "usd_by_metric": {
+    "faithfulness": 0.0141,
+    "answer_relevancy": 0.00731,
+    "context_precision_with_reference": 0.02065,
+    "context_recall": 0.00766
+   },
+   "calls_by_metric": {
+    "faithfulness": 2,
+    "answer_relevancy": 3,
+    "context_precision_with_reference": 6,
+    "context_recall": 1
+   },
+   "usd": 0.04972
+  },
+  {
+   "id": "SWK-165",
+   "n_context": 9,
+   "user_input": "After the enactment of this amendment, can an employer pay salary for work done on rest days, public holidays, and overtime not later than the last day of the next salary period?",
+   "reference": "Yes, Section 109(2) provides that salary for work done on rest days, public holidays, and overtime can be paid not later than the last day of the next salary period.",
+   "response": "Yes. In Sarawak, an employer must pay wages for work done on a rest day, a gazetted public holiday covered by the rule, and overtime **not later than the last day of the next wage period**.\n\nOrdinary wages for the wage period itself must still be paid **not later than the seventh day after the last day of that wage period**.",
+   "scores": {
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7113916955167912,
+    "context_precision_with_reference": 0.9999999999,
+    "context_recall": 1.0
+   },
+   "usd_by_metric": {
+    "faithfulness": 0.01064,
+    "answer_relevancy": 0.00608,
+    "context_precision_with_reference": 0.02722,
+    "context_recall": 0.00614
+   },
+   "calls_by_metric": {
+    "faithfulness": 2,
+    "answer_relevancy": 3,
+    "context_precision_with_reference": 9,
+    "context_recall": 1
+   },
+   "usd": 0.05008
+  }
+ ],
+ "raw_calls": [
+  {
+   "utc": "2026-12-06T05:46:23+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 640,
+   "output": 151,
+   "reasoning": 0,
+   "usd": 0.00279
+  },
+  {
+   "utc": "2026-12-06T05:46:28+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1671,
+   "output": 360,
+   "reasoning": 0,
+   "usd": 0.006942
+  },
+  {
+   "utc": "2026-12-06T05:46:34+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 757,
+   "output": 56,
+   "reasoning": 0,
+   "usd": 0.002074
+  },
+  {
+   "utc": "2026-12-06T05:46:38+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 757,
+   "output": 59,
+   "reasoning": 0,
+   "usd": 0.002104
+  },
+  {
+   "utc": "2026-12-06T05:46:41+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 757,
+   "output": 57,
+   "reasoning": 0,
+   "usd": 0.002084
+  },
+  {
+   "utc": "2026-12-06T05:47:07+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1197,
+   "output": 62,
+   "reasoning": 0,
+   "usd": 0.003014
+  },
+  {
+   "utc": "2026-12-06T05:47:10+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1153,
+   "output": 67,
+   "reasoning": 0,
+   "usd": 0.002976
+  },
+  {
+   "utc": "2026-12-06T05:47:13+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1176,
+   "output": 67,
+   "reasoning": 0,
+   "usd": 0.003022
+  },
+  {
+   "utc": "2026-12-06T05:47:16+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1178,
+   "output": 75,
+   "reasoning": 0,
+   "usd": 0.003106
+  },
+  {
+   "utc": "2026-12-06T05:47:18+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1378,
+   "output": 64,
+   "reasoning": 0,
+   "usd": 0.003396
+  },
+  {
+   "utc": "2026-12-06T05:47:21+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 2144,
+   "output": 255,
+   "reasoning": 0,
+   "usd": 0.006838
+  },
+  {
+   "utc": "2026-12-06T05:47:26+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 865,
+   "output": 245,
+   "reasoning": 0,
+   "usd": 0.00418
+  },
+  {
+   "utc": "2026-12-06T05:47:30+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 2073,
+   "output": 577,
+   "reasoning": 0,
+   "usd": 0.009916
+  },
+  {
+   "utc": "2026-12-06T05:47:39+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 929,
+   "output": 58,
+   "reasoning": 0,
+   "usd": 0.002438
+  },
+  {
+   "utc": "2026-12-06T05:47:41+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 929,
+   "output": 58,
+   "reasoning": 0,
+   "usd": 0.002438
+  },
+  {
+   "utc": "2026-12-06T05:47:44+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 929,
+   "output": 58,
+   "reasoning": 0,
+   "usd": 0.002438
+  },
+  {
+   "utc": "2026-12-06T05:47:46+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1327,
+   "output": 79,
+   "reasoning": 0,
+   "usd": 0.003444
+  },
+  {
+   "utc": "2026-12-06T05:47:49+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1323,
+   "output": 73,
+   "reasoning": 0,
+   "usd": 0.003376
+  },
+  {
+   "utc": "2026-12-06T05:47:52+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1362,
+   "output": 69,
+   "reasoning": 0,
+   "usd": 0.003414
+  },
+  {
+   "utc": "2026-12-06T05:47:55+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1364,
+   "output": 66,
+   "reasoning": 0,
+   "usd": 0.003388
+  },
+  {
+   "utc": "2026-12-06T05:47:58+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1366,
+   "output": 68,
+   "reasoning": 0,
+   "usd": 0.003412
+  },
+  {
+   "utc": "2026-12-06T05:48:00+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1405,
+   "output": 81,
+   "reasoning": 0,
+   "usd": 0.00362
+  },
+  {
+   "utc": "2026-12-06T05:48:03+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 2559,
+   "output": 254,
+   "reasoning": 0,
+   "usd": 0.007658
+  },
+  {
+   "utc": "2026-12-06T05:48:08+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 609,
+   "output": 164,
+   "reasoning": 0,
+   "usd": 0.002858
+  },
+  {
+   "utc": "2026-12-06T05:48:11+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1874,
+   "output": 403,
+   "reasoning": 0,
+   "usd": 0.007778
+  },
+  {
+   "utc": "2026-12-06T05:48:18+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 701,
+   "output": 68,
+   "reasoning": 0,
+   "usd": 0.002082
+  },
+  {
+   "utc": "2026-12-06T05:48:20+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 701,
+   "output": 49,
+   "reasoning": 0,
+   "usd": 0.001892
+  },
+  {
+   "utc": "2026-12-06T05:48:23+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 701,
+   "output": 70,
+   "reasoning": 0,
+   "usd": 0.002102
+  },
+  {
+   "utc": "2026-12-06T05:48:26+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1312,
+   "output": 60,
+   "reasoning": 0,
+   "usd": 0.003224
+  },
+  {
+   "utc": "2026-12-06T05:48:28+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1185,
+   "output": 54,
+   "reasoning": 0,
+   "usd": 0.00291
+  },
+  {
+   "utc": "2026-12-06T05:48:33+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1157,
+   "output": 57,
+   "reasoning": 0,
+   "usd": 0.002884
+  },
+  {
+   "utc": "2026-12-06T05:48:36+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1221,
+   "output": 57,
+   "reasoning": 0,
+   "usd": 0.003012
+  },
+  {
+   "utc": "2026-12-06T05:48:38+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1233,
+   "output": 65,
+   "reasoning": 0,
+   "usd": 0.003116
+  },
+  {
+   "utc": "2026-12-06T05:48:41+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1159,
+   "output": 65,
+   "reasoning": 0,
+   "usd": 0.002968
+  },
+  {
+   "utc": "2026-12-06T05:48:43+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1212,
+   "output": 63,
+   "reasoning": 0,
+   "usd": 0.003054
+  },
+  {
+   "utc": "2026-12-06T05:48:46+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1195,
+   "output": 65,
+   "reasoning": 0,
+   "usd": 0.00304
+  },
+  {
+   "utc": "2026-12-06T05:48:49+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 1181,
+   "output": 65,
+   "reasoning": 0,
+   "usd": 0.003012
+  },
+  {
+   "utc": "2026-12-06T05:48:51+00:00",
+   "requested_by_ragas": {
+    "model": "gpt-6.2-sol",
+    "temperature": 0.01,
+    "top_p": 0.1,
+    "max_tokens": 8192,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "n": null
+   },
+   "sent": {
+    "model": "gpt-6.2-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "max_completion_tokens": 8192,
+    "reasoning_effort": "low",
+    "n": null
+   },
+   "status": 200,
+   "input": 2348,
+   "output": 144,
+   "reasoning": 0,
+   "usd": 0.006136
+  }
+ ]
+}

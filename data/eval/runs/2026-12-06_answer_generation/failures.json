@@ -1,0 +1,6 @@
+{
+ "failed_calls": [],
+ "truncated": [],
+ "retries": 0,
+ "note": "120/120 calls succeeded on the first attempt; no reply reached the 8,192-token limit; the spend guard never triggered."
+}

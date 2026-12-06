@@ -1,0 +1,185 @@
+{
+ "claude-sonnet-5-5": {
+  "scores": [
+   4.9,
+   4.97,
+   4.97,
+   4.95,
+   5,
+   4.88
+  ],
+  "overall": 4.95,
+  "by_lang": {
+   "ms": 4.97,
+   "en-my": 4.79,
+   "zh-Hans": 4.98,
+   "zh-Hant": 5,
+   "en": 5
+  },
+  "below5": 6,
+  "le3": 2,
+  "ok": "80/80",
+  "failed_attempts": 0,
+  "lat_mean_med_p95": [
+   1573,
+   1554,
+   1843
+  ],
+  "tok_in_out": [
+   20992,
+   3210
+  ],
+  "reasoning_reported": 0,
+  "gemini_hidden_thought_tokens": null,
+  "identical_runs": 13,
+  "en_exact_run1": 0,
+  "en_exact_run2": 0,
+  "leading_or_trailing_whitespace": 0
+ },
+ "gpt-6.2-sol": {
+  "scores": [
+   4.92,
+   4.97,
+   4.97,
+   4.95,
+   5,
+   4.95
+  ],
+  "overall": 4.96,
+  "by_lang": {
+   "ms": 4.99,
+   "en-my": 4.85,
+   "zh-Hans": 4.98,
+   "zh-Hant": 5,
+   "en": 5
+  },
+  "below5": 4,
+  "le3": 1,
+  "ok": "80/80",
+  "failed_attempts": 0,
+  "lat_mean_med_p95": [
+   1536,
+   1488,
+   1886
+  ],
+  "tok_in_out": [
+   12358,
+   2207
+  ],
+  "reasoning_reported": 0,
+  "gemini_hidden_thought_tokens": null,
+  "identical_runs": 18,
+  "en_exact_run1": 5,
+  "en_exact_run2": 5,
+  "leading_or_trailing_whitespace": 0
+ },
+ "gemini-4-hydrogen": {
+  "scores": [
+   4.97,
+   5,
+   5,
+   5,
+   5,
+   4.97
+  ],
+  "overall": 4.99,
+  "by_lang": {
+   "ms": 4.99,
+   "en-my": 5,
+   "zh-Hans": 5,
+   "zh-Hant": 4.97,
+   "en": 5
+  },
+  "below5": 2,
+  "le3": 0,
+  "ok": "80/80",
+  "failed_attempts": 0,
+  "lat_mean_med_p95": [
+   3136,
+   3014,
+   4516
+  ],
+  "tok_in_out": [
+   15976,
+   25108
+  ],
+  "reasoning_reported": 0,
+  "gemini_hidden_thought_tokens": 23072,
+  "identical_runs": 19,
+  "en_exact_run1": 5,
+  "en_exact_run2": 5,
+  "leading_or_trailing_whitespace": 0
+ },
+ "reused_baselines": {
+  "deepseek-flash (thinking on)": {
+   "scores": [
+    4.92,
+    4.97,
+    4.97,
+    4.95,
+    5,
+    4.85
+   ],
+   "overall": 4.94,
+   "by_lang": {
+    "ms": 4.94,
+    "en-my": 4.83,
+    "zh-Hans": 5,
+    "zh-Hant": 4.97,
+    "en": 5
+   },
+   "below5": 7,
+   "le3": 2,
+   "ok": "80/80",
+   "failed": 0,
+   "lat_mean_med_p95": [
+    1198,
+    1190,
+    1802
+   ],
+   "tok_in_out": [
+    14196,
+    11306
+   ],
+   "reasoning": 9312,
+   "cost": "USD 0.0089 off-peak (USD 0.111/1k; peak x2)",
+   "identical_runs": 14,
+   "en_exact": 5
+  },
+  "ilmu-v3.1": {
+   "scores": [
+    4.85,
+    4.95,
+    4.95,
+    4.95,
+    4.9,
+    4.85
+   ],
+   "overall": 4.91,
+   "by_lang": {
+    "ms": 4.92,
+    "en-my": 4.69,
+    "zh-Hans": 5,
+    "zh-Hant": 4.97,
+    "en": 5
+   },
+   "below5": 9,
+   "le3": 2,
+   "ok": "80/80",
+   "failed": 0,
+   "lat_mean_med_p95": [
+    295,
+    270,
+    455
+   ],
+   "tok_in_out": [
+    12786,
+    2085
+   ],
+   "reasoning": 0,
+   "cost": "RM 0.0913 (RM 1.14/1k)",
+   "identical_runs": 39,
+   "en_exact": 5
+  }
+ }
+}

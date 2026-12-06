@@ -1,0 +1,122 @@
+{
+ "JPPM-002": {
+  "A": "gemini-4-hydrogen",
+  "B": "gpt-6.2-sol",
+  "C": "claude-sonnet-5-5",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "JPPM-009": {
+  "A": "gemini-4-hydrogen",
+  "B": "deepseek-flash (thinking on, reused)",
+  "C": "claude-sonnet-5-5",
+  "D": "gpt-6.2-sol"
+ },
+ "JTKSM-11": {
+  "A": "gemini-4-hydrogen",
+  "B": "gpt-6.2-sol",
+  "C": "claude-sonnet-5-5",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "JTKSM-19": {
+  "A": "gemini-4-hydrogen",
+  "B": "gpt-6.2-sol",
+  "C": "claude-sonnet-5-5",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "JTKSM-40": {
+  "A": "claude-sonnet-5-5",
+  "B": "deepseek-flash (thinking on, reused)",
+  "C": "gemini-4-hydrogen",
+  "D": "gpt-6.2-sol"
+ },
+ "JTKSM-68": {
+  "A": "deepseek-flash (thinking on, reused)",
+  "B": "claude-sonnet-5-5",
+  "C": "gpt-6.2-sol",
+  "D": "gemini-4-hydrogen"
+ },
+ "RDT-006": {
+  "A": "claude-sonnet-5-5",
+  "B": "gpt-6.2-sol",
+  "C": "deepseek-flash (thinking on, reused)",
+  "D": "gemini-4-hydrogen"
+ },
+ "SBH-027": {
+  "A": "gpt-6.2-sol",
+  "B": "gemini-4-hydrogen",
+  "C": "deepseek-flash (thinking on, reused)",
+  "D": "claude-sonnet-5-5"
+ },
+ "SBH-041": {
+  "A": "deepseek-flash (thinking on, reused)",
+  "B": "gpt-6.2-sol",
+  "C": "gemini-4-hydrogen",
+  "D": "claude-sonnet-5-5"
+ },
+ "SBH-078": {
+  "A": "gpt-6.2-sol",
+  "B": "gemini-4-hydrogen",
+  "C": "claude-sonnet-5-5",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "SWK-023": {
+  "A": "gpt-6.2-sol",
+  "B": "gemini-4-hydrogen",
+  "C": "deepseek-flash (thinking on, reused)",
+  "D": "claude-sonnet-5-5"
+ },
+ "SWK-106": {
+  "A": "gpt-6.2-sol",
+  "B": "deepseek-flash (thinking on, reused)",
+  "C": "gemini-4-hydrogen",
+  "D": "claude-sonnet-5-5"
+ },
+ "SWK-155": {
+  "A": "gpt-6.2-sol",
+  "B": "deepseek-flash (thinking on, reused)",
+  "C": "gemini-4-hydrogen",
+  "D": "claude-sonnet-5-5"
+ },
+ "SWK-086": {
+  "A": "claude-sonnet-5-5",
+  "B": "gemini-4-hydrogen",
+  "C": "gpt-6.2-sol",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "SWK-093": {
+  "A": "gpt-6.2-sol",
+  "B": "claude-sonnet-5-5",
+  "C": "deepseek-flash (thinking on, reused)",
+  "D": "gemini-4-hydrogen"
+ },
+ "SWK-033": {
+  "A": "deepseek-flash (thinking on, reused)",
+  "B": "gpt-6.2-sol",
+  "C": "claude-sonnet-5-5",
+  "D": "gemini-4-hydrogen"
+ },
+ "JPPM-013": {
+  "A": "claude-sonnet-5-5",
+  "B": "deepseek-flash (thinking on, reused)",
+  "C": "gpt-6.2-sol",
+  "D": "gemini-4-hydrogen"
+ },
+ "RDT-009": {
+  "A": "claude-sonnet-5-5",
+  "B": "gpt-6.2-sol",
+  "C": "gemini-4-hydrogen",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "SBH-033": {
+  "A": "gpt-6.2-sol",
+  "B": "claude-sonnet-5-5",
+  "C": "gemini-4-hydrogen",
+  "D": "deepseek-flash (thinking on, reused)"
+ },
+ "SWK-069": {
+  "A": "gpt-6.2-sol",
+  "B": "gemini-4-hydrogen",
+  "C": "deepseek-flash (thinking on, reused)",
+  "D": "claude-sonnet-5-5"
+ }
+}

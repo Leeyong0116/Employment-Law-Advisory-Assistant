@@ -1,0 +1,55 @@
+{
+ "claude-sonnet-5-5": {
+  "calls": 80,
+  "usd": 0.074084,
+  "usd_per_1000_queries": 0.926,
+  "input_tokens": 20992,
+  "output_tokens_billed": 3210
+ },
+ "gpt-6.2-sol": {
+  "calls": 80,
+  "usd": 0.046786,
+  "usd_per_1000_queries": 0.585,
+  "input_tokens": 12358,
+  "output_tokens_billed": 2207
+ },
+ "gemini-4-hydrogen": {
+  "calls": 80,
+  "usd": 0.212274,
+  "usd_per_1000_queries": 2.653,
+  "input_tokens": 15976,
+  "output_tokens_billed": 25108
+ },
+ "aborted_attempt1": {
+  "calls_billed": 1,
+  "usd_gemini": 0.003351,
+  "note": "first attempt stopped: the old .env key names no longer existed, so Claude and GPT sent nothing; one Gemini call was billed"
+ },
+ "provider_totals_usd": {
+  "anthropic": 0.074084,
+  "openai": 0.046786,
+  "gemini": 0.215625,
+  "deepseek": 0,
+  "ilmu": 0
+ },
+ "estimate_before_run": {
+  "anthropic": [
+   0.28,
+   0.87
+  ],
+  "openai": [
+   0.2,
+   0.87
+  ],
+  "gemini": [
+   0.17,
+   0.65
+  ],
+  "note": "expected / worst from the 2026-12-06 budget audit"
+ },
+ "pricing_usd_per_1M": {
+  "claude-sonnet-5-5": "input 2.00, output 10.00",
+  "gpt-6.2-sol": "input 2.00 (cached 0.10), output 10.00",
+  "gemini-4-hydrogen": "input 1.50, output incl. thinking 7.50 (billed output = total_tokens - prompt_tokens)"
+ }
+}

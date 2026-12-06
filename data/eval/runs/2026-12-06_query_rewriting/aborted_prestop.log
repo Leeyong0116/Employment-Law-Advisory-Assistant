@@ -1,0 +1,10 @@
+1 NOISY-JTKSM-13 claude-sonnet-5-5 ok 2537 ms
+1 NOISY-JTKSM-13 gpt-6.2-sol ok 2184 ms
+1 NOISY-JTKSM-13 gemini-4-hydrogen ok 1949 ms
+   USD this run: anthropic 0.0027, openai 0.0018, gemini 0.0023
+1 NOISY-JTKSM-19 gpt-6.2-sol ok 2542 ms
+1 NOISY-JTKSM-19 gemini-4-hydrogen ok 3217 ms
+1 NOISY-JTKSM-19 claude-sonnet-5-5 ok 1245 ms
+   USD this run: anthropic 0.0055, openai 0.0038, gemini 0.0053
+1 NOISY-JTKSM-34 gemini-4-hydrogen ok 3089 ms
+1 NOISY-JTKSM-34 claude-sonnet-5-5 ok 1887 ms

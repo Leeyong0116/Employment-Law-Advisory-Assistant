@@ -1,0 +1,161 @@
+1 NOISY-JTKSM-13 claude-sonnet-5-5 ok 2366 ms
+1 NOISY-JTKSM-13 gpt-6.2-sol ok 1505 ms
+1 NOISY-JTKSM-13 gemini-4-hydrogen ok 1718 ms
+   USD this run: anthropic 0.0027, openai 0.0018, gemini 0.0020
+1 NOISY-JTKSM-19 gpt-6.2-sol ok 2563 ms
+1 NOISY-JTKSM-19 gemini-4-hydrogen ok 2376 ms
+1 NOISY-JTKSM-19 claude-sonnet-5-5 ok 1255 ms
+   USD this run: anthropic 0.0055, openai 0.0038, gemini 0.0051
+1 NOISY-JTKSM-34 gemini-4-hydrogen ok 3542 ms
+1 NOISY-JTKSM-34 claude-sonnet-5-5 ok 2276 ms
+1 NOISY-JTKSM-34 gpt-6.2-sol ok 2188 ms
+   USD this run: anthropic 0.0089, openai 0.0061, gemini 0.0100
+1 NOISY-JTKSM-44 claude-sonnet-5-5 ok 2296 ms
+1 NOISY-JTKSM-44 gpt-6.2-sol ok 2912 ms
+1 NOISY-JTKSM-44 gemini-4-hydrogen ok 3053 ms
+   USD this run: anthropic 0.0120, openai 0.0082, gemini 0.0142
+1 NOISY-JTKSM-68 gpt-6.2-sol ok 1506 ms
+1 NOISY-JTKSM-68 gemini-4-hydrogen ok 2711 ms
+1 NOISY-JTKSM-68 claude-sonnet-5-5 ok 1901 ms
+   USD this run: anthropic 0.0149, openai 0.0101, gemini 0.0176
+1 NOISY-JPPM-002 gemini-4-hydrogen ok 1937 ms
+1 NOISY-JPPM-002 claude-sonnet-5-5 ok 1924 ms
+1 NOISY-JPPM-002 gpt-6.2-sol ok 1992 ms
+   USD this run: anthropic 0.0177, openai 0.0120, gemini 0.0203
+1 NOISY-JPPM-008 claude-sonnet-5-5 ok 1430 ms
+1 NOISY-JPPM-008 gpt-6.2-sol ok 1510 ms
+1 NOISY-JPPM-008 gemini-4-hydrogen ok 1895 ms
+   USD this run: anthropic 0.0203, openai 0.0138, gemini 0.0222
+1 NOISY-RDT-006 gpt-6.2-sol ok 2392 ms
+1 NOISY-RDT-006 gemini-4-hydrogen ok 3900 ms
+1 NOISY-RDT-006 claude-sonnet-5-5 ok 2007 ms
+   USD this run: anthropic 0.0240, openai 0.0163, gemini 0.0277
+1 NOISY-SBH-022 gemini-4-hydrogen ok 3112 ms
+1 NOISY-SBH-022 claude-sonnet-5-5 ok 2350 ms
+1 NOISY-SBH-022 gpt-6.2-sol ok 1841 ms
+   USD this run: anthropic 0.0267, openai 0.0182, gemini 0.0304
+1 NOISY-SBH-027 claude-sonnet-5-5 ok 1635 ms
+1 NOISY-SBH-027 gpt-6.2-sol ok 1706 ms
+1 NOISY-SBH-027 gemini-4-hydrogen ok 2040 ms
+   USD this run: anthropic 0.0294, openai 0.0201, gemini 0.0330
+1 NOISY-SBH-046 gpt-6.2-sol ok 1437 ms
+1 NOISY-SBH-046 gemini-4-hydrogen ok 2296 ms
+1 NOISY-SBH-046 claude-sonnet-5-5 ok 1629 ms
+   USD this run: anthropic 0.0320, openai 0.0219, gemini 0.0354
+1 NOISY-SWK-023 gemini-4-hydrogen ok 2223 ms
+1 NOISY-SWK-023 claude-sonnet-5-5 ok 1851 ms
+1 NOISY-SWK-023 gpt-6.2-sol ok 1740 ms
+   USD this run: anthropic 0.0348, openai 0.0238, gemini 0.0382
+1 NOISY-SWK-040 claude-sonnet-5-5 ok 1175 ms
+1 NOISY-SWK-040 gpt-6.2-sol ok 1134 ms
+1 NOISY-SWK-040 gemini-4-hydrogen ok 2165 ms
+   USD this run: anthropic 0.0375, openai 0.0256, gemini 0.0402
+1 NOISY-SWK-124 gpt-6.2-sol ok 1279 ms
+1 NOISY-SWK-124 gemini-4-hydrogen ok 2154 ms
+1 NOISY-SWK-124 claude-sonnet-5-5 ok 1755 ms
+   USD this run: anthropic 0.0404, openai 0.0276, gemini 0.0427
+1 NOISY-SWK-092 gemini-4-hydrogen ok 2288 ms
+1 NOISY-SWK-092 claude-sonnet-5-5 ok 1047 ms
+1 NOISY-SWK-092 gpt-6.2-sol ok 1450 ms
+   USD this run: anthropic 0.0431, openai 0.0295, gemini 0.0454
+1 NOISY-JPPM-012 claude-sonnet-5-5 ok 1410 ms
+1 NOISY-JPPM-012 gpt-6.2-sol ok 1627 ms
+1 NOISY-JPPM-012 gemini-4-hydrogen ok 1546 ms
+   USD this run: anthropic 0.0457, openai 0.0313, gemini 0.0470
+1 NOISY-RDT-009 gpt-6.2-sol ok 2352 ms
+1 NOISY-RDT-009 gemini-4-hydrogen ok 2810 ms
+1 NOISY-RDT-009 claude-sonnet-5-5 ok 1714 ms
+   USD this run: anthropic 0.0493, openai 0.0338, gemini 0.0509
+1 NOISY-SBH-010 gemini-4-hydrogen ok 2890 ms
+1 NOISY-SBH-010 claude-sonnet-5-5 ok 2098 ms
+1 NOISY-SBH-010 gpt-6.2-sol ok 1595 ms
+   USD this run: anthropic 0.0520, openai 0.0356, gemini 0.0538
+1 NOISY-SBH-033 claude-sonnet-5-5 ok 1892 ms
+1 NOISY-SBH-033 gpt-6.2-sol ok 1849 ms
+1 NOISY-SBH-033 gemini-4-hydrogen ok 5081 ms
+   USD this run: anthropic 0.0548, openai 0.0376, gemini 0.0570
+1 NOISY-SWK-064 gpt-6.2-sol ok 1993 ms
+1 NOISY-SWK-064 gemini-4-hydrogen ok 2251 ms
+1 NOISY-SWK-064 claude-sonnet-5-5 ok 2007 ms
+   USD this run: anthropic 0.0576, openai 0.0395, gemini 0.0593
+2 NOISY-JTKSM-13 claude-sonnet-5-5 ok 1427 ms
+2 NOISY-JTKSM-13 gpt-6.2-sol ok 1614 ms
+2 NOISY-JTKSM-13 gemini-4-hydrogen ok 2065 ms
+   USD this run: anthropic 0.0603, openai 0.0413, gemini 0.0613
+2 NOISY-JTKSM-19 gpt-6.2-sol ok 2048 ms
+2 NOISY-JTKSM-19 gemini-4-hydrogen ok 1840 ms
+2 NOISY-JTKSM-19 claude-sonnet-5-5 ok 1457 ms
+   USD this run: anthropic 0.0631, openai 0.0433, gemini 0.0640
+2 NOISY-JTKSM-34 gemini-4-hydrogen ok 3080 ms
+2 NOISY-JTKSM-34 claude-sonnet-5-5 ok 2449 ms
+2 NOISY-JTKSM-34 gpt-6.2-sol ok 2247 ms
+   USD this run: anthropic 0.0665, openai 0.0456, gemini 0.0683
+2 NOISY-JTKSM-44 claude-sonnet-5-5 ok 1873 ms
+2 NOISY-JTKSM-44 gpt-6.2-sol ok 2755 ms
+2 NOISY-JTKSM-44 gemini-4-hydrogen ok 2953 ms
+   USD this run: anthropic 0.0696, openai 0.0477, gemini 0.0716
+2 NOISY-JTKSM-68 gpt-6.2-sol ok 1946 ms
+2 NOISY-JTKSM-68 gemini-4-hydrogen ok 2406 ms
+2 NOISY-JTKSM-68 claude-sonnet-5-5 ok 1862 ms
+   USD this run: anthropic 0.0725, openai 0.0496, gemini 0.0749
+2 NOISY-JPPM-002 gemini-4-hydrogen ok 2273 ms
+2 NOISY-JPPM-002 claude-sonnet-5-5 ok 1922 ms
+2 NOISY-JPPM-002 gpt-6.2-sol ok 2206 ms
+   USD this run: anthropic 0.0753, openai 0.0515, gemini 0.0771
+2 NOISY-JPPM-008 claude-sonnet-5-5 ok 1754 ms
+2 NOISY-JPPM-008 gpt-6.2-sol ok 1690 ms
+2 NOISY-JPPM-008 gemini-4-hydrogen ok 2100 ms
+   USD this run: anthropic 0.0779, openai 0.0533, gemini 0.0788
+2 NOISY-RDT-006 gpt-6.2-sol ok 2343 ms
+2 NOISY-RDT-006 gemini-4-hydrogen ok 3923 ms
+2 NOISY-RDT-006 claude-sonnet-5-5 ok 2428 ms
+   USD this run: anthropic 0.0815, openai 0.0558, gemini 0.0845
+2 NOISY-SBH-022 gemini-4-hydrogen ok 1910 ms
+2 NOISY-SBH-022 claude-sonnet-5-5 ok 1776 ms
+2 NOISY-SBH-022 gpt-6.2-sol ok 1762 ms
+   USD this run: anthropic 0.0843, openai 0.0576, gemini 0.0869
+2 NOISY-SBH-027 claude-sonnet-5-5 ok 1898 ms
+2 NOISY-SBH-027 gpt-6.2-sol ok 1585 ms
+2 NOISY-SBH-027 gemini-4-hydrogen ok 2983 ms
+   USD this run: anthropic 0.0871, openai 0.0595, gemini 0.0909
+2 NOISY-SBH-046 gpt-6.2-sol ok 1546 ms
+2 NOISY-SBH-046 gemini-4-hydrogen ok 2707 ms
+2 NOISY-SBH-046 claude-sonnet-5-5 ok 2135 ms
+   USD this run: anthropic 0.0897, openai 0.0613, gemini 0.0927
+2 NOISY-SWK-023 gemini-4-hydrogen ok 2360 ms
+2 NOISY-SWK-023 claude-sonnet-5-5 ok 2305 ms
+2 NOISY-SWK-023 gpt-6.2-sol ok 1459 ms
+   USD this run: anthropic 0.0924, openai 0.0632, gemini 0.0956
+2 NOISY-SWK-040 claude-sonnet-5-5 ok 1230 ms
+2 NOISY-SWK-040 gpt-6.2-sol ok 1821 ms
+2 NOISY-SWK-040 gemini-4-hydrogen ok 3478 ms
+   USD this run: anthropic 0.0951, openai 0.0651, gemini 0.0991
+2 NOISY-SWK-124 gpt-6.2-sol ok 1493 ms
+2 NOISY-SWK-124 gemini-4-hydrogen ok 3914 ms
+2 NOISY-SWK-124 claude-sonnet-5-5 ok 1782 ms
+   USD this run: anthropic 0.0979, openai 0.0670, gemini 0.1022
+2 NOISY-SWK-092 gemini-4-hydrogen ok 2586 ms
+2 NOISY-SWK-092 claude-sonnet-5-5 ok 1281 ms
+2 NOISY-SWK-092 gpt-6.2-sol ok 1912 ms
+   USD this run: anthropic 0.1007, openai 0.0689, gemini 0.1055
+2 NOISY-JPPM-012 claude-sonnet-5-5 ok 1732 ms
+2 NOISY-JPPM-012 gpt-6.2-sol ok 1673 ms
+2 NOISY-JPPM-012 gemini-4-hydrogen ok 1926 ms
+   USD this run: anthropic 0.1033, openai 0.0707, gemini 0.1071
+2 NOISY-RDT-009 gpt-6.2-sol ok 2296 ms
+2 NOISY-RDT-009 gemini-4-hydrogen ok 3538 ms
+2 NOISY-RDT-009 claude-sonnet-5-5 ok 1856 ms
+   USD this run: anthropic 0.1069, openai 0.0733, gemini 0.1112
+2 NOISY-SBH-010 gemini-4-hydrogen ok 1845 ms
+2 NOISY-SBH-010 claude-sonnet-5-5 ok 1607 ms
+2 NOISY-SBH-010 gpt-6.2-sol ok 1364 ms
+   USD this run: anthropic 0.1095, openai 0.0752, gemini 0.1134
+2 NOISY-SBH-033 claude-sonnet-5-5 ok 1532 ms
+2 NOISY-SBH-033 gpt-6.2-sol ok 1715 ms
+2 NOISY-SBH-033 gemini-4-hydrogen ok 2433 ms
+   USD this run: anthropic 0.1124, openai 0.0773, gemini 0.1167
+2 NOISY-SWK-064 gpt-6.2-sol ok 1403 ms
+2 NOISY-SWK-064 gemini-4-hydrogen ok 1895 ms
+2 NOISY-SWK-064 claude-sonnet-5-5 ok 1664 ms
+   USD this run: anthropic 0.1151, openai 0.0791, gemini 0.1192
+COMPLETE {'anthropic': 0.11514999999999999, 'openai': 0.07913800000000001, 'gemini': 0.11920049999999997}

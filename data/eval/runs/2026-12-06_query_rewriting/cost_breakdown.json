@@ -1,0 +1,29 @@
+{
+ "claude-sonnet-5-5": {
+  "calls": 40,
+  "usd": 0.1152,
+  "usd_per_1000_rewrites": 2.88
+ },
+ "gpt-6.2-sol": {
+  "calls": 40,
+  "usd": 0.0791,
+  "usd_per_1000_rewrites": 1.98
+ },
+ "gemini-4-hydrogen": {
+  "calls": 40,
+  "usd": 0.1192,
+  "usd_per_1000_rewrites": 2.98
+ },
+ "aborted_prestop_8_calls": {
+  "claude-sonnet-5-5": 0.0089,
+  "gpt-6.2-sol": 0.0038,
+  "gemini-4-hydrogen": 0.0093
+ },
+ "deepseek": "0 (baseline reused, not called)",
+ "total_usd_experiment_b": 0.3355,
+ "estimate_before_run_expected_usd": {
+  "claude-sonnet-5-5": 0.12,
+  "gpt-6.2-sol": 0.08,
+  "gemini-4-hydrogen": 0.12
+ }
+}

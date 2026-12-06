@@ -1,0 +1,5 @@
+1 BM-01 claude-sonnet-5-5 FAIL StopIteration:  0 ms
+1 BM-01 gpt-6.2-sol FAIL StopIteration:  0 ms
+1 BM-01 gemini-4-hydrogen ok 3988 ms
+   cumulative USD: anthropic 0.0000, openai 0.0000, gemini 0.0034
+1 BM-02 gpt-6.2-sol FAIL StopIteration:  0 ms

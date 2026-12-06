@@ -1,0 +1,103 @@
+{
+ "runs": [
+  "3",
+  "4"
+ ],
+ "cost_usd_peak": {
+  "run1": 0.0767,
+  "run2": 0.075
+ },
+ "errors": {
+  "run1": {},
+  "run2": {}
+ },
+ "unseen_v1": {
+  "repeatability": {
+   "items": 30,
+   "outcome_same": "27/30",
+   "outcome_flips": {
+    "UN-06": "insufficient_context -> answered",
+    "UN-02": "answered -> insufficient_context",
+    "UN-16": "answered -> insufficient_context"
+   },
+   "resolver_query_same": "15/30",
+   "top5_same": "19/30",
+   "context_same": "21/30",
+   "top5_differs_with_same_query": [],
+   "answered_both": 11,
+   "cited_set_same (answered both)": "2/11",
+   "answer_text_same (answered both)": "0/11"
+  },
+  "run1": {
+   "in_scope_answered": "12/22",
+   "out_of_scope_answered": [
+    "UN-02"
+   ],
+   "in_scope_not_answered_by_where": {
+    "insufficient_context": 5,
+    "low_score": 5
+   },
+   "hit@5": 0.682,
+   "mrr@5": 0.467,
+   "recall@5": 0.424,
+   "expected_cited": "12/12",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 2.31,
+   "words_median": 231,
+   "latency_median_total_ms": 4702.0,
+   "latency_p95_total_ms": 23406,
+   "answer_stage_median_ms": 2917.5,
+   "usd_peak_per_answered_median": 0.00497
+  },
+  "run2": {
+   "in_scope_answered": "12/22",
+   "out_of_scope_answered": [],
+   "in_scope_not_answered_by_where": {
+    "insufficient_context": 5,
+    "low_score": 5
+   },
+   "hit@5": 0.636,
+   "mrr@5": 0.437,
+   "recall@5": 0.424,
+   "expected_cited": "11/12",
+   "invalid_markers": [],
+   "region_leaks": [],
+   "truncated": [],
+   "uncited_per_answer": 2.33,
+   "words_median": 254.0,
+   "latency_median_total_ms": 4574.0,
+   "latency_p95_total_ms": 20682,
+   "answer_stage_median_ms": 2950.5,
+   "usd_peak_per_answered_median": 0.00508
+  }
+ },
+ "all": {
+  "items": 30,
+  "outcome_same": "27/30",
+  "outcome_flips": {
+   "UN-06": "insufficient_context -> answered",
+   "UN-02": "answered -> insufficient_context",
+   "UN-16": "answered -> insufficient_context"
+  },
+  "resolver_query_same": "15/30",
+  "top5_same": "19/30",
+  "context_same": "21/30",
+  "top5_differs_with_same_query": [],
+  "answered_both": 11,
+  "cited_set_same (answered both)": "2/11",
+  "answer_text_same (answered both)": "0/11"
+ },
+ "material_defect_candidates_run2": {
+  "region_leaks": [],
+  "invalid_markers": [],
+  "out_of_scope_answered": [],
+  "numbers_not_in_context (read each)": {
+   "UN-07": [
+    "1.5"
+   ]
+  },
+  "citation_not_in_context": []
+ }
+}

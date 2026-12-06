@@ -1,0 +1,757 @@
+{
+ "language_gate_passed": {
+  "NOISY-JTKSM-13": true,
+  "NOISY-JTKSM-19": true,
+  "NOISY-JTKSM-34": true,
+  "NOISY-JTKSM-44": true,
+  "NOISY-JTKSM-68": true,
+  "NOISY-JPPM-002": true,
+  "NOISY-JPPM-008": true,
+  "NOISY-RDT-006": true,
+  "NOISY-SBH-022": true,
+  "NOISY-SBH-027": true,
+  "NOISY-SBH-046": true,
+  "NOISY-SWK-023": true,
+  "NOISY-SWK-040": true,
+  "NOISY-SWK-124": true,
+  "NOISY-SWK-092": true,
+  "NOISY-JPPM-012": true,
+  "NOISY-RDT-009": true,
+  "NOISY-SBH-010": true,
+  "NOISY-SBH-033": true,
+  "NOISY-SWK-064": true
+ },
+ "original_retrieval": {
+  "NOISY-JTKSM-13": {
+   "top5": [
+    "EA1955_s41A_1",
+    "EA1955_s41A_2",
+    "EA1955_s37_1_def_children",
+    "EA1955_s42_1",
+    "EA1955_s40_4"
+   ],
+   "gate_score": 0.5017824097470548,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JTKSM-19": {
+   "top5": [
+    "EA1955_s60FA_1",
+    "EA1955_s60FA_3",
+    "EA1955_s60FA_2",
+    "EA1955_s37_1_def_children",
+    "EA1955_s40_2"
+   ],
+   "gate_score": 0.11777491957086146,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JTKSM-34": {
+   "top5": [
+    "EA1955_s60A_1",
+    "EA1955_s60C_1",
+    "EA1955_s60P_1",
+    "EA1955_s60A_7",
+    "EA1955_s60A_3_def_overtime"
+   ],
+   "gate_score": 0.07963873882758325,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JTKSM-44": {
+   "top5": [
+    "EA1955_s60KA_2",
+    "EA1955_s57B_2",
+    "EA1955_s60K_3",
+    "EA1955_s60KA_1",
+    "EA1955_s57A_1"
+   ],
+   "gate_score": 0.011375600238837661,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JTKSM-68": {
+   "top5": [
+    "EA1955_s69F_1",
+    "EA1955_s60K_1",
+    "EA1955_s69F_2",
+    "EA1955_s60Q_3",
+    "IRA1967_s5_1"
+   ],
+   "gate_score": 0.025083140936028623,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JPPM-002": {
+   "top5": [
+    "IRA1967_s20_1",
+    "SBH67_s7S",
+    "EA1955_s81C",
+    "SBH67_s7N_1",
+    "SWK76_s8A_3"
+   ],
+   "gate_score": 0.03782128658136544,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JPPM-008": {
+   "top5": [
+    "IRA1967_s2_def_collective_bargaining",
+    "IRA1967_s13_5",
+    "IRA1967_s13_2A",
+    "IRA1967_s13_1",
+    "IRA1967_s13_2"
+   ],
+   "gate_score": 0.9978257746578281,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-RDT-006": {
+   "top5": [
+    "EA1955_s13_1",
+    "SWK76_s109_5",
+    "SBH67_s12_1",
+    "EA1955_s21_2",
+    "SBH67_s108B_2"
+   ],
+   "gate_score": 0.2183358626245593,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SBH-022": {
+   "top5": [
+    "SBH67_s108_1",
+    "SBH67_s108_2",
+    "SBH67_s10_1",
+    "SBH67_s108A",
+    "SBH67_s108B_2"
+   ],
+   "gate_score": 0.058560826873748875,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SBH-027": {
+   "top5": [
+    "SBH67_s121AG_1",
+    "SBH67_s121AG_2",
+    "SBH67_s121L",
+    "SBH67_s113_9",
+    "SBH67_s113_5"
+   ],
+   "gate_score": 0.0007495314256624536,
+   "abstained": true,
+   "abstain_reason": "low_score",
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SBH-046": {
+   "top5": [
+    "SBH67_s83_3",
+    "SBH67_s83_4",
+    "SBH67_s86",
+    "SBH67_s83_2",
+    "SBH67_s87_2"
+   ],
+   "gate_score": 0.9800148480052566,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SWK-023": {
+   "top5": [
+    "SWK76_s12_2",
+    "IRA1967_s43_1",
+    "IRA1967_s43_2",
+    "SWK76_s60A_3",
+    "SWK76_s60A_1"
+   ],
+   "gate_score": 0.3311197396289915,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SWK-040": {
+   "top5": [
+    "SWK76_s105D_1",
+    "SWK76_s105D_4",
+    "SWK76_s105D_8",
+    "SWK76_s105E_1",
+    "SWK76_s105D_5"
+   ],
+   "gate_score": 0.7525585267159536,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SWK-124": {
+   "top5": [
+    "A1754_s19",
+    "SWK76_s73_3",
+    "A1754_s74",
+    "A1754_s18",
+    "SWK76_s74C_2"
+   ],
+   "gate_score": 0.2958398615564072,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SWK-092": {
+   "top5": [
+    "NWCC2011_s24_4",
+    "NWCC2011_s24_2",
+    "NWCC2011_s24_3",
+    "NWCC2011_s43",
+    "NWCC2011_s44_1"
+   ],
+   "gate_score": 0.4922072045626244,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-JPPM-012": {
+   "top5": [
+    "IRA1967_s30_9",
+    "NWCC2011_s2_def_court",
+    "NWCC2011_s53_2",
+    "IRA1967_s2_def_award",
+    "EA1955_s76_2"
+   ],
+   "gate_score": 0.0005506247438936138,
+   "abstained": true,
+   "abstain_reason": "low_score",
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-RDT-009": {
+   "top5": [
+    "EA1955_s60E_1",
+    "SBH67_s104D_1",
+    "EA1955_s40_2",
+    "SBH67_s87_2",
+    "SWK76_s88_2"
+   ],
+   "gate_score": 0.01652955655765428,
+   "abstained": false,
+   "abstain_reason": null,
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SBH-010": {
+   "top5": [
+    "SBH67_s130O_2",
+    "SBH67_s120B_1",
+    "SBH67_s73D_1",
+    "SBH67_s73D_5",
+    "SBH67_s73D_2"
+   ],
+   "gate_score": 0.002768385516913781,
+   "abstained": true,
+   "abstain_reason": "low_score",
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SBH-033": {
+   "top5": [
+    "SBH67_s104D_6",
+    "SBH67_s103_6",
+    "SBH67_s103_5",
+    "SBH67_s107C",
+    "SBH67_s104C_3"
+   ],
+   "gate_score": 0.005533387939014028,
+   "abstained": true,
+   "abstain_reason": "low_score",
+   "index_version": "043b2e106d76"
+  },
+  "NOISY-SWK-064": {
+   "top5": [
+    "A1754_s71_b",
+    "A1754_s15",
+    "IRA1967_s62",
+    "A1754_s53",
+    "SWK76_s117B_1"
+   ],
+   "gate_score": 0.003123648599853311,
+   "abstained": true,
+   "abstain_reason": "low_score",
+   "index_version": "043b2e106d76"
+  }
+ },
+ "deepseek_baseline_recheck": [
+  {
+   "run": 1,
+   "id": "NOISY-JTKSM-13",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JTKSM-19",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JTKSM-34",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JTKSM-44",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JTKSM-68",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JPPM-002",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JPPM-008",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-RDT-006",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SBH-022",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SBH-027",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "clarify",
+   "searched": false
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SBH-046",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SWK-023",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SWK-040",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SWK-124",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SWK-092",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-JPPM-012",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-RDT-009",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SBH-010",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "keep",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SBH-033",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 1,
+   "id": "NOISY-SWK-064",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JTKSM-13",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JTKSM-19",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JTKSM-34",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JTKSM-44",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JTKSM-68",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JPPM-002",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JPPM-008",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-RDT-006",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SBH-022",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SBH-027",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "clarify",
+   "searched": false
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SBH-046",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SWK-023",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SWK-040",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SWK-124",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SWK-092",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-JPPM-012",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-RDT-009",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SBH-010",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "keep",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SBH-033",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  },
+  {
+   "run": 2,
+   "id": "NOISY-SWK-064",
+   "question_identical": true,
+   "region_identical": true,
+   "decision": "rewrite",
+   "searched": true,
+   "top5_identical": true,
+   "gate_score_diff": 0.0,
+   "gate_identical": true
+  }
+ ],
+ "summary": {
+  "language_gate_all_pass": true,
+  "baseline_questions_identical": true,
+  "baseline_searched": 38,
+  "baseline_top5_identical": 38,
+  "baseline_gate_identical": 38,
+  "baseline_max_gate_score_diff": 0.0,
+  "original_gate_passed": 15,
+  "o200k_prompt_tokens_mean_max": [
+   841,
+   878
+  ]
+ },
+ "o200k_prompt_tokens": {
+  "NOISY-JTKSM-13": 833,
+  "NOISY-JTKSM-19": 839,
+  "NOISY-JTKSM-34": 865,
+  "NOISY-JTKSM-44": 845,
+  "NOISY-JTKSM-68": 845,
+  "NOISY-JPPM-002": 838,
+  "NOISY-JPPM-008": 829,
+  "NOISY-RDT-006": 874,
+  "NOISY-SBH-022": 832,
+  "NOISY-SBH-027": 835,
+  "NOISY-SBH-046": 831,
+  "NOISY-SWK-023": 834,
+  "NOISY-SWK-040": 832,
+  "NOISY-SWK-124": 841,
+  "NOISY-SWK-092": 838,
+  "NOISY-JPPM-012": 829,
+  "NOISY-RDT-009": 878,
+  "NOISY-SBH-010": 831,
+  "NOISY-SBH-033": 835,
+  "NOISY-SWK-064": 833
+ }
+}

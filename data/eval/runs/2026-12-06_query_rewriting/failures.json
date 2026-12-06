@@ -1,0 +1,5 @@
+{
+ "main_run": [],
+ "aborted_prestop": "8 successful calls (run 1, first 3 items) made before the author's pause; stopped by hand; kept in aborted_prestop_results_raw.jsonl",
+ "production_check_rejections": "claude-sonnet-5-5 NOISY-JTKSM-19 in both runs (added number 'one'); the user's text was searched"
+}
