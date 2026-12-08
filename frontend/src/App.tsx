@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Scale } from 'lucide-react'
-import { askQuestion } from '@/api/client'
+import { askQuestion, type Stage } from '@/api/client'
 import type { Region } from '@/api/types'
 import { AnswerView } from '@/components/AnswerView'
 import { AppSidebar } from '@/components/AppSidebar'
+import { PipelineSteps } from '@/components/PipelineSteps'
 import { Composer } from '@/components/Composer'
 import { QuestionChips } from '@/components/QuestionChips'
 import { SourcePanel } from '@/components/SourcePanel'
@@ -39,6 +40,7 @@ export default function App() {
   const [question, setQuestion] = useState('')
   const [region, setRegion] = useState<Region | null>(loadRegion) // remembered, never defaulted (plan D3)
   const [pendingId, setPendingId] = useState<string | null>(null) // the turn waiting for its answer
+  const [stage, setStage] = useState<Stage | null>(null) // the pipeline step of that turn
   const [selected, setSelected] = useState<{ turnId: string; number: number } | null>(null) // source panel
   const [notice, setNotice] = useState<string | null>(null) // why a follow-up was not sent
   const wide = useMediaQuery('(min-width: 1024px)') // room for the source panel beside the answer
@@ -80,9 +82,10 @@ export default function App() {
     if (inFlight.current) return
     inFlight.current = true
     setPendingId(turn.id)
+    setStage(null)
     updateTurn(conversation.id, turn.id, { answer: undefined, error: undefined })
     try {
-      const answer = await askQuestion(turn.query, conversation.region, historyFor(conversation, turn.id))
+      const answer = await askQuestion(turn.query, conversation.region, historyFor(conversation, turn.id), setStage)
       updateTurn(conversation.id, turn.id, { answer })
     } catch (err) {
       updateTurn(conversation.id, turn.id, { error: err instanceof Error ? err.message : 'Something went wrong.' })
@@ -152,6 +155,7 @@ export default function App() {
                       entry={turn}
                       region={active.region}
                       pending={pendingId === turn.id}
+                      stage={stage}
                       onRetry={() => retry(turn)}
                       selected={selected?.turnId === turn.id ? selected.number : null}
                       onSelect={(number) => setSelected({ turnId: turn.id, number })}
@@ -216,6 +220,7 @@ type TurnProps = {
   entry: Turn
   region: Region
   pending: boolean
+  stage: Stage | null
   onRetry: () => void
   selected: number | null
   onSelect: (number: number) => void
@@ -224,7 +229,7 @@ type TurnProps = {
 
 // One question and its answer: the question on the right, the answer below it. A follow-up that the
 // server rewrote shows what was actually searched ("Interpreted as"), so every citation stays traceable.
-function TurnView({ entry, region, pending, onRetry, selected, onSelect, onAsk }: TurnProps) {
+function TurnView({ entry, region, pending, stage, onRetry, selected, onSelect, onAsk }: TurnProps) {
   const interrupted = !pending && !entry.answer && !entry.error // the page closed before the answer came
 
   return (
@@ -244,7 +249,7 @@ function TurnView({ entry, region, pending, onRetry, selected, onSelect, onAsk }
         <div className="min-w-0 flex-1 pt-1">
           <div aria-live="polite">
             {pending && (
-              <p className="animate-pulse text-sm text-muted-foreground">Searching the statutes and writing the answer...</p>
+              <PipelineSteps stage={stage} />
             )}
           </div>
 

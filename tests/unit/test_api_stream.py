@@ -29,9 +29,10 @@ def _stream(client, body):
 def test_answered_event_order():
     r, events = _stream(_client(), {"query": "rest day", "region": "peninsular"})
     assert r.status_code == 200
-    assert [e for e, _ in events] == ["stage", "retrieval", "stage", "answer"]
-    assert events[0][1] == {"stage": "retrieving"} and events[2][1] == {"stage": "generating"}
-    assert events[1][1] == {"abstained": False, "abstain_reason": None,
+    assert [e for e, _ in events] == ["stage", "stage", "retrieval", "stage", "answer"]
+    assert [d for e, d in events if e == "stage"] == [
+        {"stage": "understanding"}, {"stage": "retrieving"}, {"stage": "generating"}]
+    assert events[2][1] == {"abstained": False, "abstain_reason": None,
                             "jurisdictions_found": ["Peninsular Malaysia and Labuan"], "multiple_jurisdictions": False}
 
 
@@ -44,15 +45,15 @@ def test_answer_event_equals_json_endpoint():
 
 def test_abstained_skips_generating():
     _, events = _stream(_client(), {"query": "Berapa hari cuti bersalin?"})
-    assert [e for e, _ in events] == ["stage", "retrieval", "answer"]
-    assert events[1][1]["abstained"] is True and events[1][1]["abstain_reason"] == "language"
+    assert [e for e, _ in events] == ["stage", "stage", "retrieval", "answer"]
+    assert events[2][1]["abstained"] is True and events[2][1]["abstain_reason"] == "language"
     assert events[-1][1]["status"] == "abstained"
 
 
 def test_generator_failure_mid_stream():
     r, events = _stream(_client([FakeAnswerer(error=SessionExpired("cookie expired, edit .env"))]), {"query": "q"})
     assert r.status_code == 200
-    assert [e for e, _ in events] == ["stage", "retrieval", "stage", "error"]
+    assert [e for e, _ in events] == ["stage", "stage", "retrieval", "stage", "error"]
     assert events[-1][1] == {"code": "generator_unavailable", "message": PUBLIC_MESSAGES["generator_unavailable"]}
     assert "cookie" not in r.text
 
@@ -84,6 +85,7 @@ def test_unclear_follow_up_stream_skips_generating():
     client = _client([FakeAnswerer(resolution=Resolution("unclear", "the second one?"))])
     _, events = _stream(client, {"query": "the second one?", "region": "peninsular", "history": [{"question": "q"}]})
     assert [e for e, _ in events] == ["stage", "retrieval", "answer"]
+    assert events[0][1] == {"stage": "understanding"}  # nothing searched, so no retrieving stage
     assert events[1][1]["abstain_reason"] == "unclear_follow_up"
     assert events[2][1]["abstention"]["reason"] == "unclear_follow_up"
 
@@ -103,5 +105,5 @@ def test_rewritten_follow_up_stream_answer_carries_the_interpretation():
     from src.generation.condense import Resolution
     client = _client([FakeAnswerer(resolution=Resolution("rewrite", "rest day after six years"))])
     _, events = _stream(client, {"query": "and six years?", "region": "peninsular", "history": [{"question": "rest day"}]})
-    assert [e for e, _ in events] == ["stage", "retrieval", "stage", "answer"]
+    assert [e for e, _ in events] == ["stage", "stage", "retrieval", "stage", "answer"]
     assert events[-1][1]["interpreted_as"] == "rest day after six years" and events[-1][1]["query"] == "and six years?"

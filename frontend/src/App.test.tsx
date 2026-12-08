@@ -1,9 +1,9 @@
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { http, HttpResponse } from 'msw'
+import { http } from 'msw'
 import type { GeneratedAnswer } from '@/api/types'
 import { abstained, answered } from '@/test/fixtures'
-import { server, serveProvisions } from '@/test/server'
+import { server, serveProvisions, streamReply } from '@/test/server'
 import App from './App'
 
 async function pickRegion(name: string) {
@@ -23,9 +23,9 @@ function history() {
 function serveAnswers(...answers: GeneratedAnswer[]) {
   const sent: unknown[] = []
   server.use(
-    http.post('/api/ask', async ({ request }) => {
+    http.post('/api/ask/stream', async ({ request }) => {
       sent.push(await request.json())
-      return HttpResponse.json(answers[Math.min(sent.length, answers.length) - 1])
+      return streamReply(answers[Math.min(sent.length, answers.length) - 1])
     }),
   )
   return sent
@@ -117,11 +117,12 @@ test('a double click sends one request', async () => {
 test('an API error shows its message, and Retry answers the same history entry', async () => {
   let requests = 0
   server.use(
-    http.post('/api/ask', () => {
+    http.post('/api/ask/stream', () => {
       requests += 1
       return requests === 1
-        ? HttpResponse.json({ code: 'generator_unavailable', message: 'The answer service is temporarily unavailable.' }, { status: 503 })
-        : HttpResponse.json(answered)
+        ? streamReply({ code: 'generator_unavailable', message: 'The answer service is temporarily unavailable.' },
+                      ['understanding', 'retrieving', 'generating'], 'error')
+        : streamReply(answered)
     }),
   )
   render(<App />)

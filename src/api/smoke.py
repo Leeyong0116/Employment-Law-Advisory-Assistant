@@ -73,7 +73,7 @@ def run() -> dict:
     names = [e for e, _ in events]
     stream_ids = [c["chunk_id"] for c in events[-1][1].get("citations", [])] if names[-1] == "answer" else None
     check("same question via /api/ask/stream",
-          names == ["stage", "retrieval", "stage", "answer"] and stream_ids == ids,
+          names == ["stage", "stage", "retrieval", "stage", "answer"] and stream_ids == ids,
           {"events": names, "citations": stream_ids})
 
     malay = client.post("/api/ask", json={"query": MALAY, "region": "sabah"})
