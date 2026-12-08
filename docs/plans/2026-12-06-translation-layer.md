@@ -26,7 +26,7 @@ question
 - **Translation check (fail closed):** the translation is refused if it is empty, contains any CJK character, or contains a word from the benchmark's residual Malay lexicon. A refused or failed translation gives the existing language decline: nothing is searched on a guess. Known cost: a correctly quoted Malay word (BM-17 'gaji') is refused.
 - **What the answer model sees:** the English translation (or the resolver's rewrite of it) only, never the raw Malay or Chinese text, so the answer stays English.
 - **What the user sees:** their own question, with "Interpreted as: <English>".
-- **Switch:** `api.translation`. False, or missing, is the frozen path. The live checks ran with true; committed as **false by default** (author, 2026-12-07).
+- **Switch:** `api.translation`. False, or missing, is the frozen path. The live checks ran with true; committed as **false by default** (author, 2026-12-07); merged into `main` and switched **on** (author, 2026-12-08).
 - **Logs:** no question or translation text, as for the resolver.
 
 ## Not changed

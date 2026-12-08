@@ -477,8 +477,9 @@ api:
   # DeepSeek before the resolver (plan docs/plans/2026-12-06-translation-layer.md; author's decision
   # 2026-12-06, from data/eval/runs/2026-12-06_malaysian_context_translation/). English and Manglish
   # never reach it. false = the frozen path: a stopped question gets the language decline.
-  # false by default (author 2026-12-07): the live checks ran with true; set true to turn it on.
-  translation: false
+  # ON since 2026-12-08 (author's decision, merged into main); it was committed false on the
+  # branch (2026-12-07). The live checks ran with true.
+  translation: true
   cors_origins: ["http://localhost:5173"]   # the Vite dev server
 
 evaluation:
