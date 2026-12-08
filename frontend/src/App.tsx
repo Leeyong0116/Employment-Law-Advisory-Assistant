@@ -5,6 +5,7 @@ import type { Region } from '@/api/types'
 import { AnswerView } from '@/components/AnswerView'
 import { AppSidebar } from '@/components/AppSidebar'
 import { Composer } from '@/components/Composer'
+import { QuestionChips } from '@/components/QuestionChips'
 import { SourcePanel } from '@/components/SourcePanel'
 import { Button } from '@/components/ui/button'
 import { ThemeToggle } from '@/components/ThemeToggle'
@@ -22,6 +23,15 @@ import {
 // region, or "New conversation", starts a new one.
 // Called from the send handler only (an event, not render).
 const timestamp = () => new Date().toISOString()
+
+// Quick questions on the empty page (plan 2026-12-08): one per main topic, no region or Act named,
+// each answered in both Experiment D gold v2 runs in at least one region.
+const QUICK_QUESTIONS = [
+  'What is the current minimum wage?',
+  'How many days of paid maternity leave am I entitled to?',
+  'How much notice must my employer give to end my contract?',
+  'What can I do if I believe I have been unfairly dismissed?',
+]
 
 export default function App() {
   const [conversations, setConversations] = useState<Conversation[]>(loadConversations)
@@ -149,7 +159,7 @@ export default function App() {
                     />
                   ))
                 ) : (
-                  <EmptyState />
+                  <EmptyState onPick={(text) => { setQuestion(text); setNotice(null) }} />
                 )}
               </div>
             </div>
@@ -186,7 +196,7 @@ export default function App() {
   )
 }
 
-function EmptyState() {
+function EmptyState({ onPick }: { onPick: (question: string) => void }) {
   return (
     <div className="flex min-h-[50svh] flex-col items-center justify-center gap-3 text-center">
       <Scale className="size-8 text-muted-foreground" aria-hidden />
@@ -195,6 +205,9 @@ function EmptyState() {
         Choose where you work, so GetRight answers from the law that applies there. Every answer shows the
         provisions it was taken from.
       </p>
+      <div className="mt-6 w-full text-left">
+        <QuestionChips label="Quick questions" questions={QUICK_QUESTIONS} onPick={onPick} grid />
+      </div>
     </div>
   )
 }

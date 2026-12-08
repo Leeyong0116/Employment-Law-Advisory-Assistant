@@ -1,0 +1,18 @@
+# Devlog 2026-12-08: quick questions on the empty chat screen
+
+Plan `docs/plans/2026-12-08-quick-questions.md`. Branch `quick-questions` (from `main` `5b3472b`). Frontend only.
+
+## Request
+- Author: a 2x2 layout of quick questions in the main chat interface; Claude chooses the questions. (The FAQ list with its own search, and a fixed greeting reply, were discussed and left for later.)
+
+## Built
+- `QuestionChips` gets an optional `grid` prop: 2x2 cards (one column on narrow screens) instead of the wrapped row used for follow-up suggestions.
+- `App.tsx`: `QUICK_QUESTIONS` (4) shown in the empty state; a pick fills the question box, like the follow-up chips. Nothing is sent: the region is required and never defaulted, and the user can edit first.
+- Questions, one per main topic, no region or Act named: minimum wage (SWK-088), paid maternity leave (SWK-028; peninsular checked live today), notice to end a contract (SBH-040, SWK-023), unfair dismissal (JPPM-002). Each was answered in both Experiment D gold v2 runs in at least one region. Reworded in the user's voice; not re-run (no paid run).
+
+## Tests
+- 2 new App tests (4 cards, a pick fills the box and sends nothing; gone once a conversation is open). Frontend 85 passed; `tsc` and `vite build` clean; oxlint warnings only the 3 existing shadcn ones.
+- Not seen in a browser by Claude: the headless browser here lacks system libraries (`libnss3`). The author checks the layout at http://localhost:5173.
+
+## Not committed
+- Waiting for the author to look at it.

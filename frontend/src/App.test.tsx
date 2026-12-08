@@ -46,6 +46,24 @@ test('shows the app name, the empty state and the disclaimer', () => {
   expect(screen.getByText(/legal information, not legal advice/)).toBeInTheDocument()
 })
 
+test('the empty state offers 4 quick questions; a pick fills the question box and sends nothing', async () => {
+  const sent = serveAnswers(answered)
+  render(<App />)
+  const quick = within(screen.getByRole('list', { name: 'Quick questions' })).getAllByRole('button')
+  expect(quick).toHaveLength(4)
+
+  await userEvent.click(screen.getByRole('button', { name: 'What is the current minimum wage?' }))
+  expect(questionBox()).toHaveValue('What is the current minimum wage?')
+  expect(sent).toHaveLength(0)
+})
+
+test('the quick questions are gone once a conversation is open', async () => {
+  serveAnswers(answered)
+  render(<App />)
+  await ask('How many days of annual leave?')
+  expect(screen.queryByRole('list', { name: 'Quick questions' })).not.toBeInTheDocument()
+})
+
 test('Send stays off until there is a question and a region', async () => {
   render(<App />)
   const send = screen.getByRole('button', { name: 'Send' })
