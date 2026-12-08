@@ -2,7 +2,9 @@ import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import type { Citation } from '@/api/types'
 import { answered, awardAnswer } from '@/test/fixtures'
-import { serveProvisions } from '@/test/server'
+import { http, HttpResponse } from 'msw'
+import { provisions } from '@/test/fixtures'
+import { server, serveProvisions } from '@/test/server'
 import { SourcePanel } from './SourcePanel'
 
 const annualLeave = answered.citations[0] // [1] EA1955_s60E_1
@@ -40,6 +42,22 @@ test('shows the provision text, its source details and the traceability note', a
   expect(aside).toHaveTextContent('pages 63 to 64')
   expect(screen.getByRole('link', { name: /official source/ })).toHaveAttribute('href', 'https://lom.agc.gov.my/')
   expect(aside).toHaveTextContent('GetRight does not check that it legally supports the statement')
+})
+
+test('links to the source PDF at the page of the provision when the API gives one', async () => {
+  const provision = provisions[annualLeave.chunk_id]
+  server.use(http.get('/api/provisions/:chunkId', () => HttpResponse.json(
+    { ...provision, pdf_url: '/api/documents/employment_act_1955/pdf#page=67' })))
+  panel([annualLeave])
+  const link = await screen.findByRole('link', { name: /Open the PDF at this provision/ })
+  expect(link).toHaveAttribute('href', '/api/documents/employment_act_1955/pdf#page=67')
+  expect(link).toHaveAttribute('target', '_blank')
+})
+
+test('no PDF link when the API gives none', async () => {
+  panel([annualLeave])
+  expect(await screen.findByRole('link', { name: /official source/ })).toBeInTheDocument()
+  expect(screen.queryByRole('link', { name: /Open the PDF/ })).not.toBeInTheDocument()
 })
 
 test('previous and next step through the sources; close and Escape close it', async () => {

@@ -16,3 +16,9 @@ Plan `docs/plans/2026-12-08-quick-questions.md`. Branch `quick-questions` (from 
 
 ## Not committed
 - Waiting for the author to look at it.
+
+## Later the same day: source PDF link (branch `source-pdf-link`, plan `docs/plans/2026-12-08-source-pdf-link.md`)
+- Author asked for sub-features 1 (open the official PDF at the page) and 2 (live pipeline steps).
+- Feature 1 was bigger than first said: stored links are weak and `source_page` is the printed number. Author chose to serve our own PDFs.
+- Built `src/api/documents.py` (`SourcePdfs`, `page_map`), `GET /api/documents/{doc_id}/pdf`, `Provision.pdf_url`, the panel link. OpenAPI dump and frontend types regenerated.
+- Tests: 10 new backend (771 passed), 2 new frontend (87 passed), build clean. Live check: every chunk gets a page link; mapping checked against chunk text 2,049 / 2,055.
