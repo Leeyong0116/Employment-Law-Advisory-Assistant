@@ -5,6 +5,7 @@
     POST /api/ask                    AskRequest -> GeneratedAnswer
     POST /api/ask/stream             the same, as server-sent pipeline stages (src/api/stream.py)
     GET  /api/provisions/{chunk_id}  full provision text for the source panel
+    GET  /api/documents/{doc_id}/pdf the official PDF a chunk came from (source panel link)
 
 The answer is returned as Answerer produced it: answer text and citations are
 separate typed fields, and the API never edits either (CLAUDE.md, core
@@ -22,7 +23,7 @@ import logging
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 
 from src.api.engine import Engine
 from src.api.schema import ApiError, AskRequest, Meta, Provision
@@ -125,6 +126,14 @@ def create_app(engine: Engine) -> FastAPI:
         if found is None:
             return JSONResponse(status_code=404, content=_error("not_found").model_dump())
         return found
+
+    @app.get("/api/documents/{doc_id}/pdf", response_class=FileResponse,
+             responses={404: {"model": ApiError}})
+    def document_pdf(doc_id: str):
+        path = engine.pdfs.path(doc_id)
+        if path is None:
+            return JSONResponse(status_code=404, content=_error("not_found").model_dump())
+        return FileResponse(path, media_type="application/pdf", headers={"Content-Disposition": "inline"})
 
     return app
 

@@ -1,9 +1,9 @@
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { http, HttpResponse } from 'msw'
+import { http } from 'msw'
 import type { GeneratedAnswer } from '@/api/types'
 import { abstained, answered } from '@/test/fixtures'
-import { server, serveProvisions } from '@/test/server'
+import { server, serveProvisions, streamReply } from '@/test/server'
 import App from './App'
 
 async function pickRegion(name: string) {
@@ -23,9 +23,9 @@ function history() {
 function serveAnswers(...answers: GeneratedAnswer[]) {
   const sent: unknown[] = []
   server.use(
-    http.post('/api/ask', async ({ request }) => {
+    http.post('/api/ask/stream', async ({ request }) => {
       sent.push(await request.json())
-      return HttpResponse.json(answers[Math.min(sent.length, answers.length) - 1])
+      return streamReply(answers[Math.min(sent.length, answers.length) - 1])
     }),
   )
   return sent
@@ -44,6 +44,24 @@ test('shows the app name, the empty state and the disclaimer', () => {
   expect(screen.getByRole('heading', { name: 'GetRight' })).toBeInTheDocument()
   expect(screen.getByRole('heading', { name: /What would you like to know/ })).toBeInTheDocument()
   expect(screen.getByText(/legal information, not legal advice/)).toBeInTheDocument()
+})
+
+test('the empty state offers 4 quick questions; a pick fills the question box and sends nothing', async () => {
+  const sent = serveAnswers(answered)
+  render(<App />)
+  const quick = within(screen.getByRole('list', { name: 'Quick questions' })).getAllByRole('button')
+  expect(quick).toHaveLength(4)
+
+  await userEvent.click(screen.getByRole('button', { name: 'What is the current minimum wage?' }))
+  expect(questionBox()).toHaveValue('What is the current minimum wage?')
+  expect(sent).toHaveLength(0)
+})
+
+test('the quick questions are gone once a conversation is open', async () => {
+  serveAnswers(answered)
+  render(<App />)
+  await ask('How many days of annual leave?')
+  expect(screen.queryByRole('list', { name: 'Quick questions' })).not.toBeInTheDocument()
 })
 
 test('Send stays off until there is a question and a region', async () => {
@@ -99,11 +117,12 @@ test('a double click sends one request', async () => {
 test('an API error shows its message, and Retry answers the same history entry', async () => {
   let requests = 0
   server.use(
-    http.post('/api/ask', () => {
+    http.post('/api/ask/stream', () => {
       requests += 1
       return requests === 1
-        ? HttpResponse.json({ code: 'generator_unavailable', message: 'The answer service is temporarily unavailable.' }, { status: 503 })
-        : HttpResponse.json(answered)
+        ? streamReply({ code: 'generator_unavailable', message: 'The answer service is temporarily unavailable.' },
+                      ['understanding', 'retrieving', 'generating'], 'error')
+        : streamReply(answered)
     }),
   )
   render(<App />)

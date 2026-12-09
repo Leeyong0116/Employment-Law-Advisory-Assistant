@@ -16,3 +16,10 @@ export function serveProvisions() {
     }),
   )
 }
+
+// A POST /api/ask/stream reply (src/api/stream.py): the pipeline stages, then the last event.
+export function streamReply(last: unknown, stages = ['understanding', 'retrieving', 'generating'], event = 'answer') {
+  const body = stages.map((stage) => `event: stage\ndata: ${JSON.stringify({ stage })}\n\n`).join('')
+    + `event: ${event}\ndata: ${JSON.stringify(last)}\n\n`
+  return new HttpResponse(body, { headers: { 'Content-Type': 'text/event-stream' } })
+}

@@ -29,6 +29,7 @@ from typing import Callable, Sequence
 
 import yaml
 
+from src.api.documents import SourcePdfs
 from src.api.schema import Meta, Provision
 from src.generation.answer import abstained_answer, unclear_answer
 from src.generation.condense import Resolution
@@ -50,6 +51,7 @@ class Engine:
     def __init__(self, retriever, answerer_factory: Callable[[], object], config: dict):
         self.retriever, self.config = retriever, config
         self._factory = answerer_factory
+        self.pdfs = SourcePdfs(config)  # the official PDF and page for the source panel link
         self._answerer = None
         self._retrieve_lock = threading.Lock()
         self._answerer_lock = threading.Lock()
@@ -187,7 +189,7 @@ class Engine:
         if chunk is None:
             return None
         siblings = self._sections.get((chunk.get("doc_id"), chunk.get("section")), [chunk_id])
-        return Provision.from_chunk(chunk, list(siblings))
+        return Provision.from_chunk(chunk, list(siblings), pdf_url=self.pdfs.url(chunk))
 
     def meta(self) -> Meta:
         return Meta(statutes_held=self.retriever.statutes_held, regions=self.config["retrieval"]["regions"],

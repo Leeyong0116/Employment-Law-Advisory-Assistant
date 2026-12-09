@@ -189,6 +189,17 @@ function ProvisionView({ chunkId, fallbackLabel, onOpen, layout }: ProvisionView
                 Open the official source <ExternalLink className="size-3.5" aria-hidden />
               </a>
             )}
+            {/* The PDF this provision was parsed from, served by the API, at its page (plan 2026-12-08). */}
+            {provision.pdf_url && (
+              <a
+                href={provision.pdf_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex w-fit items-center gap-1 font-medium underline underline-offset-4"
+              >
+                Open the PDF at this provision <ExternalLink className="size-3.5" aria-hidden />
+              </a>
+            )}
           </div>
         </>
       )}

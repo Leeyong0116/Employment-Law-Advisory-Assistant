@@ -1,6 +1,7 @@
 """Pipeline stages as server-sent events (plan 2026-10-28, D1).
 
-    stage      {"stage": "retrieving"}
+    stage      {"stage": "understanding"}  translation (if any) and the resolver
+    stage      {"stage": "retrieving"}     only when something is searched
     retrieval  gate outcome
     stage      {"stage": "generating"}     only when the gate passed
     answer     GeneratedAnswer             last event on success
@@ -37,7 +38,7 @@ def sse(event: str, data: dict | BaseModel) -> str:
 
 def ask_events(engine: Engine, request: AskRequest) -> Iterator[str]:
     try:
-        yield sse("stage", {"stage": "retrieving"})
+        yield sse("stage", {"stage": "understanding"})
         resolution = engine.resolve(request.query, request.history)
         if resolution.decision in ("unclear", "clarify"):  # nothing searched on a guess
             reason = "clarify" if resolution.options else "unclear_follow_up"
@@ -45,6 +46,7 @@ def ask_events(engine: Engine, request: AskRequest) -> Iterator[str]:
                                     "jurisdictions_found": [], "multiple_jurisdictions": False})
             yield sse("answer", engine.unclear(request.query, request.region, resolution.options))
             return
+        yield sse("stage", {"stage": "retrieving"})
         result = engine.retrieve(resolution.query, request.region)
         yield sse("retrieval", {"abstained": result.abstained, "abstain_reason": result.abstain_reason,
                                 "jurisdictions_found": result.jurisdictions_found,

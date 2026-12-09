@@ -100,6 +100,8 @@ class Provision(BaseModel):
     # Every chunk of the same section, in order, so the panel can show the
     # whole section around the cited subsection.
     section_chunk_ids: list[str] = []
+    # The PDF this chunk was parsed from, served by the API, at its page (plan 2026-12-08).
+    pdf_url: str | None = None
     # Industrial Court awards (A4): the source panel header. A statute provision keeps the defaults.
     doc_type: DocType = "statute"
     case_name: str | None = None
@@ -117,6 +119,7 @@ class Provision(BaseModel):
         return [] if value is None else value
 
     @classmethod
-    def from_chunk(cls, chunk: dict, section_chunk_ids: list[str]) -> "Provision":
-        known = {name: chunk[name] for name in cls.model_fields if name in chunk and name != "section_chunk_ids"}
-        return cls(**known, section_chunk_ids=section_chunk_ids)
+    def from_chunk(cls, chunk: dict, section_chunk_ids: list[str], pdf_url: str | None = None) -> "Provision":
+        known = {name: chunk[name] for name in cls.model_fields
+                 if name in chunk and name not in ("section_chunk_ids", "pdf_url")}
+        return cls(**known, section_chunk_ids=section_chunk_ids, pdf_url=pdf_url)
