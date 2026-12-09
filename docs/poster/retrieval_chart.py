@@ -1,19 +1,22 @@
 """Retrieval mode comparison bar chart for the GetRight poster.
 
-Data: docs/system-guide.md Section 6.6, gold v1, index f31a260399bd (2026-11-27).
+Usage: python retrieval_chart.py <retrieval report json> <out png>
+Data: data/eval/runs/2026-11-30_retrieval_report_gold-v2.json (gold v2, 60 in-scope questions,
+index 043b2e106d76, the running index). Same numbers as docs/system-guide.md Section 6.6.
 """
+import json
 import sys
+
 import matplotlib.pyplot as plt
 import numpy as np
 
-out = sys.argv[1]
+report, out = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
 
-metrics = ["hit@1", "hit@5", "MRR"]
-modes = {
-    "Dense (bge-m3)": [0.611, 0.815, 0.682],
-    "Hybrid (dense + BM25)": [0.537, 0.870, 0.670],
-    "Hybrid + rerank": [0.704, 0.926, 0.793],
-}
+metrics = [("hit@1", "hit@1"), ("hit@5", "hit@5"), ("mrr", "MRR")]
+names = {"dense": "Dense (bge-m3)", "hybrid": "Hybrid (dense + BM25)", "hybrid_rerank": "Hybrid + rerank"}
+overall = {m: report["modes"][m]["retrieval"]["overall"] for m in names}
+n_items = overall["hybrid_rerank"]["n"]
+modes = {names[m]: [overall[m][k] for k, _ in metrics] for m in names}
 # Sequential blue ramp (steps 250 / 400 / 600): the modes are ordered pipeline stages.
 colors = ["#84b9f3", "#338ced", "#1757ac"]
 text_primary, text_secondary, grid = "#191919", "#666666", "#e6e6e6"
@@ -37,7 +40,7 @@ for i, ((name, vals), c) in enumerate(zip(modes.items(), colors)):
                 ha="center", va="bottom", fontsize=11,
                 color=text_primary, fontweight="bold" if best else "normal")
 
-ax.set_xticks(x, metrics, fontsize=14, color=text_primary)
+ax.set_xticks(x, [label for _, label in metrics], fontsize=14, color=text_primary)
 ax.set_ylim(0, 1.0)
 ax.set_yticks(np.arange(0, 1.01, 0.2))
 ax.tick_params(axis="y", colors=text_secondary, length=0)
@@ -50,7 +53,7 @@ ax.set_ylabel("Score (higher is better)", color=text_secondary)
 
 ax.set_title("Retrieval mode comparison", loc="left", fontsize=17,
              fontweight="bold", color=text_primary, pad=34)
-ax.text(0, 1.035, "Gold set v1, 54 in-scope questions. Reranker: bge-reranker-large.",
+ax.text(0, 1.035, f"Gold set v2 (development set), {n_items} in-scope questions. Reranker: bge-reranker-large.",
         transform=ax.transAxes, fontsize=11.5, color=text_secondary)
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=3,
           frameon=False, fontsize=12, handlelength=1.2, labelcolor=text_primary)
@@ -58,4 +61,4 @@ ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=3,
 fig.tight_layout()
 fig.savefig(out, dpi=300, facecolor="white")
 fig.savefig(out.replace(".png", ".svg"), facecolor="white")
-print("saved", out)
+print("saved", out, {k: v for k, v in modes.items()})
